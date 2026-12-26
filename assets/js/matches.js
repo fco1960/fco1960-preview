@@ -9,7 +9,7 @@
       var names={mazurov:'Илья Мазуров',chernomyrdin:'Михаил Черномырдин',frolov:'Максим Фролов'};
       return '<div class="match-card-quick">'+events.map(function(e){
         var red=e.type==='red';
-        return '<span class="'+(red?'quick-red':'')+'"><time>'+e.minute+'′</time>'+(red?'<svg class="event-icon" aria-hidden="true"><use href="./assets/icons/match-events.svg#second-yellow"></use></svg>':'<svg class="event-icon" aria-hidden="true"><use href="./assets/icons/match-events.svg#goal"></use></svg>')+' '+(names[e.player]||e.player)+(red?' · удаление':' · гол')+'</span>';
+        return '<span class="'+(red?'quick-red':'')+'"><time>'+e.minute+'′</time>'+(red?'<img class="event-icon" src="./assets/icons1/yellow-red-card.svg" alt="" aria-hidden="true">':'<svg class="event-icon" aria-hidden="true"><use href="./assets/icons/match-events.svg#goal"></use></svg>')+' '+(names[e.player]||e.player)+(red?' · удаление':' · гол')+'</span>';
       }).join('')+'</div>';
     }
     var root=document.querySelector('[data-match-list]');
