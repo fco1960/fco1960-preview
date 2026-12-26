@@ -68,7 +68,9 @@
       "kopylov",
       "khmelevskoy",
       "yakushin"
-    ]
+    ],
+    "opponent_city": "Москва",
+    "opponent_logo": "./assets/icons1/rodina3.png"
   },
   {
     "id": "2drots-2026-07-28",
@@ -223,7 +225,8 @@
       "tsygankov",
       "borisov_georgiy",
       "bugaenko"
-    ]
+    ],
+    "opponent_city": "Москва"
   },
   {
     "id": "metallurg-2026-10-24",
@@ -335,7 +338,8 @@
       "yakushin",
       "grezev",
       "pyatin"
-    ]
+    ],
+    "opponent_city": "Липецк"
   },
   {
     "id": "ilmen-1960-05-02",
