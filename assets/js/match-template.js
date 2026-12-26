@@ -1,0 +1,91 @@
+(function(){
+"use strict";
+var ROOT="./",PLAYER={
+averkiev:["Вадим","Аверкиев",57],kotov2002:["Никита","Котов",33],zemskov:["Павел","Земсков",75],
+agakhanov:["Арсен","Агаханов",70],sokol:["Данила","Сокол",97],khmelevskoy:["Сергей","Хмелевской",2],
+polyakov_dmitry:["Дмитрий","Поляков",0],pyatin:["Степан","Пятин",45],kopylov:["Дмитрий","Копылов",55],
+grezev:["Кирилл","Грезев",77],gordienko:["Вячеслав","Гордиенко",14],ushakov:["Евгений","Ушаков",5],
+nabatov:["Эмрах","Набатов",10],kiselev_aleksey:["Алексей","Киселёв",99],tsygankov:["Матвей","Цыганков",24],
+merkulov:["","Меркулов",0],leonov:["","Леонов",0],yakushin:["Андрей","Якушин",3],
+bekoev:["Давид","Бекоев",66],oshkin:["","Ошкин",9],fateev:["Максим","Фатеев",17],
+bugaenko:["Игорь","Бугаенко",31],arsentjev:["Даниил","Арсентьев",7],dryaev:["Арсен","Дряев",61],
+borisov_georgiy:["Георгий","Борисов",19],mazurov:["Илья","Мазуров",0],chernomyrdin:["Михаил","Черномырдин",0],
+frolov:["Максим","Фролов",0],tokarev:["Артём","Токарев",0],kurnev:["Алексей","Курзенев",0],
+abdullaev:["Анар","Абдуллаев",0],sakadeev:["Владислав","Сакадеев",0],klimov:["Никита","Климов",0],
+drozdov:["Никита","Дроздов",0],shikhbabaev:["Муслим","Шихбабаев",0],vedeneev:["Максим","Веденеев",0],
+sazonov:["Иван","Сазонов",0],pakhomov:["Дмитрий","Пахомов",0],kortkih:["Илья","Коротких",0],
+podzolkov:["Захар","Подзолков",0],potapov:["Савва","Потапов",0],skvortsov:["Алексей","Скворцов",0],
+chernyakov:["Даниил","Черняков",0],ivashov:["Матвей","Ивашов",0],grigoriev:["Даниил","Григорьев",0],gorbenko:["Сергей","Горбенко",0],kononenko:["Никита","Кононенко",0]
+};
+function person(id){var p=PLAYER[id];return p?{first:p[0],last:p[1],num:p[2]}:{first:"",last:String(id||"").replace(/_/g," "),num:""};}
+function playerName(id){var p=person(id);return (p.first+" "+p.last).trim()||"Игрок";}
+function fmtDate(d){if(!d)return "";var p=d.split("-");return p[2]+"."+p[1]+"."+p[0];}
+function minute(v){return String(v).indexOf("′")>=0?String(v):String(v)+"′";}
+function escapeHtml(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function score(m){return m.home?m.gf+" : "+m.ga:m.ga+" : "+m.gf;}
+function side(m,team){return (team==="orel")?(m.home?"home":"away"):(m.home?"away":"home");}
+function icon(type){
+if(type==="goal"||type==="penalty_goal"||type==="own_goal")return '<svg class="event-icon" aria-hidden="true"><use href="./assets/icons/match-events.svg#goal"></use></svg>';
+if(type==="yellow")return '<img class="event-icon" src="./assets/icons1/yellow-card.svg" alt="" aria-hidden="true">';
+if(type==="red")return '<img class="event-icon" src="./assets/icons1/red-card.svg" alt="" aria-hidden="true">';
+if(type==="second_yellow")return '<img class="event-icon" src="./assets/icons1/yellow-red-card.svg" alt="" aria-hidden="true">';
+if(type==="sub")return '<img class="event-icon sub-in-icon" src="./assets/icons1/substitution-on.svg" alt="" aria-hidden="true"><img class="event-icon sub-out-icon" src="./assets/icons1/substitution-of.svg" alt="" aria-hidden="true">';
+return "";
+}
+function goalEvents(m){return (m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal"].indexOf(e.type)>=0;});}
+function keyEvents(m){var es=(m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal","red","second_yellow"].indexOf(e.type)>=0;});if(!es.length)return '<div class="match-key-events quiet"><span>Голов нет</span><span>Удалений нет</span></div>';return '<div class="match-key-events">'+es.map(function(e){var red=e.type==="red"||e.type==="second_yellow";return '<span class="'+(red?"key-red":"key-goal")+'">'+minute(e.minute)+' '+icon(e.type)+' '+escapeHtml(playerName(e.player))+(red?" · удаление":" · "+escapeHtml(e.score||"гол"))+'</span>';}).join("")+'</div>';}
+function timeline(m){
+var all=(m.events||[]).map(function(e){return Object.assign({kind:"event"},e);});
+(m.subs||[]).forEach(function(s){all.push({kind:"sub",type:"sub",minute:s.minute,player:s.player_in,player_out:s.player_out,team:"orel"});});
+all.sort(function(a,b){function val(x){return parseFloat(String(x.minute).replace("+",".5"))||0;}return val(a)-val(b);});
+if(!all.length)return '<div class="timeline-card event-timeline"><p class="empty-state">Подробная хронология пока не заполнена.</p></div>';
+return '<div class="timeline-card event-timeline">'+all.map(function(e){
+var t=e.type==="sub"?"sub":e.type,red=t==="red"||t==="second_yellow",cls=red?"red":t==="yellow"?"yellow":t==="sub"?"sub":"goal";
+var nm=e.kind==="sub"?playerName(e.player):playerName(e.player),detail="";
+if(t==="sub")detail="Вместо "+playerName(e.player_out);
+else if(t==="goal"||t==="penalty_goal"||t==="own_goal")detail=(t==="penalty_goal"?"ГОЛ С ПЕНАЛЬТИ":t==="own_goal"?"АВТОГОЛ":"ГОЛ")+(e.score?" · "+e.score:"");
+else if(t==="yellow")detail="Жёлтая карточка";
+else if(red)detail=t==="second_yellow"?"Вторая жёлтая · удаление":"Красная карточка";
+else detail=e.detail||"";
+return '<div class="match-event-row event-'+cls+' event-'+side(m,e.team||"orel")+'"><time class="event-minute">'+minute(e.minute)+'</time><span class="event-symbol '+cls+'">'+icon(t)+'</span><div class="event-copy"><b>'+escapeHtml(nm)+'</b><small>'+escapeHtml(detail)+'</small></div></div>';
+}).join("")+'</div>';
+}
+function positions(m){
+var ids=m.lineup||[],f=String(m.formation||"4–4–2").replace(/[^0-9]/g,"").split("").map(Number),rows=[];
+if(ids.length!==11)return ids.map(function(id,i){return {id:id,x:(i%4)*24+14,y:88-Math.floor(i/4)*24};});
+var y=88,idx=1;rows.push([{id:ids[0],x:50,y:88}]);
+var groups=f.length?f:[4,4,2];groups.forEach(function(n){y-=Math.round(70/(groups.length+1));var row=[];for(var j=0;j<n;j++){row.push({id:ids[idx++],x:(j+1)*100/(n+1),y:y});}rows.push(row);});
+return rows.reduce(function(a,b){return a.concat(b);},[]);
+}
+function shield(p,m,used){
+var d=person(p.id),captain=m.captain===p.id,changed=used?"<img class=\"event-icon\" src=\"./assets/icons1/substitution-of.svg\" alt=\"\" aria-hidden=\"true\">":"";
+return '<a class="pitch-player player-shield '+(p.y>82?"keeper ":"")+(captain?"captain":"")+'" href="'+(p.id==="fateev"?"./player-fateev.html":"./team.html#"+encodeURIComponent(p.id))+'" style="--x:'+p.x+'%;--y:'+p.y+'%"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i>'+(captain?'<i class="captain-mark">К</i>':"")+'<img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/'+encodeURIComponent(p.id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions"></span><b class="change-arrow">'+changed+'</b><span class="event-cards"></span></span></a>';
+}
+function lineup(m){
+var used={};(m.subs||[]).forEach(function(s){used[s.player_out]=true;});
+var p=positions(m);
+var pitch=p.map(function(x){return shield(x,m,used[x.id]);}).join("");
+var subs=(m.subs||[]).map(function(s){return s.player_in;});
+var unused=(m.bench||[]).filter(function(id){return subs.indexOf(id)<0;});
+var benchIds=subs.concat(unused).filter(function(x,i,a){return x&&a.indexOf(x)===i;});
+var bench=benchIds.map(function(id){var d=person(id),usedIn=subs.indexOf(id)>=0;return '<a class="bench-shield player-shield" href="./team.html#'+encodeURIComponent(id)+'"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i><img class="bench-photo" src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/'+encodeURIComponent(id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions"></span><b class="change-arrow">'+(usedIn?'<img class="event-icon" src="./assets/icons1/substitution-on.svg" alt="" aria-hidden="true">':"")+'</b><span class="event-cards"></span></span><small>'+(usedIn?minute((m.subs||[]).filter(function(s){return s.player_in===id;})[0].minute):"ЗАПАСНОЙ")+'</small></a>';}).join("");
+return '<div class="tab-heading"><div><span>02 / LINE-UPS</span><h2>Стартовый состав «Орла»</h2></div><div class="lineup-edit-note">РАССТАНОВКА ОНТВФ<br><b>'+escapeHtml(m.formation||"")+'</b></div></div><div class="pitch-shell"><div class="pitch-label"><b>ОРЁЛ</b><span>'+escapeHtml(m.formation||"")+' · СТАРТОВЫЕ 11</span></div><div class="football-pitch"><div class="pitch-centre-line"></div><div class="pitch-centre-circle"></div><div class="pitch-box pitch-box-bottom"></div><div class="pitch-six-yard"></div><div class="pitch-goal pitch-goal-bottom"></div><div class="pitch-penalty-arc"></div>'+pitch+'</div><p class="pitch-footnote">Показан только состав «Орла». Зелёная стрелка отмечает выход на поле или замену.</p></div><div class="bench-panel"><div class="bench-title"><b>ЗАПАСНЫЕ «ОРЛА»</b><span>ПО ДАННЫМ ПРОТОКОЛА</span></div><div class="bench-groups bench-shields"><div class="bench-position"><div class="bench-card-grid">'+(bench||'<p class="empty-state">Сведения о запасных не добавлены.</p>')+'</div></div></div><div class="bench-position coach-position"><h3>ГЛАВНЫЙ ТРЕНЕР</h3><div class="bench-card-grid"><div class="bench-shield player-shield coach-shield-card"><span class="shield-top"><b>Пётр<strong>Немов</strong></b></span><i class="shirt-number">ГТ</i><span class="coach-photo">ПН</span></div></div></div></div>';
+}
+function render(m){
+var opponent=escapeHtml(m.opponent||"Соперник"),left=m.home?"ОРЁЛ":opponent.toUpperCase(),right=m.home?opponent.toUpperCase():"ОРЁЛ";
+var crestLeft=m.home?'<img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/redesign/FC_Orel_Logo.svg" alt="Орёл">':'<div class="opponent-mark">'+escapeHtml((m.opponent||"?").slice(0,1))+'</div>';
+var crestRight=m.home?'<div class="opponent-mark">'+escapeHtml((m.opponent||"?").slice(0,1))+'</div>':'<img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/redesign/FC_Orel_Logo.svg" alt="Орёл">';
+var scoreText=score(m);
+document.title=left+" — "+right+" "+scoreText+" · ОНТВФ";
+var source=m.source?'<a class="score-caption score-protocol-link" href="'+escapeHtml(m.source)+'" target="_blank" rel="noopener">ПРОТОКОЛ / ИСТОЧНИК ↗</a>':"";
+var events=goalEvents(m);
+var key=keyEvents(m);
+var html='<section class="match-hero"><div class="wrap match-hero-inner"><div class="match-kicker"><span>ОНТВФ MATCH CENTRE</span><span class="match-status"><i></i> МАТЧ ЗАВЕРШЁН</span></div><div class="match-competition">'+escapeHtml(m.tournament||"Матч")+' <b>·</b> '+escapeHtml(m.stage||"")+'</div><div class="scoreboard"><div class="score-team home-team">'+crestLeft+'<h1>'+left+'</h1>'+(m.home?"":'<span>'+escapeHtml(m.opponent_city||"")+'</span>')+'</div><div class="score-core"><div class="score-numbers"><strong>'+(m.home?m.gf:m.ga)+'</strong><em>:</em><strong>'+(m.home?m.ga:m.gf)+'</strong></div><div class="score-date">'+fmtDate(m.date)+'</div>'+source+'</div><div class="score-team away-team">'+crestRight+'<h2>'+right+'</h2>'+(m.home?'<span>'+escapeHtml(m.opponent_city||"")+'</span>':"")+'</div></div></div></section><section class="wrap match-content match-centre"><div class="match-sticky" id="match-sticky"><div class="compact-score"><span>'+left+'</span><strong>'+scoreText+'</strong><span>'+right+'</span><small>МАТЧ ЗАВЕРШЁН · '+fmtDate(m.date)+'</small></div><div class="match-tabs" role="tablist"><button class="match-tab is-active" data-tab="live" aria-selected="true">ГЛАВНАЯ</button><button class="match-tab" data-tab="lineups" aria-selected="false">СОСТАВЫ</button><button class="match-tab" data-tab="stats" aria-selected="false">СТАТИСТИКА</button></div></div><section class="match-tab-panel is-active" id="tab-live"><div class="tab-heading"><div><span>01 / MATCH TIMELINE</span><h2>Хронология матча</h2></div></div>'+key+timeline(m)+'<div class="match-official venue-official"><div class="official-venue"><span class="official-item"><i class="official-icon"><img class="event-icon" src="./assets/icons1/stadium.svg" alt="" aria-hidden="true"></i><b>'+escapeHtml(m.stadium||"СТАДИОН НЕ УКАЗАН")+'</b></span><small class="attendance-count">'+(m.attendance?"("+Number(m.attendance).toLocaleString("ru-RU")+" зрителей)":"")+'</small></div><div class="official-referee"><span class="official-item"><i class="official-icon"><img class="event-icon" src="./assets/icons1/whistle.svg" alt="" aria-hidden="true"></i>Судья: '+escapeHtml(m.referee||"не указан")+'</span></div></div></section><section class="match-tab-panel" id="tab-lineups" hidden>'+lineup(m)+'</section><section class="match-tab-panel" id="tab-stats" hidden><div class="tab-heading"><div><span>03 / MATCH DATA</span><h2>Статистика матча</h2></div></div><div class="data-empty"><div class="data-empty-mark">STATS</div><h3>Подробная статистика не добавлена</h3><p>Здесь будут показатели ФНЛ × RuStat, если они доступны для этой встречи.</p><span>ИСТОЧНИК ДАННЫХ: ФНЛ × RuStat</span></div></section><a class="back-matches" href="./matches.html">← ВЕРНУТЬСЯ КО ВСЕМ МАТЧАМ</a></section>';
+document.getElementById("match-app").innerHTML=html;
+var tabs=[].slice.call(document.querySelectorAll(".match-tab")),panels=[].slice.call(document.querySelectorAll(".match-tab-panel"));
+tabs.forEach(function(b){b.addEventListener("click",function(){var k=b.dataset.tab;tabs.forEach(function(t){var on=t===b;t.classList.toggle("is-active",on);t.setAttribute("aria-selected",on?"true":"false");});panels.forEach(function(p){var on=p.id==="tab-"+k;p.hidden=!on;p.classList.toggle("is-active",on);});});});
+var hero=document.querySelector(".match-hero"),sticky=document.querySelector(".match-sticky");if(hero&&sticky&&"IntersectionObserver"in window)new IntersectionObserver(function(es){sticky.classList.toggle("is-compact",!es[0].isIntersecting);},{threshold:0}).observe(hero);
+}
+var id=new URLSearchParams(location.search).get("id");
+fetch("./data/matches.json").then(function(r){if(!r.ok)throw Error("matches.json");return r.json();}).then(function(all){var m=all.find(function(x){return x.id===id;});if(!m){document.getElementById("match-app").innerHTML='<div class="wrap"><h1>Матч не найден</h1><a href="./matches.html">К архиву матчей</a></div>';return;}render(m);}).catch(function(){document.getElementById("match-app").innerHTML='<div class="wrap"><h1>Не удалось загрузить протокол</h1><a href="./matches.html">К архиву матчей</a></div>';});
+})();
