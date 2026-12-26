@@ -124,7 +124,8 @@
       {
         "minute": 61,
         "player_in": "sakadeev",
-        "player_out": "mazurov"
+        "player_out": "mazurov",
+        "team": "opponent"
       },
       {
         "minute": 75,
@@ -139,12 +140,14 @@
       {
         "minute": 81,
         "player_in": "klimov",
-        "player_out": "kurnev"
+        "player_out": "kurnev",
+        "team": "opponent"
       },
       {
         "minute": 81,
         "player_in": "shikhbabaev",
-        "player_out": "drozdov"
+        "player_out": "drozdov",
+        "team": "opponent"
       }
     ],
     "events": [
