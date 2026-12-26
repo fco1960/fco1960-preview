@@ -1233,3 +1233,13 @@
  .match-page .match-event-row.event-home .event-copy{padding-left:39px!important}
  .match-page .match-event-row.event-away .event-copy{padding-right:39px!important}
 }
+
+/* Referee icon contrast: dark green whistle on a pale circular field */
+.match-page .official-referee .official-icon{
+  background:#e7f3e9!important;border:1px solid #b9d9c1!important;
+  border-radius:50%!important;box-shadow:0 0 0 3px rgba(231,243,233,.12)!important;
+}
+.match-page .official-referee .official-icon .event-icon{
+  filter:brightness(0) saturate(100%) invert(23%) sepia(34%) saturate(1022%) hue-rotate(91deg) brightness(89%) contrast(91%)!important;
+  opacity:1!important;
+}
