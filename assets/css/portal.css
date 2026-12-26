@@ -303,3 +303,14 @@
 .profile-match-row small{display:block;margin-top:4px;color:#748378;font-size:.7rem}
 .profile-match-row strong{font:1.1rem 'Russo One',sans-serif;color:#176b3a}
 @media(max-width:700px){.profile-stat-grid{grid-template-columns:repeat(3,1fr)}.player-profile-hero{padding:22px 18px;min-height:210px}.player-profile-hero img{max-width:48%;opacity:.85}.player-profile-name h1{font-size:2.6rem}.profile-match-row{grid-template-columns:72px 1fr auto;gap:8px;padding:12px 10px}.profile-match-row b{font-size:.74rem}}
+
+.match-page .timeline-card{color:#f5f8f5}
+.match-page .timeline-final b,.match-page .timeline-sub b{color:#f7fbf8}
+.match-page .timeline-sub{color:#f5f8f5}
+.match-page .timeline-empty b{color:#f7fbf8}
+.match-page .timeline-empty p{color:#c3d6c9}
+.match-page .timeline-sub .timeline-team{color:#b9efc9}
+.match-page .team-bench .bench-position{margin:0 0 16px}
+.match-page .team-bench .bench-position h4{margin:0 0 8px;color:#55715e;font-size:.64rem;letter-spacing:.13em}
+.match-page .bench-position h4{margin:0 0 8px;color:#55715e;font-size:.64rem;letter-spacing:.13em}
+.match-page .team-bench .bench-card-grid{display:flex;flex-wrap:wrap;gap:9px}
