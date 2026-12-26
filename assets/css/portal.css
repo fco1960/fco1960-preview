@@ -1142,3 +1142,18 @@
  background:#e9f2eb;color:#176b3a;font-size:.68rem;font-weight:900;
 }
 .match-page .timeline-protocol-link:hover b{text-decoration:underline}
+
+
+/* Official protocol is a compact action in the scoreboard header */
+.match-page .score-protocol-link{
+ display:inline-flex!important;align-items:center;justify-content:center;
+ width:max-content;max-width:100%;margin:8px auto 0;padding:6px 11px;
+ border:1px solid #ffffff55;border-radius:3px;
+ color:#e8f4eb!important;background:#ffffff12;
+ font-size:.64rem!important;font-weight:800!important;
+ letter-spacing:.08em;text-decoration:none!important;
+ transition:background .18s ease,border-color .18s ease;
+}
+.match-page .score-protocol-link:hover{
+ background:#ffffff24;border-color:#ffffff99;
+}
