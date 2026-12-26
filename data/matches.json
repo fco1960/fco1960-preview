@@ -66,9 +66,121 @@
     "ga": 2,
     "status": "played",
     "attendance": 1400,
-    "stadium": "Космос, Москва",
+    "stadium": "Cosmos Arena, Москва",
     "source": "https://www.rfs.ru/cup/tournament/match/57074",
     "source_name": "РФС",
-    "detail": "./match-2drots.html"
+    "detail": "./match-2drots.html",
+    "lineup": [
+      "zemskov",
+      "agakhanov",
+      "khmelevskoy",
+      "sokol",
+      "gordienko",
+      "ushakov",
+      "kiselev_aleksey",
+      "nabatov",
+      "arsentjev",
+      "fateev",
+      "oshkin"
+    ],
+    "subs": [
+      {
+        "minute": 46,
+        "player_in": "borisov_georgiy",
+        "player_out": "nabatov"
+      },
+      {
+        "minute": 46,
+        "player_in": "fateev",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": 61,
+        "player_in": "sakadeev",
+        "player_out": "mazurov"
+      },
+      {
+        "minute": 75,
+        "player_in": "pyatin",
+        "player_out": "gordienko"
+      },
+      {
+        "minute": 75,
+        "player_in": "tsygankov",
+        "player_out": "khmelevskoy"
+      },
+      {
+        "minute": 81,
+        "player_in": "klimov",
+        "player_out": "kurnev"
+      },
+      {
+        "minute": 81,
+        "player_in": "shikhbabaev",
+        "player_out": "drozdov"
+      }
+    ],
+    "events": [
+      {
+        "minute": 5,
+        "type": "yellow",
+        "player": "agakhanov",
+        "team": "orel"
+      },
+      {
+        "minute": 12,
+        "type": "yellow",
+        "player": "frolov",
+        "team": "opponent"
+      },
+      {
+        "minute": 30,
+        "type": "goal",
+        "player": "mazurov",
+        "team": "opponent"
+      },
+      {
+        "minute": 33,
+        "type": "yellow",
+        "player": "tokarev",
+        "team": "opponent"
+      },
+      {
+        "minute": 37,
+        "type": "goal",
+        "player": "chernomyrdin",
+        "team": "opponent",
+        "assist": "mazurov"
+      },
+      {
+        "minute": 74,
+        "type": "yellow",
+        "player": "ushakov",
+        "team": "orel"
+      },
+      {
+        "minute": 84,
+        "type": "yellow",
+        "player": "kiselev_aleksey",
+        "team": "orel"
+      },
+      {
+        "minute": 90,
+        "type": "red",
+        "player": "frolov",
+        "team": "opponent",
+        "detail": "second_yellow"
+      },
+      {
+        "minute": "90+4",
+        "type": "yellow",
+        "player": "sokol",
+        "team": "orel"
+      }
+    ],
+    "referee": "Владислав Егоров",
+    "coach": "Пётр Немов",
+    "formation": "4–3–3",
+    "url": "./match-2drots.html"
   }
 ]
