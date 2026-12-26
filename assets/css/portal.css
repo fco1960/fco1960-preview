@@ -410,11 +410,11 @@
  color:#173b29!important;text-decoration:none!important;text-shadow:none!important;
  background:linear-gradient(180deg,#fff 0%,#f4f7f3 72%,#e8efe8 100%)!important;
  border:1px solid #c6d5c9!important;
- clip-path:polygon(7% 0,93% 0,100% 8%,100% 76%,94% 84%,50% 100%,6% 84%,0 76%,0 8%)!important;
+ clip-path:polygon(8% 0,92% 0,96% 1%,99% 5%,100% 10%,100% 75%,98% 80%,94% 85%,50% 100%,6% 85%,2% 80%,0 75%,0 10%,1% 5%,4% 1%)!important;
  filter:drop-shadow(0 4px 5px #102d1b30)!important;
 }
 .match-page .pitch-player.player-shield{
- width:clamp(82px,10.6vw,124px)!important;height:168px!important;min-height:0!important;
+ width:clamp(82px,10.6vw,124px)!important;height:156px!important;min-height:0!important;
  transform:translate(-50%,-50%)!important;border-radius:16px!important;z-index:4!important;
 }
 .match-page .player-shield .shield-top{
@@ -489,7 +489,7 @@
  font-size:.48rem!important;font-weight:900!important;line-height:1!important;
 }
 .match-page .coach-shield-card.player-shield{
- width:124px!important;height:168px!important;min-width:124px!important;min-height:0!important;
+ width:124px!important;height:156px!important;min-width:124px!important;min-height:0!important;
 }
 .match-page .coach-shield-card.player-shield .shirt-number{top:66px!important;font-size:.78rem!important}
 .match-page .coach-shield-card.player-shield .coach-photo{
@@ -521,7 +521,7 @@
  .match-page .bench-shield.player-shield{width:92px!important;height:132px!important;min-height:132px!important;flex-basis:92px!important}
  .match-page .bench-shield.player-shield .shirt-number{top:48px!important}
  .match-page .bench-shield.player-shield img{height:62px!important;max-height:62px!important}
- .match-page .coach-shield-card.player-shield{width:100px!important;height:132px!important;min-width:100px!important}
+ .match-page .coach-shield-card.player-shield{width:100px!important;height:130px!important;min-width:100px!important}
  .match-page .coach-shield-card.player-shield .shirt-number{top:52px!important}
  .match-page .coach-shield-card.player-shield .coach-photo{width:58px!important;height:62px!important}
 }
