@@ -1,0 +1,12 @@
+{
+  "policy":"External protocol data is imported as a candidate; manual ONTVF corrections are preserved until reviewed.",
+  "primary_sources":[
+    {"provider":"FNL","match_id":"49829","url":"https://fnl.pro/leon-b/matches/49829","role":"primary match page","status":"verified for date, score, tournament, attendance"},
+    {"provider":"RFS","match_id":"57074","url":"https://www.rfs.ru/cup/tournament/match/57074","role":"primary cup match page","status":"source link recorded"}
+  ],
+  "cross_checks":[
+    {"provider":"Sportbox","url":"https://static.sportbox.ru/Vidy_sporta/Futbol/Russia/2nd_division/stats/turnir_23866/game_1380954785","match_id":"rodina-3-2026-10-31"},
+    {"provider":"Orlovskie Novosti","url":"https://newsorel.ru/fn_1983597.html","match_id":"rodina-3-2026-10-31"}
+  ],
+  "last_reviewed":"2026-12-26"
+}
