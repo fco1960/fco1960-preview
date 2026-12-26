@@ -1419,7 +1419,7 @@
 .player-profile .player-badges{height:100%;display:flex;flex-direction:column;justify-content:space-between;align-items:center;flex:0 0 auto}
 .player-profile .profile-mf{display:block!important;align-self:center;font-size:clamp(.85rem,1.3vw,1.1rem)!important;line-height:1!important}
 .player-profile .profile-academy-logo{display:flex!important;align-items:flex-end;justify-content:center;width:clamp(32px,4vw,46px);height:36px;margin:0!important}
-.player-profile .profile-academy-logo img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+.player-profile .profile-academy-logo img{display:block;position:static;right:auto;bottom:auto;width:100%;height:100%;max-width:none;object-fit:contain;object-position:center bottom;filter:none}
 .player-profile .profile-stat-grid>div{background:#fff;border:1px solid #b8cbbd;box-shadow:0 3px 12px #10271a12}
 .player-profile .profile-stat-grid b{color:#0b542c;font-size:clamp(1.65rem,2.5vw,2.15rem);font-weight:900}
 .player-profile .profile-stat-grid span{color:#263d2e;font-size:.76rem;font-weight:850}
