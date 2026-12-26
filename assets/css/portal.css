@@ -278,3 +278,28 @@
  .match-page .bench-groups.bench-shields{grid-template-columns:1fr}
  .match-page .bench-shield{width:82px;min-height:120px}
 }
+
+/* Player profile */
+.player-profile{color:#1b2b20}
+.player-profile-hero{position:relative;display:flex;align-items:center;gap:22px;min-height:245px;padding:26px 34px;border-radius:18px;overflow:hidden;background:linear-gradient(110deg,#092818,#176b3a);color:#fff}
+.player-profile-hero .player-number{font:clamp(4rem,10vw,7rem)/1 'Russo One',sans-serif;color:#b9efc9}
+.player-profile-name{position:relative;z-index:2}
+.player-profile-name>span{font-size:.8rem;letter-spacing:.18em;color:#b9efc9;font-weight:900}
+.player-profile-name h1{margin:6px 0;font:clamp(2.4rem,6vw,4.7rem)/.95 'Russo One',sans-serif}
+.player-profile-name small{font-size:.82rem;color:#e0eee4}
+.player-profile-hero img{position:absolute;right:5%;bottom:0;height:95%;max-width:42%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 5px 16px #00190d55)}
+.profile-stat-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:18px 0 34px}
+.profile-stat-grid>div{padding:15px 8px;border-radius:10px;background:#0d3823;color:#fff;text-align:center}
+.profile-stat-grid b{display:block;font:1.6rem 'Russo One',sans-serif;color:#b9efc9}
+.profile-stat-grid span{display:block;margin-top:4px;color:#d0e2d4;font-size:.66rem;font-weight:800}
+.profile-section{margin:28px 0}
+.profile-section .section-head h2{color:#173b28}
+.profile-note,.profile-footnote{color:#617368;font-size:.82rem;line-height:1.6}
+.profile-matches{border:1px solid #d6e0d7;border-radius:12px;background:#fff;overflow:hidden}
+.profile-match-row{display:grid;grid-template-columns:100px 1fr auto;align-items:center;gap:14px;padding:14px 16px;border-bottom:1px solid #e4ebe5;text-decoration:none;color:#173b28}
+.profile-match-row:last-child{border:0}
+.profile-match-row time{font-size:.75rem;color:#6b7b70}
+.profile-match-row b{display:block;font-size:.86rem}
+.profile-match-row small{display:block;margin-top:4px;color:#748378;font-size:.7rem}
+.profile-match-row strong{font:1.1rem 'Russo One',sans-serif;color:#176b3a}
+@media(max-width:700px){.profile-stat-grid{grid-template-columns:repeat(3,1fr)}.player-profile-hero{padding:22px 18px;min-height:210px}.player-profile-hero img{max-width:48%;opacity:.85}.player-profile-name h1{font-size:2.6rem}.profile-match-row{grid-template-columns:72px 1fr auto;gap:8px;padding:12px 10px}.profile-match-row b{font-size:.74rem}}
