@@ -1443,3 +1443,18 @@
  .player-profile .player-name-stack>span{font-size:.72rem}
  .player-profile .player-name-stack h1{font-size:clamp(1.25rem,5.7vw,1.8rem)}
 }
+
+.player-profile .player-name-stack{display:flex;flex-direction:column;justify-content:center;gap:3px;height:100%}
+.player-profile .player-name-stack>span,.player-profile .player-name-stack h1{display:block;line-height:1.02}
+.player-profile .player-name-stack h1{white-space:normal}
+.player-profile .player-name-line{align-items:stretch}
+.player-profile .profile-bio{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.player-profile .profile-bio>span{display:inline-flex;align-items:baseline;gap:6px;min-width:0;font-size:.86rem;color:#24412f}
+.player-profile .profile-bio b{font-size:1rem;line-height:1.2;font-weight:850;color:#0b542c}
+.player-profile .profile-bio .profile-age{font-size:1rem;white-space:nowrap}
+.staff-profile-hero{display:flex;align-items:center;gap:24px;min-height:180px;padding:28px;background:linear-gradient(110deg,#0a3822,#176b3a);border-radius:16px;position:relative;overflow:hidden}
+.staff-monogram{width:112px;height:140px;display:grid;place-items:center;flex:0 0 auto;background:#fff;color:#14532d;font:2.8rem 'Russo One',sans-serif;clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%)}
+.staff-name{display:flex;flex-direction:column;gap:3px}
+.staff-name span{font-weight:800;font-size:1.2rem;line-height:1}
+.staff-name h1{font-size:clamp(2rem,5vw,4rem);margin:0;line-height:1}
+@media(max-width:600px){.staff-profile-hero{padding:18px;gap:14px}.staff-monogram{width:76px;height:100px;font-size:2rem}.player-profile .profile-bio{gap:10px 14px}.player-profile .profile-bio>span{font-size:.78rem}}
