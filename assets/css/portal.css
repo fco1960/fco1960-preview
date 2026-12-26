@@ -783,3 +783,31 @@
 .match-page .quick-protocol-item .event-icon{width:22px;height:22px}
 .match-page .event-cards .event-icon{object-fit:contain}
 .match-page .timeline-sub small{display:flex;align-items:center;gap:3px;flex-wrap:wrap}
+
+
+/* Equal player/coach/bench shields; substitutes follow position groups vertically */
+.match-page .pitch-player.player-shield,
+.match-page .bench-shield.player-shield,
+.match-page .coach-shield-card.player-shield{
+ width:108px!important;height:150px!important;min-width:108px!important;min-height:150px!important;
+ flex:0 0 108px!important;box-sizing:border-box!important;
+}
+.match-page .pitch-player.player-shield{height:150px!important}
+.match-page .bench-groups.bench-shields{
+ display:grid!important;grid-template-columns:minmax(0,1fr)!important;align-items:start!important;gap:14px!important;
+}
+.match-page .bench-position{width:100%!important;margin:0!important}
+.match-page .bench-card-grid{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;align-items:flex-start!important;gap:10px!important}
+.match-page .coach-shield-card.player-shield .coach-photo{width:78%!important;height:91px!important;border-radius:0!important}
+.match-page .coach-shield-card.player-shield .shield-top{height:36px!important}
+.match-page .coach-shield-card.player-shield .shirt-number{top:66px!important}
+@media(max-width:760px){
+ .match-page .pitch-player.player-shield,
+ .match-page .bench-shield.player-shield,
+ .match-page .coach-shield-card.player-shield{
+  width:84px!important;height:132px!important;min-width:84px!important;min-height:132px!important;flex-basis:84px!important;
+ }
+ .match-page .bench-groups.bench-shields{grid-template-columns:minmax(0,1fr)!important}
+ .match-page .bench-card-grid{flex-direction:row!important;flex-wrap:wrap!important;gap:8px!important}
+ .match-page .coach-shield-card.player-shield .coach-photo{height:69px!important}
+}
