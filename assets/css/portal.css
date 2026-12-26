@@ -887,3 +887,28 @@
  font-weight:800;text-transform:uppercase;letter-spacing:.025em
 }
 .match-page .match-official .official-item{gap:7px}
+
+
+/* Venue details: venue line first, referee directly below */
+.match-page .match-official.venue-official{
+ display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+ gap:8px!important;padding-top:18px!important;
+}
+.match-page .venue-official .official-venue,
+.match-page .venue-official .official-referee{
+ display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:8px!important;
+}
+.match-page .venue-official .official-venue .official-item b{
+ font-weight:850!important;text-transform:uppercase!important;letter-spacing:.025em!important;
+}
+.match-page .venue-official .official-item .event-icon{
+ width:23px!important;height:23px!important;object-fit:contain!important;
+}
+.match-page .venue-official .official-referee .official-item{font-weight:600!important}
+.match-page .venue-official .attendance-count{
+ color:#87918a!important;opacity:.82!important;font-weight:500!important;font-size:.88em!important;
+}
+@media(max-width:600px){
+ .match-page .match-official.venue-official{gap:10px!important}
+ .match-page .venue-official .official-venue,.match-page .venue-official .official-referee{gap:6px!important}
+}
