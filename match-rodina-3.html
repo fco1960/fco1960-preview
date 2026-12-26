@@ -14,12 +14,14 @@
 <div class="match-facts"><div><small>СТАДИОН</small><b>Центральный им. В. И. Ленина</b><span>Орёл</span></div><div><small>ЗРИТЕЛИ</small><b>3 786</b><span>на трибунах</span></div><div><small>ТУРНИР</small><b>Вторая лига Б</b><span>Группа 3 · 30-й тур</span></div></div>
 </div></section>
 <section class="wrap match-content match-centre">
+<div class="match-sticky" id="match-sticky">
+<div class="compact-score" aria-label="Счёт матча"><span>ОРЁЛ</span><strong>0 : 0</strong><span>РОДИНА-3</span><small>МАТЧ ЗАВЕРШЁН · 31.10.2026</small></div>
 <div class="match-tabs" role="tablist" aria-label="Разделы матча">
 <button class="match-tab is-active" role="tab" aria-selected="true" aria-controls="tab-live" id="tabbtn-live" data-tab="live">ХРОНОЛОГИЯ</button>
 <button class="match-tab" role="tab" aria-selected="false" aria-controls="tab-lineups" id="tabbtn-lineups" data-tab="lineups">СОСТАВЫ</button>
 <button class="match-tab" role="tab" aria-selected="false" aria-controls="tab-stats" id="tabbtn-stats" data-tab="stats">СТАТИСТИКА</button>
 <button class="match-tab" role="tab" aria-selected="false" aria-controls="tab-info" id="tabbtn-info" data-tab="info">О МАТЧЕ</button>
-</div>
+</div></div>
 
 <section class="match-tab-panel is-active" role="tabpanel" id="tab-live" aria-labelledby="tabbtn-live">
 <div class="tab-heading"><div><span>01 / MATCH TIMELINE</span><h2>Хронология матча</h2></div><b class="tab-score">0 : 0</b></div>
@@ -70,9 +72,54 @@
 
 <section class="match-tab-panel" role="tabpanel" id="tab-info" aria-labelledby="tabbtn-info" hidden>
 <div class="tab-heading"><div><span>04 / MATCH DETAILS</span><h2>Информация о матче</h2></div></div>
-<div class="match-info-grid"><div><small>ТУРНИР</small><b>LEON — Вторая лига Б</b><span>Группа 3 · 30-й тур</span></div><div><small>СТАДИОН</small><b>Центральный им. В. И. Ленина</b><span>Орёл</span></div><div><small>ЗРИТЕЛИ</small><b>3 786</b><span>официальная карточка ФНЛ</span></div><div><small>ДАТА</small><b>31 октября 2026</b><span>Финальный счёт 0:0</span></div></div>
-<div class="official-source"><div><span>ЕДИНСТВЕННЫЙ ВНЕШНИЙ ИСТОЧНИК</span><b>Официальная карточка матча ФНЛ</b></div><a class="button" href="https://fnl.pro/leon-b/matches/49829" target="_blank" rel="noopener">ОТКРЫТЬ ПРОТОКОЛ ↗</a></div>
+<div class="info-editorial">
+<div class="info-mark">FNL</div>
+<div><span>ПЕРВОИСТОЧНИК</span><h3>Официальный протокол матча</h3><p>Составы и события сверяются с протоколом ФНЛ. Расстановка на поле — редакционная реконструкция ОНТВФ и может быть изменена независимо от официального протокола.</p><a class="button" href="https://fnl.pro/leon-b/matches/49829" target="_blank" rel="noopener">ОТКРЫТЬ ПРОТОКОЛ ФНЛ ↗</a></div>
+</div>
 </section>
 <a class="back-matches" href="./matches.html">← ВЕРНУТЬСЯ КО ВСЕМ МАТЧАМ</a>
 </section></main>
-<footer><div class="wrap foot"><b>© ОНТВФ · «Орлы не только во Франкфурте»</b><span><a href="./index.html">На главную</a> · <a href="https://t.me/eagles_in_Orel">Telegram</a></span></div></footer></div><script>document.querySelectorAll(".match-tab").forEach(function(btn){btn.addEventListener("click",function(){var key=btn.dataset.tab;document.querySelectorAll(".match-tab").forEach(function(b){var active=b===btn;b.classList.toggle("is-active",active);b.setAttribute("aria-selected",active?"true":"false");});document.querySelectorAll(".match-tab-panel").forEach(function(panel){var active=panel.id==="tab-"+key;panel.classList.toggle("is-active",active);panel.hidden=!active;});});});</script></div></body></html>
+<footer><div class="wrap foot"><b>© ОНТВФ · «Орлы не только во Франкфурте»</b><span><a href="./index.html">На главную</a> · <a href="https://t.me/eagles_in_Orel">Telegram</a></span></div></footer></div><script>
+(function(){
+ const tabs=[...document.querySelectorAll('.match-tab')];
+ const panels=[...document.querySelectorAll('.match-tab-panel')];
+ function activate(key,focus){
+   tabs.forEach(function(btn){
+     const active=btn.dataset.tab===key;
+     btn.classList.toggle('is-active',active);
+     btn.setAttribute('aria-selected',active?'true':'false');
+     btn.tabIndex=active?0:-1;
+     if(active&&focus)btn.focus();
+   });
+   panels.forEach(function(panel){
+     const active=panel.id==='tab-'+key;
+     panel.classList.toggle('is-active',active);
+     panel.hidden=!active;
+   });
+ }
+ tabs.forEach(function(btn,index){
+   btn.addEventListener('click',function(){activate(btn.dataset.tab,false);});
+   btn.addEventListener('keydown',function(e){
+     if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+     e.preventDefault();
+     let next=index;
+     if(e.key==='ArrowRight')next=(index+1)%tabs.length;
+     if(e.key==='ArrowLeft')next=(index-1+tabs.length)%tabs.length;
+     if(e.key==='Home')next=0;
+     if(e.key==='End')next=tabs.length-1;
+     activate(tabs[next].dataset.tab,true);
+   });
+ });
+ activate('live',false);
+ const hero=document.querySelector('.match-hero');
+ const sticky=document.querySelector('.match-sticky');
+ if(hero&&sticky&&'IntersectionObserver'in window){
+   const observer=new IntersectionObserver(function(entries){
+     sticky.classList.toggle('is-compact',!entries[0].isIntersecting);
+   },{threshold:0});
+   observer.observe(hero);
+ }else{
+   window.addEventListener('scroll',function(){sticky.classList.toggle('is-compact',window.scrollY>260);},{passive:true});
+ }
+})();
+</script></div></body></html>
