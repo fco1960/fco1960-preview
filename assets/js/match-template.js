@@ -47,7 +47,7 @@ else if(t==="goal"||t==="penalty_goal"||t==="own_goal")detail=(t==="penalty_goal
 else if(t==="yellow")detail="Жёлтая карточка";
 else if(red)detail=t==="second_yellow"?"Вторая жёлтая · удаление":"Красная карточка";
 else detail=e.detail||"";
-return '<div class="match-event-row event-'+cls+' event-'+side(m,e.team||"orel")+'"><time class="event-minute">'+minute(e.minute)+'</time><span class="event-symbol '+cls+'">'+icon(t)+'</span><div class="event-copy"><b>'+escapeHtml(nm)+'</b><small>'+escapeHtml(detail)+'</small></div></div>';
+var eventIcon=(t==="red"&&e.detail==="second_yellow")?icon("second_yellow"):icon(t);\nreturn '<div class="match-event-row event-'+cls+' event-'+side(m,e.team||"orel")+'"><time class="event-minute">'+minute(e.minute)+'</time><span class="event-symbol '+cls+'">'+eventIcon+'</span><div class="event-copy"><b>'+escapeHtml(nm)+'</b><small>'+escapeHtml(detail)+'</small></div></div>';
 }).join("")+'</div>';
 }
 function positions(m){
