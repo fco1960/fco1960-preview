@@ -1,11 +1,11 @@
 (function(){
   function fmtDate(s){var p=s.split('-');return p[2]+'.'+p[1]+'.'+p[0];}
   function score(m){return m.home?m.gf+' : '+m.ga:m.ga+' : '+m.gf;}
-  function teams(m){return m.home?['ФК «Орёл»',m.opponent]:[m.opponent,'ФК «Орёл»'];}
+  function teams(m){return m.home?['Орёл',m.opponent]:[m.opponent,'Орёл'];}
   fetch('./data/matches.json').then(function(r){if(!r.ok)throw Error('matches.json');return r.json();}).then(function(data){
     function quickProtocol(m){
       var events=(m.events||[]).filter(function(e){return e.type==='goal'||e.type==='red';}).sort(function(a,b){return parseInt(a.minute,10)-parseInt(b.minute,10);});
-      if(!events.length)return '<div class="match-card-quick"><span>Без голов</span><span>Без удалений</span></div>';
+      if(!events.length)return '';
       var names={mazurov:'Илья Мазуров',chernomyrdin:'Михаил Черномырдин',frolov:'Максим Фролов'};
       return '<div class="match-card-quick">'+events.map(function(e){
         var red=e.type==='red';
