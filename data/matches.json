@@ -57,7 +57,18 @@
     "coach": "Пётр Немов",
     "referee": "Пётр Шилин",
     "level": "pro",
-    "url": "./match-template.html?id=rodina-3-2026-10-31"
+    "url": "./match-template.html?id=rodina-3-2026-10-31",
+    "competition_type": "championship",
+    "best_player": "averkiev",
+    "best_player_url": "https://t.me/eagles_in_Orel/6367",
+    "bench": [
+      "zemskov",
+      "kotov2002",
+      "grezev",
+      "kopylov",
+      "khmelevskoy",
+      "yakushin"
+    ]
   },
   {
     "id": "2drots-2026-07-28",
@@ -92,7 +103,8 @@
       {
         "minute": 19,
         "player_in": "kurnev",
-        "player_out": "abdullaev"
+        "player_out": "abdullaev",
+        "team": "opponent"
       },
       {
         "minute": 46,
@@ -154,7 +166,8 @@
         "minute": 30,
         "type": "goal",
         "player": "mazurov",
-        "team": "opponent"
+        "team": "opponent",
+        "score": "1:0"
       },
       {
         "minute": 33,
@@ -167,7 +180,8 @@
         "type": "goal",
         "player": "chernomyrdin",
         "team": "opponent",
-        "assist": "mazurov"
+        "assist": "mazurov",
+        "score": "2:0"
       },
       {
         "minute": 74,
@@ -199,7 +213,17 @@
     "coach": "Пётр Немов",
     "formation": "4–4–2",
     "url": "./match-template.html?id=2drots-2026-07-28",
-    "level": "pro"
+    "level": "pro",
+    "competition_type": "cup",
+    "bench": [
+      "averkiev",
+      "kopylov",
+      "pyatin",
+      "yakushin",
+      "tsygankov",
+      "borisov_georgiy",
+      "bugaenko"
+    ]
   },
   {
     "id": "metallurg-2026-10-24",
@@ -303,6 +327,14 @@
     "coach": "Пётр Немов",
     "referee": "Артём Клюев",
     "level": "pro",
-    "url": "./match-template.html?id=metallurg-2026-10-24"
+    "url": "./match-template.html?id=metallurg-2026-10-24",
+    "competition_type": "championship",
+    "bench": [
+      "khmelevskoy",
+      "kiselev_aleksey",
+      "yakushin",
+      "grezev",
+      "pyatin"
+    ]
   }
 ]
