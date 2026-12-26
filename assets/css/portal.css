@@ -1404,3 +1404,5 @@
 .player-profile .profile-transfermarkt span{font-size:9px;letter-spacing:.14em;color:#788c7d;font-weight:900}
 .player-profile .profile-transfermarkt b{font-size:12px}
 @media(max-width:760px){.player-profile .profile-bio{grid-template-columns:1fr 1fr}}
+
+.player-profile .profile-source-note{display:block;margin-top:7px;color:#6e8174;font-size:11px;line-height:1.45}
