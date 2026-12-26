@@ -7,7 +7,8 @@
     "role": "Главный тренер",
     "department": "Тренерский штаб",
     "birthdate": "1983-10-18",
-    "source": "https://www.fc-orel.ru/team/trainers/"
+    "source": "https://www.fc-orel.ru/team/trainers/",
+    "photo": "https://www.fc-orel.ru/upload/iblock/526/aqwzbuq1q9ofyrwiqe55yoc7i692xdkz.png"
   },
   {
     "id": "maksim-panin",
@@ -17,7 +18,8 @@
     "role": "Тренер",
     "department": "Тренерский штаб",
     "birthdate": "1981-06-08",
-    "source": "https://www.fc-orel.ru/team/trainers/"
+    "source": "https://www.fc-orel.ru/team/trainers/",
+    "photo": "https://www.fc-orel.ru/upload/iblock/179/8wg12akaxhukgg64o9ikoeucba38ltdu.png"
   },
   {
     "id": "ruslan-akimov",
@@ -27,7 +29,8 @@
     "role": "Тренер вратарей",
     "department": "Тренерский штаб",
     "birthdate": "1980-10-10",
-    "source": "https://www.fc-orel.ru/team/trainers/"
+    "source": "https://www.fc-orel.ru/team/trainers/",
+    "photo": "https://www.fc-orel.ru/upload/iblock/34d/cpgfos2ucghzeablownlimdbl4k8q89t.png"
   },
   {
     "id": "alexander-korobov",
@@ -57,7 +60,8 @@
     "role": "Директор",
     "department": "Административный штаб",
     "birthdate": "",
-    "source": "https://www.fc-orel.ru/team/staff/"
+    "source": "https://www.fc-orel.ru/team/staff/",
+    "photo": "https://fc-orel.ru/upload/iblock/8b1/z5c1vxyfhc2dnzhrhp42wtqqhwv3tlj0.png"
   },
   {
     "id": "sergey-polosin",
@@ -67,7 +71,8 @@
     "role": "Начальник команды",
     "department": "Административный штаб",
     "birthdate": "",
-    "source": "https://www.fc-orel.ru/team/staff/"
+    "source": "https://www.fc-orel.ru/team/staff/",
+    "photo": "https://fc-orel.ru/upload/iblock/d0e/lridvhabae3utb3ao79snk5wl9szp9j8.png"
   },
   {
     "id": "dmitry-troshin",
@@ -77,7 +82,8 @@
     "role": "Сотрудник по работе с болельщиками",
     "department": "Административный штаб",
     "birthdate": "",
-    "source": "https://www.fc-orel.ru/team/staff/"
+    "source": "https://www.fc-orel.ru/team/staff/",
+    "photo": "https://fc-orel.ru/upload/iblock/ad4/6qlsqw27wrnjam8muwq720j805c64169.png"
   },
   {
     "id": "andrey-zhilyaev",
@@ -87,6 +93,7 @@
     "role": "Сотрудник по связям со СМИ и общественностью",
     "department": "Административный штаб",
     "birthdate": "",
-    "source": "https://www.fc-orel.ru/team/staff/"
+    "source": "https://www.fc-orel.ru/team/staff/",
+    "photo": "https://fc-orel.ru/upload/iblock/054/ln2l05q726zmlk7ao793admsbo1c28f6.png"
   }
 ]
