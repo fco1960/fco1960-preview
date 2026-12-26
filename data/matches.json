@@ -71,7 +71,9 @@
     ],
     "opponent_city": "Москва",
     "opponent_logo": "./assets/icons1/rodina3.png",
-    "source_label": "ПРОТОКОЛ (ФНЛ)"
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "halftime_minute": null,
+    "fulltime_minute": null
   },
   {
     "id": "2drots-2026-07-28",
@@ -228,7 +230,9 @@
       "bugaenko"
     ],
     "opponent_city": "Москва",
-    "source_label": "ПРОТОКОЛ (РФС)"
+    "source_label": "ПРОТОКОЛ (РФС)",
+    "halftime_minute": null,
+    "fulltime_minute": null
   },
   {
     "id": "metallurg-2026-10-24",
@@ -378,7 +382,9 @@
       "pyatin"
     ],
     "opponent_city": "Липецк",
-    "source_label": "ПРОТОКОЛ (ФНЛ)"
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "halftime_minute": null,
+    "fulltime_minute": null
   },
   {
     "id": "ilmen-1960-05-02",
@@ -404,6 +410,8 @@
     "competition_type": "championship",
     "formation": "3–4–3",
     "referee": "Прудников (Белгород)",
-    "notes": "В архив перенесены подтверждённые сведения из исторического протокола; состав и хронология требуют отдельной оцифровки."
+    "notes": "В архив перенесены подтверждённые сведения из исторического протокола; состав и хронология требуют отдельной оцифровки.",
+    "halftime_minute": null,
+    "fulltime_minute": null
   }
 ]
