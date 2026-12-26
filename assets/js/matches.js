@@ -15,7 +15,7 @@
     var root=document.querySelector('[data-match-list]');
     if(root){root.innerHTML='';data.slice().sort(function(a,b){return b.date.localeCompare(a.date);}).forEach(function(m,index){
       var t=teams(m),a=document.createElement('a');a.className='match-card'+(index===0?' match-card-featured':'');a.href=m.detail;
-      a.innerHTML='<div class="match-card-meta">'+fmtDate(m.date)+' · '+m.tournament+' · '+m.stage+'</div><div class="match-card-score"><b>'+t[0]+'</b><strong>'+score(m)+'</strong><b>'+t[1]+'</b></div>'+quickProtocol(m)+'<div class="match-card-foot">'+(m.status==='played'?'Матч завершён':'Статус уточняется')+(m.attendance?' · Зрителей: '+m.attendance:'')+' <span>Открыть матч →</span></div>';
+      a.innerHTML='<div class="match-card-meta">'+m.tournament+' · '+m.stage+'</div><div class="match-card-score"><b>'+t[0]+'</b><strong>'+score(m)+'</strong><b>'+t[1]+'</b></div>';
       root.appendChild(a);
     });}
     var last=document.querySelector('[data-last-match]');
