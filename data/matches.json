@@ -11,22 +11,22 @@
     "ga": 0,
     "status": "played",
     "attendance": 3786,
-    "stadium": "Центральный им. В. И. Ленина, Орёл",
+    "stadium": "Стадион имени В. И. Ленина, Орёл",
     "source": "https://fnl.pro/leon-b/matches/49829",
-    "source_name": "ФНЛ",
+    "source_name": "ФНЛ × RuStat",
     "telegram": "https://t.me/eagles_in_Orel",
     "detail": "./match-rodina-3.html",
     "lineup": [
       "averkiev",
+      "tsygankov",
       "sokol",
       "agakhanov",
       "gordienko",
-      "tsygankov",
-      "nabatov",
-      "bekoev",
       "ushakov",
-      "arsentjev",
       "borisov_georgiy",
+      "bekoev",
+      "nabatov",
+      "arsentjev",
       "fateev"
     ],
     "subs": [
@@ -52,7 +52,10 @@
       }
     ],
     "events": [],
-    "notes": "Состав и замены перенесены из рабочего протокола ОНТВФ; требуется финальная сверка с первичным протоколом ФНЛ."
+    "notes": "Состав и замены перенесены из рабочего протокола ОНТВФ; требуется финальная сверка с первичным протоколом ФНЛ.",
+    "formation": "4–1–4–1",
+    "coach": "Пётр Немов",
+    "referee": "Пётр Шилин"
   },
   {
     "id": "2drots-2026-07-28",
@@ -84,6 +87,11 @@
       "oshkin"
     ],
     "subs": [
+      {
+        "minute": 19,
+        "player_in": "kurnev",
+        "player_out": "abdullaev"
+      },
       {
         "minute": 46,
         "player_in": "borisov_georgiy",
@@ -121,6 +129,13 @@
       }
     ],
     "events": [
+      {
+        "minute": 19,
+        "type": "substitution",
+        "player": "kurnev",
+        "player_out": "abdullaev",
+        "team": "opponent"
+      },
       {
         "minute": 5,
         "type": "yellow",
