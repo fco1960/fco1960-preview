@@ -811,3 +811,48 @@
  .match-page .bench-card-grid{flex-direction:row!important;flex-wrap:wrap!important;gap:8px!important}
  .match-page .coach-shield-card.player-shield .coach-photo{height:69px!important}
 }
+
+
+/* Uploaded match-event icons + substitution badge at the lower shield tip */
+.match-page .timeline-sub .event-icon,
+.match-page .event-symbol .event-icon,
+.match-page .event-cards .event-icon,
+.match-page .event-actions .event-icon,
+.match-page .change-arrow .event-icon {
+  display:inline-block!important;
+  object-fit:contain!important;
+  vertical-align:middle!important;
+}
+.match-page .timeline-sub small .event-icon {width:17px!important;height:17px!important}
+.match-page .event-symbol .event-icon {width:24px!important;height:24px!important}
+.match-page .player-shield .event-cards .event-icon {width:15px!important;height:19px!important}
+.match-page .player-shield .change-arrow {
+  position:absolute!important;
+  left:50%!important;
+  bottom:2px!important;
+  transform:translateX(-50%)!important;
+  z-index:8!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:23px!important;
+  height:23px!important;
+  min-width:23px!important;
+  border:1px solid #dce5de!important;
+  border-radius:50%!important;
+  background:#fff!important;
+  box-shadow:0 1px 4px #102d1b35!important;
+  color:#13833d!important;
+  line-height:1!important;
+}
+.match-page .player-shield .change-arrow:empty {
+  display:none!important;
+}
+.match-page .player-shield .change-arrow .event-icon {
+  width:16px!important;
+  height:16px!important;
+}
+@media(max-width:760px){
+ .match-page .player-shield .change-arrow{width:21px!important;height:21px!important;min-width:21px!important;bottom:2px!important}
+ .match-page .player-shield .change-arrow .event-icon{width:15px!important;height:15px!important}
+}
