@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<symbol id="goal" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m16 8 5 3.6-1.9 5.8h-6.2L11 11.6 16 8Zm-5 3.6-4 3m4 2.8-3.1 5m12.2-5 3.1 5m-8.2-4.9V27m5-15.4 4 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="sub-in" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13" fill="currentColor" opacity=".12"/><path d="M16 24V8m-7 7 7-7 7 7" fill="none" stroke="#159447" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="sub-out" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13" fill="currentColor" opacity=".10"/><path d="M16 8v16m-7-7 7 7 7-7" fill="none" stroke="#d64b4b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="yellow-card" viewBox="0 0 24 32"><path d="M5 2.5h14v27H5z" rx="1.8" fill="#f2ca32" stroke="#c79b18" stroke-width="1.4"/></symbol>
+<symbol id="red-card" viewBox="0 0 24 32"><path d="M5 2.5h14v27H5z" fill="#d94242" stroke="#a92222" stroke-width="1.4"/></symbol>
+<symbol id="second-yellow" viewBox="0 0 32 32"><path d="M4 5h12v22H4z" fill="#f2ca32" stroke="#c79b18" stroke-width="1.2"/><path d="M16 5h12v22H16z" fill="#d94242" stroke="#a92222" stroke-width="1.2"/></symbol>
+<symbol id="assist" viewBox="0 0 32 32"><path d="M6 22c1-3 3-5 6-7l2-7 5-2 2 5 5 3-1 6-5 1-3 6-6-1-5-4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m16 11 4 3m-7 3 4 2m-5 3 3 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+<symbol id="whistle" viewBox="0 0 32 32"><path d="M6 11h10l4 4-5 6H8a5 5 0 0 1-2-10Zm10 0 5-5 5 5-5 5m-5-5 5 5m-6 2 3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="16" r="2" fill="currentColor"/></symbol>
+<symbol id="stadium" viewBox="0 0 32 32"><path d="M4 11 16 4l12 7v16H4V11Zm0 5h24M9 16v11m7-11v11m7-11v11" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="crowd" viewBox="0 0 32 32"><circle cx="16" cy="9" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="26" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 27v-3a8 8 0 0 1 16 0v3M1 27v-3a5 5 0 0 1 7-4m23 7v-3a5 5 0 0 0-7-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="mvp" viewBox="0 0 32 32"><path d="m16 3 4 8 9 1-6.5 6.2 1.6 9L16 23l-8.1 4.2 1.6-9L3 12l9-1 4-8Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></symbol>
+</svg>

@@ -3,7 +3,7 @@
     "id": "rodina-3-2026-10-31",
     "date": "2026-10-31",
     "season": "2026",
-    "tournament": "Вторая лига «Б», группа 3",
+    "tournament": "LEON — Вторая лига Б, группа 3",
     "stage": "30-й тур",
     "opponent": "Родина-3",
     "home": true,
@@ -70,8 +70,7 @@
       "yakushin"
     ],
     "opponent_city": "Москва",
-    "opponent_logo": "./assets/icons1/rodina3.png",
-    "source_label": "ПРОТОКОЛ (ФНЛ)"
+    "opponent_logo": "./assets/icons1/rodina3.png"
   },
   {
     "id": "2drots-2026-07-28",
@@ -200,7 +199,7 @@
       },
       {
         "minute": 90,
-        "type": "second_yellow",
+        "type": "red",
         "player": "frolov",
         "team": "opponent",
         "detail": "second_yellow"
@@ -227,14 +226,13 @@
       "borisov_georgiy",
       "bugaenko"
     ],
-    "opponent_city": "Москва",
-    "source_label": "ПРОТОКОЛ (РФС)"
+    "opponent_city": "Москва"
   },
   {
     "id": "metallurg-2026-10-24",
     "date": "2026-10-24",
     "season": "2026",
-    "tournament": "Вторая лига «Б», группа 3",
+    "tournament": "LEON — Вторая лига Б, группа 3",
     "stage": "29-й тур",
     "opponent": "Металлург",
     "home": false,
@@ -243,7 +241,7 @@
     "status": "played",
     "attendance": 2360,
     "stadium": "Стадион «Металлург», Липецк",
-    "source": "https://fnl.pro/leon-b/matches/49826",
+    "source": "https://fcmetallurg-lp.ru/fc_news/prervali-pobednuyu-seriyu/",
     "source_name": "ФК «Металлург»",
     "detail": "./match-template.html?id=metallurg-2026-10-24",
     "lineup": [
@@ -292,8 +290,7 @@
         "type": "goal",
         "player": "borisov_georgiy",
         "team": "orel",
-        "score": "0:1",
-        "assist": "gordienko"
+        "score": "0:1"
       },
       {
         "minute": 75,
@@ -326,41 +323,6 @@
         "player": "pakhomov",
         "team": "opponent",
         "score": "1:2"
-      },
-      {
-        "minute": 64,
-        "type": "substitution",
-        "player": "kortkih",
-        "player_out": "potapov",
-        "team": "opponent"
-      },
-      {
-        "minute": 64,
-        "type": "substitution",
-        "player": "podzolkov",
-        "player_out": "skvortsov",
-        "team": "opponent"
-      },
-      {
-        "minute": 75,
-        "type": "substitution",
-        "player": "chernyakov",
-        "player_out": "kononenko",
-        "team": "opponent"
-      },
-      {
-        "minute": 80,
-        "type": "substitution",
-        "player": "sazonov",
-        "player_out": "ivashov",
-        "team": "opponent"
-      },
-      {
-        "minute": 80,
-        "type": "substitution",
-        "player": "gorbenko",
-        "player_out": "grigoriev",
-        "team": "opponent"
       }
     ],
     "notes": "Матчевый протокол собран по официальному отчёту ФК «Металлург» и опубликованной статистике встречи.",
@@ -377,8 +339,7 @@
       "grezev",
       "pyatin"
     ],
-    "opponent_city": "Липецк",
-    "source_label": "ПРОТОКОЛ (ФНЛ)"
+    "opponent_city": "Липецк"
   },
   {
     "id": "ilmen-1960-05-02",
