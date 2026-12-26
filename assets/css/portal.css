@@ -1384,3 +1384,23 @@
 .official-referee .official-icon{background:transparent!important;border:0!important;box-shadow:none!important}
 @media(max-width:760px){.player-profile-hero{grid-template-columns:58px minmax(0,1fr);gap:12px}.player-profile-hero>.player-number{width:58px;min-width:58px;height:64px;font-size:50px!important}.player-profile-name .player-name-line{min-height:64px;gap:10px;flex-wrap:wrap}.player-name-stack h1{font-size:clamp(27px,6vw,38px)!important}.player-name-stack>span{font-size:15px!important}.profile-mf{height:64px!important;font-size:16px!important}.profile-academy-logo{height:64px!important;width:36px!important;flex-basis:36px}.profile-academy-logo img{width:34px!important;height:34px!important}.player-profile-hero>img{grid-column:1/-1;grid-row:2;justify-self:center;max-height:250px}.player-profile .profile-bio{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.player-profile.subpage{width:calc(100% - 20px);padding-left:10px;padding-right:10px}.player-profile-hero{padding:14px}.player-profile-name .player-name-line{gap:8px}.profile-mark-tip{left:auto;right:-95px;width:min(290px,calc(100vw - 34px))}.player-profile .profile-section{padding:17px 14px}.player-profile .profile-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Unified squad and player profiles */
+.squad-section{margin:34px 0}.squad-section>h2{margin:0 0 16px;color:#174d2b;font:clamp(21px,2.4vw,28px) 'Russo One',sans-serif}
+.player-profile .profile-mf{background:transparent!important;border:0!important;box-shadow:none!important;color:#9ce6b3!important;padding:0 2px!important}
+.player-profile .profile-academy-logo{background:transparent!important;border:0!important;box-shadow:none!important}
+.player-profile .profile-academy-logo img{object-fit:contain}
+.player-profile .player-profile-hero{overflow:visible}
+.player-profile .player-profile-name{min-width:0}
+.player-profile .player-name-line{overflow:visible}
+.player-profile .profile-mark-tip{white-space:normal;overflow-wrap:anywhere}
+.player-profile .profile-section{margin:28px 0;padding:22px 24px;border:1px solid #dbe8dc;border-radius:14px;background:#fff}
+.player-profile .profile-bio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.player-profile .profile-bio span{display:flex;flex-direction:column;gap:5px;padding:13px 15px;border:1px solid #dce9df;border-radius:9px;background:#f5faf5;color:#617467;font-size:11px;font-weight:750}
+.player-profile .profile-bio b{color:#163e27;font-size:15px}
+.player-profile .profile-joined{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;padding:16px 18px}
+.player-profile .profile-joined small{flex-basis:100%;margin-top:3px}
+.player-profile .profile-transfermarkt{display:inline-flex;flex-direction:column;gap:2px;padding:9px 13px;border:1px solid #c5dfcc;border-radius:8px;background:#fff;color:#174d2b;text-decoration:none}
+.player-profile .profile-transfermarkt span{font-size:9px;letter-spacing:.14em;color:#788c7d;font-weight:900}
+.player-profile .profile-transfermarkt b{font-size:12px}
+@media(max-width:760px){.player-profile .profile-bio{grid-template-columns:1fr 1fr}}
