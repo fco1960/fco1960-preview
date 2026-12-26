@@ -738,3 +738,12 @@
  .match-card-featured .match-card-score strong{font-size:1.5rem}
  .match-panel[data-last-match]>b{font-size:1.05rem}
 }
+
+/* Final shield image fit: keep portraits inside the photo window */
+.match-page .pitch-player.player-shield>img{height:80px!important;max-height:80px!important}
+.match-page .bench-shield.player-shield>img{height:72px!important;max-height:72px!important}
+.match-page .coach-shield-card.player-shield .coach-photo{height:80px!important}
+@media(max-width:760px){
+ .match-page .pitch-player.player-shield>img{height:69px!important;max-height:69px!important}
+ .match-page .bench-shield.player-shield>img{height:62px!important;max-height:62px!important}
+}
