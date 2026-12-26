@@ -778,3 +778,8 @@
  .match-page .player-shield .event-cards .event-icon{width:13px;height:16px}
  .match-page .timeline-sub small .event-icon{width:15px;height:15px}
 }
+
+.match-card-quick .event-icon{width:16px;height:18px;vertical-align:-4px;margin:0 2px}
+.match-page .quick-protocol-item .event-icon{width:22px;height:22px}
+.match-page .event-cards .event-icon{object-fit:contain}
+.match-page .timeline-sub small{display:flex;align-items:center;gap:3px;flex-wrap:wrap}
