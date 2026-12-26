@@ -1243,3 +1243,12 @@
   filter:brightness(0) saturate(100%) invert(23%) sepia(34%) saturate(1022%) hue-rotate(91deg) brightness(89%) contrast(91%)!important;
   opacity:1!important;
 }
+
+/* Reusable match-template refinements */
+.match-page .match-key-events{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.match-page .match-key-events>span{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;background:#eaf5ec;color:#174d2b;font-size:12px;font-weight:750}
+.match-page .match-key-events .key-red{background:#fbe9e9;color:#9d2020}
+.match-page .match-key-events .event-icon{width:18px;height:18px;object-fit:contain}
+.match-page .match-key-events.quiet>span{background:#f0f3f0;color:#526157}
+.match-page .official-referee .official-icon{background:#e7f3e9!important;border:1px solid #b9d9c1!important;border-radius:50%!important}
+.match-page .official-referee .official-icon .event-icon{filter:brightness(0) saturate(100%) invert(23%) sepia(34%) saturate(1022%) hue-rotate(91deg) brightness(89%) contrast(91%)!important;opacity:1!important}
