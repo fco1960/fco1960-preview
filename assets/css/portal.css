@@ -401,3 +401,138 @@
  .match-page .bench-shield{width:91px!important;height:132px!important;min-height:132px!important}
  .match-page .coach-shield-card{width:105px!important;min-width:105px!important;height:132px!important}
 }
+
+/* Bundesliga-inspired shield cards: rounded crest silhouette, name centred, number and captain flanking the photo */
+.match-page .player-shield{
+ position:relative!important;display:grid!important;grid-template-rows:38px minmax(0,1fr) 28px!important;
+ align-items:stretch!important;justify-items:center!important;gap:0!important;
+ padding:5px 7px 5px!important;overflow:hidden!important;
+ color:#173b29!important;text-decoration:none!important;text-shadow:none!important;
+ background:linear-gradient(180deg,#fff 0%,#f4f7f3 72%,#e8efe8 100%)!important;
+ border:1px solid #c6d5c9!important;
+ clip-path:polygon(7% 0,93% 0,100% 8%,100% 76%,94% 84%,50% 100%,6% 84%,0 76%,0 8%)!important;
+ filter:drop-shadow(0 4px 5px #102d1b30)!important;
+}
+.match-page .pitch-player.player-shield{
+ width:clamp(82px,10.6vw,124px)!important;height:168px!important;min-height:0!important;
+ transform:translate(-50%,-50%)!important;border-radius:16px!important;z-index:4!important;
+}
+.match-page .player-shield .shield-top{
+ position:relative!important;z-index:3!important;display:flex!important;justify-content:center!important;align-items:flex-start!important;
+ width:100%!important;height:36px!important;min-height:0!important;padding:1px 5px 0!important;margin:0!important;
+ text-align:center!important;grid-template-columns:1fr!important;
+}
+.match-page .player-shield .shield-top>b{
+ display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;
+ width:100%!important;min-width:0!important;padding:0!important;margin:0!important;
+ color:#5b7061!important;font-size:clamp(.48rem,.67vw,.62rem)!important;font-weight:700!important;
+ line-height:1.04!important;white-space:normal!important;text-align:center!important;overflow-wrap:anywhere!important;
+}
+.match-page .player-shield .shield-top strong{
+ display:block!important;color:#173b29!important;font-size:clamp(.55rem,.78vw,.72rem)!important;
+ font-weight:900!important;line-height:1.06!important;white-space:normal!important;
+}
+.match-page .player-shield .shirt-number,
+.match-page .player-shield .captain-mark{
+ position:absolute!important;z-index:5!important;top:66px!important;
+ display:block!important;width:auto!important;height:auto!important;padding:0!important;margin:0!important;
+ border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
+ color:#176b3a!important;font:900 1rem 'Russo One',Impact,sans-serif!important;
+ line-height:1!important;text-shadow:0 1px 0 #fff!important;
+}
+.match-page .player-shield .shirt-number{left:7px!important}
+.match-page .player-shield .captain-mark{right:7px!important;color:#111!important;font-size:.95rem!important}
+.match-page .player-shield img,
+.match-page .player-shield .shield-photo-fallback,
+.match-page .player-shield .bench-photo{
+ position:relative!important;z-index:2!important;display:block!important;
+ width:78%!important;height:91px!important;max-height:91px!important;min-height:0!important;
+ margin:0 auto!important;object-fit:contain!important;object-position:center bottom!important;
+ border:0!important;border-radius:0!important;background:transparent!important;mix-blend-mode:multiply!important;
+}
+.match-page .player-shield .shield-events{
+ position:relative!important;z-index:6!important;left:auto!important;right:auto!important;bottom:auto!important;
+ width:100%!important;height:27px!important;min-height:27px!important;padding:0 2px!important;margin:0!important;
+ display:grid!important;grid-template-columns:1fr 26px 1fr!important;align-items:center!important;
+ gap:2px!important;background:transparent!important;border:0!important;overflow:visible!important;
+}
+.match-page .player-shield .event-actions,
+.match-page .player-shield .event-cards{display:flex!important;align-items:center!important;gap:2px!important;min-width:0!important}
+.match-page .player-shield .event-actions{justify-content:flex-start!important}
+.match-page .player-shield .event-cards{justify-content:flex-end!important}
+.match-page .player-shield .change-arrow{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:26px!important;height:24px!important;padding:0!important;margin:0!important;
+ color:#c13e43!important;font:900 1.35rem/1 'Manrope',sans-serif!important;
+}
+.match-page .player-shield .change-arrow:empty{display:block!important}
+.match-page .player-shield .event-chip{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ min-width:13px!important;height:17px!important;padding:0 2px!important;margin:0!important;
+ border:0!important;border-radius:2px!important;background:#f0c84b!important;color:#25351f!important;
+ font:900 .45rem Manrope,sans-serif!important;font-style:normal!important;line-height:1!important;
+}
+.match-page .player-shield .event-chip.red{background:#d94b4b!important;color:#fff!important}
+.match-page .player-shield .event-chip.goal{background:transparent!important;color:#176b3a!important;font-size:.8rem!important}
+.match-page .bench-shield.player-shield{
+ position:relative!important;width:108px!important;height:150px!important;min-height:150px!important;
+ flex:0 0 108px!important;border-radius:16px!important;
+}
+.match-page .bench-shield.player-shield .shield-top{height:34px!important}
+.match-page .bench-shield.player-shield .shirt-number{top:58px!important;left:6px!important;font-size:.9rem!important}
+.match-page .bench-shield.player-shield img{height:77px!important;max-height:77px!important;width:76%!important}
+.match-page .bench-shield.player-shield .shield-events{height:23px!important;min-height:23px!important}
+.match-page .bench-shield.player-shield .change-arrow{color:#14813c!important;font-size:1.45rem!important}
+.match-page .bench-shield.player-shield small{
+ position:absolute!important;left:0!important;right:0!important;bottom:2px!important;
+ display:block!important;text-align:center!important;color:#687b6d!important;
+ font-size:.48rem!important;font-weight:900!important;line-height:1!important;
+}
+.match-page .coach-shield-card.player-shield{
+ width:124px!important;height:168px!important;min-width:124px!important;min-height:0!important;
+}
+.match-page .coach-shield-card.player-shield .shirt-number{top:66px!important;font-size:.78rem!important}
+.match-page .coach-shield-card.player-shield .coach-photo{
+ display:grid!important;place-items:center!important;width:74px!important;height:82px!important;
+ margin:0 auto!important;border-radius:50%!important;background:#e6eee7!important;
+ color:#176b3a!important;font:900 1.4rem 'Russo One',sans-serif!important;
+}
+.match-page .coach-shield-card.player-shield .shield-events{height:27px!important;min-height:27px!important}
+.match-page .bench-panel{padding:18px!important;border:1px solid #d5e0d7!important;border-radius:16px!important;background:#f2f6f2!important;color:#173b29!important}
+.match-page .bench-title{color:#173b29!important;border-color:#d8e3d9!important}
+.match-page .bench-title span{color:#617769!important}
+.match-page .bench-position h3{color:#176b3a!important}
+.match-page .bench-card-grid{display:flex!important;flex-wrap:wrap!important;gap:10px!important}
+.match-page .bench-position{margin:12px 0!important}
+.match-page .coach-shield{display:flex!important;flex-direction:column!important;align-items:center!important;gap:8px!important;margin:22px auto 0!important}
+.match-page .coach-shield>span{color:#617769!important;font-size:.65rem!important;font-weight:900!important;letter-spacing:.12em!important}
+.match-page .pitch-footnote{color:#6b7d70!important}
+.match-page .team-lineup-block>h3{color:#176b3a!important}
+@media(max-width:760px){
+ .match-page .pitch-player.player-shield{width:clamp(72px,19vw,90px)!important;height:132px!important;grid-template-rows:32px minmax(0,1fr) 23px!important;padding:4px 4px!important}
+ .match-page .player-shield .shield-top{height:30px!important;padding:0 3px!important}
+ .match-page .player-shield .shield-top>b{font-size:.43rem!important}
+ .match-page .player-shield .shield-top strong{font-size:.5rem!important}
+ .match-page .player-shield .shirt-number,.match-page .player-shield .captain-mark{top:53px!important;font-size:.76rem!important}
+ .match-page .player-shield img{height:69px!important;max-height:69px!important}
+ .match-page .player-shield .shield-events{height:22px!important;min-height:22px!important;grid-template-columns:1fr 20px 1fr!important}
+ .match-page .player-shield .change-arrow{width:20px!important;font-size:1.1rem!important}
+ .match-page .player-shield .event-chip{height:14px!important;font-size:.38rem!important}
+ .match-page .bench-shield.player-shield{width:92px!important;height:132px!important;min-height:132px!important;flex-basis:92px!important}
+ .match-page .bench-shield.player-shield .shirt-number{top:48px!important}
+ .match-page .bench-shield.player-shield img{height:62px!important;max-height:62px!important}
+ .match-page .coach-shield-card.player-shield{width:100px!important;height:132px!important;min-width:100px!important}
+ .match-page .coach-shield-card.player-shield .shirt-number{top:52px!important}
+ .match-page .coach-shield-card.player-shield .coach-photo{width:58px!important;height:62px!important}
+}
+
+/* Fateev profile marks from the original player layout */
+.player-profile-name{min-width:0}
+.profile-marks{display:flex;align-items:center;gap:14px;margin-top:12px;min-height:34px}
+.profile-mf{position:relative;display:inline-flex;align-items:center;color:#9ff0c8;font:900 1.05rem 'Russo One',sans-serif;letter-spacing:.08em;cursor:help}
+.profile-mf:hover,.profile-mf:focus{color:#fff}
+.profile-mark-tip{display:none;position:absolute;z-index:30;left:0;top:calc(100% + 10px);width:280px;max-width:76vw;padding:12px 14px;border:1px solid #c8e6c9;border-radius:10px;background:#fff;color:#23372a;font:400 .78rem/1.45 Manrope,sans-serif;letter-spacing:0;box-shadow:0 8px 24px #0003}
+.profile-mf:hover .profile-mark-tip,.profile-mf:focus .profile-mark-tip{display:block}
+.profile-marks a{display:inline-flex;align-items:center}
+.profile-marks img{display:block;width:auto;height:32px;max-width:54px;object-fit:contain}
+@media(max-width:600px){.profile-marks img{height:26px}.profile-mark-tip{left:-20px}}
