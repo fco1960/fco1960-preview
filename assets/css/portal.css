@@ -536,3 +536,55 @@
 .profile-marks a{display:inline-flex;align-items:center}
 .profile-marks img{display:block;width:auto;height:32px;max-width:54px;object-fit:contain}
 @media(max-width:600px){.profile-marks img{height:26px}.profile-mark-tip{left:-20px}}
+
+/* Match-event timeline: minute badge, recognisable action glyph, player and detail */
+.match-page .event-timeline{padding:10px 18px!important}
+.match-page .match-event-row{
+ display:grid!important;grid-template-columns:58px 34px minmax(0,1fr)!important;align-items:center!important;
+ gap:12px!important;padding:12px 4px!important;border-bottom:1px solid #e8eee8!important;
+ color:#173b29!important;background:#fff!important;
+}
+.match-page .event-minute{
+ display:inline-flex!important;justify-content:center!important;align-items:center!important;
+ min-width:48px!important;padding:6px 7px!important;border-radius:7px!important;
+ background:#eef3ee!important;color:#244b32!important;font:900 .76rem 'Manrope',sans-serif!important;
+ font-variant-numeric:tabular-nums!important;
+}
+.match-page .event-symbol{
+ position:relative!important;display:grid!important;place-items:center!important;
+ width:30px!important;height:30px!important;border-radius:50%!important;
+ background:#eef3ee!important;color:#176b3a!important;font-size:1.05rem!important;
+}
+.match-page .event-symbol.yellow:before,.match-page .event-symbol.red:before{
+ content:"";display:block;width:11px;height:16px;border-radius:2px;
+ background:#f0c84b;box-shadow:0 1px 2px #172c1c30;
+}
+.match-page .event-symbol.red:before{background:#d94b4b}
+.match-page .event-symbol.sub{font-size:1.3rem!important;font-weight:1000!important;color:#176b3a!important}
+.match-page .event-copy{display:flex!important;flex-direction:column!important;gap:2px!important;min-width:0!important}
+.match-page .event-copy .event-team{color:#688071!important;font-size:.57rem!important;font-weight:900!important;letter-spacing:.1em!important}
+.match-page .event-copy>b{color:#173b29!important;font-size:.86rem!important;font-weight:900!important}
+.match-page .event-copy>small{color:#66796b!important;font-size:.68rem!important;line-height:1.35!important}
+.match-page .event-goal{background:#f4faf4!important}
+.match-page .event-goal .event-symbol{background:#e2f1e4!important}
+.match-page .event-red .event-symbol{background:#fae9e9!important}
+.match-page .timeline-final{margin-top:8px!important;padding:14px 4px 4px!important;border-top:1px solid #dfe8df!important;color:#173b29!important}
+.match-page .bench-shield.player-shield .change-arrow{
+ width:21px!important;height:21px!important;justify-self:center!important;align-self:center!important;
+ border:1px solid #b8d9c0!important;border-radius:50%!important;background:#fff!important;
+ color:#12813c!important;font-size:1.05rem!important;line-height:1!important;
+}
+.match-page .bench-shield.player-shield .change-arrow:empty{border-color:transparent;background:transparent}
+.match-page .bench-shield.player-shield small{
+ left:7px!important;right:auto!important;bottom:9px!important;
+ color:#617769!important;font-size:.43rem!important;max-width:34px!important;text-align:left!important;
+}
+.match-page .player-shield{border-radius:22px 22px 18px 18px!important}
+@media(max-width:600px){
+ .match-page .event-timeline{padding:7px 10px!important}
+ .match-page .match-event-row{grid-template-columns:48px 28px minmax(0,1fr)!important;gap:8px!important;padding:10px 1px!important}
+ .match-page .event-minute{min-width:42px!important;font-size:.66rem!important}
+ .match-page .event-symbol{width:26px!important;height:26px!important}
+ .match-page .event-copy>b{font-size:.76rem!important}
+ .match-page .event-copy>small{font-size:.62rem!important}
+}
