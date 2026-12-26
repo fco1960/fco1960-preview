@@ -15,7 +15,7 @@
     "source": "https://fnl.pro/leon-b/matches/49829",
     "source_name": "ФНЛ × RuStat",
     "telegram": "https://t.me/eagles_in_Orel",
-    "detail": "./match-rodina-3.html",
+    "detail": "./match-template.html?id=rodina-3-2026-10-31",
     "lineup": [
       "averkiev",
       "tsygankov",
@@ -55,7 +55,9 @@
     "notes": "Состав и замены перенесены из рабочего протокола ОНТВФ; требуется финальная сверка с первичным протоколом ФНЛ.",
     "formation": "4–1–4–1",
     "coach": "Пётр Немов",
-    "referee": "Пётр Шилин"
+    "referee": "Пётр Шилин",
+    "level": "pro",
+    "url": "./match-template.html?id=rodina-3-2026-10-31"
   },
   {
     "id": "2drots-2026-07-28",
@@ -72,7 +74,7 @@
     "stadium": "Cosmos Arena, Москва",
     "source": "https://www.rfs.ru/cup/tournament/match/57074",
     "source_name": "РФС",
-    "detail": "./match-2drots.html",
+    "detail": "./match-template.html?id=2drots-2026-07-28",
     "lineup": [
       "zemskov",
       "sokol",
@@ -196,7 +198,8 @@
     "referee": "Владислав Егоров",
     "coach": "Пётр Немов",
     "formation": "4–4–2",
-    "url": "./match-2drots.html"
+    "url": "./match-template.html?id=2drots-2026-07-28",
+    "level": "pro"
   },
   {
     "id": "metallurg-2026-10-24",
@@ -213,7 +216,7 @@
     "stadium": "Стадион «Металлург», Липецк",
     "source": "https://fcmetallurg-lp.ru/fc_news/prervali-pobednuyu-seriyu/",
     "source_name": "ФК «Металлург»",
-    "detail": "./match-metallurg.html",
+    "detail": "./match-template.html?id=metallurg-2026-10-24",
     "lineup": [
       "averkiev",
       "sokol",
@@ -298,6 +301,8 @@
     "notes": "Матчевый протокол собран по официальному отчёту ФК «Металлург» и опубликованной статистике встречи.",
     "formation": "4–4–2",
     "coach": "Пётр Немов",
-    "referee": "Артём Клюев"
+    "referee": "Артём Клюев",
+    "level": "pro",
+    "url": "./match-template.html?id=metallurg-2026-10-24"
   }
 ]
