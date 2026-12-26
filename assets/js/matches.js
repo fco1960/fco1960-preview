@@ -1,5 +1,7 @@
 (function(){
   function fmtDate(s){var p=s.split('-');return p[2]+'.'+p[1]+'.'+p[0];}
+  function weekday(s){return ['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота'][new Date(s+'T12:00:00').getDay()];}
+  function tournament(s){return String(s||'').replace(/^LEON\\s*[—-]\\s*/i,'').replace('Вторая лига Б','Вторая лига «Б»');}
   function score(m){return m.home?m.gf+' : '+m.ga:m.ga+' : '+m.gf;}
   function teams(m){return m.home?['Орёл',m.opponent]:[m.opponent,'Орёл'];}
   fetch('./data/matches.json').then(function(r){if(!r.ok)throw Error('matches.json');return r.json();}).then(function(data){
@@ -15,7 +17,7 @@
     var root=document.querySelector('[data-match-list]');
     if(root){root.innerHTML='';data.slice().sort(function(a,b){return b.date.localeCompare(a.date);}).forEach(function(m,index){
       var t=teams(m),a=document.createElement('a');a.className='match-card'+(index===0?' match-card-featured':'');a.href=m.detail;
-      a.innerHTML='<div class="match-card-meta">'+m.tournament+' · '+m.stage+'</div><div class="match-card-score"><b>'+t[0]+'</b><strong>'+score(m)+'</strong><b>'+t[1]+'</b></div>';
+      a.innerHTML='<div class="match-card-top"><div class="match-card-meta">'+tournament(m.tournament)+' · '+(m.stage||'')+'</div><time class="match-card-date">'+fmtDate(m.date)+'<small>'+weekday(m.date)+'</small></time></div><div class="match-card-score"><b>'+t[0]+'</b><strong>'+score(m)+'</strong><b>'+t[1]+'</b></div>';
       root.appendChild(a);
     });}
     var last=document.querySelector('[data-last-match]');
