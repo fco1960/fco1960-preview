@@ -318,7 +318,7 @@
         "team": "orel"
       },
       {
-        "minute": 91,
+        "minute": "90+1",
         "type": "penalty_goal",
         "player": "pakhomov",
         "team": "opponent",
