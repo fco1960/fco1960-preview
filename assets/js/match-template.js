@@ -73,7 +73,7 @@ return '<img class="event-icon" src="./assets/icons1/'+file+'" alt="" aria-hidde
 }
 function shield(p,m,used){
 var d=person(p.id),captain=m.captain===p.id||(!m.captain&&p.id==="ushakov"&&(m.lineup||[]).indexOf("ushakov")>=0);
-var changed=used?'<img class="event-icon" src="./assets/icons1/substitution-of.svg" alt="" aria-hidden="true>':"";
+var changed=used?'<img class="event-icon" src="./assets/icons1/substitution-of.svg" alt="" aria-hidden="true">':"";
 return '<a class="pitch-player player-shield '+(p.y>82?"keeper ":"")+(captain?"captain":"")+'" href="'+(p.id==="fateev"?"./player-fateev.html":"./team.html#"+encodeURIComponent(p.id))+'" style="--x:'+p.x+'%;--y:'+p.y+'%"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i>'+(captain?'<i class="captain-mark">К</i>':"")+'<img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/'+encodeURIComponent(p.id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions">'+playerBadges(p.id,m,"actions")+'</span><b class="change-arrow">'+changed+'</b><span class="event-cards">'+playerBadges(p.id,m,"cards")+'</span></span></a>';
 }
 function benchGroup(id){
