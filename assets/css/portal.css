@@ -856,3 +856,34 @@
  .match-page .player-shield .change-arrow{width:21px!important;height:21px!important;min-width:21px!important;bottom:2px!important}
  .match-page .player-shield .change-arrow .event-icon{width:15px!important;height:15px!important}
 }
+
+
+/* Tablet pitch spacing and lower-tip substitution badges */
+@media (min-width:761px) and (max-width:1100px){
+ .match-page .pitch-shell{padding:26px 20px!important}
+ .match-page .football-pitch{min-height:660px!important}
+ .match-page .pitch-player.player-shield{
+   width:88px!important;height:136px!important;min-width:88px!important;
+ }
+ .match-page .pitch-player.player-shield .shield-top{font-size:.76rem!important}
+ .match-page .pitch-player.player-shield .shirt-number{font-size:1.05rem!important}
+ .match-page .pitch-player.player-shield>img{max-height:70px!important}
+}
+.match-page .player-shield .change-arrow{
+ bottom:-5px!important;
+ width:25px!important;height:25px!important;min-width:25px!important;
+}
+.match-page .player-shield .change-arrow .event-icon{
+ width:18px!important;height:18px!important;
+}
+@media(max-width:760px){
+ .match-page .player-shield .change-arrow{
+  bottom:-5px!important;width:23px!important;height:23px!important;min-width:23px!important
+ }
+ .match-page .player-shield .change-arrow .event-icon{width:17px!important;height:17px!important}
+}
+.match-page .attendance-count{color:#87918a;font-weight:500;opacity:.82;font-size:.92em;margin-left:3px}
+.match-page .match-official .official-item:first-child b{
+ font-weight:800;text-transform:uppercase;letter-spacing:.025em
+}
+.match-page .match-official .official-item{gap:7px}
