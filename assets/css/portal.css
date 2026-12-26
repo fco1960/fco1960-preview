@@ -588,3 +588,153 @@
  .match-page .event-copy>b{font-size:.76rem!important}
  .match-page .event-copy>small{font-size:.62rem!important}
 }
+
+
+/* FINAL QA PASS — desktop-first match centre, stable pitch coordinates and readable profile */
+.match-page .match-content{
+  padding-left:0!important;padding-right:0!important;
+  width:min(1160px,calc(100% - 40px))!important;
+}
+.match-page .match-sticky{width:100%;margin-left:0!important;margin-right:0!important}
+.match-page .match-sticky .match-tabs{
+  position:static!important;left:auto!important;transform:none!important;
+  width:100%!important;max-width:100%!important;margin:0 0 30px!important;
+  padding:0 12px!important;display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  overflow-x:auto!important;justify-content:stretch!important;
+}
+.match-page .match-sticky .match-tab{
+  min-width:0!important;width:100%!important;padding:17px 14px 14px!important;
+  white-space:nowrap!important;font-size:.72rem!important;letter-spacing:.1em!important;
+}
+.match-page .pitch-shell{padding:20px!important}
+.match-page .football-pitch{
+  width:min(100%,900px)!important;height:clamp(620px,58vw,760px)!important;
+  margin:0 auto!important;overflow:hidden!important;
+}
+.match-page .pitch-player.player-shield{
+  position:absolute!important;left:var(--x)!important;top:var(--y)!important;
+  transform:translate(-50%,-50%)!important;
+}
+.match-page .pitch-player.player-shield:hover{
+  transform:translate(-50%,-50%) scale(1.035)!important;
+}
+.match-page .bench-groups.bench-shields{
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;align-items:start!important;
+}
+.match-page .bench-position{min-width:0!important}
+.match-page .bench-card-grid{align-items:flex-start!important}
+.match-page .player-shield .shield-top>b{color:#405d49!important}
+.match-page .player-shield .shield-top strong{color:#102f1d!important}
+.match-page .tab-heading{padding-left:2px;padding-right:2px}
+.match-page .match-tab-panel{min-width:0}
+.match-page .match-event-row{min-width:0}
+.match-page .match-official{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-top:18px}
+.match-page .match-official .official-item{min-width:0}
+.match-page .match-official a{margin-left:auto}
+.match-page .quick-protocol{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;
+  max-width:900px;margin:18px auto 0;
+}
+.match-page .quick-protocol-item{
+  display:grid;grid-template-columns:54px 30px minmax(0,1fr);align-items:center;gap:10px;
+  min-width:0;padding:11px 13px;border:1px solid #ffffff35;border-radius:10px;
+  background:#052718b8;color:#fff;
+}
+.match-page .quick-protocol-item time{
+  color:#b9efc9;font:900 .82rem 'Manrope',sans-serif;font-variant-numeric:tabular-nums;
+}
+.match-page .quick-protocol-symbol{
+  display:grid;place-items:center;width:28px;height:28px;border-radius:50%;
+  background:#ffffff18;color:#b9efc9;font-size:1rem;font-weight:900;
+}
+.match-page .quick-protocol-symbol.red-card:before{
+  content:"";width:11px;height:16px;border-radius:2px;background:#e14e4e;
+}
+.match-page .quick-protocol-copy{display:flex;flex-direction:column;gap:2px;min-width:0}
+.match-page .quick-protocol-copy b{font-size:.77rem;line-height:1.2;color:#fff}
+.match-page .quick-protocol-copy small{font-size:.61rem;line-height:1.3;color:#c3dfca}
+.match-page .quick-protocol-empty{
+  grid-column:1/-1;padding:10px 14px;text-align:center;border:1px solid #ffffff28;
+  border-radius:10px;color:#d4eadb;background:#05271888;font-size:.72rem;font-weight:800;
+  letter-spacing:.08em;
+}
+.player-profile .section-head small,
+.player-profile .profile-section .section-head small{
+  display:block!important;color:#176b3a!important;font-size:.7rem!important;
+  font-weight:900!important;letter-spacing:.16em!important;opacity:1!important;
+}
+.player-profile .section-head h2,
+.player-profile .profile-section .section-head h2{
+  color:#102f1d!important;opacity:1!important;
+}
+.player-profile .muted{color:#53675a!important}
+.player-profile .profile-note,
+.player-profile .profile-footnote{color:#43594a!important}
+.player-profile .profile-match-row time,
+.player-profile .profile-match-row small{color:#526a59!important}
+.match-card-featured{
+  border:1px solid #8ac69a!important;
+  background:linear-gradient(120deg,#0d3a23,#092818)!important;
+  box-shadow:0 12px 30px #061b1125;
+  padding:24px!important;
+}
+.match-card-featured:before{
+  content:"ПОСЛЕДНИЙ МАТЧ";display:inline-block;margin-bottom:12px;
+  color:#b9efc9;font-size:.63rem;font-weight:900;letter-spacing:.16em;
+}
+.match-card-featured .match-card-meta{color:#d2ead8}
+.match-card-featured .match-card-score{margin:18px 0 14px}
+.match-card-featured .match-card-score strong{font-size:2.5rem;color:#c7f4d1}
+.match-card-quick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.match-card-quick span{
+  display:inline-flex;align-items:center;gap:7px;padding:7px 10px;
+  border:1px solid #ffffff2a;border-radius:7px;background:#ffffff0b;
+  color:#e7f3e9;font-size:.7rem;font-weight:800;
+}
+.match-card-quick time{color:#b9efc9;font-variant-numeric:tabular-nums}
+.match-card-quick .quick-red{color:#ffdada}
+.match-card-featured .match-card-foot{color:#c3d8c8}
+.match-card-featured .match-card-foot span{color:#b9efc9}
+.match-panel[data-last-match]{padding:22px!important;display:flex;flex-direction:column;gap:10px}
+.match-panel[data-last-match]>small{color:#b9efc9;font-size:.65rem;font-weight:900;letter-spacing:.15em}
+.match-panel[data-last-match]>b{display:block;font:clamp(1.2rem,2.4vw,2rem) 'Russo One',sans-serif;color:#fff;line-height:1.2}
+.match-panel[data-last-match]>b span{display:inline-block;color:#b9efc9;margin:0 8px;white-space:nowrap}
+.match-panel[data-last-match]>em{font-style:normal;color:#c5d9ca;font-size:.75rem}
+.match-panel[data-last-match] .match-card-quick{margin:4px 0}
+@media(max-width:900px){
+ .match-page .bench-groups.bench-shields{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:760px){
+ .match-page .match-content{width:calc(100% - 28px)!important}
+ .match-page .match-sticky .match-tabs{grid-template-columns:repeat(3,minmax(0,1fr))!important;padding:0 4px!important}
+ .match-page .match-sticky .match-tab{padding:14px 5px 12px!important;font-size:.62rem!important;letter-spacing:.04em!important}
+ .match-page .pitch-shell{padding:10px 7px!important}
+ .match-page .football-pitch{height:620px!important}
+ .match-page .pitch-player.player-shield{width:clamp(70px,17vw,88px)!important;height:132px!important;grid-template-rows:32px minmax(0,1fr) 23px!important;padding:4px!important}
+ .match-page .player-shield .shield-top{height:30px!important;padding:0 3px!important}
+ .match-page .player-shield .shield-top>b{font-size:.46rem!important}
+ .match-page .player-shield .shield-top strong{font-size:.52rem!important}
+ .match-page .player-shield .shirt-number,.match-page .player-shield .captain-mark{top:53px!important;font-size:.76rem!important}
+ .match-page .player-shield img{height:69px!important;max-height:69px!important}
+ .match-page .player-shield .shield-events{height:22px!important;min-height:22px!important;grid-template-columns:1fr 20px 1fr!important}
+ .match-page .player-shield .change-arrow{width:20px!important;font-size:1.1rem!important}
+ .match-page .bench-groups.bench-shields{grid-template-columns:1fr!important}
+ .match-page .bench-card-grid{gap:8px!important}
+ .match-page .quick-protocol{grid-template-columns:1fr;gap:7px;margin-top:12px}
+ .match-page .quick-protocol-item{padding:9px 11px}
+ .match-page .match-official{gap:10px 14px}
+ .match-page .match-official a{margin-left:0}
+ .player-profile .section-head{gap:10px}
+}
+@media(min-width:761px) and (max-width:1100px){
+ .match-page .match-content{width:calc(100% - 48px)!important}
+ .match-page .pitch-player.player-shield{width:clamp(82px,9vw,104px)!important}
+ .match-page .bench-groups.bench-shields{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:520px){
+ .match-card-featured .match-card-score{grid-template-columns:1fr auto 1fr;gap:6px}
+ .match-card-featured .match-card-score b{font-size:.75rem}
+ .match-card-featured .match-card-score strong{font-size:1.5rem}
+ .match-panel[data-last-match]>b{font-size:1.05rem}
+}
