@@ -1,0 +1,92 @@
+[
+  {
+    "id": "petr-nemov",
+    "name": "Пётр Александрович Немов",
+    "first_name": "Пётр",
+    "last_name": "Немов",
+    "role": "Главный тренер",
+    "department": "Тренерский штаб",
+    "birthdate": "1983-10-18",
+    "source": "https://www.fc-orel.ru/team/trainers/"
+  },
+  {
+    "id": "maksim-panin",
+    "name": "Максим Валерьевич Панин",
+    "first_name": "Максим",
+    "last_name": "Панин",
+    "role": "Тренер",
+    "department": "Тренерский штаб",
+    "birthdate": "1981-06-08",
+    "source": "https://www.fc-orel.ru/team/trainers/"
+  },
+  {
+    "id": "ruslan-akimov",
+    "name": "Руслан Викторович Акимов",
+    "first_name": "Руслан",
+    "last_name": "Акимов",
+    "role": "Тренер вратарей",
+    "department": "Тренерский штаб",
+    "birthdate": "1980-10-10",
+    "source": "https://www.fc-orel.ru/team/trainers/"
+  },
+  {
+    "id": "alexander-korobov",
+    "name": "Александр Сергеевич Коробов",
+    "first_name": "Александр",
+    "last_name": "Коробов",
+    "role": "Врач",
+    "department": "Медицинский штаб",
+    "birthdate": "1965-07-27",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49619&type=get"
+  },
+  {
+    "id": "evgeny-kharin",
+    "name": "Евгений Сергеевич Харин",
+    "first_name": "Евгений",
+    "last_name": "Харин",
+    "role": "Массажист",
+    "department": "Медицинский штаб",
+    "birthdate": "1994-01-01",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49619&type=get"
+  },
+  {
+    "id": "nikita-fursin",
+    "name": "Никита Владимирович Фурсин",
+    "first_name": "Никита",
+    "last_name": "Фурсин",
+    "role": "Директор",
+    "department": "Административный штаб",
+    "birthdate": "",
+    "source": "https://www.fc-orel.ru/team/staff/"
+  },
+  {
+    "id": "sergey-polosin",
+    "name": "Сергей Юрьевич Полосин",
+    "first_name": "Сергей",
+    "last_name": "Полосин",
+    "role": "Начальник команды",
+    "department": "Административный штаб",
+    "birthdate": "",
+    "source": "https://www.fc-orel.ru/team/staff/"
+  },
+  {
+    "id": "dmitry-troshin",
+    "name": "Дмитрий Викторович Трошин",
+    "first_name": "Дмитрий",
+    "last_name": "Трошин",
+    "role": "Сотрудник по работе с болельщиками",
+    "department": "Административный штаб",
+    "birthdate": "",
+    "source": "https://www.fc-orel.ru/team/staff/"
+  },
+  {
+    "id": "andrey-zhilyaev",
+    "name": "Андрей Юрьевич Жиляев",
+    "first_name": "Андрей",
+    "last_name": "Жиляев",
+    "role": "Сотрудник по связям со СМИ и общественностью",
+    "department": "Административный штаб",
+    "birthdate": "",
+    "source": "https://www.fc-orel.ru/team/staff/"
+  }
+]
