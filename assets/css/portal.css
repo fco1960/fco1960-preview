@@ -937,3 +937,51 @@
  .match-page .player-shield .change-arrow{bottom:-8px!important;width:24px!important;height:24px!important;min-width:24px!important}
  .match-page .player-shield .change-arrow .event-icon{width:17px!important;height:17px!important}
 }
+
+
+/* Bench shields: recenter every layer and lower the substitution marker */
+.match-page .bench-shield.player-shield{
+  justify-items:center!important;
+  text-align:center!important;
+}
+.match-page .bench-shield.player-shield .shield-top,
+.match-page .bench-shield.player-shield .shield-top>b,
+.match-page .bench-shield.player-shield .shield-top strong{
+  width:100%!important;
+  margin-left:auto!important;margin-right:auto!important;
+  text-align:center!important;
+  align-items:center!important;justify-content:center!important;
+}
+.match-page .bench-shield.player-shield .bench-photo,
+.match-page .bench-shield.player-shield>img{
+  display:block!important;
+  margin-left:auto!important;margin-right:auto!important;
+  justify-self:center!important;
+}
+.match-page .bench-shield.player-shield small{
+  left:0!important;right:0!important;width:100%!important;
+  text-align:center!important;
+}
+.match-page .bench-shield.player-shield .shield-events{
+  display:grid!important;
+  grid-template-columns:1fr 26px 1fr!important;
+  justify-items:center!important;
+  align-items:center!important;
+  width:100%!important;
+}
+.match-page .bench-shield.player-shield .change-arrow{
+  position:absolute!important;
+  left:50%!important;right:auto!important;
+  bottom:-14px!important;
+  transform:translateX(-50%)!important;
+  margin:0!important;
+}
+.match-page .opponent-mark.rodina3-mark{
+  background:#fff!important;padding:10px!important;
+}
+.match-page .opponent-mark.rodina3-mark img{
+  display:block;width:100%;height:100%;object-fit:contain;
+}
+@media(max-width:760px){
+ .match-page .bench-shield.player-shield .change-arrow{bottom:-13px!important}
+}
