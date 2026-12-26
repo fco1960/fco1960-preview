@@ -1,37 +1,74 @@
 [
   {
-    "id":"rodina-3-2026-10-31",
-    "date":"2026-10-31",
-    "season":"2026",
-    "tournament":"LEON — Вторая лига Б, группа 3",
-    "stage":"30-й тур",
-    "opponent":"Родина-3",
-    "home":true,
-    "gf":0,
-    "ga":0,
-    "status":"played",
-    "attendance":3786,
-    "stadium":"Центральный им. В. И. Ленина, Орёл",
-    "source":"https://fnl.pro/leon-b/matches/49829",
-    "source_name":"ФНЛ",
-    "telegram":"https://t.me/eagles_in_Orel",
-    "detail":"./match-rodina-3.html"
+    "id": "rodina-3-2026-10-31",
+    "date": "2026-10-31",
+    "season": "2026",
+    "tournament": "LEON — Вторая лига Б, группа 3",
+    "stage": "30-й тур",
+    "opponent": "Родина-3",
+    "home": true,
+    "gf": 0,
+    "ga": 0,
+    "status": "played",
+    "attendance": 3786,
+    "stadium": "Центральный им. В. И. Ленина, Орёл",
+    "source": "https://fnl.pro/leon-b/matches/49829",
+    "source_name": "ФНЛ",
+    "telegram": "https://t.me/eagles_in_Orel",
+    "detail": "./match-rodina-3.html",
+    "lineup": [
+      "averkiev",
+      "sokol",
+      "agakhanov",
+      "gordienko",
+      "tsygankov",
+      "nabatov",
+      "bekoev",
+      "ushakov",
+      "arsentjev",
+      "borisov_georgiy",
+      "fateev"
+    ],
+    "subs": [
+      {
+        "minute": 74,
+        "player_in": "dryaev",
+        "player_out": "nabatov"
+      },
+      {
+        "minute": 80,
+        "player_in": "bugaenko",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": 90,
+        "player_in": "pyatin",
+        "player_out": "fateev"
+      },
+      {
+        "minute": 90,
+        "player_in": "kiselev_aleksey",
+        "player_out": "bekoev"
+      }
+    ],
+    "events": [],
+    "notes": "Состав и замены перенесены из рабочего протокола ОНТВФ; требуется финальная сверка с первичным протоколом ФНЛ."
   },
   {
-    "id":"2drots-2026-07-28",
-    "date":"2026-07-28",
-    "season":"2026",
-    "tournament":"Кубок России",
-    "stage":"1-й раунд Пути регионов",
-    "opponent":"2DROTS",
-    "home":false,
-    "gf":0,
-    "ga":2,
-    "status":"played",
-    "attendance":1400,
-    "stadium":"Космос, Москва",
-    "source":"https://www.rfs.ru/cup/tournament/match/57074",
-    "source_name":"РФС",
-    "detail":"./match-2drots.html"
+    "id": "2drots-2026-07-28",
+    "date": "2026-07-28",
+    "season": "2026",
+    "tournament": "Кубок России",
+    "stage": "1-й раунд Пути регионов",
+    "opponent": "2DROTS",
+    "home": false,
+    "gf": 0,
+    "ga": 2,
+    "status": "played",
+    "attendance": 1400,
+    "stadium": "Космос, Москва",
+    "source": "https://www.rfs.ru/cup/tournament/match/57074",
+    "source_name": "РФС",
+    "detail": "./match-2drots.html"
   }
 ]
