@@ -1073,3 +1073,72 @@
   max-width:none!important;max-height:none!important;
   filter:brightness(0) invert(1)!important;opacity:1!important;
 }
+
+
+/* Matchday refinements: compact, wider pitch shields with clear vertical lanes */
+.match-page .football-pitch{
+  width:min(100%,900px)!important;
+  height:clamp(680px,74vw,790px)!important;
+}
+.match-page .pitch-player.player-shield{
+  width:112px!important;height:132px!important;min-height:132px!important;
+  box-sizing:border-box!important;
+}
+.match-page .pitch-player.player-shield .shield-top{
+  height:31px!important;min-height:31px!important;
+}
+.match-page .pitch-player.player-shield>img{
+  max-height:66px!important;height:66px!important;
+}
+@media(min-width:761px) and (max-width:1100px){
+ .match-page .football-pitch{height:690px!important}
+ .match-page .pitch-player.player-shield{
+  width:104px!important;height:128px!important;min-width:104px!important;min-height:128px!important;
+ }
+}
+@media(max-width:760px){
+ .match-page .football-pitch{height:650px!important}
+ .match-page .pitch-player.player-shield{
+  width:clamp(78px,18vw,96px)!important;
+  height:120px!important;min-height:120px!important;
+ }
+ .match-page .pitch-player.player-shield .shield-top{height:28px!important;min-height:28px!important}
+ .match-page .pitch-player.player-shield>img{height:59px!important;max-height:59px!important}
+}
+
+/* Only players who actually entered the pitch get the green substitution marker */
+.match-page .bench-shield.player-shield .change-arrow:not(:has(.event-icon)){
+ display:none!important;
+}
+.match-page .bench-shield.player-shield .change-arrow:has(.event-icon){
+ display:flex!important;
+}
+
+/* Coach belongs to the substitutes row and uses the same shield dimensions */
+.match-page .bench-position.coach-position .bench-card-grid{
+ display:flex!important;justify-content:flex-start!important;align-items:flex-start!important;
+}
+.match-page .bench-position.coach-position .coach-shield-card{
+ width:108px!important;height:150px!important;min-width:108px!important;min-height:150px!important;
+ flex:0 0 108px!important;
+}
+.match-page .bench-position.coach-position .coach-photo{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:76%!important;height:77px!important;flex:0 0 77px!important;
+ margin:0 auto!important;background:#e6eee8!important;color:#176b3a!important;
+ font:900 1.5rem 'Russo One',sans-serif!important;
+}
+.match-page .bench-position.coach-position .change-arrow{display:none!important}
+
+/* The match record replaces a live final-whistle ticker */
+.match-page .timeline-protocol-link{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ gap:12px!important;text-decoration:none!important;cursor:pointer!important;
+}
+.match-page .timeline-protocol-link b{color:#176b3a!important}
+.match-page .timeline-protocol-link>span{
+ display:inline-flex;align-items:center;justify-content:center;
+ min-width:42px;padding:5px 8px;border-radius:4px;
+ background:#e9f2eb;color:#176b3a;font-size:.68rem;font-weight:900;
+}
+.match-page .timeline-protocol-link:hover b{text-decoration:underline}
