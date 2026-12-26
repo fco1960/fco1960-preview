@@ -1252,3 +1252,42 @@
 .match-page .match-key-events.quiet>span{background:#f0f3f0;color:#526157}
 .match-page .official-referee .official-icon{background:#e7f3e9!important;border:1px solid #b9d9c1!important;border-radius:50%!important}
 .match-page .official-referee .official-icon .event-icon{filter:brightness(0) saturate(100%) invert(23%) sepia(34%) saturate(1022%) hue-rotate(91deg) brightness(89%) contrast(91%)!important;opacity:1!important}
+
+/* Records & streaks page */
+.records-page{padding-bottom:72px}
+.records-filter-panel{margin:26px 0 18px;padding:20px;border:1px solid #d5e6d9;border-radius:16px;background:#f7fbf8}
+.records-filter-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;color:#174d2b;letter-spacing:.12em;font-size:12px}
+.records-filter-head button{border:0;background:none;color:#277344;text-decoration:underline;cursor:pointer;font:inherit}
+.records-filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.records-filters label{display:flex;flex-direction:column;gap:6px;color:#5c6b60;font-size:12px;font-weight:700}
+.records-filters select{width:100%;min-width:0;padding:11px 12px;border:1px solid #cbded0;border-radius:9px;background:#fff;color:#193d28;font:inherit;font-size:13px}
+.records-filter-note,.records-disclaimer{margin-top:12px;color:#718076;font-size:12px;line-height:1.6}
+.records-selection{margin:16px 0 10px;color:#6d7d70;font-size:13px;font-weight:700}
+.records-summary{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px;margin:16px 0 34px}
+.record-stat{padding:14px 8px;border-radius:11px;background:#0c3824;color:#fff;text-align:center}
+.record-stat b{display:block;font-size:25px;font-weight:850;font-variant-numeric:tabular-nums}
+.record-stat span{display:block;margin-top:4px;color:#c7dfce;font-size:10px;text-transform:uppercase;letter-spacing:.08em}
+.records-section{margin:34px 0}
+.records-section-heading{display:flex;align-items:center;gap:12px;margin-bottom:14px;border-bottom:1px solid #d9e7dc}
+.records-section-heading span{color:#5d946e;font-size:12px;font-weight:800}
+.records-section-heading h2{margin:0;padding:0 0 12px;color:#103b25;font-size:22px}
+.records-streak{border-bottom:1px solid #e2ece4}
+.record-streak{display:grid;grid-template-columns:1.2fr 1fr auto;align-items:center;gap:14px;padding:13px 4px;border-bottom:1px solid #e3ece5}
+.record-streak span{font-weight:700;color:#234a31}
+.record-streak small{color:#829087;font-size:12px}
+.record-streak b{color:#17643a;font-size:17px;white-space:nowrap}
+.records-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.records-grid article{padding:16px;border:1px solid #dce9df;border-radius:13px;background:#fff}
+.records-grid h3{margin:0 0 12px;color:#174d2b;font-size:15px}
+.record-match{display:grid;grid-template-columns:76px minmax(0,1fr) auto auto;align-items:center;gap:10px;padding:11px 2px;border-top:1px solid #e9efea;color:inherit;text-decoration:none;font-size:12px}
+.record-match:first-child{border-top:0}
+.record-match time{color:#7a897e;font-variant-numeric:tabular-nums}
+.record-match span{min-width:0}
+.record-match span b{display:block;color:#254b32;font-size:12px}
+.record-match span small{display:block;margin-top:3px;color:#89958c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.record-match strong{color:#132e1d;font-size:14px;white-space:nowrap}
+.record-match em{color:#17643a;font-style:normal;font-weight:800;white-space:nowrap}
+.record-match:hover{background:#f4faf5}
+.records-empty{padding:10px 0;color:#849087;font-size:13px}
+@media(max-width:850px){.records-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.records-summary{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.records-filters{grid-template-columns:1fr}.records-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.records-grid{grid-template-columns:1fr}.record-streak{grid-template-columns:1fr auto;gap:5px}.record-streak small{grid-column:1}.record-streak b{grid-column:2;grid-row:1/3}.record-match{grid-template-columns:62px minmax(0,1fr) auto}.record-match em{display:none}}
