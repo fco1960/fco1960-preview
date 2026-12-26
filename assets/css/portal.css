@@ -1225,3 +1225,11 @@
  .match-page .match-event-row.event-sub .event-symbol{width:28px!important;height:28px!important}
  .match-page .match-event-row.event-sub .event-symbol .event-icon{width:12px!important;height:12px!important}
 }
+
+/* Reserve a clear outer gutter for minute labels */
+.match-page .match-event-row.event-home .event-copy{padding-left:58px!important}
+.match-page .match-event-row.event-away .event-copy{padding-right:58px!important}
+@media(max-width:600px){
+ .match-page .match-event-row.event-home .event-copy{padding-left:39px!important}
+ .match-page .match-event-row.event-away .event-copy{padding-right:39px!important}
+}
