@@ -912,3 +912,28 @@
  .match-page .match-official.venue-official{gap:10px!important}
  .match-page .venue-official .official-venue,.match-page .venue-official .official-referee{gap:6px!important}
 }
+
+
+/* Keep the crest silhouette on a background layer so the substitution badge can sit over its pointed end */
+.match-page .player-shield{
+ clip-path:none!important;overflow:visible!important;
+ border:0!important;background:transparent!important;filter:none!important;
+}
+.match-page .player-shield::before{
+ content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+ background:linear-gradient(180deg,#fff 0%,#f4f7f3 72%,#e8efe8 100%);
+ border:1px solid #c6d5c9;
+ clip-path:polygon(8% 0,92% 0,96% 1%,99% 5%,100% 10%,100% 75%,98% 80%,94% 85%,50% 100%,6% 85%,2% 80%,0 75%,0 10%,1% 5%,4% 1%);
+ filter:drop-shadow(0 4px 5px #102d1b30);
+}
+.match-page .player-shield .change-arrow{
+ bottom:-9px!important;width:26px!important;height:26px!important;min-width:26px!important;
+ background:#fff!important;border:1px solid #dce5de!important;border-radius:50%!important;
+ box-shadow:0 1px 4px #102d1b35!important;z-index:10!important;
+}
+.match-page .player-shield .change-arrow .event-icon{width:19px!important;height:19px!important}
+.match-page .bench-shield.player-shield small{z-index:4!important}
+@media(max-width:760px){
+ .match-page .player-shield .change-arrow{bottom:-8px!important;width:24px!important;height:24px!important;min-width:24px!important}
+ .match-page .player-shield .change-arrow .event-icon{width:17px!important;height:17px!important}
+}
