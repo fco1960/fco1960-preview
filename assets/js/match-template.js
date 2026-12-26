@@ -54,25 +54,54 @@ return '<div class="match-event-row event-'+cls+' event-'+side(m,e.team||"orel")
 function positions(m){
 var ids=m.lineup||[],f=String(m.formation||"4–4–2").replace(/[^0-9]/g,"").split("").map(Number),rows=[];
 if(ids.length!==11)return ids.map(function(id,i){return {id:id,x:(i%4)*24+14,y:88-Math.floor(i/4)*24};});
-var y=88,idx=1;rows.push([{id:ids[0],x:50,y:88}]);
-var groups=f.length?f:[4,4,2];groups.forEach(function(n){y-=Math.round(70/(groups.length+1));var row=[];for(var j=0;j<n;j++){row.push({id:ids[idx++],x:(j+1)*100/(n+1),y:y});}rows.push(row);});
+var idx=1;rows.push([{id:ids[0],x:50,y:88}]);
+var groups=f.length?f:[4,4,2];
+groups.forEach(function(n,i){
+var y=groups.length===1?45:72-i*(54/(groups.length-1)),row=[];
+for(var j=0;j<n;j++)row.push({id:ids[idx++],x:(j+1)*100/(n+1),y:y});
+rows.push(row);
+});
 return rows.reduce(function(a,b){return a.concat(b);},[]);
 }
+function playerBadges(id,m,kind){
+var es=(m.events||[]).filter(function(e){return e.player===id;});
+if(kind==="actions")return es.filter(function(e){return ["goal","penalty_goal","own_goal"].indexOf(e.type)>=0;}).map(function(){return '<svg class="event-icon" aria-hidden="true"><use href="./assets/icons/match-events.svg#goal"></use></svg>';}).join("");
+return es.filter(function(e){return ["yellow","red","second_yellow"].indexOf(e.type)>=0;}).map(function(e){
+var file=e.type==="yellow"?"yellow-card.svg":(e.type==="second_yellow"||(e.type==="red"&&e.detail==="second_yellow")?"yellow-red-card.svg":"red-card.svg");
+return '<img class="event-icon" src="./assets/icons1/'+file+'" alt="" aria-hidden="true">';
+}).join("");
+}
 function shield(p,m,used){
-var d=person(p.id),captain=m.captain===p.id,changed=used?"<img class=\"event-icon\" src=\"./assets/icons1/substitution-of.svg\" alt=\"\" aria-hidden=\"true\">":"";
-return '<a class="pitch-player player-shield '+(p.y>82?"keeper ":"")+(captain?"captain":"")+'" href="'+(p.id==="fateev"?"./player-fateev.html":"./team.html#"+encodeURIComponent(p.id))+'" style="--x:'+p.x+'%;--y:'+p.y+'%"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i>'+(captain?'<i class="captain-mark">К</i>':"")+'<img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/'+encodeURIComponent(p.id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions"></span><b class="change-arrow">'+changed+'</b><span class="event-cards"></span></span></a>';
+var d=person(p.id),captain=m.captain===p.id||(!m.captain&&p.id==="ushakov"&&(m.lineup||[]).indexOf("ushakov")>=0);
+var changed=used?'<img class="event-icon" src="./assets/icons1/substitution-of.svg" alt="" aria-hidden="true>':"";
+return '<a class="pitch-player player-shield '+(p.y>82?"keeper ":"")+(captain?"captain":"")+'" href="'+(p.id==="fateev"?"./player-fateev.html":"./team.html#"+encodeURIComponent(p.id))+'" style="--x:'+p.x+'%;--y:'+p.y+'%"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i>'+(captain?'<i class="captain-mark">К</i>':"")+'<img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/'+encodeURIComponent(p.id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions">'+playerBadges(p.id,m,"actions")+'</span><b class="change-arrow">'+changed+'</b><span class="event-cards">'+playerBadges(p.id,m,"cards")+'</span></span></a>';
+}
+function benchGroup(id){
+var groups={
+"Вратари":["averkiev","zemskov","kotov2002"],
+"Защитники":["sokol","agakhanov","khmelevskoy","gordienko","tsygankov","kopylov","pyatin"],
+"Полузащитники":["ushakov","nabatov","borisov_georgiy","bekoev","kiselev_aleksey","yakushin","bugaenko","dryaev","grezev","polyakov_dmitry"],
+"Нападающие":["fateev","arsentjev","oshkin"]
+};
+for(var name in groups)if(groups[name].indexOf(id)>=0)return name;
+return "Полузащитники";
 }
 function lineup(m){
 if(!m.lineup||m.lineup.length!==11)return '<div class="tab-heading"><div><span>02 / LINE-UPS</span><h2>Составы</h2></div></div><div class="data-empty"><h3>Стартовый состав пока не оцифрован</h3><p>В историческом архиве сохранён результат матча; карточки игроков появятся после переноса состава из первичного протокола.</p></div>';
 var used={};(m.subs||[]).filter(function(s){return s.team!=="opponent";}).forEach(function(s){used[s.player_out]=true;});
-var p=positions(m);
-var pitch=p.map(function(x){return shield(x,m,used[x.id]);}).join("");
-var ownSubs=(m.subs||[]).filter(function(s){return s.team!=="opponent";});
-var subs=ownSubs.map(function(s){return s.player_in;});
+var p=positions(m),pitch=p.map(function(x){return shield(x,m,used[x.id]);}).join("");
+var ownSubs=(m.subs||[]).filter(function(s){return s.team!=="opponent";}),subs=ownSubs.map(function(s){return s.player_in;});
 var unused=(m.bench||[]).filter(function(id){return subs.indexOf(id)<0;});
-var benchIds=subs.concat(unused).filter(function(x,i,a){return x&&a.indexOf(x)===i;});
-var bench=benchIds.map(function(id){var d=person(id),usedIn=subs.indexOf(id)>=0;return '<a class="bench-shield player-shield" href="./team.html#'+encodeURIComponent(id)+'"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i><img class="bench-photo" src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/'+encodeURIComponent(id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions"></span><b class="change-arrow">'+(usedIn?'<img class="event-icon" src="./assets/icons1/substitution-on.svg" alt="" aria-hidden="true">':"")+'</b><span class="event-cards"></span></span><small>'+(usedIn?minute((m.subs||[]).filter(function(s){return s.team!=="opponent"&&s.player_in===id;})[0].minute):"ЗАПАСНОЙ")+'</small></a>';}).join("");
-return '<div class="tab-heading"><div><span>02 / LINE-UPS</span><h2>Стартовый состав «Орла»</h2></div><div class="lineup-edit-note">РАССТАНОВКА ОНТВФ<br><b>'+escapeHtml(m.formation||"")+'</b></div></div><div class="pitch-shell"><div class="pitch-label"><b>ОРЁЛ</b><span>'+escapeHtml(m.formation||"")+' · СТАРТОВЫЕ 11</span></div><div class="football-pitch"><div class="pitch-centre-line"></div><div class="pitch-centre-circle"></div><div class="pitch-box pitch-box-bottom"></div><div class="pitch-six-yard"></div><div class="pitch-goal pitch-goal-bottom"></div><div class="pitch-penalty-arc"></div>'+pitch+'</div><p class="pitch-footnote">Показан только состав «Орла». Зелёная стрелка отмечает выход на поле или замену.</p></div><div class="bench-panel"><div class="bench-title"><b>ЗАПАСНЫЕ «ОРЛА»</b><span>ПО ДАННЫМ ПРОТОКОЛА</span></div><div class="bench-groups bench-shields"><div class="bench-position"><div class="bench-card-grid">'+(bench||'<p class="empty-state">Сведения о запасных не добавлены.</p>')+'</div></div></div><div class="bench-position coach-position"><h3>ГЛАВНЫЙ ТРЕНЕР</h3><div class="bench-card-grid"><div class="bench-shield player-shield coach-shield-card"><span class="shield-top"><b>Пётр<strong>Немов</strong></b></span><i class="shirt-number">ГТ</i><span class="coach-photo">ПН</span></div></div></div></div>';
+var benchIds=subs.concat(unused).filter(function(x,i,a){return x&&a.indexOf(x)===i;}),groups={"Вратари":[],"Защитники":[],"Полузащитники":[],"Нападающие":[]};
+benchIds.forEach(function(id){groups[benchGroup(id)].push(id);});
+var bench=Object.keys(groups).filter(function(g){return groups[g].length;}).map(function(g){
+var cards=groups[g].map(function(id){
+var d=person(id),usedIn=subs.indexOf(id)>=0,sub=ownSubs.filter(function(s){return s.player_in===id;})[0];
+return '<a class="bench-shield player-shield" href="./team.html#'+encodeURIComponent(id)+'"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i><img class="bench-photo" src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/'+encodeURIComponent(id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions">'+playerBadges(id,m,"actions")+'</span><b class="change-arrow">'+(usedIn?'<img class="event-icon" src="./assets/icons1/substitution-on.svg" alt="" aria-hidden="true">':"")+'</b><span class="event-cards">'+playerBadges(id,m,"cards")+'</span></span><small>'+(usedIn&&sub?minute(sub.minute):"ЗАПАСНОЙ")+'</small></a>';
+}).join("");
+return '<div class="bench-position"><h3>'+g.toUpperCase()+'</h3><div class="bench-card-grid">'+cards+'</div></div>';
+}).join("");
+return '<div class="tab-heading"><div><span>02 / LINE-UPS</span><h2>Стартовый состав «Орла»</h2></div><div class="lineup-edit-note">РАССТАНОВКА ОНТВФ<br><b>'+escapeHtml(m.formation||"")+'</b></div></div><div class="pitch-shell"><div class="pitch-label"><b>ОРЁЛ</b><span>'+escapeHtml(m.formation||"")+' · СТАРТОВЫЕ 11</span></div><div class="football-pitch"><div class="pitch-centre-line"></div><div class="pitch-centre-circle"></div><div class="pitch-box pitch-box-bottom"></div><div class="pitch-six-yard"></div><div class="pitch-goal pitch-goal-bottom"></div><div class="pitch-penalty-arc"></div>'+pitch+'</div><p class="pitch-footnote">Показан только состав «Орла». Зелёная стрелка отмечает выход на поле, красная — замену; результативные действия и карточки отмечены на карточках игроков.</p></div><div class="bench-panel"><div class="bench-title"><b>ЗАПАСНЫЕ «ОРЛА»</b><span>ПО ДАННЫМ ПРОТОКОЛА</span></div><div class="bench-groups bench-shields">'+(bench||'<p class="empty-state">Сведения о запасных не добавлены.</p>')+'</div><div class="bench-position coach-position"><h3>ГЛАВНЫЙ ТРЕНЕР</h3><div class="bench-card-grid"><div class="bench-shield player-shield coach-shield-card"><span class="shield-top"><b>Пётр<strong>Немов</strong></b></span><i class="shirt-number">ГТ</i><span class="coach-photo">ПН</span></div></div></div></div>';
 }
 function render(m){
 var opponent=escapeHtml(m.opponent||"Соперник"),left=m.home?"ОРЁЛ":opponent.toUpperCase(),right=m.home?opponent.toUpperCase():"ОРЁЛ";
