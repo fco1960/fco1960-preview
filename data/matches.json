@@ -197,5 +197,107 @@
     "coach": "Пётр Немов",
     "formation": "4–4–2",
     "url": "./match-2drots.html"
+  },
+  {
+    "id": "metallurg-2026-10-24",
+    "date": "2026-10-24",
+    "season": "2026",
+    "tournament": "LEON — Вторая лига Б, группа 3",
+    "stage": "29-й тур",
+    "opponent": "Металлург",
+    "home": false,
+    "gf": 2,
+    "ga": 1,
+    "status": "played",
+    "attendance": 2360,
+    "stadium": "Стадион «Металлург», Липецк",
+    "source": "https://fcmetallurg-lp.ru/fc_news/prervali-pobednuyu-seriyu/",
+    "source_name": "ФК «Металлург»",
+    "detail": "./match-metallurg.html",
+    "lineup": [
+      "averkiev",
+      "sokol",
+      "agakhanov",
+      "gordienko",
+      "tsygankov",
+      "ushakov",
+      "nabatov",
+      "borisov_georgiy",
+      "arsentjev",
+      "dryaev",
+      "fateev"
+    ],
+    "subs": [
+      {
+        "minute": 68,
+        "player_in": "khmelevskoy",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": 74,
+        "player_in": "kiselev_aleksey",
+        "player_out": "dryaev"
+      },
+      {
+        "minute": 87,
+        "player_in": "yakushin",
+        "player_out": "nabatov"
+      },
+      {
+        "minute": 87,
+        "player_in": "grezev",
+        "player_out": "arsentjev"
+      },
+      {
+        "minute": 87,
+        "player_in": "pyatin",
+        "player_out": "fateev"
+      }
+    ],
+    "events": [
+      {
+        "minute": 41,
+        "type": "goal",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": 75,
+        "type": "yellow",
+        "player": "vedeneev",
+        "team": "opponent"
+      },
+      {
+        "minute": 78,
+        "type": "penalty_goal",
+        "player": "arsentjev",
+        "team": "orel",
+        "score": "0:2"
+      },
+      {
+        "minute": 83,
+        "type": "yellow",
+        "player": "sazonov",
+        "team": "opponent"
+      },
+      {
+        "minute": 89,
+        "type": "yellow",
+        "player": "pyatin",
+        "team": "orel"
+      },
+      {
+        "minute": 91,
+        "type": "penalty_goal",
+        "player": "pakhomov",
+        "team": "opponent",
+        "score": "1:2"
+      }
+    ],
+    "notes": "Матчевый протокол собран по официальному отчёту ФК «Металлург» и опубликованной статистике встречи.",
+    "formation": "4–4–2",
+    "coach": "Пётр Немов",
+    "referee": "Артём Клюев"
   }
 ]
