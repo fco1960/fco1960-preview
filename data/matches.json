@@ -336,5 +336,31 @@
       "grezev",
       "pyatin"
     ]
+  },
+  {
+    "id": "ilmen-1960-05-02",
+    "date": "1960-05-02",
+    "season": "1960",
+    "tournament": "Чемпионат СССР, класс «Б»",
+    "stage": "1-я зона РСФСР, 1-й тур",
+    "opponent": "Ильмень",
+    "home": true,
+    "gf": 0,
+    "ga": 0,
+    "status": "played",
+    "attendance": null,
+    "stadium": "Стадион «Трудовые резервы», Орёл",
+    "source": "https://footballfakts.ru/match/56240-lokomotivorelilmennovgorod00",
+    "source_name": "FootballFacts",
+    "detail": "./match-template.html?id=ilmen-1960-05-02",
+    "url": "./match-template.html?id=ilmen-1960-05-02",
+    "lineup": [],
+    "subs": [],
+    "events": [],
+    "level": "pro",
+    "competition_type": "championship",
+    "formation": "3–4–3",
+    "referee": "Прудников (Белгород)",
+    "notes": "В архив перенесены подтверждённые сведения из исторического протокола; состав и хронология требуют отдельной оцифровки."
   }
 ]
