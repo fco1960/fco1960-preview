@@ -63,6 +63,7 @@ var d=person(p.id),captain=m.captain===p.id,changed=used?"<img class=\"event-ico
 return '<a class="pitch-player player-shield '+(p.y>82?"keeper ":"")+(captain?"captain":"")+'" href="'+(p.id==="fateev"?"./player-fateev.html":"./team.html#"+encodeURIComponent(p.id))+'" style="--x:'+p.x+'%;--y:'+p.y+'%"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i>'+(captain?'<i class="captain-mark">К</i>':"")+'<img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/'+encodeURIComponent(p.id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions"></span><b class="change-arrow">'+changed+'</b><span class="event-cards"></span></span></a>';
 }
 function lineup(m){
+if(!m.lineup||m.lineup.length!==11)return '<div class="tab-heading"><div><span>02 / LINE-UPS</span><h2>Составы</h2></div></div><div class="data-empty"><h3>Стартовый состав пока не оцифрован</h3><p>В историческом архиве сохранён результат матча; карточки игроков появятся после переноса состава из первичного протокола.</p></div>';
 var used={};(m.subs||[]).filter(function(s){return s.team!=="opponent";}).forEach(function(s){used[s.player_out]=true;});
 var p=positions(m);
 var pitch=p.map(function(x){return shield(x,m,used[x.id]);}).join("");
