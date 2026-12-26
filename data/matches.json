@@ -75,15 +75,15 @@
     "detail": "./match-2drots.html",
     "lineup": [
       "zemskov",
+      "sokol",
       "agakhanov",
       "khmelevskoy",
-      "sokol",
       "gordienko",
+      "arsentjev",
       "ushakov",
       "kiselev_aleksey",
       "nabatov",
-      "arsentjev",
-      "fateev",
+      "bugaenko",
       "oshkin"
     ],
     "subs": [
@@ -99,8 +99,8 @@
       },
       {
         "minute": 46,
-        "player_in": "bugaenko",
-        "player_out": "fateev"
+        "player_in": "fateev",
+        "player_out": "bugaenko"
       },
       {
         "minute": 61,
