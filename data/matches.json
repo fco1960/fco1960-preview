@@ -79,12 +79,12 @@
       "agakhanov",
       "khmelevskoy",
       "gordienko",
-      "arsentjev",
       "ushakov",
       "kiselev_aleksey",
       "nabatov",
-      "bugaenko",
-      "oshkin"
+      "oshkin",
+      "fateev",
+      "arsentjev"
     ],
     "subs": [
       {
@@ -99,8 +99,8 @@
       },
       {
         "minute": 46,
-        "player_in": "fateev",
-        "player_out": "bugaenko"
+        "player_in": "bugaenko",
+        "player_out": "fateev"
       },
       {
         "minute": 61,
