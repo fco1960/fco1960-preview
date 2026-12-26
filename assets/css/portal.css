@@ -129,3 +129,64 @@
  .match-official{align-items:flex-start;flex-direction:column}
  .match-official a{margin-left:0}
 }
+
+/* Match page refinements — 4-1-4-1, proper half-pitch orientation and visual substitutions */
+.match-hero .match-facts{display:none!important}
+.match-outcomes{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+.match-outcomes>span{display:inline-flex;align-items:center;gap:9px;padding:11px 15px;border:1px solid #ffffff24;border-radius:999px;background:#0d3823;color:#e5f1e8;font-size:.78rem;font-weight:800}
+.outcome-ball{font-style:normal;font-size:1rem}
+.outcome-card{width:12px;height:16px;border:1px solid #a8c9b2;border-radius:2px;display:inline-block;background:transparent;transform:rotate(7deg)}
+.mvp-content h3{font-size:1.35rem}
+.mvp-source{display:inline-block;margin-top:8px;color:#176b3a;font-size:.76rem;font-weight:900;text-decoration:none}
+.match-official{color:#e4eee6;border-top:1px solid #ffffff28}
+.match-official .official-item{display:inline-flex;align-items:center;gap:7px;color:#e4eee6;font-weight:700}
+.match-official .official-item i{font-style:normal;color:#b9efc9;font-size:1rem}
+.match-official a{color:#b9efc9}
+.pitch-label{display:flex;justify-content:space-between;align-items:center;color:#e0eee4!important;margin-bottom:12px}
+.pitch-label span{font-size:.68rem;letter-spacing:.13em;font-weight:900;color:#b9efc9}
+.football-pitch{position:relative;overflow:hidden;height:clamp(570px,72vw,760px);background:#fff!important}
+.pitch-centre-line{position:absolute;top:0;left:0;width:100%;height:2px;background:#c9ceca}
+.pitch-centre-circle{position:absolute;top:-9%;left:50%;width:34%;aspect-ratio:1;border:2px solid #c9ceca;border-radius:50%;transform:translateX(-50%)}
+.pitch-box-bottom{position:absolute!important;left:25%!important;bottom:0!important;top:auto!important;width:50%!important;height:19%!important;border:2px solid #c9ceca!important;border-bottom:0!important}
+.pitch-goal-bottom{position:absolute!important;left:40%!important;bottom:0!important;top:auto!important;width:20%!important;height:3%!important;border:2px solid #c9ceca!important;border-bottom:0!important}
+.pitch-box-top,.pitch-goal-top{display:none!important}
+.pitch-player.shield-card{width:clamp(82px,9vw,108px);height:92px;min-height:0;padding:19px 4px 13px;gap:3px;display:flex;flex-direction:column;justify-content:center;align-items:center;position:absolute;z-index:2;transform:translate(-50%,-50%);background:linear-gradient(155deg,#fff 0%,#edf2ee 100%);color:#163d28;border:2px solid #176b3a;clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%);filter:drop-shadow(0 3px 3px #102d1b25);text-decoration:none}
+.pitch-player.shield-card:before{content:"";position:absolute;inset:4px 4px 9px;border:1px solid #b8cdbd;clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%);pointer-events:none}
+.pitch-player.shield-card i{position:absolute;top:5px;left:6px;width:25px;height:23px;border-radius:4px;background:#176b3a;color:#fff;font:800 .7rem Manrope,sans-serif;display:grid;place-items:center}
+.pitch-player.shield-card span{font-size:clamp(.53rem,.72vw,.66rem);font-weight:600;line-height:1.05;white-space:nowrap;position:relative}
+.pitch-player.shield-card b{font-size:clamp(.61rem,.86vw,.77rem);font-weight:900;line-height:1.08;white-space:nowrap;position:relative}
+.pitch-player.shield-card em{position:absolute;right:5px;top:5px;font-style:normal;font-size:.62rem;font-weight:900;color:#176b3a}
+.pitch-player.shield-card:hover{background:#e5f4e9;transform:translate(-50%,-50%) scale(1.05)}
+.bench-panel{margin-top:22px;padding:20px;border:1px solid #ffffff25;border-radius:14px;background:#0b3020}
+.bench-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}
+.bench-title b{font:1.05rem 'Russo One',sans-serif;color:#fff}
+.bench-title span,.bench-group h3{font-size:.62rem;letter-spacing:.14em;color:#9fc9a9;font-weight:900}
+.bench-groups{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.bench-group h3{margin:0 0 9px}
+.sub-card{display:grid;grid-template-columns:38px minmax(0,1fr) 24px minmax(0,1fr);align-items:center;gap:8px;padding:10px;margin:7px 0;border:1px solid #ffffff1e;border-radius:10px;background:#ffffff08}
+.sub-card time{font:1rem 'Russo One',sans-serif;color:#d9f0df}
+.sub-player{position:relative;min-width:0;padding:8px 7px 8px 28px;border-radius:7px;background:#ffffff0b}
+.sub-player i{position:absolute;left:7px;top:50%;transform:translateY(-50%);font-style:normal;font-size:1.05rem;font-weight:900}
+.sub-player b{display:block;color:#fff;font-size:.72rem;white-space:nowrap}
+.sub-player small{display:block;margin-top:3px;color:#b9cbbd;font-size:.58rem}
+.sub-player.came-on{border-left:2px solid #55d47b}
+.sub-player.came-on i{color:#55d47b}
+.sub-player.went-off{border-left:2px solid #ed7777}
+.sub-player.went-off i{color:#ed7777}
+.sub-direction{color:#8eaa96;text-align:center}
+.coach-card{margin-top:18px;background:#061f14;border-color:#b9efc933}
+@media(max-width:760px){
+ .pitch-player.shield-card{width:clamp(67px,17vw,86px);height:82px;padding:18px 2px 12px}
+ .pitch-player.shield-card i{width:21px;height:20px;font-size:.62rem;left:4px;top:4px}
+ .pitch-player.shield-card span{font-size:.48rem}
+ .pitch-player.shield-card b{font-size:.56rem}
+ .pitch-player.shield-card em{right:4px;top:4px}
+ .football-pitch{height:570px}
+ .bench-groups{grid-template-columns:1fr}
+ .sub-card{grid-template-columns:34px minmax(0,1fr) 18px minmax(0,1fr);gap:5px;padding:7px}
+ .sub-player{padding:7px 3px 7px 21px}
+ .sub-player i{left:5px;font-size:.9rem}
+ .sub-player b{font-size:.63rem}
+ .sub-player small{font-size:.53rem}
+ .match-outcomes>span{font-size:.68rem;padding:9px 11px}
+}
