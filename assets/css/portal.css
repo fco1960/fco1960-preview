@@ -747,3 +747,34 @@
  .match-page .pitch-player.player-shield>img{height:69px!important;max-height:69px!important}
  .match-page .bench-shield.player-shield>img{height:62px!important;max-height:62px!important}
 }
+
+
+/* OНТВФ event icon language — custom SVG set, consistent across every match surface */
+.event-icon{display:inline-block;width:22px;height:22px;flex:0 0 auto;vertical-align:middle;overflow:visible}
+.event-icon use{pointer-events:none}
+.match-page .event-symbol:before,.match-page .event-symbol:after{display:none!important}
+.match-page .event-symbol{display:flex!important;align-items:center!important;justify-content:center!important;gap:2px!important}
+.match-page .event-symbol .event-icon{width:24px;height:24px}
+.match-page .event-symbol.sub .event-icon{width:22px;height:22px}
+.match-page .quick-protocol-symbol .event-icon{width:23px;height:23px}
+.match-page .quick-protocol-symbol{display:flex;align-items:center;justify-content:center}
+.match-page .player-shield .change-arrow{display:flex!important;align-items:center!important;justify-content:center!important}
+.match-page .player-shield .change-arrow .event-icon{width:19px;height:19px}
+.match-page .player-shield .event-cards .event-icon{width:15px;height:19px}
+.match-page .player-shield .event-actions .event-icon{width:16px;height:16px}
+.match-page .event-chip{display:inline-flex;align-items:center;justify-content:center}
+.match-page .shield-events .event-icon{filter:none}
+.match-page .outcome-ball,.match-page .outcome-card{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle}
+.match-page .outcome-ball .event-icon,.match-page .outcome-card .event-icon{width:18px;height:18px}
+.match-page .timeline-sub small .event-icon{width:17px;height:17px;margin-right:2px}
+.match-page .official-icon{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;font-style:normal}
+.match-page .official-icon .event-icon{width:17px;height:17px}
+.match-page .event-goal .event-symbol{color:#176b3a}
+.match-page .event-yellow .event-symbol{background:#fff8df!important}
+.match-page .event-red .event-symbol{background:#fce8e8!important}
+@media(max-width:760px){
+ .match-page .event-symbol .event-icon{width:20px;height:20px}
+ .match-page .player-shield .change-arrow .event-icon{width:16px;height:16px}
+ .match-page .player-shield .event-cards .event-icon{width:13px;height:16px}
+ .match-page .timeline-sub small .event-icon{width:15px;height:15px}
+}
