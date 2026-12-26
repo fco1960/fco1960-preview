@@ -33,10 +33,10 @@ if(type==="sub")return '<img class="event-icon sub-in-icon" src="./assets/icons1
 return "";
 }
 function goalEvents(m){return (m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal"].indexOf(e.type)>=0;});}
-function keyEvents(m){var es=(m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal","red","second_yellow"].indexOf(e.type)>=0;});if(!es.length)return '<div class="match-key-events quiet"><span>Голов нет</span><span>Удалений нет</span></div>';return '<div class="match-key-events">'+es.map(function(e){var red=e.type==="red"||e.type==="second_yellow";return '<span class="'+(red?"key-red":"key-goal")+'">'+minute(e.minute)+' '+icon(e.type)+' '+escapeHtml(playerName(e.player))+(red?" · удаление":" · "+escapeHtml(e.score||"гол"))+'</span>';}).join("")+'</div>';}
+function keyEvents(m){var es=(m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal","red","second_yellow"].indexOf(e.type)>=0;});if(!es.length)return "";return '<div class="match-key-events">'+es.map(function(e){var red=e.type==="red"||e.type==="second_yellow";return '<span class="'+(red?"key-red":"key-goal")+'">'+minute(e.minute)+' '+icon(e.type)+' '+escapeHtml(playerName(e.player))+(red?" · удаление":" · "+escapeHtml(e.score||"гол"))+'</span>';}).join("")+'</div>';}
 function timeline(m){
-var all=(m.events||[]).map(function(e){return Object.assign({kind:"event"},e);});
-(m.subs||[]).forEach(function(s){all.push({kind:"sub",type:"sub",minute:s.minute,player:s.player_in,player_out:s.player_out,team:s.team||"orel"});});
+var all=(m.events||[]).map(function(e){return Object.assign({kind:"event"},e,{type:e.type==="substitution"?"sub":e.type});});
+(m.subs||[]).forEach(function(s){var exists=all.some(function(e){return e.type==="sub"&&String(e.minute)===String(s.minute)&&e.player===s.player_in;});if(!exists)all.push({kind:"sub",type:"sub",minute:s.minute,player:s.player_in,player_out:s.player_out,team:s.team||"orel"});});
 all.sort(function(a,b){function val(x){return parseFloat(String(x.minute).replace("+",".5"))||0;}return val(a)-val(b);});
 if(!all.length)return '<div class="timeline-card event-timeline"><p class="empty-state">Подробная хронология пока не заполнена.</p></div>';
 return '<div class="timeline-card event-timeline">'+all.map(function(e){
