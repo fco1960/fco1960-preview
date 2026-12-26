@@ -12,6 +12,6 @@
     var last=document.querySelector('[data-last-match]');
     if(last&&data.length){var m=data.slice().sort(function(a,b){return b.date.localeCompare(a.date);})[0],t=teams(m);last.href=m.detail;last.innerHTML='<small>ПОСЛЕДНИЙ МАТЧ · '+fmtDate(m.date)+'</small><b>'+t[0]+' <span>'+score(m)+'</span> '+t[1]+'</b><em>'+m.tournament+' · '+m.stage+'</em>';}
     var s=document.querySelector('[data-stats]');
-    if(s){var played=data.filter(function(m){return m.status==='played'}),w=0,d=0,l=0,gf=0,ga=0;played.forEach(function(m){var x=m.home?m.gf:m.ga,y=m.home?m.ga:m.gf;gf+=x;ga+=y;if(x>y)w++;else if(x===y)d++;else l++;});s.innerHTML=[[played.length,'Матчей'],[w,'Побед'],[d,'Ничьих'],[l,'Поражений'],[gf,'Забито'],[ga,'Пропущено']].map(function(x){return '<div class="stat-chip"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>';}).join('');}
+    if(s){var played=data.filter(function(m){return m.status==='played'}),w=0,d=0,l=0,gf=0,ga=0;played.forEach(function(m){var x=m.gf,y=m.ga;gf+=x;ga+=y;if(x>y)w++;else if(x===y)d++;else l++;});s.innerHTML=[[played.length,'Матчей'],[w,'Побед'],[d,'Ничьих'],[l,'Поражений'],[gf,'Забито'],[ga,'Пропущено']].map(function(x){return '<div class="stat-chip"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>';}).join('');}
   }).catch(function(e){console.warn('Не удалось загрузить архив матчей',e);});
 })();
