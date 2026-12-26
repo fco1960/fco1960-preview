@@ -314,3 +314,25 @@
 .match-page .team-bench .bench-position h4{margin:0 0 8px;color:#55715e;font-size:.64rem;letter-spacing:.13em}
 .match-page .bench-position h4{margin:0 0 8px;color:#55715e;font-size:.64rem;letter-spacing:.13em}
 .match-page .team-bench .bench-card-grid{display:flex;flex-wrap:wrap;gap:9px}
+
+.match-page .pitch-player.shield-card{width:clamp(94px,9vw,108px);height:116px;border-radius:17px 17px 20px 20px}
+.match-page .pitch-player.shield-card .shield-top{min-height:37px;padding:7px 6px 0;grid-template-columns:24px 1fr}
+.match-page .pitch-player.shield-card .shield-top>i{width:23px;height:23px}
+.match-page .pitch-player.shield-card img{height:57px}
+.match-page .pitch-player.shield-card .shield-events{height:21px;min-height:21px}
+.match-page .pitch-player.shield-card .entry-arrow{width:17px;height:17px;right:4px;bottom:2px}
+.match-page .pitch-box-bottom{height:23%!important}
+.match-page .pitch-penalty-arc{bottom:23%}
+@media(max-width:760px){
+ .match-page .pitch-player.shield-card{width:clamp(72px,17vw,88px);height:102px;border-radius:13px 13px 16px 16px}
+ .match-page .pitch-player.shield-card .shield-top{min-height:33px;padding:6px 4px 0;grid-template-columns:19px 1fr}
+ .match-page .pitch-player.shield-card .shield-top>i{width:18px;height:18px;font-size:.52rem}
+ .match-page .pitch-player.shield-card .shield-top>b{font-size:.46rem}
+ .match-page .pitch-player.shield-card .shield-top strong{font-size:.52rem}
+ .match-page .pitch-player.shield-card img{height:47px}
+ .match-page .pitch-player.shield-card .shield-events{height:19px;min-height:19px}
+ .match-page .pitch-player.shield-card .entry-arrow{width:16px;height:16px}
+}
+.profile-bio{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.profile-bio span{padding:9px 13px;border:1px solid #d5e0d6;border-radius:9px;background:#fff;color:#6b7b70;font-size:.75rem}
+.profile-bio b{margin-left:5px;color:#173b28}
