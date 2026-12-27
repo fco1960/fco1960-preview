@@ -28,7 +28,7 @@
     var root=document.querySelector("[data-match-list]");
     if(root)root.innerHTML=sorted.map(function(m,i){return card(m,data,i===0);}).join("");
     var seasonRoot=document.querySelector("[data-season-matches]");
-    if(seasonRoot){var year=seasonRoot.getAttribute("data-season")||"2026",rows=sorted.filter(function(m){return String(m.season)===year;});seasonRoot.innerHTML=rows.map(function(m){return card(m,data,false);}).join("")||"<p>Матчи сезона пока не внесены.</p>";var count=document.getElementById("season-match-count");if(count)count.textContent="В архиве сезона: "+rows.length+" матч(ей).";}
+    if(seasonRoot){var year=seasonRoot.getAttribute("data-season")||"2026",rows=sorted.filter(function(m){return String(m.season)===year&&m.competition_type!=="cup";});seasonRoot.innerHTML=rows.map(function(m){return card(m,data,false);}).join("")||"<p>Матчи сезона пока не внесены.</p>";var count=document.getElementById("season-match-count");if(count)count.textContent="В архиве сезона: "+rows.length+" матч(ей).";}
     var last=document.querySelector("[data-last-match]");
     if(last&&sorted.length){var m=sorted[0],homeName=m.home_team||"Орёл",t=m.home?[homeName,m.opponent]:[m.opponent,homeName];last.href=m.detail||m.url;last.innerHTML='<small>ПОСЛЕДНИЙ МАТЧ · '+fmtDate(m.date)+'</small><div class="last-match-teams">'+team(t[0],m,data)+'<b class="last-match-result">'+score(m)+'</b>'+team(t[1],m,data)+'</div><em>'+safe(m.tournament)+' · '+safe(m.stage)+'</em>'+quickProtocol(m)+'<span class="match-card-foot">Открыть матчевый центр →</span>';}
     var s=document.querySelector("[data-stats]");
