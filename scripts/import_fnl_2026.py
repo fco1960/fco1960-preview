@@ -146,7 +146,7 @@ def norm_name(value):
 
 # «Родина-М» was renamed «Родина-3» before the 2026 season.
 # Keep match-day names verbatim while linking both names to one opponent identity.
-OPPONENT_IDS = {"родинам": "rodina-youth", "родина3": "rodina-youth"}
+OPPONENT_IDS = {"родинам": "rodina-third-team", "родина3": "rodina-third-team"}
 
 def opponent_identity(value):
     key = norm_name(value)
