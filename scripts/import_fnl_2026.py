@@ -431,9 +431,14 @@ def historic_fallback_records(season):
     return [
         make("fnl-spartak-tambov-2025-2025-08-03","2025-08-03",17,"Спартак Тамбов",True,0,2,
              "https://fnl.pro/leon-b/matches/48726",
+             lineup=["zemskov","kopylov","Семён Черепанов","sokol","khmelevskoy","Иван Ставцев","yakushin","izotov_pavel","borisov_georgiy","Артём Лукша","Гоча Гогричиани"],
              subs=[
                 {"minute":"46","player_in":"Максим Левин","player_out":"Александр Попович"},
-                {"minute":"57","player_in":"Максим Тарасов","player_out":"Павел Изотов"}],
+                {"minute":"57","player_in":"Максим Тарасов","player_out":"izotov_pavel"},
+                {"minute":"66","player_in":"gordienko","player_out":"kopylov"},
+                {"minute":"66","player_in":"Сергей Лузин","player_out":"khmelevskoy"},
+                {"minute":"66","player_in":"Сергей Петерсон","player_out":"yakushin"},
+                {"minute":"66","player_in":"merkulov","player_out":"Артём Лукша"}],
              events=[
                 {"minute":"41","type":"yellow","player":"Александр Попович","team":"orel"},
                 {"minute":"55","type":"goal","player":"Антон Пенчелюзов","team":"opponent","score":"0:1"},
@@ -607,6 +612,10 @@ def main():
             record["id"] = old["id"]
             record["detail"] = old.get("detail") or record["detail"]
             record["url"] = old.get("url") or record["url"]
+        if record["date"] == "2025-08-03":
+            record["secondary_source"] = "https://footballprogram.narod.ru/s2025.html"
+            record["source_name"] = "ФНЛ / архив программы матча"
+            record["source_label"] = "МАТЧЕВЫЙ ОТЧЁТ (ФНЛ / ПРОГРАММА)"
         candidates.append(record)
         results.append({
             "round": int(record["stage"].split("-")[0]), "date": record["date"],
