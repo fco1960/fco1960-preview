@@ -1,0 +1,190 @@
+{
+  "mode": "apply",
+  "manifest_records": 10,
+  "verified_sources": 10,
+  "failures": [],
+  "results": [
+    {
+      "id": "rfs-cup-2024-54203",
+      "date": "2024-08-21",
+      "opponent": "Авангард",
+      "score": "2:0",
+      "competition": "FONBET Кубок России 2024/2025",
+      "source": "https://www.rfs.ru/match/54203",
+      "checks": {
+        "date": true,
+        "competition": true,
+        "stage": true,
+        "home_team": true,
+        "away_team": true,
+        "score": true,
+        "match_id": true
+      },
+      "status": "verified"
+    },
+    {
+      "id": "rfs-cup-2024-54225",
+      "date": "2024-09-04",
+      "opponent": "Салют Белгород",
+      "score": "4:2",
+      "competition": "FONBET Кубок России 2024/2025",
+      "source": "https://www.rfs.ru/cup/tournament/match/54225",
+      "checks": {
+        "date": true,
+        "competition": true,
+        "stage": true,
+        "home_team": true,
+        "away_team": true,
+        "score": true,
+        "match_id": true
+      },
+      "status": "verified"
+    },
+    {
+      "id": "rfs-cup-2024-54247",
+      "date": "2024-09-25",
+      "opponent": "Сокол",
+      "score": "2:3",
+      "competition": "FONBET Кубок России 2024/2025",
+      "source": "https://www.rfs.ru/match/54247",
+      "checks": {
+        "date": true,
+        "competition": true,
+        "stage": true,
+        "home_team": true,
+        "away_team": true,
+        "score": true,
+        "match_id": true
+      },
+      "status": "verified"
+    },
+    {
+      "id": "rfs-cup-2025-55791",
+      "date": "2025-08-06",
+      "opponent": "Broke Boys",
+      "score": "2:3",
+      "competition": "FONBET Кубок России 2025/2026",
+      "source": "https://www.rfs.ru/cup/tournament/match/55791",
+      "checks": {
+        "date": true,
+        "competition": true,
+        "stage": true,
+        "home_team": true,
+        "away_team": true,
+        "score": true,
+        "match_id": true
+      },
+      "status": "verified"
+    },
+    {
+      "id": "2drots-2026-07-28",
+      "date": "2026-07-28",
+      "opponent": "2DROTS",
+      "score": "0:2",
+      "competition": "FONBET Кубок России 2026/2027",
+      "source": "https://www.rfs.ru/cup/tournament/match/57074",
+      "checks": {
+        "date": true,
+        "competition": true,
+        "stage": true,
+        "home_team": true,
+        "away_team": true,
+        "score": true,
+        "match_id": true
+      },
+      "status": "verified"
+    },
+    {
+      "id": "rfs-amcup-2023-53253",
+      "date": "2023-11-03",
+      "opponent": "Красные звезды",
+      "score": "4:0",
+      "competition": "Кубок среди любительских команд 2023",
+      "source": "https://www.rfs.ru/match/53253",
+      "checks": {
+        "date": true,
+        "competition": true,
+        "stage": true,
+        "home_team": true,
+        "away_team": true,
+        "score": true,
+        "match_id": true
+      },
+      "status": "verified"
+    },
+    {
+      "id": "rfs-amcup-2023-53261",
+      "date": "2023-11-05",
+      "opponent": "СШ Ленинградец",
+      "score": "5:1",
+      "competition": "Кубок среди любительских команд 2023",
+      "source": "https://www.rfs.ru/match/53261",
+      "checks": {
+        "date": true,
+        "competition": true,
+        "stage": true,
+        "home_team": true,
+        "away_team": true,
+        "score": true,
+        "match_id": true
+      },
+      "status": "verified"
+    },
+    {
+      "id": "rfs-amcup-2023-53259",
+      "date": "2023-11-07",
+      "opponent": "Череповец – СШОР Витязь",
+      "score": "9:1",
+      "competition": "Кубок среди любительских команд 2023",
+      "source": "https://www.rfs.ru/match/53259",
+      "checks": {
+        "date": true,
+        "competition": true,
+        "stage": true,
+        "home_team": true,
+        "away_team": true,
+        "score": true,
+        "match_id": true
+      },
+      "status": "verified"
+    },
+    {
+      "id": "rfs-amcup-2023-53256",
+      "date": "2023-11-09",
+      "opponent": "Ильпар",
+      "score": "0:1",
+      "competition": "Кубок среди любительских команд 2023",
+      "source": "https://www.rfs.ru/match/53256",
+      "checks": {
+        "date": true,
+        "competition": true,
+        "stage": true,
+        "home_team": true,
+        "away_team": true,
+        "score": true,
+        "match_id": true
+      },
+      "status": "verified"
+    },
+    {
+      "id": "rfs-amcup-2023-53251",
+      "date": "2023-11-11",
+      "opponent": "Сокол",
+      "score": "1:1",
+      "competition": "Кубок среди любительских команд 2023",
+      "source": "https://www.rfs.ru/match/53251",
+      "checks": {
+        "date": true,
+        "competition": true,
+        "stage": true,
+        "home_team": true,
+        "away_team": true,
+        "score": true,
+        "match_id": true
+      },
+      "status": "verified"
+    }
+  ],
+  "write_blocked_on_failure": true,
+  "matches_total_after_apply": 97
+}
