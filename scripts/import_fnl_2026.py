@@ -33,22 +33,23 @@ def slug(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-") or "unknown"
 
-def find_date(text):
+def find_date(text, season=2026):
+    year = int(season)
     for pat, table in [
-        (r"(?:«)?(\d{1,2})(?:»)?\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)\s+2026", FULL_MONTHS),
-        (r"(?:«)?(\d{1,2})(?:»)?\s+(янв|фев|мар|апр|мая|май|июн|июл|авг|сен|окт|ноя|дек)[а-я]*\.?\s*2026", MONTHS),
+        (rf"(?:«)?(\d{{1,2}})(?:»)?\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)\s+{year}", FULL_MONTHS),
+        (rf"(?:«)?(\d{{1,2}})(?:»)?\s+(янв|фев|мар|апр|мая|май|июн|июл|авг|сен|окт|ноя|дек)[а-я]*\.?\s*{year}", MONTHS),
     ]:
         m = re.search(pat, text, re.I)
         if m:
             month = table.get(m.group(2).lower(), table.get(m.group(2)[:3].lower()))
             if month:
-                return f"2026-{month:02d}-{int(m.group(1)):02d}"
-    m = re.search(r"2026-(\d{2})-(\d{2})", text)
+                return f"{year}-{month:02d}-{int(m.group(1)):02d}"
+    m = re.search(rf"{year}-(\d{{2}})-(\d{{2}})", text)
     if m:
-        return f"2026-{m.group(1)}-{m.group(2)}"
+        return f"{year}-{m.group(1)}-{m.group(2)}"
     m = re.search(r"(?:«)?(\d{1,2})(?:»)?\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)", text, re.I)
-    if m and "2026" in text:
-        return f"2026-{FULL_MONTHS[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
+    if m and str(year) in text:
+        return f"{year}-{FULL_MONTHS[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
     return None
 
 def discover_pages():
@@ -155,17 +156,17 @@ def roster_page(page, players):
     # A player can be split over two extracted PDF lines (surname/name, then patronymic).
     return roster, by_num
 
-def parse_protocol_bytes(data, game_id, players):
+def parse_protocol_bytes(data, game_id, players, season=2026):
     reader = PdfReader(BytesIO(data))
     pages = [p.extract_text() or "" for p in reader.pages]
     first = pages[0] if pages else ""
     full = "\n".join(pages)
-    if "сезона 2026 года" not in full.lower() or not re.search(r"группа\s*3", first, re.I) or not re.search(r"ор[её]л", first, re.I):
-        raise ValueError("PDF не подтверждает сезон 2026, группу 3 и участие Орла")
+    if f"сезона {season} года" not in full.lower() or not re.search(r"группа\s*3", first, re.I) or not re.search(r"ор[её]л", first, re.I):
+        raise ValueError(f"PDF не подтверждает сезон {season}, группу 3 и участие Орла")
     result = {"game_id": game_id, "protocol_url": f"https://api.2fnl.com/v1.2/proto/?game_id={game_id}&type=get"}
     m = re.search(r"Группа\s*3,\s*(\d{1,2})-й\s*тур", first, re.I)
     if m: result["round"] = int(m.group(1))
-    date = find_date(first)
+    date = find_date(first, season)
     if date: result["date"] = date
     teams = re.search(r"«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+?)\s+«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+)", first)
     if not teams:
@@ -266,7 +267,7 @@ def parse_protocol_bytes(data, game_id, players):
     if events: result["events"] = sorted(events, key=minute_key)
     return result
 
-def scan_protocol_ids(ids, workers=16):
+def scan_protocol_ids(ids, workers=16, season=2026):
     def check(gid):
         url = f"https://api.2fnl.com/v1.2/proto/?game_id={gid}&type=get"
         last_error = None
@@ -279,7 +280,7 @@ def scan_protocol_ids(ids, workers=16):
                     raise RuntimeError(f"HTTP {response.status_code}, {response.headers.get('content-type')}")
                 data = response.content
                 first = PdfReader(BytesIO(data)).pages[0].extract_text() or ""
-                if "сезона 2026 года" not in first.lower() or not re.search(r"группа\s*3", first, re.I):
+                if f"сезона {season} года" not in first.lower() or not re.search(r"группа\s*3", first, re.I):
                     return "skip", gid, None
                 teams = re.search(r"«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+?)\s+«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+)", first)
                 if teams and (norm_name(teams.group(1)) == norm_name("Орел") or norm_name(teams.group(3)) == norm_name("Орел")):
@@ -301,32 +302,51 @@ def scan_protocol_ids(ids, workers=16):
                 failures.append({"game_id":gid,"error":data})
     return sorted(found, key=lambda x:x[0]), sorted(failures,key=lambda x:x["game_id"])
 
+def discover_recent_ids():
+    """Get the latest completed Orel match IDs from the FNL TV team page."""
+    url = "https://tv.fnl.pro/team/orel"
+    html = get(url).text
+    ids = set(re.findall(r"leon-b/matches/(\d{4,6})", html))
+    if not ids:
+        soup = BeautifulSoup(html, "html.parser")
+        for a in soup.select("a[href]"):
+            m = MATCH_RE.search(urlparse(urljoin(url, a.get("href",""))).path)
+            if m:
+                ids.add(m.group(1))
+    return sorted((int(x) for x in ids), reverse=True)[:12]
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true", help="write validated records to data/matches.json")
+    ap.add_argument("--season", type=int, default=2026)
+    ap.add_argument("--recent", action="store_true", help="discover latest match IDs from the FNL TV team page")
     ap.add_argument("--limit", type=int, default=0, help="scan only the first N protocol IDs")
     ap.add_argument("--workers", type=int, default=16)
     args = ap.parse_args()
+    season = args.season
     current = json.loads(MATCHES.read_text(encoding="utf-8"))
     players = json.loads(PLAYERS.read_text(encoding="utf-8"))
-    ids = list(BACKFILL_IDS_2026)
+    if args.recent or season != 2026:
+        ids = discover_recent_ids()
+    else:
+        ids = list(BACKFILL_IDS_2026)
     if args.limit:
         ids = ids[:args.limit]
-    found, scan_failures = scan_protocol_ids(ids, workers=args.workers)
+    found, scan_failures = scan_protocol_ids(ids, workers=args.workers, season=season)
     candidates, results, errors = [], [], []
     for game_id, pdf_bytes in found:
         protocol_url = f"https://api.2fnl.com/v1.2/proto/?game_id={game_id}&type=get"
         try:
-            p = parse_protocol_bytes(pdf_bytes, game_id, players)
+            p = parse_protocol_bytes(pdf_bytes, game_id, players, season=season)
             if not all(k in p for k in ("date","opponent","gf","ga","home")):
                 raise ValueError("В протоколе не хватает обязательных полей матча")
             match_url = f"https://fnl.pro/leon-b/matches/{game_id}"
-            mid = f'fnl-{slug(p["opponent"])}-2026-{p["date"]}'
-            old = next((m for m in current if m.get("season") == "2026" and m.get("date") == p["date"] and norm_name(m.get("opponent")) == norm_name(p["opponent"])), None)
+            mid = f'fnl-{slug(p["opponent"])}-{season}-{p["date"]}'
+            old = next((m for m in current if str(m.get("season")) == str(season) and m.get("date") == p["date"] and norm_name(m.get("opponent")) == norm_name(p["opponent"])), None)
             record = dict(old or {})
             record.update({
                 "id": old.get("id") if old else mid,
-                "date": p["date"], "season": "2026",
+                "date": p["date"], "season": str(season),
                 "tournament": "Вторая лига «Б», группа 3",
                 "stage": f'{p.get("round")}-й тур' if p.get("round") else "Турнир",
                 "opponent": p["opponent"], "home": p["home"],
@@ -336,7 +356,7 @@ def main():
                 "url": (old or {}).get("url") or f"./match-template.html?id={old.get('id') if old else mid}",
                 "level": "pro", "competition_type": "championship",
                 "source_label": "ПРОТОКОЛ (ФНЛ)", "protocol_url": protocol_url,
-                "import_source": "fnl_2026"
+                "import_source": f"fnl_{season}"
             })
             for key in ("lineup","bench","subs","stadium","attendance","referee","coach"):
                 if p.get(key) is not None:
@@ -354,7 +374,6 @@ def main():
                         used.add(match_index)
                         merged = dict(event)
                         merged.update(old_events[match_index])
-                        # Keep official score/player/team while retaining editorial event type and assist.
                         merged.update({k:event[k] for k in ("minute","player","team","score") if k in event})
                         merged_events.append(merged)
                     else:
@@ -387,16 +406,18 @@ def main():
     report = {
         "generated_at":datetime.now().astimezone().isoformat(timespec="seconds"),
         "mode":"apply" if args.apply else "dry-run",
+        "season":season,"recent_mode":args.recent,
         "protocol_ids_scanned":len(ids),
         "orel_group3_protocols_found":len(found),
         "scan_failures":scan_failures,
         "candidate_records":len(candidates),
         "matches_added":sum(1 for x in candidates if x["id"] not in current_ids),
         "results":results,"errors":errors,
-        "safety":"Only official FNL Group 3 2026 protocols are imported. Existing MVP votes and editorial fields are preserved. Default mode never changes matches.json."
+        "safety":"Only official FNL Group 3 protocols for the requested season are imported. Existing MVP votes and editorial fields are preserved. Default mode never changes matches.json."
     }
-    REPORT.parent.mkdir(parents=True, exist_ok=True)
-    REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    report_path = ROOT / f"data/import-pilot/fnl-{season}-latest.json"
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     if args.apply:
         MATCHES.write_text(json.dumps(merged,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False,indent=2))
