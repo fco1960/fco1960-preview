@@ -313,7 +313,7 @@ def parse_protocol_bytes(data, game_id, players, season=2026):
             # + name that is present in this team's official application.
             if not player:
                 tail_candidates = list(re.finditer(
-                    r"(?<!\\d)(\\d{1,3})\\s+([А-ЯЁ][А-ЯЁа-яё-]+)\\s+([А-ЯЁ][А-ЯЁа-яё-]+)(?:\\s+([А-ЯЁ][А-ЯЁа-яё-]+))?\\s*$",
+                    r"(?<!\d)(\d{1,3})\s+([А-ЯЁ][А-ЯЁа-яё-]+)\s+([А-ЯЁ][А-ЯЁа-яё-]+)(?:\s+([А-ЯЁ][А-ЯЁа-яё-]+))?\s*$",
                     norm(block)
                 ))
                 for candidate in reversed(tail_candidates):
@@ -331,7 +331,7 @@ def parse_protocol_bytes(data, game_id, players, season=2026):
                 event_type = "second_yellow"
             events.append({"minute": minute, "type": event_type, "player": player, "team": "orel" if is_orel else "opponent", "detail": norm(reason)})
             parsed_rows += 1
-        expected_rows = len(re.findall(r"\\b" + re.escape(team_label) + r"\\s+\\d{1,3}(?:\\+\\d*)?\\s+\\S+", norm(section), re.I))
+        expected_rows = len(re.findall(r"\b" + re.escape(team_label) + r"\s+\d{1,3}(?:\+\d*)?\s+\S+", norm(section), re.I))
         if parsed_rows != expected_rows:
             parse_warnings.append(f"Количество карточек не совпало для {team_label}: распознано {parsed_rows}, строк протокола {expected_rows}")
     warn = full.split("Предупреждения",1)[1].split("Удаления",1)[0] if "Предупреждения" in full else ""
