@@ -26,13 +26,14 @@ Promise.all([
  if(!p){root.innerHTML='<div class="eyebrow">ОНТВФ · ПРОФИЛЬ ИГРОКА</div><h1>Игрок не найден</h1><a class="text-link" href="./matches.html">← К матчам</a>';return;}
  const mfy=p.birthdate&&Number(p.birthdate.slice(0,4))>=season-22;
  const mine=games.filter(m=>(m.lineup||[]).includes(p.id)||(m.subs||[]).some(x=>x.team!=='opponent'&&(x.player_in===p.id||x.player_out===p.id))||(m.events||[]).some(e=>(e.team||'orel')!=='opponent'&&(e.player===p.id||e.assist===p.id||e.earned_by===p.id))).sort((a,b)=>b.date.localeCompare(a.date));
- const career={appearances:0,starts:0,subApps:0,goals:0,assists:0,yellow:0,secondYellow:0,directRed:0,redCards:0,ownGoals:0,penaltiesWon:0,minutes:0};
+ const career={squad:0,appearances:0,starts:0,subApps:0,goals:0,assists:0,yellow:0,secondYellow:0,directRed:0,redCards:0,ownGoals:0,penaltiesWon:0,minutes:0};
  const minuteNumber=v=>{const z=String(v??"0").match(/^(\d+)(?:\+(\d*))?/);return z?Number(z[1])+Number(z[2]||0):0;};
  games.forEach(m=>{
   let saved=null;try{saved=JSON.parse(localStorage.getItem('ontvf-match-times-'+m.id)||'null');}catch(e){}
   const ownSubs=(m.subs||[]).map((x,i)=>Object.assign({},x,{minute:saved&&saved.subs&&saved.subs[i]?saved.subs[i]:x.minute})).filter(x=>(x.team||"orel")==="orel");
   const careerEvents=(m.events||[]).map((e,i)=>{const x=Object.assign({},e,{minute:saved&&saved.events&&saved.events[i]?saved.events[i]:e.minute});if(saved&&saved.assists&&i<saved.assists.length){if(saved.assists[i])x.assist=saved.assists[i];else delete x.assist;}if(saved&&saved.earned&&i<saved.earned.length){if(saved.earned[i])x.earned_by=saved.earned[i];else delete x.earned_by;}return x;});
   const starters=new Set(m.lineup||[]);
+  const listed=new Set([...(m.lineup||[]),...(m.bench||[])]);ownSubs.forEach(x=>{if(x.player_in)listed.add(x.player_in);if(x.player_out)listed.add(x.player_out);});if(listed.has(p.id))career.squad++;
   const played=new Set(starters);
   ownSubs.forEach(x=>{if(x.player_in)played.add(x.player_in);});
   played.forEach(pid=>{
