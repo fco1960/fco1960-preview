@@ -243,6 +243,7 @@ def parse_protocol_bytes(data, game_id, players, season=2026):
             player = mapping.get(number, f"Игрок №{number}")
             events.append({"minute": minute, "type": "goal", "player": player, "team": "orel" if own_goal_team else "opponent", "score": f"{hscore}:{ascore}"})
     # Warnings and dismissals: player rows may wrap across lines in the PDF.
+    parse_warnings = []
     def card_rows(section, team_label, kind):
         # Parse each protocol row separately: PDF text can wrap names across lines.
         # Shirt number is the stable key that maps to the official team application.
@@ -269,7 +270,26 @@ def parse_protocol_bytes(data, game_id, players, season=2026):
                 continue
             minute, reason = row.groups()
             name = re.split(r"\b" + re.escape(team_label) + r"\s+", rest, maxsplit=1, flags=re.I)[0]
-            player = mapping.get(number) or player_ref(name, number, players)
+            player = mapping.get(number)
+            # Never guess from a flattened PDF line: adjacent rows can be joined
+            # by the PDF text extractor. If the first shirt number belongs to
+            # the neighbouring row, recover only from a trailing shirt-number
+            # + name that is present in this team's official application.
+            if not player:
+                tail_candidates = list(re.finditer(
+                    r"(?<!\\d)(\\d{1,3})\\s+([А-ЯЁ][А-ЯЁа-яё-]+)\\s+([А-ЯЁ][А-ЯЁа-яё-]+)(?:\\s+([А-ЯЁ][А-ЯЁа-яё-]+))?\\s*$",
+                    norm(block)
+                ))
+                for candidate in reversed(tail_candidates):
+                    candidate_number = candidate.group(1)
+                    if candidate_number in mapping:
+                        player = mapping[candidate_number]
+                        break
+            if not player:
+                parse_warnings.append(
+                    f"Не удалось сопоставить карточку: команда={team_label}, номер={number}, минута={minute}, строка={norm(block)!r}"
+                )
+                continue
             event_type = kind
             if kind == "red" and re.search(r"втор|повтор|две желт|2ЖК", reason, re.I):
                 event_type = "second_yellow"
@@ -280,6 +300,8 @@ def parse_protocol_bytes(data, game_id, players, season=2026):
     card_rows(warn, result["opponent"], "yellow")
     card_rows(dismiss, "Орел", "red")
     card_rows(dismiss, result["opponent"], "red")
+    if parse_warnings:
+        raise ValueError("Неполное сопоставление карточек; матч не обновлён: " + " | ".join(parse_warnings))
     def minute_key(e):
         parts = str(e["minute"]).split("+")
         return int(parts[0])*100 + (int(parts[1] or 0) if len(parts)>1 else 0)
