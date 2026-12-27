@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - archive/cups-and-opponent-aliases-2026
+      - archive/full-cup-protocols-season-view
     paths:
       - 'data/cup-import-manifest.json'
       - 'data/matches.json'
@@ -44,7 +45,7 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     env:
-      APPLY: ${{ (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && github.ref_name == 'archive/cups-and-opponent-aliases-2026') }}
+      APPLY: ${{ (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && (github.ref_name == 'archive/cups-and-opponent-aliases-2026' || github.ref_name == 'archive/full-cup-protocols-season-view')) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -69,6 +70,7 @@ jobs:
       - name: Rebuild 2024-2026 player stats
         if: env.APPLY == 'true'
         run: |
+          python scripts/rebuild_2026_stats.py --season 2023
           python scripts/rebuild_2026_stats.py --season 2024
           python scripts/rebuild_2026_stats.py --season 2025
           python scripts/rebuild_2026_stats.py --season 2026
