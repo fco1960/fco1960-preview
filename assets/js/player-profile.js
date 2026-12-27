@@ -17,7 +17,7 @@ Promise.all([
  players.forEach(x=>eventTotals[x.id]={assists:0,penaltiesWon:0,goals:Number(stats[x.id]?.goals||0)});
  games.filter(m=>String(m.season)===String(season)).forEach(m=>{
   let events=m.events||[];
-  try{const saved=JSON.parse(localStorage.getItem('ontvf-match-times-'+m.id)||'null');if(saved)events=events.map((e,i)=>Object.assign({},e,{assist:saved.assists?.[i]||e.assist,earned_by:saved.earned?.[i]||e.earned_by}));}catch(e){}
+  try{const saved=JSON.parse(localStorage.getItem('ontvf-match-times-'+m.id)||'null');if(saved)events=events.map((e,i)=>{const x=Object.assign({},e);if(saved.assists&&i<saved.assists.length){if(saved.assists[i])x.assist=saved.assists[i];else delete x.assist;}if(saved.earned&&i<saved.earned.length){if(saved.earned[i])x.earned_by=saved.earned[i];else delete x.earned_by;}return x;});}catch(e){}
   events.forEach(e=>{if((e.team||"orel")==="orel"&&e.assist&&eventTotals[e.assist])eventTotals[e.assist].assists++;if((e.team||"orel")==="orel"&&e.earned_by&&eventTotals[e.earned_by])eventTotals[e.earned_by].penaltiesWon++;});
  });
  players.forEach(x=>{const t=eventTotals[x.id],base=stats[x.id]||{};t.goalActions=t.goals+t.assists;t.ranks={};});
