@@ -82,7 +82,7 @@
     "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49829&type=get",
     "import_source": "fnl_2026",
     "stadium_icon": "./assets/icons1/central-stadium.png",
-    "opponent_id": "rodina-youth"
+    "opponent_id": "rodina-third-team"
   },
   {
     "id": "2drots-2026-07-28",
@@ -528,7 +528,7 @@
         "detail": "неспортивное поведение"
       }
     ],
-    "opponent_id": "rodina-youth"
+    "opponent_id": "rodina-third-team"
   },
   {
     "id": "fnl-49611-2026-04-04",
@@ -7551,7 +7551,7 @@
         "detail": "Неспортивное поведение"
       }
     ],
-    "opponent_id": "rodina-youth"
+    "opponent_id": "rodina-third-team"
   },
   {
     "id": "fnl-unknown-2025-2025-04-12",
@@ -9252,7 +9252,7 @@
         "detail": "Грубая игра"
       }
     ],
-    "opponent_id": "rodina-youth"
+    "opponent_id": "rodina-third-team"
   },
   {
     "id": "fnl-unknown-2025-2025-08-03",
