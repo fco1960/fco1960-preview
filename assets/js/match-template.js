@@ -13,7 +13,7 @@ borisov_georgiy:["Георгий","Борисов",19],mazurov:["Илья","Ма
 frolov:["Максим","Фролов",0],tokarev:["Артём","Токарев",0],kurnev:["Алексей","Курзенев",0],
 abdullaev:["Анар","Абдуллаев",0],sakadeev:["Владислав","Сакадеев",0],klimov:["Никита","Климов",0],
 drozdov:["Никита","Дроздов",0],shikhbabaev:["Муслим","Шихбабаев",0],vedeneev:["Максим","Веденеев",0],
-sazonov:["Иван","Сазонов",0],pakhomov:["Дмитрий","Пахомов",0],izotov_pavel:["Павел","Изотов",11],kortkih:["Илья","Коротких",0],
+sazonov:["Иван","Сазонов",0],pakhomov:["Дмитрий","Пахомов",0],izotov_pavel:["Павел","Изотов",58],kortkih:["Илья","Коротких",0],
 podzolkov:["Захар","Подзолков",0],potapov:["Савва","Потапов",0],skvortsov:["Алексей","Скворцов",0],
 chernyakov:["Даниил","Черняков",0],ivashov:["Матвей","Ивашов",0],grigoriev:["Даниил","Григорьев",0],gorbenko:["Сергей","Горбенко",0],kononenko:["Никита","Кононенко",0]
 };
@@ -86,7 +86,7 @@ var groups={
 "Вратари":["averkiev","zemskov","kotov2002"],
 "Защитники":["sokol","agakhanov","khmelevskoy","gordienko","tsygankov","kopylov","pyatin"],
 "Полузащитники":["ushakov","nabatov","borisov_georgiy","bekoev","kiselev_aleksey","yakushin","bugaenko","dryaev","grezev","polyakov_dmitry"],
-"Нападающие":["fateev","arsentjev","oshkin"]
+"Нападающие":["fateev","arsentjev","oshkin","izotov_pavel"]
 };
 for(var name in groups)if(groups[name].indexOf(id)>=0)return name;
 return "Полузащитники";
