@@ -395,14 +395,16 @@ def main():
             errors.append({"game_id":game_id,"protocol_url":protocol_url,"error":str(e)})
     merged = list(current)
     index = {m.get("id"):i for i,m in enumerate(merged)}
+    current_ids = {m.get("id") for m in current}
+    current_by_id = {m.get("id"):m for m in current}
     for record in candidates:
         if record["id"] in index:
-            if args.apply:
-                merged[index[record["id"]]] = record
+            merged[index[record["id"]]] = record
         else:
             index[record["id"]] = len(merged)
             merged.append(record)
-    current_ids = {m.get("id") for m in current}
+    matches_updated = sum(1 for record in candidates if record["id"] in current_ids and record != current_by_id.get(record["id"]))
+    has_changes = merged != current
     report = {
         "generated_at":datetime.now().astimezone().isoformat(timespec="seconds"),
         "mode":"apply" if args.apply else "dry-run",
@@ -412,6 +414,7 @@ def main():
         "scan_failures":scan_failures,
         "candidate_records":len(candidates),
         "matches_added":sum(1 for x in candidates if x["id"] not in current_ids),
+        "matches_updated":matches_updated,"has_changes":has_changes,
         "results":results,"errors":errors,
         "safety":"Only official FNL Group 3 protocols for the requested season are imported. Existing MVP votes and editorial fields are preserved. Default mode never changes matches.json."
     }
