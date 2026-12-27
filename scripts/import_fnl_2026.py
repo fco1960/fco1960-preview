@@ -137,7 +137,7 @@ def roster_page(page, players):
     roster = []
     by_num = {}
     for line in lines:
-        m = re.search(r"(?:(?:МФ|К|ВР)\s+)?(\d{1,3})\s+([А-ЯЁ][А-ЯЁа-яё-]+(?:\s+[А-ЯЁ][А-ЯЁа-яё-]+){1,3})", line)
+        m = re.search(r"(?:(?:МФ|К|ВР)\s+){0,2}(\d{1,3})\s+([А-ЯЁ][А-ЯЁа-яё-]+(?:\s+[А-ЯЁ][А-ЯЁа-яё-]+){1,3})", line)
         if m:
             num, name = m.groups()
             ref = player_ref(name, num, players)
@@ -203,7 +203,7 @@ def parse_protocol_bytes(data, game_id, players):
         subblock = re.search(r"Замена\s+Ушел\s*№\s+Вышел\s*№\s+Минута(.*?)(?:Судья:|Подпись судьи)", own_page, re.S | re.I)
         subs = []
         if subblock:
-            for mm in re.finditer(r"(?m)^\s*\d+\s+(\d{1,3})\s+(\d{1,3})\s+(\d{1,3}(?:\+\d+)?)\s*$", subblock.group(1)):
+            for mm in re.finditer(r"(?m)^\s*\d+\s+(\d{1,3})\s+(\d{1,3})\s+(\d{1,3}(?:\+\d*)?)\s*$", subblock.group(1)):
                 outn, inn, minute = mm.groups()
                 if outn in own_numbers and inn in own_numbers:
                     subs.append({"minute": minute, "player_in": own_numbers[inn], "player_out": own_numbers[outn]})
@@ -220,7 +220,7 @@ def parse_protocol_bytes(data, game_id, players):
     events = []
     if goal_block:
         for line in goal_block.group(0).splitlines():
-            mm = re.search(r"^\s*(\d{1,3})\s+(.+?)\s+(\d+)\s*:\s*(\d+)\s+(\d{1,3}(?:\+\d+)?)\s*$", norm(line))
+            mm = re.search(r"^\s*(\d{1,3})\s+(.+?)\s+(\d+)\s*:\s*(\d+)\s+(\d{1,3}(?:\+\d*)?)\s*$", norm(line))
             if not mm: continue
             number, team_name, hscore, ascore, minute = mm.groups()
             own_goal_team = bool(re.search(r"ор[её]л", team_name, re.I))
@@ -230,7 +230,7 @@ def parse_protocol_bytes(data, game_id, players):
     # Warnings and dismissals: player rows may wrap across lines in the PDF.
     def card_rows(section, team_label, kind):
         flat = norm(section)
-        pattern = r"(\d{1,3})\s+(.{3,100}?)\s+" + re.escape(team_label) + r"\s+(\d{1,3}(?:\+\d+)?)\s+(.{2,100}?)(?=\s+\d{1,3}\s+[А-ЯЁ]|$)"
+        pattern = r"(\d{1,3})\s+(.{3,100}?)\s+" + re.escape(team_label) + r"\s+(\d{1,3}(?:\+\d*)?)\s+(.{2,100}?)(?=\s+\d{1,3}\s+[А-ЯЁ]|$)"
         for mm in re.finditer(pattern, flat, re.I):
             number, name, minute, reason = mm.groups()
             is_orel = bool(re.search(r"ор[её]л", team_label, re.I))
