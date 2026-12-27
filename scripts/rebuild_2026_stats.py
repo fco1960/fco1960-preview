@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Rebuild season 2026 player totals from the match archive."""
+import json, re
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[1]
+MATCHES=json.loads((ROOT/"data/matches.json").read_text(encoding="utf-8"))
+PLAYERS=json.loads((ROOT/"data/players.json").read_text(encoding="utf-8"))
+player_ids=[p["id"] for p in PLAYERS]
+totals={pid:{k:0 for k in ("squad","appearances","starts","subApps","goals","assists","yellow","secondYellow","directRed","ownGoals","minutes","goalActions","redCards")} for pid in player_ids}
+
+def minute(value):
+    m=re.match(r"^(\d+)(?:\+(\d+))?",str(value or "0"))
+    return int(m.group(1))+(int(m.group(2) or 0) if m else 0) if m else 0
+
+for match in MATCHES:
+    if str(match.get("season",""))!="2026":
+        continue
+    lineup=set(match.get("lineup") or [])
+    bench=set(match.get("bench") or [])
+    subs=match.get("subs") or []
+    events=match.get("events") or []
+    for pid in player_ids:
+        in_squad=pid in lineup or pid in bench or any(s.get("player_in")==pid for s in subs)
+        if in_squad:
+            totals[pid]["squad"]+=1
+        started=pid in lineup
+        entered=[s for s in subs if s.get("player_in")==pid]
+        exited=[s for s in subs if s.get("player_out")==pid]
+        appeared=started or bool(entered)
+        if started:
+            totals[pid]["starts"]+=1
+        if appeared:
+            totals[pid]["appearances"]+=1
+            if not started:
+                totals[pid]["subApps"]+=1
+            start_min=0 if started else min(minute(s.get("minute")) for s in entered)
+            later_exits=[minute(s.get("minute")) for s in exited if minute(s.get("minute"))>=start_min]
+            end_min=min(later_exits) if later_exits else 90
+            totals[pid]["minutes"]+=max(0,end_min-start_min)
+    for event in events:
+        pid=event.get("player")
+        if pid not in totals or event.get("team","orel")!="orel":
+            continue
+        kind=event.get("type")
+        if kind in ("goal","penalty_goal"):
+            totals[pid]["goals"]+=1
+        elif kind=="own_goal":
+            totals[pid]["ownGoals"]+=1
+        elif kind=="yellow":
+            totals[pid]["yellow"]+=1
+        elif kind=="second_yellow":
+            totals[pid]["secondYellow"]+=1
+        elif kind=="red":
+            totals[pid]["directRed"]+=1
+        assist=event.get("assist")
+        if assist in totals:
+            totals[assist]["assists"]+=1
+
+for pid,t in totals.items():
+    t["goalActions"]=t["goals"]+t["assists"]
+    t["redCards"]=t["secondYellow"]+t["directRed"]
+
+rank_keys=("squad","appearances","starts","goals","assists","yellow","subApps","goalActions","secondYellow","directRed","redCards","ownGoals","minutes")
+for t in totals.values():
+    t["ranks"]={}
+for key in rank_keys:
+    vals=[t[key] for t in totals.values()]
+    for t in totals.values():
+        t["ranks"][key]=1+sum(1 for value in vals if value>t[key])
+
+output={"season":2026,"team":"Орёл","players":totals}
+(ROOT/"data/seasons/2026-player-stats.json").write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+print(f"Updated season stats for {len(totals)} players from {sum(1 for m in MATCHES if str(m.get('season',''))=='2026')} 2026 matches.")
