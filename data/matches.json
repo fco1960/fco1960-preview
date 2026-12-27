@@ -249,7 +249,8 @@
     "protocol_url": "https://www.rfs.ru/cup/tournament/match/57074",
     "match_page_url": "https://www.rfs.ru/cup/tournament/match/57074",
     "import_source": "rfs_cup_2026_2027",
-    "protocol_completeness": "official_match_page"
+    "protocol_completeness": "official_full_protocol_linked",
+    "local_detail_status": "fully_transcribed"
   },
   {
     "id": "metallurg-2026-10-24",
@@ -10857,7 +10858,8 @@
     "detail": "./match-template.html?id=rfs-cup-2024-54203",
     "url": "./match-template.html?id=rfs-cup-2024-54203",
     "import_source": "rfs_cup_2024_2025",
-    "protocol_completeness": "official_match_page"
+    "protocol_completeness": "official_full_protocol_linked",
+    "local_detail_status": "source_link_only"
   },
   {
     "id": "rfs-cup-2024-54225",
@@ -10881,7 +10883,8 @@
     "detail": "./match-template.html?id=rfs-cup-2024-54225",
     "url": "./match-template.html?id=rfs-cup-2024-54225",
     "import_source": "rfs_cup_2024_2025",
-    "protocol_completeness": "official_match_page"
+    "protocol_completeness": "official_full_protocol_linked",
+    "local_detail_status": "source_link_only"
   },
   {
     "id": "rfs-cup-2024-54247",
@@ -10905,7 +10908,8 @@
     "detail": "./match-template.html?id=rfs-cup-2024-54247",
     "url": "./match-template.html?id=rfs-cup-2024-54247",
     "import_source": "rfs_cup_2024_2025",
-    "protocol_completeness": "official_match_page"
+    "protocol_completeness": "official_full_protocol_linked",
+    "local_detail_status": "source_link_only"
   },
   {
     "id": "rfs-cup-2025-55791",
@@ -10929,7 +10933,8 @@
     "detail": "./match-template.html?id=rfs-cup-2025-55791",
     "url": "./match-template.html?id=rfs-cup-2025-55791",
     "import_source": "rfs_cup_2025_2026",
-    "protocol_completeness": "official_match_page"
+    "protocol_completeness": "official_full_protocol_linked",
+    "local_detail_status": "source_link_only"
   },
   {
     "id": "rfs-amcup-2023-53253",
@@ -10953,7 +10958,8 @@
     "detail": "./match-template.html?id=rfs-amcup-2023-53253",
     "url": "./match-template.html?id=rfs-amcup-2023-53253",
     "import_source": "rfs_cup_2023",
-    "protocol_completeness": "official_match_page"
+    "protocol_completeness": "official_full_protocol_linked",
+    "local_detail_status": "source_link_only"
   },
   {
     "id": "rfs-amcup-2023-53261",
@@ -10977,7 +10983,8 @@
     "detail": "./match-template.html?id=rfs-amcup-2023-53261",
     "url": "./match-template.html?id=rfs-amcup-2023-53261",
     "import_source": "rfs_cup_2023",
-    "protocol_completeness": "official_match_page"
+    "protocol_completeness": "official_full_protocol_linked",
+    "local_detail_status": "source_link_only"
   },
   {
     "id": "rfs-amcup-2023-53259",
@@ -11001,7 +11008,8 @@
     "detail": "./match-template.html?id=rfs-amcup-2023-53259",
     "url": "./match-template.html?id=rfs-amcup-2023-53259",
     "import_source": "rfs_cup_2023",
-    "protocol_completeness": "official_match_page"
+    "protocol_completeness": "official_full_protocol_linked",
+    "local_detail_status": "source_link_only"
   },
   {
     "id": "rfs-amcup-2023-53256",
@@ -11025,7 +11033,8 @@
     "detail": "./match-template.html?id=rfs-amcup-2023-53256",
     "url": "./match-template.html?id=rfs-amcup-2023-53256",
     "import_source": "rfs_cup_2023",
-    "protocol_completeness": "official_match_page"
+    "protocol_completeness": "official_full_protocol_linked",
+    "local_detail_status": "source_link_only"
   },
   {
     "id": "rfs-amcup-2023-53251",
@@ -11049,6 +11058,7 @@
     "detail": "./match-template.html?id=rfs-amcup-2023-53251",
     "url": "./match-template.html?id=rfs-amcup-2023-53251",
     "import_source": "rfs_cup_2023",
-    "protocol_completeness": "official_match_page"
+    "protocol_completeness": "official_full_protocol_linked",
+    "local_detail_status": "source_link_only"
   }
 ]
