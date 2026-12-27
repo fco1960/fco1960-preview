@@ -29,7 +29,9 @@ Promise.all([
  const career={appearances:0,starts:0,subApps:0,goals:0,assists:0,yellow:0,secondYellow:0,directRed:0,redCards:0,ownGoals:0,penaltiesWon:0,minutes:0};
  const minuteNumber=v=>{const z=String(v??"0").match(/^(\d+)(?:\+(\d*))?/);return z?Number(z[1])+Number(z[2]||0):0;};
  games.forEach(m=>{
-  const ownSubs=(m.subs||[]).filter(x=>(x.team||"orel")==="orel");
+  let saved=null;try{saved=JSON.parse(localStorage.getItem('ontvf-match-times-'+m.id)||'null');}catch(e){}
+  const ownSubs=(m.subs||[]).map((x,i)=>Object.assign({},x,{minute:saved&&saved.subs&&saved.subs[i]?saved.subs[i]:x.minute})).filter(x=>(x.team||"orel")==="orel");
+  const careerEvents=(m.events||[]).map((e,i)=>{const x=Object.assign({},e,{minute:saved&&saved.events&&saved.events[i]?saved.events[i]:e.minute});if(saved&&saved.assists&&i<saved.assists.length){if(saved.assists[i])x.assist=saved.assists[i];else delete x.assist;}if(saved&&saved.earned&&i<saved.earned.length){if(saved.earned[i])x.earned_by=saved.earned[i];else delete x.earned_by;}return x;});
   const starters=new Set(m.lineup||[]);
   const played=new Set(starters);
   ownSubs.forEach(x=>{if(x.player_in)played.add(x.player_in);});
@@ -40,12 +42,12 @@ Promise.all([
    const ins=ownSubs.filter(x=>x.player_in===pid).map(x=>minuteNumber(x.minute));
    const outs=ownSubs.filter(x=>x.player_out===pid).map(x=>minuteNumber(x.minute));
    const start=started?0:(ins.length?Math.min.apply(null,ins):0);
-   const red=(m.events||[]).filter(e=>(e.team||"orel")==="orel"&&e.player===pid&&(e.type==="red"||e.type==="second_yellow")).map(e=>minuteNumber(e.minute));
+   const red=careerEvents.filter(e=>(e.team||"orel")==="orel"&&e.player===pid&&(e.type==="red"||e.type==="second_yellow")).map(e=>minuteNumber(e.minute));
    const possibleEnds=outs.concat(red).filter(x=>x>=start);
    const end=possibleEnds.length?Math.min.apply(null,possibleEnds):minuteNumber(m.fulltime_minute||"90");
    career.minutes+=Math.max(0,end-start);
   });
-  (m.events||[]).forEach(e=>{
+  careerEvents.forEach(e=>{
    if((e.team||"orel")!=="orel")return;
    if(e.player===p.id){
     if(e.type==="goal"||e.type==="penalty_goal")career.goals++;
