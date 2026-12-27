@@ -1,5 +1,11 @@
 name: FNL 2026 match import
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/import_fnl_2026.py'
+      - 'scripts/requirements-fnl.txt'
+      - '.github/workflows/fnl-import.yml'
   workflow_dispatch:
     inputs:
       apply:
