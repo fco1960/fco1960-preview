@@ -69,6 +69,7 @@ for key in rank_keys:
     for t in totals.values():
         t["ranks"][key]=1+sum(1 for value in vals if value>t[key])
 
-output={"season":2026,"team":"Орёл","players":totals}
+matches_2026=[m for m in MATCHES if str(m.get("season",""))=="2026"]
+output={"season":2026,"team":"Орёл","source":"Автоматический расчёт по матчам, составам, заявкам, заменам и событиям, внесённым в архив ОНТВФ.","matches_in_archive":[m["id"] for m in matches_2026],"players":totals}
 (ROOT/"data/seasons/2026-player-stats.json").write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-print(f"Updated season stats for {len(totals)} players from {sum(1 for m in MATCHES if str(m.get('season',''))=='2026')} 2026 matches.")
+print(f"Updated season stats for {len(totals)} players from {len(matches_2026)} 2026 matches.")
