@@ -25,7 +25,7 @@ Promise.all([
  const s=Object.assign({},stats[id]||{},eventTotals[id]||{});s.ranks=Object.assign({},stats[id]?.ranks||{},eventTotals[id]?.ranks||{});
  if(!p){root.innerHTML='<div class="eyebrow">ОНТВФ · ПРОФИЛЬ ИГРОКА</div><h1>Игрок не найден</h1><a class="text-link" href="./matches.html">← К матчам</a>';return;}
  const mfy=p.birthdate&&Number(p.birthdate.slice(0,4))>=season-22;
- const mine=games.filter(m=>(m.lineup||[]).includes(p.id)||(m.subs||[]).some(x=>x.team!=='opponent'&&(x.player_in===p.id||x.player_out===p.id))).sort((a,b)=>b.date.localeCompare(a.date));
+ const mine=games.filter(m=>(m.lineup||[]).includes(p.id)||(m.subs||[]).some(x=>x.team!=='opponent'&&(x.player_in===p.id||x.player_out===p.id))||(m.events||[]).some(e=>(e.team||'orel')!=='opponent'&&(e.player===p.id||e.assist===p.id||e.earned_by===p.id))).sort((a,b)=>b.date.localeCompare(a.date));
  const academy=p.academy?'<span class="profile-academy-logo"><img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/afs.png" alt="Академия им. Ю.П. Сёмина"></span>':'';
  const mf=mfy?'<span class="profile-mf" tabindex="0" aria-label="МФ — молодой футболист">МФ<span class="profile-mark-tip"><b>Молодой футболист</b><br>Игрок, которому в год турнира исполняется не более 22 лет и который имеет право выступать за сборные России. В сезоне '+season+' — футболист не старше '+(season-22)+' года рождения.</span></span>':'';
  const reds=mini(s,'redCards','Красные',s.appearances,compact(s.appearances?s.redCards/s.appearances:0)+'/матч · 2Ж '+compact(s.secondYellow)+' · ПР '+compact(s.directRed)+(s.ranks?.redCards?' · #'+s.ranks.redCards:''));
