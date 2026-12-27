@@ -262,28 +262,37 @@ def parse_protocol_bytes(data, game_id, players):
 def scan_protocol_ids(ids, workers=16):
     def check(gid):
         url = f"https://api.2fnl.com/v1.2/proto/?game_id={gid}&type=get"
-        try:
-            response = requests.get(url, headers=HEADERS, timeout=12)
-            if response.status_code != 200 or "pdf" not in response.headers.get("content-type","").lower():
-                return None
-            data = response.content
-            first = PdfReader(BytesIO(data)).pages[0].extract_text() or ""
-            if "сезона 2026 года" not in first.lower() or not re.search(r"группа\s*3", first, re.I):
-                return None
-            teams = re.search(r"«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+?)\s+«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+)", first)
-            if teams and (norm_name(teams.group(1)) == norm_name("Орел") or norm_name(teams.group(3)) == norm_name("Орел")):
-                return gid, data
-        except Exception:
-            return None
-        return None
-    found = []
+        last_error = None
+        for attempt in range(3):
+            try:
+                response = requests.get(url, headers=HEADERS, timeout=(8,18))
+                if response.status_code in (400,404):
+                    return "skip", gid, None
+                if response.status_code != 200 or "pdf" not in response.headers.get("content-type","").lower():
+                    raise RuntimeError(f"HTTP {response.status_code}, {response.headers.get('content-type')}")
+                data = response.content
+                first = PdfReader(BytesIO(data)).pages[0].extract_text() or ""
+                if "сезона 2026 года" not in first.lower() or not re.search(r"группа\s*3", first, re.I):
+                    return "skip", gid, None
+                teams = re.search(r"«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+?)\s+«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+)", first)
+                if teams and (norm_name(teams.group(1)) == norm_name("Орел") or norm_name(teams.group(3)) == norm_name("Орел")):
+                    return "found", gid, data
+                return "skip", gid, None
+            except Exception as e:
+                last_error = str(e)
+                if attempt < 2:
+                    time.sleep(0.8 * (attempt + 1))
+        return "failed", gid, last_error
+    found, failures = [], []
     with ThreadPoolExecutor(max_workers=workers) as pool:
         futures = [pool.submit(check, gid) for gid in ids]
         for future in as_completed(futures):
-            item = future.result()
-            if item:
-                found.append(item)
-    return sorted(found, key=lambda x:x[0])
+            status, gid, data = future.result()
+            if status == "found":
+                found.append((gid, data))
+            elif status == "failed":
+                failures.append({"game_id":gid,"error":data})
+    return sorted(found, key=lambda x:x[0]), sorted(failures,key=lambda x:x["game_id"])
 
 def main():
     ap = argparse.ArgumentParser()
@@ -296,7 +305,7 @@ def main():
     ids = list(BACKFILL_IDS_2026)
     if args.limit:
         ids = ids[:args.limit]
-    found = scan_protocol_ids(ids, workers=args.workers)
+    found, scan_failures = scan_protocol_ids(ids, workers=args.workers)
     candidates, results, errors = [], [], []
     for game_id, pdf_bytes in found:
         protocol_url = f"https://api.2fnl.com/v1.2/proto/?game_id={game_id}&type=get"
@@ -373,6 +382,7 @@ def main():
         "mode":"apply" if args.apply else "dry-run",
         "protocol_ids_scanned":len(ids),
         "orel_group3_protocols_found":len(found),
+        "scan_failures":scan_failures,
         "candidate_records":len(candidates),
         "matches_added":sum(1 for x in candidates if x["id"] not in current_ids),
         "results":results,"errors":errors,
