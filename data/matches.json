@@ -80,7 +80,8 @@
     "fulltime_minute": "90+5",
     "match_page_url": "https://fnl.pro/leon-b/matches/49829",
     "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49829&type=get",
-    "import_source": "fnl_2026"
+    "import_source": "fnl_2026",
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "2drots-2026-07-28",
@@ -759,7 +760,8 @@
         "team": "orel",
         "detail": "Грубая игра"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-49623-2026-04-18",
@@ -1018,7 +1020,8 @@
         "team": "opponent",
         "detail": "срыв перспективной атаки"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-49637-2026-05-01",
@@ -1294,7 +1297,8 @@
         "team": "opponent",
         "detail": "Серьезное нарушение правил игры Подпись судьи: электронная подпись верна / Логвиненко Евгений / Замечания по проведению игры Нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): Нет Подпись судьи: электронная подпись верна / Логвиненко Евгений / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2026 года Приложение к протоколу Дата: «08» Мая 2026 г. Команда «Орел» г. Орел Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: зелёный Цвет гетр: зелёный Номер игрока Фамилия, имя (псевдоним)"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-49659-2026-05-16",
@@ -1384,7 +1388,8 @@
         "team": "orel",
         "detail": "неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-49664-2026-05-23",
@@ -1537,7 +1542,8 @@
         "team": "opponent",
         "score": "1:5"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-49670-2026-05-31",
@@ -1760,7 +1766,8 @@
         "team": "orel",
         "detail": "Грубая игра"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-49688-2026-06-13",
@@ -2039,7 +2046,8 @@
         "team": "opponent",
         "score": "4:1"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-49705-2026-06-27",
@@ -2291,7 +2299,8 @@
         "team": "orel",
         "detail": "срыв перспективной атаки"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-49723-2026-07-25",
@@ -2413,7 +2422,8 @@
         "team": "orel",
         "detail": "грубая игра"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-49727-2026-08-01",
@@ -2647,7 +2657,8 @@
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-2-2026-2026-08-15",
@@ -2887,7 +2898,8 @@
         "team": "orel",
         "detail": "срыв перспективной атаки"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-49762-2026-08-30",
@@ -3383,7 +3395,8 @@
         "team": "opponent",
         "score": "0:2"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-2-2026-2026-09-26",
@@ -3640,7 +3653,8 @@
         "team": "opponent",
         "detail": "Грубая игра"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-2-2026-2026-10-11",
@@ -3817,6 +3831,7 @@
       }
     ],
     "halftime_minute": "45+3",
-    "fulltime_minute": "90+3"
+    "fulltime_minute": "90+3",
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   }
 ]
