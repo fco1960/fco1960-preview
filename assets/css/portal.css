@@ -1562,7 +1562,7 @@
 .match-page .pitch-player .event-actions{order:1}
 .match-page .pitch-player .change-arrow{order:2}
 .match-page .pitch-player .event-cards{order:3}
-.match-page .coach-shield-card .shield-top b{font-weight:600!important}
+.match-page .coach-shield-card .shield-top b{font-weight:800!important}
 
 /* Editable match times and readable substitution pairs */
 .match-page .minute-editor{margin:18px 0 26px;padding:15px 18px;border:1px solid #d5e0d6;border-radius:12px;background:#fff;color:#173b28}
