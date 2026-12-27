@@ -76,8 +76,8 @@
     "opponent_city": "Москва",
     "opponent_logo": "./assets/icons1/rodina3.png",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
-    "halftime_minute": null,
-    "fulltime_minute": null,
+    "halftime_minute": "45+1",
+    "fulltime_minute": "90+5",
     "match_page_url": "https://fnl.pro/leon-b/matches/49829",
     "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49829&type=get",
     "import_source": "fnl_2026"
@@ -262,15 +262,15 @@
     "detail": "./match-template.html?id=metallurg-2026-10-24",
     "lineup": [
       "averkiev",
+      "tsygankov",
       "sokol",
       "agakhanov",
       "gordienko",
-      "tsygankov",
       "ushakov",
       "nabatov",
+      "borisov_georgiy",
       "arsentjev",
       "dryaev",
-      "borisov_georgiy",
       "fateev"
     ],
     "subs": [
@@ -339,7 +339,7 @@
         "detail": "Грубая игра"
       },
       {
-        "minute": "90+",
+        "minute": "90+1",
         "type": "penalty_goal",
         "player": "Пахомов Дмитрий Алексеевич",
         "team": "opponent",
@@ -382,7 +382,7 @@
       }
     ],
     "notes": "Матчевый протокол собран по официальному отчёту ФК «Металлург» и опубликованной статистике встречи.",
-    "formation": "4–4–2",
+    "formation": "4–2–3–1",
     "coach": "Пётр Немов",
     "referee": "Артём Клюев",
     "level": "pro",
@@ -398,8 +398,8 @@
     ],
     "opponent_city": "Липецк",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
-    "halftime_minute": null,
-    "fulltime_minute": null,
+    "halftime_minute": "45+1",
+    "fulltime_minute": "90+5",
     "match_page_url": "https://fnl.pro/leon-b/matches/49826",
     "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49826&type=get",
     "import_source": "fnl_2026"
@@ -3809,12 +3809,14 @@
     "coach": "Пётр Немов",
     "events": [
       {
-        "minute": "90+",
+        "minute": "90+2",
         "type": "yellow",
         "player": "agakhanov",
         "team": "orel",
         "detail": "Грубая игра"
       }
-    ]
+    ],
+    "halftime_minute": "45+3",
+    "fulltime_minute": "90+3"
   }
 ]
