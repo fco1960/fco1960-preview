@@ -255,7 +255,7 @@ def parse_protocol_bytes(data, game_id, players):
     card_rows(dismiss, result["opponent"], "red")
     def minute_key(e):
         parts = str(e["minute"]).split("+")
-        return int(parts[0])*100 + (int(parts[1]) if len(parts)>1 else 0)
+        return int(parts[0])*100 + (int(parts[1] or 0) if len(parts)>1 else 0)
     if events: result["events"] = sorted(events, key=minute_key)
     return result
 
