@@ -21,6 +21,10 @@ BACKFILL_IDS_2026 = [49160,49611,49619,49623,49634,49637,49650,49659,49664,49670
 HISTORIC_PROTOCOL_RANGES = {2024: (47000, 48499), 2025: (48000, 49159)}
 HISTORIC_EXTRA_IDS = {2024: [], 2025: [48516]}
 HISTORIC_FALLBACK_IDS = {2024: [], 2025: [48726, 48869, 48951]}
+HISTORIC_PROTOCOL_IDS = {
+    2024: [47688,47699,47703,47713,47718,47727,47733,47741,47748,47755,47763,47777,47778,47790,47797,47801,47811,47816,47825,47831,47839,47846,47853,47861,47875,47876,47884,47891],
+    2025: [48258,48285,48315,48343,48389,48399,48428,48458,48486,48516,48553,48595,48603,48646,48692,48726,48751,48784,48810,48842,48867,48869,48900,48928,48951,48973,48995,49018,49054]
+}
 EXPECTED_HISTORIC_MATCHES = {2024: 28, 2025: 28}
 MATCH_RE = re.compile(r"/leon-b/matches/(\d+)")
 PROTO_RE = re.compile(r"https?://(?:api(?:-2a)?\.2fnl\.com)/v\d+(?:\.\d+)?/proto/\?[^\"'<> ]*game_id=\d+[^\"'<> ]*", re.I)
@@ -498,6 +502,8 @@ def main():
     players = json.loads(PLAYERS.read_text(encoding="utf-8"))
     if args.recent:
         ids = discover_recent_ids()
+    elif season in HISTORIC_PROTOCOL_IDS:
+        ids = list(HISTORIC_PROTOCOL_IDS[season])
     elif season in HISTORIC_PROTOCOL_RANGES:
         first_id, last_id = HISTORIC_PROTOCOL_RANGES[season]
         ids = sorted(set(range(first_id, last_id + 1)) | set(HISTORIC_EXTRA_IDS.get(season, [])))
@@ -649,11 +655,16 @@ def main():
         "matches_added":sum(1 for x in candidates if x["id"] not in current_ids),
         "matches_updated":matches_updated,"has_changes":has_changes,
         "results":results,"errors":errors,
-        "safety":"Only official FNL Group 3 protocols for the requested season are imported. Existing MVP votes and editorial fields are preserved. Default mode never changes matches.json."
+        "safety":"Official FNL Group 3 protocols are imported where available; documented match-report fallbacks are labelled separately. Existing editorial fields are preserved. Default mode never changes matches.json."
     }
     report_path = ROOT / f"data/import-pilot/fnl-{season}-latest.json"
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    if args.apply and args.recent and scan_failures:
+        raise SystemExit(
+            f"Отмена записи: недоступны протоколы последних матчей: {len(scan_failures)}. "
+            "Проверьте отчёт сканирования; архив не изменён."
+        )
     if args.apply and season in EXPECTED_HISTORIC_MATCHES:
         expected = EXPECTED_HISTORIC_MATCHES[season]
         keys = [(r.get("date"), norm_name(r.get("opponent"))) for r in candidates]
