@@ -18,6 +18,13 @@ for match in cups:
         assert match.get(key) not in (None, ""), f"{match.get('id')} missing {key}"
     assert match.get("status") == "played"
     assert match.get("protocol_url", "").startswith("https://www.rfs.ru/")
+audit = json.loads((ROOT / "data/cup-protocol-audit.json").read_text(encoding="utf-8"))
+audit_ids = {x["id"] for x in audit["matches"]}
+assert audit_ids == {m["id"] for m in cups}, "Protocol audit does not cover all cup matches"
+for item in audit["matches"]:
+    assert item["official_protocol_available"]
+    assert all(item["official_fields_available"].values()), f"Missing official protocol fields: {item['id']}"
+    assert item["local_status"] in ("full_local_lineup_and_event_data", "official_protocol_link_only")
 rodina = next(x for x in opponents if x["id"] == "rodina-third-team")
 assert {x["name"] for x in rodina["aliases"]} == {"Родина-М", "Родина-3"}
 rodina_matches = [m for m in matches if m.get("opponent_id") == "rodina-third-team"]
