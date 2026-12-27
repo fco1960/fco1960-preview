@@ -63,7 +63,7 @@ for match in MATCHES:
         if assist in totals:
             totals[assist]["assists"]+=1
         earned=canonical(event.get("earned_by"))
-        if earned in totals and kind=="penalty_goal":
+        if earned in totals:
             totals[earned]["penaltiesWon"]+=1
 
 for pid,t in totals.items():
