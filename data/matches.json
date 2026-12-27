@@ -10859,7 +10859,7 @@
     "url": "./match-template.html?id=rfs-cup-2024-54203",
     "import_source": "rfs_cup_2024_2025",
     "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "lineup_bench_goals_and_cards_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
     "lineup": [
       "zemskov",
       "kopylov",
@@ -10936,7 +10936,7 @@
     ],
     "events": [
       {
-        "minute": "52",
+        "minute": "51",
         "type": "goal",
         "player": "borisov_georgiy",
         "team": "orel",
@@ -11005,7 +11005,7 @@
     "url": "./match-template.html?id=rfs-cup-2024-54225",
     "import_source": "rfs_cup_2024_2025",
     "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "lineup_bench_goals_and_cards_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
     "lineup": [
       "zemskov",
       "khmelevskoy",
@@ -11111,7 +11111,7 @@
         "score": "1:2"
       },
       {
-        "minute": "74",
+        "minute": "62",
         "type": "goal",
         "player": "Максим Дмитриев",
         "team": "orel",
@@ -11127,7 +11127,7 @@
         "score": "3:2"
       },
       {
-        "minute": "81",
+        "minute": "76",
         "type": "goal",
         "player": "merkulov",
         "team": "orel",
@@ -11189,7 +11189,7 @@
     "url": "./match-template.html?id=rfs-cup-2024-54247",
     "import_source": "rfs_cup_2024_2025",
     "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "lineup_bench_goals_and_cards_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
     "lineup": [
       "zemskov",
       "kopylov",
@@ -11324,7 +11324,7 @@
     "url": "./match-template.html?id=rfs-cup-2025-55791",
     "import_source": "rfs_cup_2025_2026",
     "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "lineup_bench_goals_and_cards_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
     "lineup": [
       "zemskov",
       "kopylov",
@@ -11356,7 +11356,7 @@
       {
         "minute": "46",
         "player_in": "Артем Лукша",
-        "player_out": "izotov_pavel"
+        "player_out": "gordienko"
       },
       {
         "minute": "46",
@@ -11365,18 +11365,42 @@
       },
       {
         "minute": "46",
-        "player_in": "merkulov",
-        "player_out": "Семен Черепанов"
+        "player_in": "mazurov",
+        "player_out": "Никита Шершнев"
+      },
+      {
+        "minute": "60",
+        "player_in": "Максим Сухомлинов",
+        "player_out": "Креттли Риан Де Карвальо",
+        "team": "opponent"
+      },
+      {
+        "minute": "60",
+        "player_in": "Денис Анисимов",
+        "player_out": "Павел Яковлев",
+        "team": "opponent"
+      },
+      {
+        "minute": "71",
+        "player_in": "Руслан Левкин",
+        "player_out": "Владимир Лобкарев",
+        "team": "opponent"
       },
       {
         "minute": "77",
         "player_in": "Сергей Петерсон",
-        "player_out": "Иван Ставцев"
+        "player_out": "borisov_georgiy"
       },
       {
         "minute": "77",
         "player_in": "merkulov",
-        "player_out": "borisov_georgiy"
+        "player_out": "Иван Ставцев"
+      },
+      {
+        "minute": "84",
+        "player_in": "Сергей Сорокин",
+        "player_out": "Максим Майрович",
+        "team": "opponent"
       }
     ],
     "events": [
@@ -11482,7 +11506,7 @@
     "url": "./match-template.html?id=rfs-amcup-2023-53253",
     "import_source": "rfs_cup_2023",
     "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "lineup_bench_goals_and_cards_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
     "lineup": [
       "kotov2002",
       "Егор Ручкин",
@@ -11620,7 +11644,7 @@
     "url": "./match-template.html?id=rfs-amcup-2023-53261",
     "import_source": "rfs_cup_2023",
     "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "lineup_bench_goals_and_cards_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
     "lineup": [
       "kotov2002",
       "Сергей Полосин",
@@ -11760,7 +11784,7 @@
     "url": "./match-template.html?id=rfs-amcup-2023-53259",
     "import_source": "rfs_cup_2023",
     "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "lineup_bench_goals_and_cards_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
     "lineup": [
       "kotov2002",
       "Егор Ручкин",
@@ -11926,7 +11950,7 @@
     "url": "./match-template.html?id=rfs-amcup-2023-53256",
     "import_source": "rfs_cup_2023",
     "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "lineup_bench_goals_and_cards_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
     "lineup": [
       "kotov2002",
       "Егор Ручкин",
@@ -12069,7 +12093,7 @@
     "url": "./match-template.html?id=rfs-amcup-2023-53251",
     "import_source": "rfs_cup_2023",
     "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "lineup_bench_goals_and_cards_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
     "lineup": [
       "kotov2002",
       "Сергей Полосин",
