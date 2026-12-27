@@ -36,4 +36,6 @@ for year in ("2024", "2025", "2026"):
     assert (ROOT / f"season-{year}.html").exists(), f"Missing FNL season page {year}"
 assert (ROOT / "matches.html").exists()
 assert (ROOT / "records.html").exists()
+cups_page = (ROOT / "cups.html").read_text(encoding="utf-8")
+assert all(m["id"] in cups_page for m in cups), "Cup page is missing a local match link"
 print(f"OK: {len(matches)} total matches, {len(cups)} cup matches, {len(rodina_matches)} Rodina alias matches.")
