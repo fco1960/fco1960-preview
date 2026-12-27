@@ -237,7 +237,7 @@ def parse_protocol_bytes(data, game_id, players, season=2026):
     goal_rows = 0
     if goal_block:
         for line in goal_block.group(0).splitlines():
-            mm = re.search(r"^\\s*(\\d{1,3})\\s+(.+?)\\s+(\\d+)\\s*:\\s*(\\d+)\\s+(\\d{1,3}(?:\\+\\d*)?)\\s*$", norm(line))
+            mm = re.search(r"^\s*(\d{1,3})\s+(.+?)\s+(\d+)\s*:\s*(\d+)\s+(\d{1,3}(?:\+\d*)?)\s*$", norm(line))
             if not mm:
                 continue
             number, team_name, hscore, ascore, minute = mm.groups()
