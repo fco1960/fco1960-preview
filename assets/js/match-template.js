@@ -47,7 +47,7 @@ if(!all.length)return '<div class="timeline-card event-timeline"><p class="empty
 return '<div class="timeline-card event-timeline">'+all.map(function(e){
 if(e.kind==="whistle")return '<div class="timeline-whistle"><span>'+escapeHtml(e.label)+'</span><time>'+minute(e.minute)+'</time></div>';var t=e.type==="sub"?"sub":e.type,red=t==="red"||t==="second_yellow",cls=red?"red":t==="yellow"?"yellow":t==="sub"?"sub":"goal";
 var nm=playerName(e.player),detail="";
-if(t==="sub")detail="Вместо "+playerName(e.player_out);
+if(t==="sub")detail="";
 else if(t==="goal"||t==="penalty_goal"||t==="own_goal")detail=(t==="penalty_goal"?"ГОЛ С ПЕНАЛЬТИ":t==="own_goal"?"АВТОГОЛ":"ГОЛ")+(e.score?" · "+e.score:"");
 else if(t==="yellow")detail="Жёлтая карточка";
 else if(red)detail=t==="second_yellow"?"Вторая жёлтая · удаление":"Красная карточка";
