@@ -1,0 +1,51 @@
+name: FNL 2026 match import
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Записать данные в архив (по умолчанию только отчёт)"
+        required: true
+        default: "false"
+        type: choice
+        options: ["false", "true"]
+      limit:
+        description: "Число страниц для теста (0 = все)"
+        required: false
+        default: "0"
+  schedule:
+    - cron: "23 5 * * 1"
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r scripts/requirements-fnl.txt
+      - name: Run importer
+        env:
+          APPLY: \${{ github.event_name == 'workflow_dispatch' && inputs.apply == 'true' }}
+          LIMIT: \${{ inputs.limit || '0' }}
+        run: |
+          if [ "$APPLY" = "true" ]; then
+            python scripts/import_fnl_2026.py --apply --limit "$LIMIT"
+          else
+            python scripts/import_fnl_2026.py --limit "$LIMIT"
+          fi
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fnl-2026-import-report
+          path: data/import-pilot/fnl-2026-latest.json
+          if-no-files-found: warn
+      - name: Commit imported matches
+        if: github.event_name == 'workflow_dispatch' && inputs.apply == 'true'
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Import verified FNL 2026 match data"
+          file_pattern: data/matches.json
