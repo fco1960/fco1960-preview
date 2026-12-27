@@ -258,7 +258,7 @@ def parse_protocol_bytes(data, game_id, players):
     if events: result["events"] = sorted(events, key=minute_key)
     return result
 
-def scan_protocol_ids(start_id, end_id, workers=16):
+def scan_protocol_ids(ids, workers=16):
     def check(gid):
         url = f"https://api.2fnl.com/v1.2/proto/?game_id={gid}&type=get"
         try:
@@ -277,7 +277,7 @@ def scan_protocol_ids(start_id, end_id, workers=16):
         return None
     found = []
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        futures = [pool.submit(check, gid) for gid in range(start_id, end_id+1)]
+        futures = [pool.submit(check, gid) for gid in ids]
         for future in as_completed(futures):
             item = future.result()
             if item:
@@ -287,15 +287,15 @@ def scan_protocol_ids(start_id, end_id, workers=16):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true", help="write validated records to data/matches.json")
-    ap.add_argument("--scan-from", type=int, default=49160)
-    ap.add_argument("--scan-to", type=int, default=49829)
     ap.add_argument("--limit", type=int, default=0, help="scan only the first N protocol IDs")
     ap.add_argument("--workers", type=int, default=16)
     args = ap.parse_args()
     current = json.loads(MATCHES.read_text(encoding="utf-8"))
     players = json.loads(PLAYERS.read_text(encoding="utf-8"))
-    end_id = min(args.scan_to, args.scan_from + args.limit - 1) if args.limit else args.scan_to
-    found = scan_protocol_ids(args.scan_from, end_id, workers=args.workers)
+    ids = list(BACKFILL_IDS_2026)
+    if args.limit:
+        ids = ids[:args.limit]
+    found = scan_protocol_ids(ids, workers=args.workers)
     candidates, results, errors = [], [], []
     for game_id, pdf_bytes in found:
         protocol_url = f"https://api.2fnl.com/v1.2/proto/?game_id={game_id}&type=get"
@@ -370,7 +370,7 @@ def main():
     report = {
         "generated_at":datetime.now().astimezone().isoformat(timespec="seconds"),
         "mode":"apply" if args.apply else "dry-run",
-        "protocol_ids_scanned":end_id-args.scan_from+1,
+        "protocol_ids_scanned":len(ids),
         "orel_group3_protocols_found":len(found),
         "candidate_records":len(candidates),
         "matches_added":sum(1 for x in candidates if x["id"] not in current_ids),
