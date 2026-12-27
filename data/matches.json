@@ -338,13 +338,6 @@
         "detail": "Грубая игра"
       },
       {
-        "minute": "90+",
-        "type": "goal",
-        "player": "Пахомов Дмитрий Алексеевич",
-        "team": "opponent",
-        "score": "1:2"
-      },
-      {
         "minute": "90+1",
         "type": "penalty_goal",
         "player": "pakhomov",
@@ -612,7 +605,7 @@
       },
       {
         "minute": "29",
-        "type": "goal",
+        "type": "own_goal",
         "player": "nabatov",
         "team": "orel",
         "score": "1:1"
@@ -1854,7 +1847,7 @@
       },
       {
         "minute": "59",
-        "type": "goal",
+        "type": "own_goal",
         "player": "khmelevskoy",
         "team": "orel",
         "score": "2:1"
@@ -3433,7 +3426,7 @@
       },
       {
         "minute": "17",
-        "type": "goal",
+        "type": "own_goal",
         "player": "Кураленя Николай Евгеньевич",
         "team": "opponent",
         "score": "0:2"
