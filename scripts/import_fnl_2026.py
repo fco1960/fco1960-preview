@@ -629,7 +629,14 @@ def main():
         except Exception as e:
             errors.append({"game_id":game_id,"protocol_url":protocol_url,"error":str(e)})
     fallback_records = historic_fallback_records(season)
+    fallbacks_added = 0
     for record in fallback_records:
+        # Prefer a successfully parsed official PDF protocol; use the documented
+        # match-report fallback only when that exact match was not parsed.
+        if any(x.get("date") == record["date"]
+               and norm_name(x.get("opponent")) == norm_name(record["opponent"])
+               for x in candidates):
+            continue
         old = next((m for m in current if str(m.get("season")) == str(season)
                     and m.get("date") == record["date"]
                     and norm_name(m.get("opponent")) == norm_name(record["opponent"])), None)
@@ -646,6 +653,7 @@ def main():
         elif record["date"] == "2025-09-27":
             record["match_page_url"] = "https://fnl.pro/leon-b/matches/48951"
         candidates.append(record)
+        fallbacks_added += 1
         results.append({
             "round": int(record["stage"].split("-")[0]), "date": record["date"],
             "opponent": record["opponent"], "home": record["home"],
@@ -674,7 +682,7 @@ def main():
         "orel_group3_protocols_found":len(found),
         "scan_failures":scan_failures,
         "candidate_records":len(candidates),
-        "fallback_records":len(fallback_records),
+        "fallback_records":fallbacks_added,
         "matches_added":sum(1 for x in candidates if x["id"] not in current_ids),
         "matches_updated":matches_updated,"has_changes":has_changes,
         "results":results,"errors":errors,
