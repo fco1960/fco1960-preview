@@ -34,8 +34,8 @@ def slug(s):
 
 def find_date(text):
     for pat, table in [
-        (r"(\d{1,2})\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)\s+2026", FULL_MONTHS),
-        (r"(\d{1,2})\s+(янв|фев|мар|апр|мая|май|июн|июл|авг|сен|окт|ноя|дек)[а-я]*\.?\s*2026", MONTHS),
+        (r"(?:«)?(\d{1,2})(?:»)?\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)\s+2026", FULL_MONTHS),
+        (r"(?:«)?(\d{1,2})(?:»)?\s+(янв|фев|мар|апр|мая|май|июн|июл|авг|сен|окт|ноя|дек)[а-я]*\.?\s*2026", MONTHS),
     ]:
         m = re.search(pat, text, re.I)
         if m:
@@ -45,8 +45,7 @@ def find_date(text):
     m = re.search(r"2026-(\d{2})-(\d{2})", text)
     if m:
         return f"2026-{m.group(1)}-{m.group(2)}"
-    # Match pages often print a date without repeating the season year next to it.
-    m = re.search(r"(\d{1,2})\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)", text, re.I)
+    m = re.search(r"(?:«)?(\d{1,2})(?:»)?\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)", text, re.I)
     if m and "2026" in text:
         return f"2026-{FULL_MONTHS[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
     return None
@@ -277,75 +276,101 @@ def scan_protocol_ids(start_id, end_id, workers=16):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--apply", action="store_true", help="write candidate records to matches.json")
-    ap.add_argument("--limit", type=int, default=0)
-    ap.add_argument("--delay", type=float, default=.35)
+    ap.add_argument("--apply", action="store_true", help="write validated records to data/matches.json")
+    ap.add_argument("--scan-from", type=int, default=49160)
+    ap.add_argument("--scan-to", type=int, default=49829)
+    ap.add_argument("--limit", type=int, default=0, help="scan only the first N protocol IDs")
+    ap.add_argument("--workers", type=int, default=16)
     args = ap.parse_args()
     current = json.loads(MATCHES.read_text(encoding="utf-8"))
     players = json.loads(PLAYERS.read_text(encoding="utf-8"))
-    found = discover_pages()
-    urls = list(found.values())
-    if args.limit: urls = urls[:args.limit]
+    end_id = min(args.scan_to, args.scan_from + args.limit - 1) if args.limit else args.scan_to
+    found = scan_protocol_ids(args.scan_from, end_id, workers=args.workers)
     candidates, results, errors = [], [], []
-    for url in urls:
+    for game_id, pdf_bytes in found:
+        protocol_url = f"https://api.2fnl.com/v1.2/proto/?game_id={game_id}&type=get"
         try:
-            page = parse_page(url)
-            if not page["opponent"] or page["gf"] is None or page["ga"] is None:
-                continue
-            if not re.search(r"ор[её]л", page["page_text"] + " " + page.get("title", ""), re.I):
-                continue
-            protocol = {}
-            if page["protocol_url"]:
-                try: protocol = parse_pdf(page["protocol_url"], players)
-                except Exception as e: errors.append({"url":url,"stage":"pdf","error":str(e)})
-            date = protocol.get("date") or page["date"]
-            if not date: raise ValueError("Не удалось определить дату матча")
-            mid = f'fnl-{slug(page["opponent"])}-2026-{date}'
-            record = {
-                "id":mid,"date":date,"season":"2026","tournament":"Вторая лига «Б», группа 3",
-                "stage":f'{page["round"]}-й тур' if page["round"] else "Турнир",
-                "opponent":page["opponent"],"home":page["home"],"gf":page["gf"],"ga":page["ga"],
-                "status":"played","source":url,"source_name":"ФНЛ",
-                "detail":f"./match-template.html?id={mid}","url":f"./match-template.html?id={mid}",
-                "level":"pro","competition_type":"championship",
-                "source_label":"ПРОТОКОЛ (ФНЛ)" if page["protocol_url"] else "ИСТОЧНИК",
-                "lineup":[],"bench":[],"subs":[],"events":[],
-                "attendance":page["attendance"],"referee":page["referee"],
-                "protocol_url":page["protocol_url"],"import_source":"fnl_2026"
-            }
-            for key in ("lineup","bench","subs","events","attendance","stadium","referee","coach"):
-                if protocol.get(key) is not None: record[key] = protocol[key]
-            old = next((m for m in current if m.get("source") == url or m.get("id") == mid), None)
-            if old:
-                for key in ("best_player","best_player_url","telegram","notes","formation","opponent_logo","opponent_city"):
-                    if key in old: record[key] = old[key]
-                for key in ("lineup","bench","subs","events","referee","stadium","attendance","coach"):
-                    if old.get(key) and not protocol.get(key): record[key] = old[key]
+            p = parse_protocol_bytes(pdf_bytes, game_id, players)
+            if not all(k in p for k in ("date","opponent","gf","ga","home")):
+                raise ValueError("В протоколе не хватает обязательных полей матча")
+            match_url = f"https://fnl.pro/leon-b/matches/{game_id}"
+            mid = f'fnl-{slug(p["opponent"])}-2026-{p["date"]}'
+            old = next((m for m in current if m.get("season") == "2026" and m.get("date") == p["date"] and norm_name(m.get("opponent")) == norm_name(p["opponent"])), None)
+            record = dict(old or {})
+            record.update({
+                "id": old.get("id") if old else mid,
+                "date": p["date"], "season": "2026",
+                "tournament": "Вторая лига «Б», группа 3",
+                "stage": f'{p.get("round")}-й тур' if p.get("round") else "Турнир",
+                "opponent": p["opponent"], "home": p["home"],
+                "gf": p["gf"], "ga": p["ga"], "status": "played",
+                "source": match_url, "source_name": "ФНЛ",
+                "detail": (old or {}).get("detail") or f"./match-template.html?id={old.get('id') if old else mid}",
+                "url": (old or {}).get("url") or f"./match-template.html?id={old.get('id') if old else mid}",
+                "level": "pro", "competition_type": "championship",
+                "source_label": "ПРОТОКОЛ (ФНЛ)", "protocol_url": protocol_url,
+                "import_source": "fnl_2026"
+            })
+            for key in ("lineup","bench","subs","stadium","attendance","referee","coach"):
+                if p.get(key) is not None:
+                    record[key] = p[key]
+            # Preserve hand-entered assists, penalty labels, MVP/editorial data and any extra timeline events.
+            if p.get("events"):
+                merged_events = []
+                old_events = list((old or {}).get("events", []))
+                used = set()
+                for event in p["events"]:
+                    match_index = next((i for i, oe in enumerate(old_events)
+                        if i not in used and str(oe.get("minute")) == str(event.get("minute"))
+                        and (oe.get("player") == event.get("player") or oe.get("team") == event.get("team"))), None)
+                    if match_index is not None:
+                        used.add(match_index)
+                        merged = dict(event)
+                        merged.update(old_events[match_index])
+                        # Keep official score/player/team while retaining editorial event type and assist.
+                        merged.update({k:event[k] for k in ("minute","player","team","score") if k in event})
+                        merged_events.append(merged)
+                    else:
+                        merged_events.append(event)
+                merged_events.extend(oe for i,oe in enumerate(old_events) if i not in used)
+                record["events"] = merged_events
+            elif old and old.get("events"):
+                record["events"] = old["events"]
             candidates.append(record)
-            results.append({"id":mid,"date":date,"opponent":record["opponent"],"score":f'{record["gf"]}:{record["ga"]}',"protocol":bool(page["protocol_url"]),"lineup":len(record["lineup"]),"bench":len(record["bench"]),"events":len(record["events"])})
+            results.append({
+                "game_id":game_id,"round":p.get("round"),"date":p["date"],
+                "opponent":p["opponent"],"home":p["home"],
+                "score":f'{p["gf"]}:{p["ga"]}',
+                "lineup":len(p.get("lineup",[])),"bench":len(p.get("bench",[])),
+                "subs":len(p.get("subs",[])),"events":len(p.get("events",[])),
+                "attendance":p.get("attendance"),"referee":p.get("referee")
+            })
         except Exception as e:
-            errors.append({"url":url,"stage":"match","error":str(e)})
-        time.sleep(args.delay)
+            errors.append({"game_id":game_id,"protocol_url":protocol_url,"error":str(e)})
     merged = list(current)
     index = {m.get("id"):i for i,m in enumerate(merged)}
     for record in candidates:
         if record["id"] in index:
-            if args.apply: merged[index[record["id"]]] = record
+            if args.apply:
+                merged[index[record["id"]]] = record
         else:
             index[record["id"]] = len(merged)
             merged.append(record)
     current_ids = {m.get("id") for m in current}
     report = {
-        "generated_at":datetime.utcnow().isoformat(timespec="seconds")+"Z",
+        "generated_at":datetime.now().astimezone().isoformat(timespec="seconds"),
         "mode":"apply" if args.apply else "dry-run",
-        "discovered_match_pages":len(found),"candidate_records":len(candidates),
+        "protocol_ids_scanned":end_id-args.scan_from+1,
+        "orel_group3_protocols_found":len(found),
+        "candidate_records":len(candidates),
         "matches_added":sum(1 for x in candidates if x["id"] not in current_ids),
         "results":results,"errors":errors,
-        "safety":"MVP votes and editorial fields are preserved. Default mode never changes matches.json."
+        "safety":"Only official FNL Group 3 2026 protocols are imported. Existing MVP votes and editorial fields are preserved. Default mode never changes matches.json."
     }
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    if args.apply: MATCHES.write_text(json.dumps(merged,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    if args.apply:
+        MATCHES.write_text(json.dumps(merged,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False,indent=2))
 
 if __name__ == "__main__":
