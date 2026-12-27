@@ -639,6 +639,10 @@ def main():
             record["secondary_source"] = "https://footballprogram.narod.ru/s2025.html"
             record["source_name"] = "ФНЛ / архив программы матча"
             record["source_label"] = "МАТЧЕВЫЙ ОТЧЁТ (ФНЛ / ПРОГРАММА)"
+        elif record["date"] == "2025-09-06":
+            record["match_page_url"] = "https://fnl.pro/leon-b/matches/48869"
+        elif record["date"] == "2025-09-27":
+            record["match_page_url"] = "https://fnl.pro/leon-b/matches/48951"
         candidates.append(record)
         results.append({
             "round": int(record["stage"].split("-")[0]), "date": record["date"],
