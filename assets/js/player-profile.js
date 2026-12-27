@@ -4,7 +4,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmtDate=s=>s?new Date(s+'T00:00:00').toLocaleDateString('ru-RU'):'—';
 const age=s=>{if(!s)return '—';const b=new Date(s+'T00:00:00'),n=new Date();let a=n.getFullYear()-b.getFullYear();if(n.getMonth()<b.getMonth()||(n.getMonth()===b.getMonth()&&n.getDate()<b.getDate()))a--;return a;};
 const ageText=s=>{const n=age(s),m=n%100,d=n%10;return n+' '+(m>=11&&m<=14?'лет':d===1?'год':d>=2&&d<=4?'года':'лет');};
-const compact=n=>Number(n||0).toLocaleString('ru-RU',{maximumFractionDigits:1});
+const compact=n=>Number(n||0).toLocaleString('ru-RU',{maximumFractionDigits:2});
 const meta=(s,key,denom=s.appearances)=>{const v=s[key]??0,r=s.ranks?.[key];const a=denom>0?compact(v/denom)+'/матч':null;return (a?a+' · ':'')+(r?'#'+r:'');};
 const mainTile=(s,key,label,denom=s.appearances)=>'<div class="profile-stat-tile"><b>'+compact(s[key])+'</b><span>'+label+'</span><small>'+meta(s,key,denom)+'</small></div>';
 const mini=(s,key,label,denom=s.appearances,extra='')=>'<span class="profile-mini-stat"><b>'+compact(s[key])+'</b><span>'+label+'</span><small>'+(extra||meta(s,key,denom))+'</small></span>';
@@ -19,9 +19,9 @@ Promise.all([
  const mine=games.filter(m=>(m.lineup||[]).includes(p.id)||(m.bench||[]).includes(p.id)||(m.subs||[]).some(x=>x.team!=='opponent'&&(x.player_in===p.id||x.player_out===p.id))).sort((a,b)=>b.date.localeCompare(a.date));
  const academy=p.academy?'<span class="profile-academy-logo"><img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/afs.png" alt="Академия им. Ю.П. Сёмина"></span>':'';
  const mf=mfy?'<span class="profile-mf" tabindex="0" aria-label="МФ — молодой футболист">МФ<span class="profile-mark-tip"><b>Молодой футболист</b><br>Игрок, которому в год турнира исполняется не более 22 лет и который имеет право выступать за сборные России. В сезоне '+season+' — футболист не старше '+(season-22)+' года рождения.</span></span>':'';
- const reds=mini(s,'redCards','Красные',s.appearances,'2Ж '+compact(s.secondYellow)+' · ПР '+compact(s.directRed)+(s.ranks?.redCards?' · #'+s.ranks.redCards:''));
+ const reds=mini(s,'redCards','Красные',s.appearances,compact(s.appearances?s.redCards/s.appearances:0)+'/матч · 2Ж '+compact(s.secondYellow)+' · ПР '+compact(s.directRed)+(s.ranks?.redCards?' · #'+s.ranks.redCards:''));
  const extras='<div class="profile-mini-stats">'+
- mini(s,'squad','В заявке',s.squad)+
+ mini(s,'squad','В заявке',null)+
  mini(s,'goalActions','Результативные действия')+
  reds+
  mini(s,'ownGoals','Автоголы')+
