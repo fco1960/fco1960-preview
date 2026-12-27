@@ -4105,7 +4105,8 @@
         "team": "opponent",
         "detail": "неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2024-2024-04-21",
@@ -4361,7 +4362,8 @@
         "team": "orel",
         "score": "1:0"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2024-2024-05-05",
@@ -4648,7 +4650,8 @@
         "team": "opponent",
         "detail": "2ЖК неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2024-2024-05-19",
@@ -4869,7 +4872,8 @@
         "team": "orel",
         "score": "1:1"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2024-2024-06-01",
@@ -5064,7 +5068,8 @@
         "team": "opponent",
         "detail": "срыв перспективной атаки"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2024-2024-06-13",
@@ -5330,7 +5335,8 @@
         "team": "opponent",
         "score": "3:5"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2024-2024-07-01",
@@ -5580,7 +5586,8 @@
         "team": "opponent",
         "detail": "Неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-2-2024-2024-07-27",
@@ -5827,7 +5834,8 @@
         "team": "opponent",
         "detail": "неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2024-2024-08-11",
@@ -6029,7 +6037,8 @@
         "team": "opponent",
         "detail": "не спортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-2-2024-2024-08-25",
@@ -6264,7 +6273,8 @@
         "team": "opponent",
         "detail": "Грубая игра"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2024-2024-09-08",
@@ -6495,7 +6505,8 @@
         "team": "opponent",
         "detail": "неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2024-2024-09-22",
@@ -6755,7 +6766,8 @@
         "team": "opponent",
         "detail": "Грубая игра"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-2-2024-2024-10-13",
@@ -7017,7 +7029,8 @@
         "team": "orel",
         "score": "4:0"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2024-2024-10-27",
@@ -7288,7 +7301,8 @@
         "team": "orel",
         "detail": "Грубая игра"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2025-2025-03-29",
@@ -7552,7 +7566,8 @@
         "detail": "Неспортивное поведение"
       }
     ],
-    "opponent_id": "rodina-third-team"
+    "opponent_id": "rodina-third-team",
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2025-2025-04-12",
@@ -7844,7 +7859,8 @@
         "team": "opponent",
         "detail": "неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2025-2025-04-27",
@@ -8108,7 +8124,8 @@
         "team": "orel",
         "detail": "Срыв перспективной атаки"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2025-2025-05-10",
@@ -8349,7 +8366,8 @@
         "team": "opponent",
         "detail": "неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2025-2025-05-24",
@@ -8609,7 +8627,8 @@
         "team": "orel",
         "detail": "Грубая игра"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-2-2025-2025-06-08",
@@ -8824,7 +8843,8 @@
         "team": "opponent",
         "detail": "срыв перспективной атаки"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2025-2025-06-21",
@@ -9380,7 +9400,8 @@
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-2-2025-2025-08-09",
@@ -9634,7 +9655,8 @@
         "team": "orel",
         "detail": "2ЖК Неспортивное поведение Подпись судьи: электронная подпись верна / Логвинов Даниил / Замечания по проведению игры Нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): Нет Подпись судьи: электронная подпись верна / Логвинов Даниил / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2025 года Приложение к протоколу Дата: «16» Авг 2025 г. Команда «Орел» г. Орел Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: зеленый Цвет гетр: зеленый Номер игрока Фамилия, имя (псевдоним)"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2025-2025-08-23",
@@ -9817,7 +9839,8 @@
         "team": "orel",
         "detail": "Грубая игра"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-2-2025-2025-09-06",
@@ -10023,7 +10046,8 @@
         "team": "orel",
         "detail": "неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2025-2025-09-20",
@@ -10294,7 +10318,8 @@
         "team": "orel",
         "detail": "неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2025-2025-10-04",
@@ -10550,7 +10575,8 @@
         "team": "orel",
         "score": "5:0"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2025-2025-10-18",
@@ -10671,7 +10697,8 @@
         "team": "orel",
         "score": "5:0"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "fnl-unknown-2025-2025-11-01",
@@ -10834,7 +10861,8 @@
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
-    ]
+    ],
+    "stadium_icon": "./assets/icons1/central-stadium.png"
   },
   {
     "id": "rfs-cup-2024-54203",
