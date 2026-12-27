@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Safe FNL importer for current and historical seasons in the preview archive."""
-# Apply only after a full-season dry run has no scan, score, roster, or card-row errors.
+# Apply only after a full-season dry run has no unresolved scan, score, roster, or card-row errors.
+# Season-specific application is gated by the historic 28-match safety check.
 import argparse, json, re, sys, time, unicodedata
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
