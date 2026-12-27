@@ -3,6 +3,7 @@
 # Apply only after a full-season dry run has no unresolved scan, score, roster, or card-row errors.
 # Season-specific application is gated by the historic 28-match safety check.
 # Verified archive batch: 28 matches in season 2024; apply after complete dry-run.
+# Verified archive batch: 28 matches in season 2025, including three documented PDF-renderer fallbacks.
 import argparse, json, re, sys, time, unicodedata
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
