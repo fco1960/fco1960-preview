@@ -61,7 +61,7 @@ else if(t==="own_goal")goalLine='<span class="goal-full">АВТОГОЛ! '+score
 else if(t==="goal")goalLine='<span class="goal-full">ГОЛ! '+scoreText+' '+fullName+'!</span><span class="goal-short">ГОЛ! '+scoreText+' '+shortName+'!</span>';
 else if(t==="sub")goalLine='<b class="event-sub-in">Вышел: '+escapeHtml(playerName(e.player))+'</b><small class="event-sub-out">Ушёл: '+escapeHtml(playerName(e.player_out))+'</small>';
 else goalLine='<b>'+escapeHtml(nm)+'</b><small>'+escapeHtml(detail)+'</small>';
-return '<div class="match-event-row event-'+cls+' event-'+side(m,e.team||"orel")+'"><time class="event-minute">'+minute(e.minute)+'</time><span class="event-symbol '+cls+'">'+eventIcon+'</span><div class="event-copy">'+(isGoal?'<b class="event-goal-title">'+goalLine+'</b>':goalLine)+assistLine+earnedLine+(t==="sub"?'<small class="event-sub-out">Ушёл: '+escapeHtml(playerName(e.player_out))+'</small>':"")+'</div></div>';
+return '<div class="match-event-row event-'+cls+' event-'+side(m,e.team||"orel")+'"><time class="event-minute">'+minute(e.minute)+'</time><span class="event-symbol '+cls+'">'+eventIcon+'</span><div class="event-copy">'+(isGoal?'<b class="event-goal-title">'+goalLine+'</b>':goalLine)+assistLine+earnedLine+'</div></div>';
 }).join("")+'</div>';
 }
 function positions(m){
@@ -87,7 +87,7 @@ return '<img class="event-icon" src="./assets/icons1/'+file+'" alt="" aria-hidde
 function shield(p,m,used){
 var d=person(p.id),captain=m.captain===p.id||(!m.captain&&p.id==="ushakov"&&(m.lineup||[]).indexOf("ushakov")>=0);
 var changed=used?'<img class="event-icon" src="./assets/icons1/substitution-of.svg" alt="" aria-hidden="true">':"";
-return '<a class="pitch-player player-shield '+(p.y>82?"keeper ":"")+(captain?"captain":"")+'" href="'+("./player.html?id="+encodeURIComponent(p.id))+'" style="--x:'+p.x+'%;--y:'+p.y+'%"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i>'+(captain?'<i class="captain-mark">К</i>':"")+'<img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/'+encodeURIComponent(p.id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions">'+playerBadges(p.id,m,"actions")+'</span><b class="change-arrow">'+changed+'</b><span class="event-cards">'+playerBadges(p.id,m,"cards")+'</span></span></a>';
+return '<a class="pitch-player player-shield '+(p.y>82?"keeper ":"")+(captain?"captain ":"")+(used?"substituted":"")+'" href="'+("./player.html?id="+encodeURIComponent(p.id))+'" style="--x:'+p.x+'%;--y:'+p.y+'%"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i>'+(captain?'<i class="captain-mark">К</i>':"")+'<img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/main/assets/images/'+encodeURIComponent(p.id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions">'+playerBadges(p.id,m,"actions")+'</span><b class="change-arrow">'+changed+'</b><span class="event-cards">'+playerBadges(p.id,m,"cards")+'</span></span></a>';
 }
 function benchGroup(id){
 var groups={
