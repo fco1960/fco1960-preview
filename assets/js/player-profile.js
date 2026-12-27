@@ -16,8 +16,7 @@ Promise.all([
  const p=players.find(x=>x.id===id),stats=seasonData.players||{},eventTotals={};
  players.forEach(x=>eventTotals[x.id]={assists:0,penaltiesWon:0,goals:Number(stats[x.id]?.goals||0)});
  games.filter(m=>String(m.season)===String(season)).forEach(m=>{
-  let events=m.events||[];
-  try{const saved=JSON.parse(localStorage.getItem('ontvf-match-times-'+m.id)||'null');if(saved)events=events.map((e,i)=>{const x=Object.assign({},e);if(saved.assists&&i<saved.assists.length){if(saved.assists[i])x.assist=saved.assists[i];else delete x.assist;}if(saved.earned&&i<saved.earned.length){if(saved.earned[i])x.earned_by=saved.earned[i];else delete x.earned_by;}return x;});}catch(e){}
+  const events=m.events||[];
   events.forEach(e=>{if((e.team||"orel")==="orel"&&e.assist&&eventTotals[e.assist])eventTotals[e.assist].assists++;if((e.team||"orel")==="orel"&&e.earned_by&&eventTotals[e.earned_by])eventTotals[e.earned_by].penaltiesWon++;});
  });
  players.forEach(x=>{const t=eventTotals[x.id],base=stats[x.id]||{};t.goalActions=t.goals+t.assists;t.ranks={};});
@@ -29,9 +28,8 @@ Promise.all([
  const career={squad:0,appearances:0,starts:0,subApps:0,goals:0,assists:0,yellow:0,secondYellow:0,directRed:0,redCards:0,ownGoals:0,penaltiesWon:0,minutes:0};
  const minuteNumber=v=>{const z=String(v??"0").match(/^(\d+)(?:\+(\d*))?/);return z?Number(z[1])+Number(z[2]||0):0;};
  games.forEach(m=>{
-  let saved=null;try{saved=JSON.parse(localStorage.getItem('ontvf-match-times-'+m.id)||'null');}catch(e){}
-  const ownSubs=(m.subs||[]).map((x,i)=>Object.assign({},x,{minute:saved&&saved.subs&&saved.subs[i]?saved.subs[i]:x.minute})).filter(x=>(x.team||"orel")==="orel");
-  const careerEvents=(m.events||[]).map((e,i)=>{const x=Object.assign({},e,{minute:saved&&saved.events&&saved.events[i]?saved.events[i]:e.minute});if(saved&&saved.assists&&i<saved.assists.length){if(saved.assists[i])x.assist=saved.assists[i];else delete x.assist;}if(saved&&saved.earned&&i<saved.earned.length){if(saved.earned[i])x.earned_by=saved.earned[i];else delete x.earned_by;}return x;});
+  const ownSubs=(m.subs||[]).filter(x=>(x.team||"orel")==="orel");
+  const careerEvents=m.events||[];
   const starters=new Set(m.lineup||[]);
   const listed=new Set([...(m.lineup||[]),...(m.bench||[])]);ownSubs.forEach(x=>{if(x.player_in)listed.add(x.player_in);if(x.player_out)listed.add(x.player_out);});if(listed.has(p.id))career.squad++;
   const played=new Set(starters);
@@ -46,7 +44,7 @@ Promise.all([
    const start=started?0:(ins.length?Math.min.apply(null,ins):0);
    const red=careerEvents.filter(e=>(e.team||"orel")==="orel"&&e.player===pid&&(e.type==="red"||e.type==="second_yellow")).map(e=>minuteNumber(e.minute));
    const possibleEnds=outs.concat(red).filter(x=>x>=start);
-   const end=possibleEnds.length?Math.min.apply(null,possibleEnds):minuteNumber(saved&&saved.fulltime?saved.fulltime:(m.fulltime_minute||"90"));
+   const end=possibleEnds.length?Math.min.apply(null,possibleEnds):minuteNumber(m.fulltime_minute||"90");
    career.minutes+=Math.max(0,end-start);
   });
   careerEvents.forEach(e=>{
