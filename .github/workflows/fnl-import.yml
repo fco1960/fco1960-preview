@@ -33,6 +33,9 @@ on:
         default: "0"
   schedule:
     - cron: "23 5 * * *"
+concurrency:
+  group: fnl-import-${{ github.ref }}
+  cancel-in-progress: false
 permissions:
   contents: write
   pages: write
@@ -97,10 +100,18 @@ jobs:
         run: python scripts/rebuild_2026_stats.py --season "${{ steps.importer.outputs.season }}"
       - name: Commit imported matches
         if: env.APPLY == 'true'
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "Import verified FNL match data"
-          file_pattern: data/matches.json data/seasons/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/matches.json data/seasons/
+          if git diff --cached --quiet; then
+            echo "No match or season-stat changes to commit."
+            exit 0
+          fi
+          git commit -m "Import verified FNL match data"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
   deploy:
     needs: import
     if: needs.import.outputs.applied == 'true' && needs.import.outputs.changed == 'true'
