@@ -11997,6 +11997,11 @@
     ],
     "subs": [
       {
+        "minute": "44",
+        "player_in": "merkulov",
+        "player_out": "Евгений Рагулькин"
+      },
+      {
         "minute": "62",
         "player_in": "Сергей Лузин",
         "player_out": "Сергей Полосин"
