@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/import_fnl_2026.py'
+      - 'scripts/probe_fnl_sources.py'
       - 'scripts/requirements-fnl.txt'
       - '.github/workflows/fnl-import.yml'
   workflow_dispatch:
