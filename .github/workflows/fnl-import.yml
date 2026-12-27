@@ -26,6 +26,9 @@ permissions:
 jobs:
   import:
     runs-on: ubuntu-latest
+    env:
+      APPLY: ${{ (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && github.event.head_commit.message == 'Apply FNL import now') }}
+      LIMIT: ${{ inputs.limit || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,9 +39,6 @@ jobs:
       - name: Probe FNL data endpoints
         run: python scripts/probe_fnl_sources.py
       - name: Run importer
-        env:
-          APPLY: ${{ github.event_name == 'workflow_dispatch' && inputs.apply == 'true' }}
-          LIMIT: ${{ inputs.limit || '0' }}
         run: |
           if [ "$APPLY" = "true" ]; then
             python scripts/import_fnl_2026.py --apply --limit "$LIMIT"
@@ -53,7 +53,7 @@ jobs:
           path: data/import-pilot/
           if-no-files-found: warn
       - name: Rebuild season 2026 player stats
-        if: github.event_name == 'workflow_dispatch' && inputs.apply == 'true'
+        if: env.APPLY == 'true'
         run: python scripts/rebuild_2026_stats.py
       - name: Commit imported matches
         if: github.event_name == 'workflow_dispatch' && inputs.apply == 'true'
