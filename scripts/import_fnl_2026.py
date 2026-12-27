@@ -99,14 +99,17 @@ def parse_page(url):
             if "2fnl.com" in href and "/proto/" in href and "game_id=" in href:
                 proto = href
                 break
+    page_id = url.rstrip("/").split("/")[-1]
+    if not proto:
+        proto = "https://api.2fnl.com/v1.2/proto/?game_id=" + page_id + "&type=get"
     return {
-        "source": url, "fnl_match_id": url.rstrip("/").split("/")[-1],
+        "source": url, "fnl_match_id": page_id,
         "date": find_date(all_text), "opponent": norm(opponent),
         "home": home, "gf": gf, "ga": ga,
         "round": int(rm.group(1)) if rm else None,
         "attendance": int(re.sub(r"\D", "", am.group(1))) if am else None,
         "referee": norm(ref.group(1)).split("[")[0] if ref else None,
-        "protocol_url": proto, "page_text": text
+        "protocol_url": proto, "page_text": all_text, "title": title
     }
 
 def parse_pdf(url, players):
@@ -192,7 +195,7 @@ def main():
             page = parse_page(url)
             if not page["opponent"] or page["gf"] is None or page["ga"] is None:
                 continue
-            if not re.search(r"ор[её]л", page["page_text"], re.I):
+            if not re.search(r"ор[её]л", page["page_text"] + " " + page.get("title", ""), re.I):
                 continue
             protocol = {}
             if page["protocol_url"]:
