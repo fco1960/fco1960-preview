@@ -423,5 +423,20 @@
     "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B9%20%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B2",
     "transfermarkt_label": "Найти игрока",
     "position_group": "Нападающие"
+  },
+  {
+    "id": "izotov_pavel",
+    "name": "Павел Изотов",
+    "first_name": "Павел",
+    "last_name": "Изотов",
+    "number": null,
+    "birthdate": null,
+    "height": null,
+    "weight": null,
+    "position": "Позиция уточняется",
+    "position_group": "",
+    "academy": false,
+    "active": false,
+    "status": "В аренде с лета 2026"
   }
 ]

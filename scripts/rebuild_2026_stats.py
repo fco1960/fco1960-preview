@@ -10,6 +10,9 @@ SEASON=ap.parse_args().season
 MATCHES=json.loads((ROOT/"data/matches.json").read_text(encoding="utf-8"))
 PLAYERS=json.loads((ROOT/"data/players.json").read_text(encoding="utf-8"))
 player_ids=[p["id"] for p in PLAYERS]
+ALIASES={"Изотов Павел Александрович":"izotov_pavel"}
+def canonical(value):
+    return ALIASES.get(value,value)
 totals={pid:{k:0 for k in ("squad","appearances","starts","subApps","goals","assists","yellow","secondYellow","directRed","ownGoals","minutes","goalActions","redCards")} for pid in player_ids}
 
 def minute(value):
@@ -19,17 +22,17 @@ def minute(value):
 for match in MATCHES:
     if str(match.get("season",""))!=str(SEASON):
         continue
-    lineup=set(match.get("lineup") or [])
-    bench=set(match.get("bench") or [])
+    lineup={canonical(x) for x in (match.get("lineup") or [])}
+    bench={canonical(x) for x in (match.get("bench") or [])}
     subs=match.get("subs") or []
     events=match.get("events") or []
     for pid in player_ids:
-        in_squad=pid in lineup or pid in bench or any(s.get("player_in")==pid for s in subs)
+        in_squad=pid in lineup or pid in bench or any(canonical(s.get("player_in"))==pid for s in subs)
         if in_squad:
             totals[pid]["squad"]+=1
         started=pid in lineup
-        entered=[s for s in subs if s.get("player_in")==pid]
-        exited=[s for s in subs if s.get("player_out")==pid]
+        entered=[s for s in subs if canonical(s.get("player_in"))==pid]
+        exited=[s for s in subs if canonical(s.get("player_out"))==pid]
         appeared=started or bool(entered)
         if started:
             totals[pid]["starts"]+=1
@@ -42,7 +45,7 @@ for match in MATCHES:
             end_min=min(later_exits) if later_exits else 90
             totals[pid]["minutes"]+=max(0,end_min-start_min)
     for event in events:
-        pid=event.get("player")
+        pid=canonical(event.get("player"))
         if pid not in totals or event.get("team","orel")!="orel":
             continue
         kind=event.get("type")
@@ -56,7 +59,7 @@ for match in MATCHES:
             totals[pid]["secondYellow"]+=1
         elif kind=="red":
             totals[pid]["directRed"]+=1
-        assist=event.get("assist")
+        assist=canonical(event.get("assist"))
         if assist in totals:
             totals[assist]["assists"]+=1
 

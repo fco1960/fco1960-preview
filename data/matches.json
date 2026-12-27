@@ -479,12 +479,12 @@
       "kiselev_aleksey",
       "oshkin",
       "merkulov",
-      "Изотов Павел Александрович"
+      "izotov_pavel"
     ],
     "subs": [
       {
         "minute": "76",
-        "player_in": "Изотов Павел Александрович",
+        "player_in": "izotov_pavel",
         "player_out": "arsentjev"
       },
       {
@@ -562,7 +562,7 @@
     ],
     "bench": [
       "averkiev",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "kiselev_aleksey",
       "merkulov",
       "oshkin",
@@ -577,7 +577,7 @@
       },
       {
         "minute": "68",
-        "player_in": "Изотов Павел Александрович",
+        "player_in": "izotov_pavel",
         "player_out": "arsentjev"
       },
       {
@@ -712,7 +712,7 @@
     "bench": [
       "zemskov",
       "merkulov",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "kiselev_aleksey",
       "polyakov_dmitry",
       "khmelevskoy",
@@ -723,7 +723,7 @@
     "subs": [
       {
         "minute": "81",
-        "player_in": "Изотов Павел Александрович",
+        "player_in": "izotov_pavel",
         "player_out": "borisov_georgiy"
       },
       {
@@ -798,7 +798,7 @@
       "yakushin",
       "nabatov",
       "borisov_georgiy",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "bugaenko"
     ],
     "bench": [
@@ -824,7 +824,7 @@
       {
         "minute": "74",
         "player_in": "oshkin",
-        "player_out": "Изотов Павел Александрович"
+        "player_out": "izotov_pavel"
       },
       {
         "minute": "74",
@@ -938,7 +938,7 @@
       "yakushin",
       "nabatov",
       "borisov_georgiy",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "bugaenko"
     ],
     "bench": [
@@ -962,7 +962,7 @@
       {
         "minute": "78",
         "player_in": "oshkin",
-        "player_out": "Изотов Павел Александрович"
+        "player_out": "izotov_pavel"
       },
       {
         "minute": "89",
@@ -1050,7 +1050,7 @@
       "ushakov",
       "yakushin",
       "borisov_georgiy",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "bugaenko"
     ],
     "bench": [
@@ -1173,7 +1173,7 @@
       "oshkin",
       "arsentjev",
       "borisov_georgiy",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "bugaenko"
     ],
     "bench": [
@@ -1247,7 +1247,7 @@
       {
         "minute": "37",
         "type": "yellow",
-        "player": "Изотов Павел Александрович",
+        "player": "izotov_pavel",
         "team": "orel",
         "detail": "срыв перспективной атаки"
       },
@@ -1261,7 +1261,7 @@
       {
         "minute": "62",
         "type": "yellow",
-        "player": "Изотов Павел Александрович",
+        "player": "izotov_pavel",
         "team": "orel",
         "detail": "Грубая игра"
       },
@@ -1402,7 +1402,7 @@
       "nabatov",
       "arsentjev",
       "oshkin",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "bugaenko"
     ],
     "bench": [
@@ -1420,7 +1420,7 @@
       {
         "minute": "67",
         "player_in": "borisov_georgiy",
-        "player_out": "Изотов Павел Александрович"
+        "player_out": "izotov_pavel"
       },
       {
         "minute": "67",
@@ -1555,7 +1555,7 @@
       "borisov_georgiy",
       "oshkin",
       "arsentjev",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "bugaenko"
     ],
     "bench": [
@@ -1575,7 +1575,7 @@
       {
         "minute": "69",
         "player_in": "tsygankov",
-        "player_out": "Изотов Павел Александрович"
+        "player_out": "izotov_pavel"
       },
       {
         "minute": "85",
@@ -1653,7 +1653,7 @@
     "bench": [
       "zemskov",
       "kotov2002",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "kiselev_aleksey",
       "leonov",
       "borisov_georgiy",
@@ -1663,7 +1663,7 @@
     "subs": [
       {
         "minute": "28",
-        "player_in": "Изотов Павел Александрович",
+        "player_in": "izotov_pavel",
         "player_out": "pyatin"
       },
       {
@@ -1777,7 +1777,7 @@
       "yakushin",
       "nabatov",
       "oshkin",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "arsentjev",
       "fateev"
     ],
@@ -1799,7 +1799,7 @@
       {
         "minute": "66",
         "player_in": "bugaenko",
-        "player_out": "Изотов Павел Александрович"
+        "player_out": "izotov_pavel"
       },
       {
         "minute": "90+",
@@ -1869,7 +1869,7 @@
       {
         "minute": "72",
         "type": "yellow",
-        "player": "Изотов Павел Александрович",
+        "player": "izotov_pavel",
         "team": "orel",
         "detail": "грубая игра"
       },
@@ -1927,7 +1927,7 @@
       "yakushin",
       "oshkin",
       "arsentjev",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "fateev"
     ],
     "bench": [
@@ -1945,7 +1945,7 @@
       {
         "minute": "57",
         "player_in": "borisov_georgiy",
-        "player_out": "Изотов Павел Александрович"
+        "player_out": "izotov_pavel"
       },
       {
         "minute": "75",
@@ -2056,7 +2056,7 @@
       "nabatov",
       "yakushin",
       "oshkin",
-      "Изотов Павел Александрович",
+      "izotov_pavel",
       "arsentjev",
       "bugaenko"
     ],
@@ -2072,7 +2072,7 @@
       {
         "minute": "46",
         "player_in": "borisov_georgiy",
-        "player_out": "Изотов Павел Александрович"
+        "player_out": "izotov_pavel"
       },
       {
         "minute": "52",
@@ -2121,7 +2121,7 @@
       {
         "minute": "73",
         "type": "yellow",
-        "player": "Изотов Павел Александрович",
+        "player": "izotov_pavel",
         "team": "orel",
         "detail": "Неспортивное поведение"
       },
@@ -2198,7 +2198,7 @@
       "bugaenko",
       "agakhanov",
       "pyatin",
-      "Изотов Павел Александрович"
+      "izotov_pavel"
     ],
     "subs": [
       {
@@ -2213,7 +2213,7 @@
       },
       {
         "minute": "57",
-        "player_in": "Изотов Павел Александрович",
+        "player_in": "izotov_pavel",
         "player_out": "borisov_georgiy"
       },
       {
@@ -3122,7 +3122,9 @@
         "team": "opponent",
         "detail": "Неспортивное поведение"
       }
-    ]
+    ],
+    "attendance": 0,
+    "attendance_status": "closed_to_spectators"
   },
   {
     "id": "fnl-unknown-2026-2026-09-12",
