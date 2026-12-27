@@ -429,14 +429,16 @@
     "name": "Павел Изотов",
     "first_name": "Павел",
     "last_name": "Изотов",
-    "number": null,
-    "birthdate": null,
-    "height": null,
-    "weight": null,
-    "position": "Позиция уточняется",
-    "position_group": "",
+    "number": 11,
+    "birthdate": "2005-06-30",
+    "height": 190,
+    "weight": 80,
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
     "academy": false,
     "active": false,
-    "status": "В аренде с лета 2026"
+    "status": "В аренде с лета 2026",
+    "transfermarkt": "https://matchtv.ru/athlete/pavel-izotov",
+    "transfermarkt_label": "Профиль игрока"
   }
 ]
