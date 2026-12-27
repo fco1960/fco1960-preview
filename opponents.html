@@ -1,5 +1,44 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#092818"><title>Соперники · ОНТВФ</title><link rel="stylesheet" href="./assets/css/portal.css"></head><body><div class="portal">
-<header class="topbar wrap"><a class="brand" href="./index.html"><img src="./assets/icons1/fc-orel-logo.svg" alt="Орёл"><span><b>ОРЁЛ</b><small>ОНТВФ · независимое фанатское медиа</small></span></a><nav><a href="./team.html">Команда</a><a href="./matches.html">Матчи</a><a href="./history.html">История</a><a href="./stats.html">Статистика</a></nav><a class="telegram" href="https://t.me/eagles_in_Orel" target="_blank" rel="noopener">Telegram ↗</a></header>
-<main class="subpage wrap"><div class="eyebrow">ОНТВФ · Орлы не только во Франкфурте</div><h1 class="subpage-title">Соперники</h1><p class="lead">Реестр соперников связывает разные названия команд с матчами и сезонами.</p><div class="simple-list"><a href="./match-rodina-3.html"><b>«Родина-3»</b><span>Москва · 1 матч в демонстрационной базе →</span></a><a href="./match-2drots.html"><b>2DROTS</b><span>Москва · 1 матч в демонстрационной базе →</span></a></div><p class="source-note">Список неполный и будет расширяться вместе с архивом.</p></main>
-<footer><div class="wrap foot"><b>© ОНТВФ · «Орлы не только во Франкфурте»</b><span><a href="./index.html">На главную</a> · <a href="https://t.me/eagles_in_Orel">Telegram</a></span></div></footer></div></body></html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#092818">
+<title>Соперники и история встреч · ОНТВФ</title>
+<link rel="stylesheet" href="./assets/css/portal.css">
+<style>
+.opponents-list{display:grid;gap:12px;margin:28px 0}
+.opponent-card{background:#fff;border:1px solid #e1e9e3;border-radius:12px;padding:16px 18px}
+.opponent-card summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
+.opponent-card summary::-webkit-details-marker{display:none}
+.opponent-name{font-weight:800;font-size:17px;color:#123b27}
+.opponent-meta{display:block;color:#65766a;font-size:12px;margin-top:4px}
+.opponent-score{text-align:right;font-weight:800;color:#123b27;white-space:nowrap}
+.opponent-score small{display:block;color:#65766a;font-weight:500;font-size:11px}
+.opponent-alias{font-size:12px;color:#65766a;margin:10px 0 0}
+.opponent-games{border-top:1px solid #e8eee9;margin-top:14px;padding-top:8px}
+.opponent-game{display:grid;grid-template-columns:82px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #edf1ee;text-decoration:none;color:inherit}
+.opponent-game time,.opponent-game small{font-size:11px;color:#6c7c70}
+.opponent-game b{display:block;font-size:13px}
+.opponent-game strong{white-space:nowrap}
+.opponents-search{width:100%;max-width:460px;padding:12px 14px;border:1px solid #cbd8ce;border-radius:8px;font:inherit}
+@media(max-width:560px){.opponent-card{padding:13px}.opponent-game{grid-template-columns:68px minmax(0,1fr) auto;gap:7px}.opponent-name{font-size:15px}}
+</style>
+</head>
+<body><div class="portal">
+<header class="topbar wrap">
+<a class="brand" href="./index.html"><img src="./assets/icons1/fc-orel-logo.svg" alt="Орёл"><span><b>ОРЁЛ</b><small>ОНТВФ · независимое фанатское медиа</small></span></a>
+<nav><a href="./team.html">Команда</a><a href="./matches.html">Матчи</a><a href="./opponents.html" aria-current="page">Соперники</a><a href="./cups.html">Кубки</a><a href="./history.html">История</a><a href="./stats.html">Статистика</a><a href="./records.html">Рекорды</a></nav>
+<a class="telegram" href="https://t.me/eagles_in_Orel" target="_blank" rel="noopener">Telegram ↗</a>
+</header>
+<main class="subpage wrap">
+<div class="eyebrow">ОНТВФ · АРХИВ СОПЕРНИКОВ</div>
+<h1 class="subpage-title">Соперники</h1>
+<p class="lead">История встреч с командами: результаты, баланс побед и голов, архивные названия и ссылки на протоколы.</p>
+<div class="records-summary" id="opponents-summary"><div class="record-stat"><b>—</b><span>соперников</span></div><div class="record-stat"><b>—</b><span>матчей</span></div></div>
+<p><input class="opponents-search" id="opponents-search" type="search" placeholder="Найти соперника…"></p>
+<div class="opponents-list" id="opponents-list"><p>Загружаем архив соперников…</p></div>
+<p class="source-note">Матчи группируются по устойчивому идентификатору команды. Если соперник менял название, его прежнее имя показано как исторический вариант.</p>
+</main>
+<footer><div class="wrap foot"><b>© ОНТВФ · «Орлы не только во Франкфурте»</b><span><a href="./index.html">На главную</a> · <a href="https://t.me/eagles_in_Orel">Telegram</a></span></div></footer>
+</div><script src="./assets/js/opponents.js"></script></body></html>
