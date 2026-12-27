@@ -18,6 +18,8 @@ REPORT = ROOT / "data/import-pilot/fnl-2026-latest.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ONTVF-FNL-Importer/1.0)"}
 BACKFILL_IDS_2026 = [49160,49611,49619,49623,49634,49637,49650,49659,49664,49670,49680,49688,49694,49705,49709,49723,49727,49738,49744,49753,49762,49768,49773,49785,49791,49799,49812,49814,49826,49829]
 HISTORIC_PROTOCOL_RANGES = {2024: (47000, 48499), 2025: (48000, 49159)}
+HISTORIC_EXTRA_IDS = {2024: [], 2025: [48516]}
+EXPECTED_HISTORIC_MATCHES = {2024: 28, 2025: 28}
 MATCH_RE = re.compile(r"/leon-b/matches/(\d+)")
 PROTO_RE = re.compile(r"https?://(?:api(?:-2a)?\.2fnl\.com)/v\d+(?:\.\d+)?/proto/\?[^\"'<> ]*game_id=\d+[^\"'<> ]*", re.I)
 MONTHS = {"янв":1,"фев":2,"мар":3,"апр":4,"мая":5,"май":5,"июн":6,"июл":7,"авг":8,"сен":9,"окт":10,"ноя":11,"дек":12}
@@ -415,7 +417,7 @@ def main():
         ids = discover_recent_ids()
     elif season in HISTORIC_PROTOCOL_RANGES:
         first_id, last_id = HISTORIC_PROTOCOL_RANGES[season]
-        ids = list(range(first_id, last_id + 1))
+        ids = sorted(set(range(first_id, last_id + 1)) | set(HISTORIC_EXTRA_IDS.get(season, [])))
     elif season == 2026:
         ids = list(BACKFILL_IDS_2026)
     else:
@@ -546,6 +548,16 @@ def main():
     report_path = ROOT / f"data/import-pilot/fnl-{season}-latest.json"
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    if args.apply and season in EXPECTED_HISTORIC_MATCHES:
+        expected = EXPECTED_HISTORIC_MATCHES[season]
+        keys = [(r.get("date"), norm_name(r.get("opponent"))) for r in candidates]
+        duplicates = sorted({k for k in keys if keys.count(k) > 1})
+        if len(candidates) != expected or scan_failures or errors or duplicates:
+            raise SystemExit(
+                f"Отмена записи: сезон {season}, кандидатов {len(candidates)}/{expected}, "
+                f"ошибок сканирования {len(scan_failures)}, ошибок протокола {len(errors)}, "
+                f"дубликатов {len(duplicates)}. matches.json не изменён."
+            )
     if args.apply:
         MATCHES.write_text(json.dumps(merged,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False,indent=2))
