@@ -13,7 +13,16 @@ Promise.all([
  fetch('./data/matches.json').then(r=>r.json()),
  fetch('./data/seasons/2026-player-stats.json').then(r=>r.json())
 ]).then(([players,games,seasonData])=>{
- const p=players.find(x=>x.id===id),s=seasonData.players?.[id];
+ const p=players.find(x=>x.id===id),stats=seasonData.players||{},eventTotals={};
+ players.forEach(x=>eventTotals[x.id]={assists:0,penaltiesWon:0,goals:Number(stats[x.id]?.goals||0)});
+ games.filter(m=>String(m.season)===String(season)).forEach(m=>{
+  let events=m.events||[];
+  try{const saved=JSON.parse(localStorage.getItem('ontvf-match-times-'+m.id)||'null');if(saved)events=events.map((e,i)=>Object.assign({},e,{assist:saved.assists?.[i]||e.assist,earned_by:saved.earned?.[i]||e.earned_by}));}catch(e){}
+  events.forEach(e=>{if(e.assist&&eventTotals[e.assist])eventTotals[e.assist].assists++;if(e.earned_by&&eventTotals[e.earned_by])eventTotals[e.earned_by].penaltiesWon++;});
+ });
+ players.forEach(x=>{const t=eventTotals[x.id],base=stats[x.id]||{};t.goalActions=t.goals+t.assists;t.ranks={};});
+ ['assists','goalActions','penaltiesWon'].forEach(k=>{const vals=players.map(x=>eventTotals[x.id][k]);players.forEach(x=>eventTotals[x.id].ranks[k]=1+vals.filter(v=>v>eventTotals[x.id][k]).length);});
+ const s=Object.assign({},stats[id]||{},eventTotals[id]||{});s.ranks=Object.assign({},stats[id]?.ranks||{},eventTotals[id]?.ranks||{});
  if(!p){root.innerHTML='<div class="eyebrow">ОНТВФ · ПРОФИЛЬ ИГРОКА</div><h1>Игрок не найден</h1><a class="text-link" href="./matches.html">← К матчам</a>';return;}
  const mfy=p.birthdate&&Number(p.birthdate.slice(0,4))>=season-22;
  const mine=games.filter(m=>(m.lineup||[]).includes(p.id)||(m.subs||[]).some(x=>x.team!=='opponent'&&(x.player_in===p.id||x.player_out===p.id))).sort((a,b)=>b.date.localeCompare(a.date));
