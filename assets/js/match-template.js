@@ -18,8 +18,8 @@ podzolkov:["Захар","Подзолков",0],potapov:["Савва","Пота�
 chernyakov:["Даниил","Черняков",0],ivashov:["Матвей","Ивашов",0],grigoriev:["Даниил","Григорьев",0],gorbenko:["Сергей","Горбенко",0],kononenko:["Никита","Кононенко",0]
 };
 function person(id){var p=PLAYER[id];return p?{first:p[0],last:p[1],num:p[2]}:{first:"",last:String(id||"").replace(/_/g," "),num:""};}
-function playerName(id){var p=person(id);if(p.first||PLAYER[id])return (p.first+" "+p.last).trim()||"Игрок";var raw=String(id||"").trim().split(/\s+/);if(raw.length>=2)return raw[1]+" "+raw[0];return raw[0]||"Игрок";}
-function playerSurname(id){var p=PLAYER[id];if(p)return p[1];var raw=String(id||"").trim().split(/\s+/);return raw[0]||"Игрок";}
+function playerName(id){var p=person(id);if(p.first||PLAYER[id])return (p.first+" "+p.last).trim()||"Игрок";var raw=String(id||"").trim().split(/\s+/);if(raw.length===2)return raw[0]+" "+raw[1];if(raw.length>=3)return raw[1]+" "+raw[0];return raw[0]||"Игрок";}
+function playerSurname(id){var p=PLAYER[id];if(p)return p[1];var raw=String(id||"").trim().split(/\s+/);return (raw.length===2?raw[1]:raw[0])||"Игрок";}
 function fmtDate(d){if(!d)return "";var p=d.split("-");return p[2]+"."+p[1]+"."+p[0];}
 function minute(v){var s=String(v==null?"":v);return /′$/.test(s)||/\+$/.test(s)?s:s+"′";}
 function escapeHtml(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}

@@ -249,8 +249,8 @@
     "protocol_url": "https://www.rfs.ru/cup/tournament/match/57074",
     "match_page_url": "https://www.rfs.ru/cup/tournament/match/57074",
     "import_source": "rfs_cup_2026_2027",
-    "protocol_completeness": "official_full_protocol_linked",
-    "local_detail_status": "fully_transcribed"
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol"
   },
   {
     "id": "metallurg-2026-10-24",
@@ -10858,8 +10858,129 @@
     "detail": "./match-template.html?id=rfs-cup-2024-54203",
     "url": "./match-template.html?id=rfs-cup-2024-54203",
     "import_source": "rfs_cup_2024_2025",
-    "protocol_completeness": "official_full_protocol_linked",
-    "local_detail_status": "source_link_only"
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
+    "lineup": [
+      "zemskov",
+      "kopylov",
+      "khmelevskoy",
+      "Семен Черепанов",
+      "Иван Ставцев",
+      "Максим Тарасов",
+      "Артем Лукша",
+      "Сергей Петерсон",
+      "Иван Щербаков",
+      "borisov_georgiy",
+      "Максим Ставцев"
+    ],
+    "bench": [
+      "kotov2002",
+      "Евгений Мерцалов",
+      "Сергей Лузин",
+      "Данил Кузьмин",
+      "merkulov",
+      "Никита Фрасинюк",
+      "Максим Дмитриев"
+    ],
+    "subs": [
+      {
+        "minute": "54",
+        "player_in": "Владислав Игнатенко",
+        "player_out": "Даниил Павлов",
+        "team": "opponent"
+      },
+      {
+        "minute": "54",
+        "player_in": "Дмитрий Савин",
+        "player_out": "Данила Князев",
+        "team": "opponent"
+      },
+      {
+        "minute": "63",
+        "player_in": "Дмитрий Малыхин",
+        "player_out": "Роман Изотов",
+        "team": "opponent"
+      },
+      {
+        "minute": "63",
+        "player_in": "Иван Матюшенко",
+        "player_out": "Эмрах Набатов",
+        "team": "opponent"
+      },
+      {
+        "minute": "73",
+        "player_in": "Максим Дмитриев",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "77",
+        "player_in": "Радий Ямлиханов",
+        "player_out": "Сергей Чибисов",
+        "team": "opponent"
+      },
+      {
+        "minute": "80",
+        "player_in": "merkulov",
+        "player_out": "Максим Ставцев"
+      },
+      {
+        "minute": "87",
+        "player_in": "Данил Кузьмин",
+        "player_out": "Максим Тарасов"
+      },
+      {
+        "minute": "87",
+        "player_in": "Сергей Лузин",
+        "player_out": "Артем Лукша"
+      }
+    ],
+    "events": [
+      {
+        "minute": "51",
+        "type": "goal",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "78",
+        "type": "goal",
+        "player": "Максим Тарасов",
+        "team": "orel",
+        "assist": "Максим Дмитриев",
+        "score": "0:2"
+      },
+      {
+        "minute": "4",
+        "type": "yellow",
+        "player": "Сергей Чибисов",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "39",
+        "type": "yellow",
+        "player": "Сергей Петерсон",
+        "team": "orel"
+      },
+      {
+        "minute": "40",
+        "type": "yellow",
+        "player": "Данила Князев",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "45",
+        "type": "yellow",
+        "player": "Дмитрий Копылов",
+        "team": "orel"
+      }
+    ],
+    "coach": "Евгений Поляков",
+    "formation": "4–4–2",
+    "notes": "Составы, запасные, замены, голы и доступные дисциплинарные события перенесены из официального протокола РФС.",
+    "protocol_transcription_source": "https://www.rfs.ru/match/54203"
   },
   {
     "id": "rfs-cup-2024-54225",
@@ -10883,8 +11004,167 @@
     "detail": "./match-template.html?id=rfs-cup-2024-54225",
     "url": "./match-template.html?id=rfs-cup-2024-54225",
     "import_source": "rfs_cup_2024_2025",
-    "protocol_completeness": "official_full_protocol_linked",
-    "local_detail_status": "source_link_only"
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
+    "lineup": [
+      "zemskov",
+      "khmelevskoy",
+      "Семен Черепанов",
+      "kopylov",
+      "Сергей Петерсон",
+      "borisov_georgiy",
+      "Иван Ставцев",
+      "Иван Щербаков",
+      "Максим Тарасов",
+      "Артем Лукша",
+      "Максим Ставцев"
+    ],
+    "bench": [
+      "kotov2002",
+      "Евгений Мерцалов",
+      "Дмитрий Мироненко",
+      "Данил Кузьмин",
+      "merkulov",
+      "Максим Дмитриев",
+      "Никита Фрасинюк"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "merkulov",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "46",
+        "player_in": "Максим Дмитриев",
+        "player_out": "Иван Ставцев"
+      },
+      {
+        "minute": "64",
+        "player_in": "Дмитрий Шилов",
+        "player_out": "Кирилл Гордеев",
+        "team": "opponent"
+      },
+      {
+        "minute": "64",
+        "player_in": "Данила Матвевнин",
+        "player_out": "Александр Канищев",
+        "team": "opponent"
+      },
+      {
+        "minute": "70",
+        "player_in": "Богдан Кузьменко",
+        "player_out": "Илья Визнович",
+        "team": "opponent"
+      },
+      {
+        "minute": "87",
+        "player_in": "Евгений Мерцалов",
+        "player_out": "Артем Лукша"
+      },
+      {
+        "minute": "87",
+        "player_in": "Никита Фрасинюк",
+        "player_out": "Максим Тарасов"
+      },
+      {
+        "minute": "87",
+        "player_in": "Данил Кузьмин",
+        "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "90",
+        "player_in": "Тимофей Костенко",
+        "player_out": "Илья Винников",
+        "team": "opponent"
+      },
+      {
+        "minute": "90",
+        "player_in": "Денис Белобаев",
+        "player_out": "Илья Винников",
+        "team": "opponent"
+      }
+    ],
+    "events": [
+      {
+        "minute": "25",
+        "type": "goal",
+        "player": "Никита Пономарев",
+        "team": "opponent",
+        "assist": "Арсений Прокуроров",
+        "score": "0:1"
+      },
+      {
+        "minute": "37",
+        "type": "goal",
+        "player": "Илья Винников",
+        "team": "opponent",
+        "assist": "Николай Бояркин",
+        "score": "0:2"
+      },
+      {
+        "minute": "61",
+        "type": "goal",
+        "player": "Иван Ставцев",
+        "team": "orel",
+        "assist": "Максим Тарасов",
+        "score": "1:2"
+      },
+      {
+        "minute": "62",
+        "type": "goal",
+        "player": "Максим Дмитриев",
+        "team": "orel",
+        "assist": "Максим Тарасов",
+        "score": "2:2"
+      },
+      {
+        "minute": "75",
+        "type": "goal",
+        "player": "merkulov",
+        "team": "orel",
+        "assist": "Максим Дмитриев",
+        "score": "3:2"
+      },
+      {
+        "minute": "76",
+        "type": "goal",
+        "player": "merkulov",
+        "team": "orel",
+        "assist": "Артем Лукша",
+        "score": "4:2"
+      },
+      {
+        "minute": "39",
+        "type": "yellow",
+        "player": "Иван Щербаков",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "42",
+        "type": "yellow",
+        "player": "Сергей Петерсон",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "53",
+        "type": "yellow",
+        "player": "Александр Канищев",
+        "team": "opponent"
+      },
+      {
+        "minute": "85",
+        "type": "yellow",
+        "player": "Дмитрий Шилов",
+        "team": "opponent"
+      }
+    ],
+    "coach": "Евгений Поляков",
+    "formation": "4–4–2",
+    "notes": "Составы, запасные, замены, голы и дисциплинарные события перенесены из официального протокола РФС.",
+    "protocol_transcription_source": "https://www.rfs.ru/cup/tournament/match/54225"
   },
   {
     "id": "rfs-cup-2024-54247",
@@ -10908,8 +11188,118 @@
     "detail": "./match-template.html?id=rfs-cup-2024-54247",
     "url": "./match-template.html?id=rfs-cup-2024-54247",
     "import_source": "rfs_cup_2024_2025",
-    "protocol_completeness": "official_full_protocol_linked",
-    "local_detail_status": "source_link_only"
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
+    "lineup": [
+      "zemskov",
+      "kopylov",
+      "khmelevskoy",
+      "Семен Черепанов",
+      "Данил Кузьмин",
+      "borisov_georgiy",
+      "Артем Лукша",
+      "Иван Щербаков",
+      "Иван Ставцев",
+      "Максим Тарасов",
+      "Максим Дмитриев"
+    ],
+    "bench": [
+      "kotov2002",
+      "Евгений Мерцалов",
+      "Дмитрий Мироненко",
+      "Сергей Лузин",
+      "merkulov",
+      "Никита Красов",
+      "Максим Ставцев"
+    ],
+    "subs": [
+      {
+        "minute": "19",
+        "player_in": "Иван Мокшин",
+        "player_out": "Никита Капленко",
+        "team": "opponent"
+      },
+      {
+        "minute": "46",
+        "player_in": "Данил Кузьмин",
+        "player_out": "Руслан Чобанов",
+        "team": "opponent"
+      },
+      {
+        "minute": "68",
+        "player_in": "merkulov",
+        "player_out": "Данил Кузьмин"
+      },
+      {
+        "minute": "68",
+        "player_in": "Дмитрий Мироненко",
+        "player_out": "kopylov"
+      },
+      {
+        "minute": "76",
+        "player_in": "Максим Ставцев",
+        "player_out": "borisov_georgiy"
+      }
+    ],
+    "events": [
+      {
+        "minute": "14",
+        "type": "goal",
+        "player": "Владислав Самко",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "28",
+        "type": "goal",
+        "player": "Владислав Шпитальный",
+        "team": "opponent",
+        "assist": "Владлен Бабаев",
+        "score": "0:2"
+      },
+      {
+        "minute": "50",
+        "type": "goal",
+        "player": "khmelevskoy",
+        "team": "orel",
+        "assist": "Максим Дмитриев",
+        "score": "1:2"
+      },
+      {
+        "minute": "63",
+        "type": "goal",
+        "player": "Владислав Шпитальный",
+        "team": "opponent",
+        "assist": "Иван Чуриков",
+        "score": "1:3"
+      },
+      {
+        "minute": "72",
+        "type": "goal",
+        "player": "Максим Дмитриев",
+        "team": "orel",
+        "assist": "Семен Черепанов",
+        "score": "2:3"
+      },
+      {
+        "minute": "78",
+        "type": "yellow",
+        "player": "Тимур Крайков",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90",
+        "type": "yellow",
+        "player": "Иван Щербаков",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      }
+    ],
+    "coach": "Евгений Поляков",
+    "formation": "4–4–2",
+    "notes": "Составы, запасные, замены, голы и доступные дисциплинарные события перенесены из официального протокола РФС.",
+    "protocol_transcription_source": "https://www.rfs.ru/match/54247"
   },
   {
     "id": "rfs-cup-2025-55791",
@@ -10933,8 +11323,165 @@
     "detail": "./match-template.html?id=rfs-cup-2025-55791",
     "url": "./match-template.html?id=rfs-cup-2025-55791",
     "import_source": "rfs_cup_2025_2026",
-    "protocol_completeness": "official_full_protocol_linked",
-    "local_detail_status": "source_link_only"
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
+    "lineup": [
+      "zemskov",
+      "kopylov",
+      "sokol",
+      "khmelevskoy",
+      "Семен Черепанов",
+      "yakushin",
+      "gordienko",
+      "Иван Ставцев",
+      "borisov_georgiy",
+      "Гоча Гогричиани",
+      "izotov_pavel"
+    ],
+    "bench": [
+      "kotov2002",
+      "Сергей Лузин",
+      "Сергей Петерсон",
+      "Данил Кузьмин",
+      "Максим Тарасов",
+      "Артем Лукша",
+      "merkulov"
+    ],
+    "subs": [
+      {
+        "minute": "31",
+        "player_in": "Сергей Лузин",
+        "player_out": "khmelevskoy"
+      },
+      {
+        "minute": "46",
+        "player_in": "Артем Лукша",
+        "player_out": "gordienko"
+      },
+      {
+        "minute": "46",
+        "player_in": "Максим Тарасов",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "46",
+        "player_in": "mazurov",
+        "player_out": "Никита Шершнев"
+      },
+      {
+        "minute": "60",
+        "player_in": "Максим Сухомлинов",
+        "player_out": "Креттли Риан Де Карвальо",
+        "team": "opponent"
+      },
+      {
+        "minute": "60",
+        "player_in": "Денис Анисимов",
+        "player_out": "Павел Яковлев",
+        "team": "opponent"
+      },
+      {
+        "minute": "71",
+        "player_in": "Руслан Левкин",
+        "player_out": "Владимир Лобкарев",
+        "team": "opponent"
+      },
+      {
+        "minute": "77",
+        "player_in": "Сергей Петерсон",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "77",
+        "player_in": "merkulov",
+        "player_out": "Иван Ставцев"
+      },
+      {
+        "minute": "84",
+        "player_in": "Сергей Сорокин",
+        "player_out": "Максим Майрович",
+        "team": "opponent"
+      }
+    ],
+    "events": [
+      {
+        "minute": "29",
+        "type": "goal",
+        "player": "Максим Майрович",
+        "team": "opponent",
+        "assist": "Святослав Мурадов",
+        "score": "1:0"
+      },
+      {
+        "minute": "55",
+        "type": "goal",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "assist": "Максим Тарасов",
+        "score": "1:1"
+      },
+      {
+        "minute": "70",
+        "type": "goal",
+        "player": "Гоча Гогричиани",
+        "team": "orel",
+        "assist": "Артем Лукша",
+        "score": "1:2"
+      },
+      {
+        "minute": "74",
+        "type": "goal",
+        "player": "Денис Анисимов",
+        "team": "opponent",
+        "assist": "Илья Давыдов",
+        "score": "2:2"
+      },
+      {
+        "minute": "83",
+        "type": "goal",
+        "player": "Илья Мазуров",
+        "team": "opponent",
+        "score": "3:2"
+      },
+      {
+        "minute": "45",
+        "type": "yellow",
+        "player": "Павел Яковлев",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "59",
+        "type": "yellow",
+        "player": "Андрей Якушин",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "77",
+        "type": "yellow",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "82",
+        "type": "yellow",
+        "player": "Сергей Лузин",
+        "team": "orel",
+        "detail": "Второе предупреждение в матче"
+      },
+      {
+        "minute": "90+4",
+        "type": "second_yellow",
+        "player": "Артем Лукша",
+        "team": "orel"
+      }
+    ],
+    "coach": "Евгений Поляков",
+    "formation": "4–4–2",
+    "notes": "Составы, запасные, замены, голы и дисциплинарные события перенесены из официального протокола РФС.",
+    "protocol_transcription_source": "https://www.rfs.ru/cup/tournament/match/55791"
   },
   {
     "id": "rfs-amcup-2023-53253",
@@ -10958,8 +11505,121 @@
     "detail": "./match-template.html?id=rfs-amcup-2023-53253",
     "url": "./match-template.html?id=rfs-amcup-2023-53253",
     "import_source": "rfs_cup_2023",
-    "protocol_completeness": "official_full_protocol_linked",
-    "local_detail_status": "source_link_only"
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
+    "lineup": [
+      "kotov2002",
+      "Егор Ручкин",
+      "Сергей Полосин",
+      "Сергей Лузин",
+      "Кирилл Лукьянчиков",
+      "Дмитрий Мироненко",
+      "Артем Лукша",
+      "borisov_georgiy",
+      "Иван Щербаков",
+      "Данил Кузьмин",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "zemskov",
+      "Мухтар Аднан Мухаммад",
+      "Данил Свиридов",
+      "Данил Умрихин",
+      "Евгений Мерцалов",
+      "kopylov",
+      "Евгений Симаков",
+      "Максим Широков",
+      "merkulov"
+    ],
+    "subs": [
+      {
+        "minute": "66",
+        "player_in": "Евгений Симаков",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "73",
+        "player_in": "merkulov",
+        "player_out": "Артем Лукша"
+      },
+      {
+        "minute": "76",
+        "player_in": "Мухтар Аднан Мухаммад",
+        "player_out": "Евгений Рагулькин"
+      },
+      {
+        "minute": "76",
+        "player_in": "Максим Широков",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "77",
+        "player_in": "Данил Свиридов",
+        "player_out": "Сергей Полосин"
+      },
+      {
+        "minute": "79",
+        "player_in": "Евгений Мерцалов",
+        "player_out": "Сергей Лузин"
+      },
+      {
+        "minute": "79",
+        "player_in": "kopylov",
+        "player_out": "Иван Щербаков"
+      }
+    ],
+    "events": [
+      {
+        "minute": "11",
+        "type": "penalty_goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "42",
+        "type": "goal",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "score": "0:2"
+      },
+      {
+        "minute": "69",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "0:3"
+      },
+      {
+        "minute": "90",
+        "type": "goal",
+        "player": "kopylov",
+        "team": "orel",
+        "score": "0:4"
+      },
+      {
+        "minute": "26",
+        "type": "yellow",
+        "player": "Артем Самодайкин",
+        "team": "opponent"
+      },
+      {
+        "minute": "39",
+        "type": "yellow",
+        "player": "Леонид Васильев",
+        "team": "opponent"
+      },
+      {
+        "minute": "56",
+        "type": "yellow",
+        "player": "Зураб Засеев",
+        "team": "opponent"
+      }
+    ],
+    "coach": "Петр Немов",
+    "formation": "4–4–2",
+    "notes": "Составы, запасные, замены, голы и дисциплинарные события перенесены из официального протокола РФС.",
+    "protocol_transcription_source": "https://www.rfs.ru/match/53253"
   },
   {
     "id": "rfs-amcup-2023-53261",
@@ -10983,8 +11643,123 @@
     "detail": "./match-template.html?id=rfs-amcup-2023-53261",
     "url": "./match-template.html?id=rfs-amcup-2023-53261",
     "import_source": "rfs_cup_2023",
-    "protocol_completeness": "official_full_protocol_linked",
-    "local_detail_status": "source_link_only"
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
+    "lineup": [
+      "kotov2002",
+      "Сергей Полосин",
+      "Егор Ручкин",
+      "Сергей Лузин",
+      "Кирилл Лукьянчиков",
+      "Дмитрий Мироненко",
+      "Артем Лукша",
+      "borisov_georgiy",
+      "Иван Щербаков",
+      "Данил Кузьмин",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "zemskov",
+      "Мухтар Аднан Мухаммад",
+      "Данил Свиридов",
+      "Данил Умрихин",
+      "kopylov",
+      "Евгений Симаков",
+      "Евгений Мерцалов",
+      "Максим Широков",
+      "merkulov"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "Данил Свиридов",
+        "player_out": "Сергей Полосин"
+      },
+      {
+        "minute": "46",
+        "player_in": "kopylov",
+        "player_out": "Кирилл Лукьянчиков"
+      },
+      {
+        "minute": "59",
+        "player_in": "Данил Умрихин",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "59",
+        "player_in": "merkulov",
+        "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "65",
+        "player_in": "Евгений Мерцалов",
+        "player_out": "Сергей Лузин"
+      },
+      {
+        "minute": "71",
+        "player_in": "Максим Широков",
+        "player_out": "Евгений Рагулькин"
+      },
+      {
+        "minute": "72",
+        "player_in": "Евгений Симаков",
+        "player_out": "Данил Кузьмин"
+      }
+    ],
+    "events": [
+      {
+        "minute": "9",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "36",
+        "type": "goal",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "40",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "45",
+        "type": "goal",
+        "player": "Александр Родионов",
+        "team": "opponent",
+        "score": "3:1"
+      },
+      {
+        "minute": "53",
+        "type": "goal",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "score": "4:1"
+      },
+      {
+        "minute": "72",
+        "type": "goal",
+        "player": "merkulov",
+        "team": "orel",
+        "score": "5:1"
+      },
+      {
+        "minute": "64",
+        "type": "yellow",
+        "player": "Артём Круговых",
+        "team": "opponent"
+      }
+    ],
+    "coach": "Евгений Поляков",
+    "formation": "4–4–2",
+    "notes": "Составы, запасные, замены, голы и доступные дисциплинарные события перенесены из официального протокола РФС.",
+    "protocol_transcription_source": "https://www.rfs.ru/match/53261"
   },
   {
     "id": "rfs-amcup-2023-53259",
@@ -11008,8 +11783,169 @@
     "detail": "./match-template.html?id=rfs-amcup-2023-53259",
     "url": "./match-template.html?id=rfs-amcup-2023-53259",
     "import_source": "rfs_cup_2023",
-    "protocol_completeness": "official_full_protocol_linked",
-    "local_detail_status": "source_link_only"
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
+    "lineup": [
+      "kotov2002",
+      "Егор Ручкин",
+      "Данил Свиридов",
+      "Сергей Полосин",
+      "Кирилл Лукьянчиков",
+      "Дмитрий Мироненко",
+      "Артем Лукша",
+      "borisov_georgiy",
+      "Иван Щербаков",
+      "Данил Кузьмин",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "zemskov",
+      "Данил Умрихин",
+      "Мухтар Аднан Мухаммад",
+      "Евгений Мерцалов",
+      "kopylov",
+      "Евгений Симаков",
+      "Сергей Лузин",
+      "merkulov",
+      "Максим Широков"
+    ],
+    "subs": [
+      {
+        "minute": "36",
+        "player_in": "Илья Соколов",
+        "player_out": "Денис Ковалевский",
+        "team": "opponent"
+      },
+      {
+        "minute": "46",
+        "player_in": "Олег Кринкин",
+        "player_out": "Никита Пичугин",
+        "team": "opponent"
+      },
+      {
+        "minute": "46",
+        "player_in": "Сергей Лузин",
+        "player_out": "Сергей Полосин"
+      },
+      {
+        "minute": "46",
+        "player_in": "merkulov",
+        "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "46",
+        "player_in": "kopylov",
+        "player_out": "Дмитрий Мироненко"
+      },
+      {
+        "minute": "49",
+        "player_in": "Дмитрий Попов",
+        "player_out": "Ярослав Шкамарда",
+        "team": "opponent"
+      },
+      {
+        "minute": "50",
+        "player_in": "Максим Широков",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "54",
+        "player_in": "zemskov",
+        "player_out": "kotov2002"
+      },
+      {
+        "minute": "54",
+        "player_in": "Мухтар Аднан Мухаммад",
+        "player_out": "Артем Лукша"
+      },
+      {
+        "minute": "60",
+        "player_in": "Евгений Мерцалов",
+        "player_out": "Данил Свиридов"
+      }
+    ],
+    "events": [
+      {
+        "minute": "5",
+        "type": "penalty_goal",
+        "player": "Дмитрий Мироненко",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "17",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "0:2"
+      },
+      {
+        "minute": "25",
+        "type": "goal",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "score": "0:3"
+      },
+      {
+        "minute": "47",
+        "type": "goal",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "score": "0:4"
+      },
+      {
+        "minute": "50",
+        "type": "goal",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "score": "0:5"
+      },
+      {
+        "minute": "63",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "0:6"
+      },
+      {
+        "minute": "74",
+        "type": "goal",
+        "player": "merkulov",
+        "team": "orel",
+        "score": "0:7"
+      },
+      {
+        "minute": "78",
+        "type": "goal",
+        "player": "Егор Ручкин",
+        "team": "orel",
+        "score": "0:8"
+      },
+      {
+        "minute": "86",
+        "type": "goal",
+        "player": "Савелий Кунавин",
+        "team": "opponent",
+        "score": "1:8"
+      },
+      {
+        "minute": "90",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "1:9"
+      },
+      {
+        "minute": "52",
+        "type": "yellow",
+        "player": "Михаил Ершов",
+        "team": "opponent"
+      }
+    ],
+    "coach": "Евгений Поляков",
+    "formation": "4–4–2",
+    "notes": "Составы, запасные, замены, голы и доступные дисциплинарные события перенесены из официального протокола РФС.",
+    "protocol_transcription_source": "https://www.rfs.ru/match/53259"
   },
   {
     "id": "rfs-amcup-2023-53256",
@@ -11033,8 +11969,137 @@
     "detail": "./match-template.html?id=rfs-amcup-2023-53256",
     "url": "./match-template.html?id=rfs-amcup-2023-53256",
     "import_source": "rfs_cup_2023",
-    "protocol_completeness": "official_full_protocol_linked",
-    "local_detail_status": "source_link_only"
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
+    "lineup": [
+      "kotov2002",
+      "Егор Ручкин",
+      "Данил Свиридов",
+      "Сергей Полосин",
+      "Кирилл Лукьянчиков",
+      "Дмитрий Мироненко",
+      "Артем Лукша",
+      "borisov_georgiy",
+      "Иван Щербаков",
+      "Данил Кузьмин",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "zemskov",
+      "Мухтар Аднан Мухаммад",
+      "Данил Умрихин",
+      "Евгений Мерцалов",
+      "kopylov",
+      "Евгений Симаков",
+      "Сергей Лузин",
+      "merkulov",
+      "Максим Широков"
+    ],
+    "subs": [
+      {
+        "minute": "44",
+        "player_in": "merkulov",
+        "player_out": "Евгений Рагулькин"
+      },
+      {
+        "minute": "62",
+        "player_in": "Сергей Лузин",
+        "player_out": "Сергей Полосин"
+      },
+      {
+        "minute": "63",
+        "player_in": "Мухтар Аднан Мухаммад",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "66",
+        "player_in": "Михаил Матвеев",
+        "player_out": "Денис Поярков",
+        "team": "opponent"
+      },
+      {
+        "minute": "76",
+        "player_in": "Даниил Зуев",
+        "player_out": "Андрей Федотов",
+        "team": "opponent"
+      },
+      {
+        "minute": "78",
+        "player_in": "kopylov",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "79",
+        "player_in": "Евгений Симаков",
+        "player_out": "Данил Свиридов"
+      },
+      {
+        "minute": "83",
+        "player_in": "Данил Умрихин",
+        "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "85",
+        "player_in": "Андрей Папырин",
+        "player_out": "Игорь Костин",
+        "team": "opponent"
+      },
+      {
+        "minute": "90",
+        "player_in": "Андрей Коковин",
+        "player_out": "Даниил Рубин",
+        "team": "opponent"
+      }
+    ],
+    "events": [
+      {
+        "minute": "56",
+        "type": "goal",
+        "player": "Владислав Самарин",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "6",
+        "type": "yellow",
+        "player": "Данил Смирнов",
+        "team": "opponent"
+      },
+      {
+        "minute": "32",
+        "type": "yellow",
+        "player": "Денис Поярков",
+        "team": "opponent"
+      },
+      {
+        "minute": "71",
+        "type": "second_yellow",
+        "player": "Денис Поярков",
+        "team": "opponent"
+      },
+      {
+        "minute": "85",
+        "type": "yellow",
+        "player": "Артем Гордеев",
+        "team": "opponent"
+      },
+      {
+        "minute": "87",
+        "type": "yellow",
+        "player": "kopylov",
+        "team": "orel"
+      },
+      {
+        "minute": "90",
+        "type": "yellow",
+        "player": "Кирилл Лукьянчиков",
+        "team": "orel"
+      }
+    ],
+    "coach": "Евгений Поляков",
+    "formation": "4–4–2",
+    "notes": "Составы, запасные, замены, голы и доступные дисциплинарные события перенесены из официального протокола РФС.",
+    "protocol_transcription_source": "https://www.rfs.ru/match/53256"
   },
   {
     "id": "rfs-amcup-2023-53251",
@@ -11058,7 +12123,101 @@
     "detail": "./match-template.html?id=rfs-amcup-2023-53251",
     "url": "./match-template.html?id=rfs-amcup-2023-53251",
     "import_source": "rfs_cup_2023",
-    "protocol_completeness": "official_full_protocol_linked",
-    "local_detail_status": "source_link_only"
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "transcribed_from_official_protocol",
+    "lineup": [
+      "kotov2002",
+      "Сергей Полосин",
+      "Егор Ручкин",
+      "Кирилл Лукьянчиков",
+      "Дмитрий Мироненко",
+      "Сергей Лузин",
+      "Иван Щербаков",
+      "Данил Кузьмин",
+      "Артем Лукша",
+      "borisov_georgiy",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "zemskov",
+      "Данил Свиридов",
+      "Данил Умрихин",
+      "Мухтар Аднан Мухаммад",
+      "kopylov",
+      "Евгений Симаков",
+      "Евгений Мерцалов",
+      "merkulov",
+      "Максим Широков"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "Евгений Мерцалов",
+        "player_out": "Сергей Лузин"
+      },
+      {
+        "minute": "67",
+        "player_in": "merkulov",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "74",
+        "player_in": "Максим Широков",
+        "player_out": "Евгений Рагулькин"
+      },
+      {
+        "minute": "75",
+        "player_in": "Данил Свиридов",
+        "player_out": "Сергей Полосин"
+      },
+      {
+        "minute": "78",
+        "player_in": "Евгений Симаков",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "86",
+        "player_in": "kopylov",
+        "player_out": "Данил Свиридов"
+      }
+    ],
+    "events": [
+      {
+        "minute": "85",
+        "type": "goal",
+        "player": "Кирилл Калинин",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "87",
+        "type": "goal",
+        "player": "kopylov",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "5",
+        "type": "yellow",
+        "player": "Сергей Полосин",
+        "team": "orel"
+      },
+      {
+        "minute": "13",
+        "type": "yellow",
+        "player": "Дмитрий Цветков",
+        "team": "opponent"
+      },
+      {
+        "minute": "88",
+        "type": "yellow",
+        "player": "Егор Ручкин",
+        "team": "orel"
+      }
+    ],
+    "coach": "Евгений Поляков",
+    "formation": "4–4–2",
+    "notes": "Составы, запасные, замены, голы и доступные дисциплинарные события перенесены из официального протокола РФС.",
+    "protocol_transcription_source": "https://www.rfs.ru/match/53251"
   }
 ]

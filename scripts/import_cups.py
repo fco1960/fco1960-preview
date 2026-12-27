@@ -83,8 +83,8 @@ def to_record(item, old=None):
         "detail": f"./match-template.html?id={item['id']}",
         "url": f"./match-template.html?id={item['id']}",
         "import_source": f"rfs_cup_{item['competition_season'].replace('/', '_')}",
-        "protocol_completeness": "official_full_protocol_linked",
-        "local_detail_status": "fully_transcribed" if record.get("lineup") and record.get("events") else "source_link_only",
+        "protocol_completeness": "official_full_protocol_transcribed" if record.get("lineup") and len(record.get("lineup", [])) == 11 and record.get("bench") is not None and record.get("subs") is not None and record.get("events") is not None else "official_full_protocol_linked",
+        "local_detail_status": "transcribed_from_official_protocol" if record.get("lineup") and len(record.get("lineup", [])) == 11 and record.get("bench") is not None and record.get("subs") is not None and record.get("events") is not None else "source_link_only",
     })
     return record
 

@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - archive/cups-and-opponent-aliases-2026
+      - archive/full-cup-protocols-season-view
     paths:
       - 'data/cup-import-manifest.json'
       - 'data/matches.json'
@@ -22,6 +23,10 @@ on:
       - 'cups.html'
       - 'match-template.html'
       - 'seasons.html'
+      - 'season-2023.html'
+      - 'season-2024.html'
+      - 'season-2025.html'
+      - 'season-2026.html'
       - 'matches.html'
       - '.github/workflows/cup-import.yml'
   workflow_dispatch:
@@ -44,9 +49,14 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     env:
-      APPLY: ${{ (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && github.ref_name == 'archive/cups-and-opponent-aliases-2026') }}
+      APPLY: ${{ (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && (github.ref_name == 'archive/cups-and-opponent-aliases-2026' || github.ref_name == 'archive/full-cup-protocols-season-view')) }}
     steps:
       - uses: actions/checkout@v4
+      - name: Sync checkout to latest branch head
+        if: github.event_name == 'push'
+        run: |
+          git fetch origin "${GITHUB_REF_NAME}"
+          git reset --hard "origin/${GITHUB_REF_NAME}"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -66,9 +76,10 @@ jobs:
       - name: Apply verified cup matches
         if: env.APPLY == 'true'
         run: python scripts/import_cups.py --apply
-      - name: Rebuild 2024-2026 player stats
+      - name: Rebuild 2023-2026 player stats
         if: env.APPLY == 'true'
         run: |
+          python scripts/rebuild_2026_stats.py --season 2023
           python scripts/rebuild_2026_stats.py --season 2024
           python scripts/rebuild_2026_stats.py --season 2025
           python scripts/rebuild_2026_stats.py --season 2026
