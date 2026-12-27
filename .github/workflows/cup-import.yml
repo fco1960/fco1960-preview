@@ -16,7 +16,8 @@ on:
       - 'scripts/validate_archive.py'
       - 'scripts/validate_season_stats.py'
       - 'scripts/import_fnl_2026.py'
-      - 'scripts/test_opponent_aliases.py scripts/validate_staff_profiles.py'
+      - 'scripts/test_opponent_aliases.py'
+      - 'scripts/validate_staff_profiles.py'
       - 'assets/js/records.js'
       - 'assets/js/matches.js'
       - 'assets/js/match-template.js'
@@ -72,7 +73,7 @@ jobs:
         run: python scripts/validate_archive.py
       - name: Check Python and JavaScript syntax
         run: |
-          python -m py_compile scripts/import_cups.py scripts/import_fnl_2026.py scripts/validate_archive.py scripts/validate_season_stats.py scripts/test_opponent_aliases.py
+          python -m py_compile scripts/import_cups.py scripts/import_fnl_2026.py scripts/validate_archive.py scripts/validate_season_stats.py scripts/test_opponent_aliases.py scripts/validate_staff_profiles.py
           node --check assets/js/records.js
           node --check assets/js/matches.js
           node --check assets/js/match-template.js
