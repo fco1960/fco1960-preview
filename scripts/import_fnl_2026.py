@@ -152,6 +152,12 @@ def opponent_identity(value):
     key = norm_name(value)
     return OPPONENT_IDS.get(key, key)
 
+def historical_opponent_name(value, match_date):
+    identity = opponent_identity(value)
+    if identity == "rodina-third-team":
+        return "Родина-М" if str(match_date) < "2026-01-01" else "Родина-3"
+    return norm(value)
+
 def player_ref(name, number, players):
     tokens = re.findall(r"[А-ЯЁа-яё-]+", name or "")
     if len(tokens) >= 2:
@@ -478,6 +484,7 @@ def main():
             identity = OPPONENT_IDS.get(norm_name(p["opponent"]))
             if identity:
                 record["opponent_id"] = identity
+                record["opponent"] = historical_opponent_name(p["opponent"], p["date"])
             for key in ("lineup","bench","subs","stadium","attendance","referee","coach"):
                 if p.get(key) is not None:
                     record[key] = p[key]
