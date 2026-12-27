@@ -163,7 +163,10 @@ def parse_protocol_bytes(data, game_id, players):
     if not teams:
         raise ValueError("Не удалось прочитать названия команд из шапки протокола")
     home_team, home_city, away_team, away_city = [norm(x) for x in teams.groups()]
-    is_home = bool(re.search(r"ор[её]л", home_team, re.I))
+    is_home = norm_name(home_team) == norm_name("Орел")
+    is_away = norm_name(away_team) == norm_name("Орел")
+    if not is_home and not is_away:
+        raise ValueError("В протоколе нет матча с участием Орла")
     if is_home:
         result["home"], result["opponent"] = True, away_team
         result["opponent_city"] = away_city
@@ -304,7 +307,7 @@ def main():
                 "stage": f'{p.get("round")}-й тур' if p.get("round") else "Турнир",
                 "opponent": p["opponent"], "home": p["home"],
                 "gf": p["gf"], "ga": p["ga"], "status": "played",
-                "source": match_url, "source_name": "ФНЛ",
+                "source": protocol_url, "match_page_url": match_url, "source_name": "ФНЛ",
                 "detail": (old or {}).get("detail") or f"./match-template.html?id={old.get('id') if old else mid}",
                 "url": (old or {}).get("url") or f"./match-template.html?id={old.get('id') if old else mid}",
                 "level": "pro", "competition_type": "championship",
