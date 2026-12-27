@@ -81,7 +81,7 @@ jobs:
           season = sys.argv[1]
           report = json.load(open(f"data/import-pilot/fnl-{season}-latest.json", encoding="utf-8"))
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-              output.write(f"changed={str(report.get('has_changes', False)).lower()}\\n")
+              output.write(f"changed={str(report.get('has_changes', False)).lower()}\n")
           PY
       - name: Upload report
         if: always()
