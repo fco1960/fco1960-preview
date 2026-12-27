@@ -14,8 +14,8 @@ for url in ["https://tv.fnl.pro/team/orel","https://fnl.pro/leon-b/matches/49829
    "inline_scripts":[(x.get("id") or "")+":"+x.get_text(" ",strip=True)[:1800] for x in soup.find_all("script") if not x.get("src") and x.get_text(strip=True)][:8]}
  except Exception as e: out[url]={"error":str(e)}
 try:
- url="https://api.2fnl.com/v1.2/proto/?game_id=49829&type=get"
+ url="https://api.2fnl.com/v1.2/proto/?game_id=49709&type=get"
  r=requests.get(url,headers=H,timeout=20); reader=PdfReader(BytesIO(r.content))
- out["protocol_49829"]={"status":r.status_code,"content_type":r.headers.get("content-type"),"pages":[(p.extract_text() or "")[:3500] for p in reader.pages]}
+ out["protocol_49709"]={"status":r.status_code,"content_type":r.headers.get("content-type"),"pages":[(p.extract_text() or "")[:3500] for p in reader.pages]}
 except Exception as e: out["protocol_49829"]={"error":str(e)}
 print(json.dumps(out,ensure_ascii=False,indent=2))
