@@ -31,7 +31,7 @@ on:
         required: false
         default: "0"
   schedule:
-    - cron: "23 5 * * 1"
+    - cron: "23 5 * * *"
 permissions:
   contents: write
   pages: write
@@ -42,6 +42,7 @@ jobs:
     outputs:
       applied: ${{ steps.importer.outputs.applied }}
       season: ${{ steps.importer.outputs.season }}
+      changed: ${{ steps.importer.outputs.changed }}
     env:
       APPLY: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && github.event.head_commit.message == 'Apply FNL import now') }}
       LIMIT: ${{ inputs.limit || '0' }}
@@ -75,6 +76,13 @@ jobs:
           fi
           echo "season=$CURRENT_SEASON" >> "$GITHUB_OUTPUT"
           echo "applied=$APPLY" >> "$GITHUB_OUTPUT"
+          python - "$CURRENT_SEASON" <<'PY'
+          import json, os, sys
+          season = sys.argv[1]
+          report = json.load(open(f"data/import-pilot/fnl-{season}-latest.json", encoding="utf-8"))
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"changed={str(report.get('has_changes', False)).lower()}\\n")
+          PY
       - name: Upload report
         if: always()
         uses: actions/upload-artifact@v4
@@ -93,7 +101,7 @@ jobs:
           file_pattern: data/matches.json data/seasons/
   deploy:
     needs: import
-    if: needs.import.outputs.applied == 'true'
+    if: needs.import.outputs.applied == 'true' && needs.import.outputs.changed == 'true'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
