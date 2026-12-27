@@ -26,7 +26,7 @@ on:
         options: ["false", "true"]
 
 concurrency:
-  group: cup-import-\${{ github.ref }}
+  group: cup-import-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
@@ -36,11 +36,9 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     env:
-      APPLY: \${{ github.event_name == 'workflow_dispatch' && inputs.apply == 'true' }}
+      APPLY: ${{ github.event_name == 'workflow_dispatch' && inputs.apply == 'true' }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: \${{ github.ref }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -72,9 +70,9 @@ jobs:
             exit 0
           fi
           git commit -m "Apply verified RFU cup match import"
-          git fetch origin "\${GITHUB_REF_NAME}"
-          git rebase "origin/\${GITHUB_REF_NAME}"
-          git push origin "HEAD:\${GITHUB_REF_NAME}"
+          git fetch origin "${GITHUB_REF_NAME}"
+          git rebase "origin/${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
       - name: Upload import report
         if: always()
         uses: actions/upload-artifact@v4
