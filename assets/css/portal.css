@@ -1588,3 +1588,115 @@
 .match-page .player-shield .change-arrow{display:flex!important;order:2!important;position:static!important;left:auto!important;right:auto!important;bottom:auto!important;transform:none!important;width:auto!important;margin:0!important}
 .match-page .player-shield .event-cards{display:flex!important;order:3!important;align-items:center!important}
 .match-page .player-shield .shield-events .event-icon{width:19px!important;height:23px!important;min-width:17px!important}
+
+/* Definitive player-shield event layout: left goals, centered substitution, right cards */
+.match-page .player-shield .shield-events{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr)!important;
+  grid-template-areas:"actions change cards"!important;
+  align-items:center!important;
+  justify-items:stretch!important;
+  justify-content:stretch!important;
+  position:relative!important;
+  inset:auto!important;
+  width:100%!important;
+  height:28px!important;
+  min-height:28px!important;
+  margin:0!important;
+  padding:0 3px!important;
+  gap:0!important;
+  overflow:visible!important;
+}
+.match-page .player-shield .event-actions{
+  grid-area:actions!important;
+  display:flex!important;
+  justify-content:flex-start!important;
+  justify-self:start!important;
+  align-items:center!important;
+  min-width:0!important;
+  width:100%!important;
+  order:initial!important;
+}
+.match-page .player-shield .change-arrow{
+  grid-area:change!important;
+  display:flex!important;
+  position:relative!important;
+  inset:auto!important;
+  transform:none!important;
+  justify-self:center!important;
+  align-self:center!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:26px!important;
+  height:26px!important;
+  min-width:26px!important;
+  margin:0!important;
+  padding:0!important;
+  border-radius:50%!important;
+  background:#fff!important;
+  border:1px solid #dce5de!important;
+  box-shadow:0 1px 4px #102d1b35!important;
+  z-index:10!important;
+  order:initial!important;
+  line-height:1!important;
+}
+.match-page .player-shield .change-arrow:empty{display:flex!important}
+.match-page .player-shield .change-arrow .event-icon{
+  display:block!important;
+  width:17px!important;
+  height:17px!important;
+  min-width:17px!important;
+  margin:0!important;
+  object-fit:contain!important;
+}
+.match-page .player-shield .event-cards{
+  grid-area:cards!important;
+  display:flex!important;
+  justify-content:flex-end!important;
+  justify-self:end!important;
+  align-items:center!important;
+  min-width:0!important;
+  width:100%!important;
+  order:initial!important;
+}
+.match-page .player-shield .event-actions .event-icon,
+.match-page .player-shield .event-cards .event-icon{
+  display:block!important;
+  width:19px!important;
+  height:23px!important;
+  min-width:17px!important;
+  margin:0 1px!important;
+  object-fit:contain!important;
+}
+.match-page .bench-shield.player-shield .event-actions,
+.match-page .bench-shield.player-shield .event-cards{display:none!important}
+.match-page .bench-shield.player-shield .shield-events{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr)!important;
+}
+.match-page .bench-shield.player-shield .change-arrow{
+  grid-area:change!important;
+  position:relative!important;
+  left:auto!important;right:auto!important;bottom:auto!important;top:auto!important;
+  transform:none!important;
+  width:26px!important;height:26px!important;min-width:26px!important;
+  margin:0!important;
+}
+.match-page .pitch-player.player-shield .change-arrow{
+  position:relative!important;left:auto!important;right:auto!important;
+  bottom:auto!important;top:auto!important;transform:none!important;
+}
+@media(max-width:760px){
+  .match-page .player-shield .shield-events{grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr)!important;height:25px!important;min-height:25px!important}
+  .match-page .player-shield .change-arrow{width:24px!important;height:24px!important;min-width:24px!important}
+  .match-page .player-shield .change-arrow .event-icon{width:16px!important;height:16px!important;min-width:16px!important}
+}
+/* Penalty-goal copy has two independent, exact responsive strings */
+.goal-full{display:inline!important}
+.goal-short{display:none!important}
+@media(max-width:600px){
+  .goal-full{display:none!important}
+  .goal-short{display:inline!important}
+}
+.match-page .event-sub-in{display:block!important;font-weight:900!important}
+.match-page .event-sub-out{display:block!important;font-weight:500!important;margin-top:3px!important}
