@@ -27,7 +27,7 @@ function keeperStats(games,pid,players){
   });
   if(!segments.some(x=>x.id===pid))return;
   out.appearances++;if(startKeeper===pid)out.starts++;
-  const goals=(m.events||[]).filter(e=>e.team==="opponent"&&["goal","penalty_goal","own_goal"].includes(e.type));
+  const goals=(m.events||[]).filter(e=>(e.team==="opponent"&&["goal","penalty_goal"].includes(e.type))||(e.team==="orel"&&e.type==="own_goal"));
   const changed=segments.length>1;
   if(changed&&Number(m.ga||0)>goals.length){out.incompleteMatches++;return;}
   let conceded=0,known=true;
@@ -55,6 +55,7 @@ Promise.all([
  ['assists','goalActions','penaltiesWon'].forEach(k=>{const vals=players.map(x=>eventTotals[x.id][k]);players.forEach(x=>eventTotals[x.id].ranks[k]=1+vals.filter(v=>v>eventTotals[x.id][k]).length);});
  const s=Object.assign({},stats[id]||{},eventTotals[id]||{});s.ranks=Object.assign({},stats[id]?.ranks||{},eventTotals[id]?.ranks||{});
  if(!p){root.innerHTML='<div class="eyebrow">ОНТВФ · ПРОФИЛЬ ИГРОКА</div><h1>Игрок не найден</h1><a class="text-link" href="./matches.html">← К матчам</a>';return;}
+ const isKeeper=p.position==="Вратарь";
  const mfy=p.birthdate&&Number(p.birthdate.slice(0,4))>=season-22;
  const mine=games.filter(m=>(m.lineup||[]).includes(p.id)||(m.subs||[]).some(x=>x.team!=='opponent'&&(x.player_in===p.id||x.player_out===p.id))||(m.events||[]).some(e=>(e.team||'orel')!=='opponent'&&(e.player===p.id||e.assist===p.id||e.earned_by===p.id))).sort((a,b)=>b.date.localeCompare(a.date));
  const career={squad:0,appearances:0,starts:0,subApps:0,goals:0,assists:0,yellow:0,secondYellow:0,directRed:0,redCards:0,ownGoals:0,penaltiesWon:0,minutes:0};
@@ -102,7 +103,6 @@ Promise.all([
 
  const academy=p.academy?'<span class="profile-academy-logo" title="Академия им. Ю.П. Сёмина">АФС</span>':'';
  const mf=mfy?'<span class="profile-mf" tabindex="0" aria-label="МФ — молодой футболист">МФ<span class="profile-mark-tip"><b>Молодой футболист</b><br>Игрок, которому в год турнира исполняется не более 22 лет и который имеет право выступать за сборные России. В сезоне '+season+' — футболист не старше '+(season-22)+' года рождения.</span></span>':'';
- const isKeeper=p.position==="Вратарь";
  const keeperSeason= isKeeper?keeperStats(games.filter(m=>String(m.season)===String(season)),p.id,players):null;
  const keeperSeasonMarkup=isKeeper?'<div class="profile-stat-grid">'+tileKeeper(keeperSeason.appearances,'Матчи')+tileKeeper(keeperSeason.goalsConceded,'Пропущено')+tileKeeper(keeperSeason.cleanSheets,'Сухие матчи')+tileKeeper(keeperSeason.appearances?(keeperSeason.goalsConceded/keeperSeason.appearances).toFixed(2).replace(".",","):"—","Пропущено за матч")+'</div><div class="profile-mini-stats">'+mini(s,"goals","Голы")+mini(s,"assists","Ассисты")+mini(s,"starts","Матчи в старте")+mini(s,"minutes","Минуты")+'</div><p class="profile-footnote">Если в матче была замена вратаря, пропущенные распределяются по минутам голов. При неполной хронологии голов статистика пропущенных за такой матч не приписывается наугад. Неполных матчей: '+keeperSeason.incompleteMatches+'.</p>':"";
 const reds=mini(s,'redCards','Красные',s.appearances,compact(s.appearances?s.redCards/s.appearances:0)+'/матч · 2Ж '+compact(s.secondYellow)+' · ПР '+compact(s.directRed)+(s.ranks?.redCards?' · #'+s.ranks.redCards:''));
