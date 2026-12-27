@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "opponents": [
+    {
+      "id": "rodina-third-team",
+      "name": "Родина-3",
+      "city": "Москва",
+      "aliases": [
+        {
+          "name": "Родина-М",
+          "valid_from": "2022-01-01",
+          "valid_to": "2025-12-31",
+          "source": "https://fc-orel.ru/press-center/news/oryel-vsukhuyu-ustupil-rodine-m-v-pervom-domashnem-matche/"
+        },
+        {
+          "name": "Родина-3",
+          "valid_from": "2026-01-01",
+          "valid_to": null,
+          "source": "https://fcska.ru/news/armejskij-dubl-otpravlyaetsya-v-stoliczu/?team=356"
+        }
+      ],
+      "identity_note": "Именно команда Второй лиги: «Родина-М» переименована в «Родину-3» перед сезоном-2026. Не объединять с основной «Родиной», «Родиной-2» или отдельной молодёжной командой «Родина-М», появившейся в новой структуре.",
+      "not_same_as": [
+        "rodina-first-team",
+        "rodina-2",
+        "rodina-m-youth"
+      ]
+    },
+    {
+      "id": "rodina-first-team",
+      "name": "Родина",
+      "city": "Москва",
+      "aliases": [
+        {
+          "name": "Родина",
+          "valid_from": null,
+          "valid_to": null,
+          "source": "https://rodina.moscow/club/"
+        }
+      ]
+    },
+    {
+      "id": "rodina-2",
+      "name": "Родина-2",
+      "city": "Москва",
+      "aliases": [
+        {
+          "name": "Родина-2",
+          "valid_from": null,
+          "valid_to": null,
+          "source": "https://rodina.moscow/club/"
+        }
+      ]
+    },
+    {
+      "id": "rodina-m-youth",
+      "name": "Родина-М",
+      "city": "Москва",
+      "aliases": [
+        {
+          "name": "Родина-М",
+          "valid_from": "2026-01-01",
+          "valid_to": null,
+          "source": "https://rodina.moscow/club/"
+        }
+      ],
+      "identity_note": "Отдельная молодёжная команда в структуре ФК «Родина», не тождественная бывшей команде Второй лиги, переименованной в «Родину-3»."
+    }
+  ]
+}

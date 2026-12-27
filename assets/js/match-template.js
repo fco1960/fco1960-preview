@@ -100,7 +100,7 @@ for(var name in groups)if(groups[name].indexOf(id)>=0)return name;
 return "Полузащитники";
 }
 function lineup(m){
-if(!m.lineup||m.lineup.length!==11)return '<div class="tab-heading"><div><span>02 / LINE-UPS</span><h2>Составы</h2></div></div><div class="data-empty"><h3>Стартовый состав пока не оцифрован</h3><p>В историческом архиве сохранён результат матча; карточки игроков появятся после переноса состава из первичного протокола.</p></div>';
+if(!m.lineup||m.lineup.length!==11){var official=m.protocol_completeness==="official_full_protocol_linked"&&m.source;return '<div class="tab-heading"><div><span>02 / LINE-UPS</span><h2>Составы</h2></div></div><div class="data-empty"><h3>'+(official?"Полный протокол доступен на сайте РФС":"Стартовый состав пока не оцифрован")+'</h3><p>'+(official?"Составы, запасные и события опубликованы в официальном протоколе. Их локальная транскрипция в архив пока не выполнена.":"В историческом архиве сохранён результат матча; карточки игроков появятся после переноса состава из первичного протокола.")+'</p>'+(official?'<a class="text-link" href="'+escapeHtml(m.source)+'" target="_blank" rel="noopener">Открыть официальный протокол РФС ↗</a>':"")+'</div>';}
 var used={};(m.subs||[]).filter(function(s){return s.team!=="opponent";}).forEach(function(s){used[s.player_out]=true;});
 var p=positions(m),pitch=p.map(function(x){return shield(x,m,used[x.id]);}).join("");
 var ownSubs=(m.subs||[]).filter(function(s){return s.team!=="opponent";}),subs=ownSubs.map(function(s){return s.player_in;});

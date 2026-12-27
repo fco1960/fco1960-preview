@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Ensure season statistics reference every archived match for that calendar season."""
+import json
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+matches = json.loads((ROOT / "data/matches.json").read_text(encoding="utf-8"))
+for year in (2024, 2025, 2026):
+    path = ROOT / f"data/seasons/{year}-player-stats.json"
+    stats = json.loads(path.read_text(encoding="utf-8"))
+    expected = sorted(m["id"] for m in matches if str(m.get("season")) == str(year))
+    actual = sorted(stats.get("matches_in_archive", []))
+    assert actual == expected, f"{year}: stats refs {len(actual)} != archive matches {len(expected)}"
+    print(f"OK {year}: {len(actual)} match references")

@@ -1,0 +1,98 @@
+name: Cup match import and validation
+
+on:
+  push:
+    branches:
+      - main
+      - archive/cups-and-opponent-aliases-2026
+    paths:
+      - 'data/cup-import-manifest.json'
+      - 'data/matches.json'
+      - 'data/opponents.json'
+      - 'data/cup-protocol-audit.json'
+      - 'scripts/import_cups.py'
+      - 'scripts/validate_archive.py'
+      - 'scripts/validate_season_stats.py'
+      - 'scripts/import_fnl_2026.py'
+      - 'scripts/test_opponent_aliases.py'
+      - 'assets/js/records.js'
+      - 'assets/js/matches.js'
+      - 'assets/js/match-template.js'
+      - 'records.html'
+      - 'cups.html'
+      - 'match-template.html'
+      - 'seasons.html'
+      - 'matches.html'
+      - '.github/workflows/cup-import.yml'
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Записать проверенные матчи из манифеста"
+        required: true
+        default: "false"
+        type: choice
+        options: ["false", "true"]
+
+concurrency:
+  group: cup-import-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    env:
+      APPLY: ${{ (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && github.ref_name == 'archive/cups-and-opponent-aliases-2026') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install importer dependencies
+        run: pip install -r scripts/requirements-fnl.txt
+      - name: Verify official RFU match pages
+        run: python scripts/import_cups.py
+      - name: Validate archive integrity
+        run: python scripts/validate_archive.py
+      - name: Check Python and JavaScript syntax
+        run: |
+          python -m py_compile scripts/import_cups.py scripts/import_fnl_2026.py scripts/validate_archive.py scripts/validate_season_stats.py scripts/test_opponent_aliases.py
+          node --check assets/js/records.js
+          node --check assets/js/matches.js
+          node --check assets/js/match-template.js
+          python scripts/test_opponent_aliases.py
+      - name: Apply verified cup matches
+        if: env.APPLY == 'true'
+        run: python scripts/import_cups.py --apply
+      - name: Rebuild 2024-2026 player stats
+        if: env.APPLY == 'true'
+        run: |
+          python scripts/rebuild_2026_stats.py --season 2024
+          python scripts/rebuild_2026_stats.py --season 2025
+          python scripts/rebuild_2026_stats.py --season 2026
+      - name: Validate season statistics references
+        if: env.APPLY == 'true'
+        run: python scripts/validate_season_stats.py
+      - name: Commit imported archive
+        if: env.APPLY == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/matches.json data/import-pilot/cup-import-latest.json data/seasons/
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            exit 0
+          fi
+          git commit -m "Apply verified RFU cup match import"
+          git fetch origin "${GITHUB_REF_NAME}"
+          git rebase "origin/${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Upload import report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cup-import-report
+          path: data/import-pilot/cup-import-latest.json
+          if-no-files-found: warn

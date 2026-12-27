@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-28",
+  "source": "Российский футбольный союз — официальные страницы матчей",
+  "note": "Проверена доступность разделов протокола на официальной странице. Локальная транскрипция составов/событий отмечена отдельно; сама страница РФС остаётся первичным источником.",
+  "matches": [
+    {
+      "id": "rfs-cup-2024-54203",
+      "date": "2024-08-21",
+      "competition": "FONBET Кубок России 2024/2025",
+      "stage": "Путь регионов · Раунд 2",
+      "source": "https://www.rfs.ru/match/54203",
+      "official_protocol_available": true,
+      "official_fields_available": {
+        "starting_lineup": true,
+        "substitutes": true,
+        "substitutions": true,
+        "goals": true,
+        "disciplinary_events": true
+      },
+      "locally_transcribed": false,
+      "local_status": "official_protocol_link_only"
+    },
+    {
+      "id": "rfs-cup-2024-54225",
+      "date": "2024-09-04",
+      "competition": "FONBET Кубок России 2024/2025",
+      "stage": "Путь регионов · Раунд 3",
+      "source": "https://www.rfs.ru/cup/tournament/match/54225",
+      "official_protocol_available": true,
+      "official_fields_available": {
+        "starting_lineup": true,
+        "substitutes": true,
+        "substitutions": true,
+        "goals": true,
+        "disciplinary_events": true
+      },
+      "locally_transcribed": false,
+      "local_status": "official_protocol_link_only"
+    },
+    {
+      "id": "rfs-cup-2024-54247",
+      "date": "2024-09-25",
+      "competition": "FONBET Кубок России 2024/2025",
+      "stage": "Путь регионов · Раунд 4",
+      "source": "https://www.rfs.ru/match/54247",
+      "official_protocol_available": true,
+      "official_fields_available": {
+        "starting_lineup": true,
+        "substitutes": true,
+        "substitutions": true,
+        "goals": true,
+        "disciplinary_events": true
+      },
+      "locally_transcribed": false,
+      "local_status": "official_protocol_link_only"
+    },
+    {
+      "id": "rfs-cup-2025-55791",
+      "date": "2025-08-06",
+      "competition": "FONBET Кубок России 2025/2026",
+      "stage": "Путь регионов · Раунд 1",
+      "source": "https://www.rfs.ru/cup/tournament/match/55791",
+      "official_protocol_available": true,
+      "official_fields_available": {
+        "starting_lineup": true,
+        "substitutes": true,
+        "substitutions": true,
+        "goals": true,
+        "disciplinary_events": true
+      },
+      "locally_transcribed": false,
+      "local_status": "official_protocol_link_only"
+    },
+    {
+      "id": "2drots-2026-07-28",
+      "date": "2026-07-28",
+      "competition": "FONBET Кубок России 2026/2027",
+      "stage": "Путь регионов · Раунд 1",
+      "source": "https://www.rfs.ru/cup/tournament/match/57074",
+      "official_protocol_available": true,
+      "official_fields_available": {
+        "starting_lineup": true,
+        "substitutes": true,
+        "substitutions": true,
+        "goals": true,
+        "disciplinary_events": true
+      },
+      "locally_transcribed": true,
+      "local_status": "full_local_lineup_and_event_data"
+    },
+    {
+      "id": "rfs-amcup-2023-53253",
+      "date": "2023-11-03",
+      "competition": "Кубок среди любительских команд 2023",
+      "stage": "Круговой турнир · 1-й тур",
+      "source": "https://www.rfs.ru/match/53253",
+      "official_protocol_available": true,
+      "official_fields_available": {
+        "starting_lineup": true,
+        "substitutes": true,
+        "substitutions": true,
+        "goals": true,
+        "disciplinary_events": true
+      },
+      "locally_transcribed": false,
+      "local_status": "official_protocol_link_only"
+    },
+    {
+      "id": "rfs-amcup-2023-53261",
+      "date": "2023-11-05",
+      "competition": "Кубок среди любительских команд 2023",
+      "stage": "Круговой турнир · 2-й тур",
+      "source": "https://www.rfs.ru/match/53261",
+      "official_protocol_available": true,
+      "official_fields_available": {
+        "starting_lineup": true,
+        "substitutes": true,
+        "substitutions": true,
+        "goals": true,
+        "disciplinary_events": true
+      },
+      "locally_transcribed": false,
+      "local_status": "official_protocol_link_only"
+    },
+    {
+      "id": "rfs-amcup-2023-53259",
+      "date": "2023-11-07",
+      "competition": "Кубок среди любительских команд 2023",
+      "stage": "Круговой турнир · 3-й тур",
+      "source": "https://www.rfs.ru/match/53259",
+      "official_protocol_available": true,
+      "official_fields_available": {
+        "starting_lineup": true,
+        "substitutes": true,
+        "substitutions": true,
+        "goals": true,
+        "disciplinary_events": true
+      },
+      "locally_transcribed": false,
+      "local_status": "official_protocol_link_only"
+    },
+    {
+      "id": "rfs-amcup-2023-53256",
+      "date": "2023-11-09",
+      "competition": "Кубок среди любительских команд 2023",
+      "stage": "Круговой турнир · 4-й тур",
+      "source": "https://www.rfs.ru/match/53256",
+      "official_protocol_available": true,
+      "official_fields_available": {
+        "starting_lineup": true,
+        "substitutes": true,
+        "substitutions": true,
+        "goals": true,
+        "disciplinary_events": true
+      },
+      "locally_transcribed": false,
+      "local_status": "official_protocol_link_only"
+    },
+    {
+      "id": "rfs-amcup-2023-53251",
+      "date": "2023-11-11",
+      "competition": "Кубок среди любительских команд 2023",
+      "stage": "Круговой турнир · 5-й тур",
+      "source": "https://www.rfs.ru/match/53251",
+      "official_protocol_available": true,
+      "official_fields_available": {
+        "starting_lineup": true,
+        "substitutes": true,
+        "substitutions": true,
+        "goals": true,
+        "disciplinary_events": true
+      },
+      "locally_transcribed": false,
+      "local_status": "official_protocol_link_only"
+    }
+  ]
+}

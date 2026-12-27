@@ -144,6 +144,20 @@ def person_label(value):
 def norm_name(value):
     return re.sub(r"[^а-яёa-z0-9]+", "", (value or "").casefold().replace("ё", "е"))
 
+# «Родина-М» was renamed «Родина-3» before the 2026 season.
+# Keep match-day names verbatim while linking both names to one opponent identity.
+OPPONENT_IDS = {"родинам": "rodina-third-team", "родина3": "rodina-third-team"}
+
+def opponent_identity(value):
+    key = norm_name(value)
+    return OPPONENT_IDS.get(key, key)
+
+def historical_opponent_name(value, match_date):
+    identity = opponent_identity(value)
+    if identity == "rodina-third-team":
+        return "Родина-М" if str(match_date) < "2026-01-01" else "Родина-3"
+    return norm(value)
+
 def player_ref(name, number, players):
     tokens = re.findall(r"[А-ЯЁа-яё-]+", name or "")
     if len(tokens) >= 2:
@@ -451,7 +465,7 @@ def main():
                 raise ValueError("В протоколе не хватает обязательных полей матча")
             match_url = f"https://fnl.pro/leon-b/matches/{game_id}"
             mid = f'fnl-{slug(p["opponent"])}-{season}-{p["date"]}'
-            old = next((m for m in current if str(m.get("season")) == str(season) and m.get("date") == p["date"] and norm_name(m.get("opponent")) == norm_name(p["opponent"])), None)
+            old = next((m for m in current if str(m.get("season")) == str(season) and m.get("date") == p["date"] and opponent_identity(m.get("opponent")) == opponent_identity(p["opponent"])), None)
             record = dict(old or {})
             record.update({
                 "id": old.get("id") if old else mid,
@@ -467,6 +481,10 @@ def main():
                 "source_label": "ПРОТОКОЛ (ФНЛ)", "protocol_url": protocol_url,
                 "import_source": f"fnl_{season}"
             })
+            identity = OPPONENT_IDS.get(norm_name(p["opponent"]))
+            if identity:
+                record["opponent_id"] = identity
+                record["opponent"] = historical_opponent_name(p["opponent"], p["date"])
             for key in ("lineup","bench","subs","stadium","attendance","referee","coach"):
                 if p.get(key) is not None:
                     record[key] = p[key]
