@@ -7,6 +7,7 @@ on:
       - archive/cups-and-opponent-aliases-2026
       - archive/full-cup-protocols-season-view
       - feature/coach-goalkeeper-profiles
+      - fix/coach-stadium-opponents-archive
     paths:
       - 'data/cup-import-manifest.json'
       - 'data/matches.json'
@@ -19,6 +20,8 @@ on:
       - 'scripts/test_opponent_aliases.py'
       - 'scripts/validate_staff_profiles.py'
       - 'assets/js/records.js'
+      - 'assets/js/opponents.js'
+      - 'opponents.html'
       - 'assets/js/matches.js'
       - 'assets/js/match-template.js'
       - 'assets/js/staff-profile.js'
@@ -75,6 +78,7 @@ jobs:
         run: |
           python -m py_compile scripts/import_cups.py scripts/import_fnl_2026.py scripts/validate_archive.py scripts/validate_season_stats.py scripts/test_opponent_aliases.py scripts/validate_staff_profiles.py
           node --check assets/js/records.js
+          node --check assets/js/opponents.js
           node --check assets/js/matches.js
           node --check assets/js/match-template.js
           node --check assets/js/staff-profile.js
