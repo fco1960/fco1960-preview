@@ -26,7 +26,9 @@ function escapeHtml(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c
 function score(m){return m.home?m.gf+" : "+m.ga:m.ga+" : "+m.gf;}
 function side(m,team){return (team==="orel")?(m.home?"home":"away"):(m.home?"away":"home");}
 function icon(type){
-if(type==="goal"||type==="penalty_goal"||type==="own_goal")return '<svg class="event-icon" aria-hidden="true"><use href="./assets/icons/match-events.svg#goal"></use></svg>';
+if(type==="goal")return '<img class="event-icon" src="./assets/icons1/goal.png" alt="" aria-hidden="true">';
+if(type==="penalty_goal")return '<img class="event-icon" src="./assets/icons1/penalty_goal.png" alt="" aria-hidden="true">';
+if(type==="own_goal")return '<img class="event-icon" src="./assets/icons1/own_goal.png" alt="" aria-hidden="true">';
 if(type==="yellow")return '<img class="event-icon" src="./assets/icons1/yellow-card.svg" alt="" aria-hidden="true">';
 if(type==="red")return '<img class="event-icon" src="./assets/icons1/red-card.svg" alt="" aria-hidden="true">';
 if(type==="second_yellow")return '<img class="event-icon" src="./assets/icons1/yellow-red-card.svg" alt="" aria-hidden="true">';
@@ -34,7 +36,7 @@ if(type==="sub")return '<img class="event-icon sub-in-icon" src="./assets/icons1
 return "";
 }
 function goalEvents(m){return (m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal"].indexOf(e.type)>=0;});}
-function keyEvents(m){var es=(m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal","red","second_yellow"].indexOf(e.type)>=0;});var goals=es.filter(function(e){return ["goal","penalty_goal","own_goal"].indexOf(e.type)>=0;}),reds=es.filter(function(e){return e.type==="red"||e.type==="second_yellow";});var items=goals.map(function(e){return '<span class="key-goal">'+minute(e.minute)+' '+icon("goal")+' <b>'+escapeHtml(playerName(e.player))+'</b> · '+escapeHtml(e.score||"гол")+'</span>';}).concat(reds.map(function(e){return '<span class="key-red">'+minute(e.minute)+' '+icon("red")+' <b>'+escapeHtml(playerName(e.player))+'</b> · удаление</span>';}));if(!items.length)return "";return '<div class="match-key-events"><span class="key-events-label">ОСНОВНЫЕ СОБЫТИЯ</span>'+items.join("")+'</div>';}
+function keyEvents(m){var es=(m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal","red","second_yellow"].indexOf(e.type)>=0;});var goals=es.filter(function(e){return ["goal","penalty_goal","own_goal"].indexOf(e.type)>=0;}),reds=es.filter(function(e){return e.type==="red"||e.type==="second_yellow";});var items=goals.map(function(e){return '<span class="key-goal">'+minute(e.minute)+' '+icon(e.type)+' <b>'+escapeHtml(playerName(e.player))+'</b> · '+escapeHtml(e.score||"гол")+'</span>';}).concat(reds.map(function(e){return '<span class="key-red">'+minute(e.minute)+' '+icon("red")+' <b>'+escapeHtml(playerName(e.player))+'</b> · удаление</span>';}));if(!items.length)return "";return '<div class="match-key-events"><span class="key-events-label">ОСНОВНЫЕ СОБЫТИЯ</span>'+items.join("")+'</div>';}
 function timeline(m){
 function minuteValue(v){var match=String(v==null?"0":v).match(/^(\d+)(?:\+(\d*))?$/);return match?(Number(match[1])*100+(match[2]===""?1:Number(match[2]||0))):0;}
 var eventRows=(m.events||[]).map(function(e){var row=Object.assign({kind:"event"},e,{type:e.type==="substitution"?"sub":e.type});if(e.type==="substitution")row.player=e.player_in||e.player;return row;});
@@ -76,7 +78,7 @@ return rows.reduce(function(a,b){return a.concat(b);},[]);
 }
 function playerBadges(id,m,kind){
 var es=(m.events||[]).filter(function(e){return e.player===id;});
-if(kind==="actions")return es.filter(function(e){return ["goal","penalty_goal","own_goal"].indexOf(e.type)>=0;}).map(function(){return '<svg class="event-icon" aria-hidden="true"><use href="./assets/icons/match-events.svg#goal"></use></svg>';}).join("");
+if(kind==="actions")return es.filter(function(e){return ["goal","penalty_goal","own_goal"].indexOf(e.type)>=0;}).map(function(e){return icon(e.type);}).join("");
 return es.filter(function(e){return ["yellow","red","second_yellow"].indexOf(e.type)>=0;}).map(function(e){
 var file=e.type==="yellow"?"yellow-card.svg":(e.type==="second_yellow"||(e.type==="red"&&e.detail==="second_yellow")?"yellow-red-card.svg":"red-card.svg");
 return '<img class="event-icon" src="./assets/icons1/'+file+'" alt="" aria-hidden="true">';
