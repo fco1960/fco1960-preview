@@ -19,6 +19,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ONTVF-FNL-Importer/1.0)"}
 BACKFILL_IDS_2026 = [49160,49611,49619,49623,49634,49637,49650,49659,49664,49670,49680,49688,49694,49705,49709,49723,49727,49738,49744,49753,49762,49768,49773,49785,49791,49799,49812,49814,49826,49829]
 HISTORIC_PROTOCOL_RANGES = {2024: (47000, 48499), 2025: (48000, 49159)}
 HISTORIC_EXTRA_IDS = {2024: [], 2025: [48516]}
+HISTORIC_FALLBACK_IDS = {2024: [], 2025: [48726, 48869, 48951]}
 EXPECTED_HISTORIC_MATCHES = {2024: 28, 2025: 28}
 MATCH_RE = re.compile(r"/leon-b/matches/(\d+)")
 PROTO_RE = re.compile(r"https?://(?:api(?:-2a)?\.2fnl\.com)/v\d+(?:\.\d+)?/proto/\?[^\"'<> ]*game_id=\d+[^\"'<> ]*", re.I)
@@ -364,6 +365,13 @@ def scan_protocol_ids(ids, workers=16, season=2026):
                 if response.status_code != 200:
                     raise RuntimeError(f"HTTP {response.status_code}, {response.headers.get('content-type')}")
                 if "pdf" not in response.headers.get("content-type","").lower():
+                    body = response.text[:500]
+                    if "TCPDF ERROR" in body or "open image file" in body:
+                        last_error = f"PDF renderer failed: {norm(body)}"
+                        if attempt < 2:
+                            time.sleep(1.0 * (attempt + 1))
+                            continue
+                        return "failed", gid, last_error
                     return "skip", gid, None
                 data = response.content
                 first = PdfReader(BytesIO(data)).pages[0].extract_text() or ""
@@ -401,6 +409,75 @@ def discover_recent_ids():
             if m:
                 ids.add(m.group(1))
     return sorted((int(x) for x in ids), reverse=True)[:12]
+
+def historic_fallback_records(season):
+    """Verified non-PDF fallbacks for FNL protocols whose PDF renderer is broken."""
+    if season != 2025:
+        return []
+    tournament = "Вторая лига «Б», группа 3"
+    def make(mid, date, rnd, opponent, home, gf, ga, page, lineup=None, subs=None, events=None):
+        return {
+            "id": mid, "date": date, "season": "2025", "tournament": tournament,
+            "stage": f"{rnd}-й тур", "opponent": opponent, "home": home,
+            "gf": gf, "ga": ga, "status": "played", "source": page,
+            "match_page_url": page, "source_name": "ФНЛ / официальный отчёт ФК «Орёл»",
+            "detail": f"./match-template.html?id={mid}", "url": f"./match-template.html?id={mid}",
+            "level": "pro", "competition_type": "championship",
+            "source_label": "МАТЧЕВЫЙ ОТЧЁТ (ФНЛ / ФК «ОРЁЛ»)",
+            "import_source": "fnl_2025_verified_fallback",
+            "lineup": lineup or [], "subs": subs or [], "events": events or []
+        }
+    return [
+        make("fnl-spartak-tambov-2025-2025-08-03","2025-08-03",17,"Спартак Тамбов",True,0,2,
+             "https://fnl.pro/leon-b/matches/48726",
+             subs=[
+                {"minute":"46","player_in":"Максим Левин","player_out":"Александр Попович"},
+                {"minute":"57","player_in":"Максим Тарасов","player_out":"Павел Изотов"}],
+             events=[
+                {"minute":"41","type":"yellow","player":"Александр Попович","team":"orel"},
+                {"minute":"55","type":"goal","player":"Антон Пенчелюзов","team":"opponent","score":"0:1"},
+                {"minute":"56","type":"yellow","player":"Роман Петров","team":"opponent"},
+                {"minute":"59","type":"goal","player":"Андрей Малолетов","team":"opponent","score":"0:2"},
+                {"minute":"64","type":"yellow","player":"Артём Миронов","team":"opponent"},
+                {"minute":"89","type":"yellow","player":"Сергей Лузин","team":"orel"},
+                {"minute":"90+3","type":"yellow","player":"Семён Черепанов","team":"orel"}]),
+        make("fnl-rotor-2-2025-2025-09-06","2025-09-06",22,"Ротор-2",False,2,1,
+             "https://www.fc-orel.ru/press-center/news/pobeda-na-beregu-volgi-rotor-2-oryel-1-2/",
+             lineup=["zemskov","gordienko","sokol","kopylov","Семён Черепанов","Сергей Лузин",
+                     "Иван Ставцев","Иван Щербаков","Максим Тарасов","Артём Лукша","Гоча Гогричиани"],
+             subs=[
+                {"minute":"65","player_in":"khmelevskoy","player_out":"Сергей Лузин"},
+                {"minute":"86","player_in":"Сергей Петерсон","player_out":"Иван Щербаков"},
+                {"minute":"86","player_in":"merkulov","player_out":"Максим Тарасов"},
+                {"minute":"72","player_in":"borisov_georgiy","player_out":"Артём Лукша"},
+                {"minute":"72","player_in":"bugaenko","player_out":"Гоча Гогричиани"}],
+             events=[
+                {"minute":"25","type":"goal","player":"Максим Тарасов","team":"orel","score":"0:1"},
+                {"minute":"41","type":"yellow","player":"Гоча Гогричиани","team":"orel"},
+                {"minute":"44","type":"yellow","player":"Мальцев","team":"opponent"},
+                {"minute":"68","type":"goal","player":"Ципуштанов","team":"opponent","score":"1:1"},
+                {"minute":"84","type":"goal","player":"Игорь Бугаенко","team":"orel","score":"1:2"}]),
+        make("fnl-arsenal-2-2025-2025-09-27","2025-09-27",25,"Арсенал-2",True,1,2,
+             "https://www.fc-orel.ru/press-center/news/vsem-seriyam-prihodit-konets-ustupaem-na-svoem-pole-arsenalu-2/",
+             lineup=["zemskov","sokol","gordienko","Иван Ставцев","kopylov","Семён Черепанов",
+                     "Сергей Петерсон","Максим Тарасов","borisov_georgiy","Сергей Лузин","Гоча Гогричиани"],
+             subs=[
+                {"minute":"34","player_in":"bugaenko","player_out":"borisov_georgiy"},
+                {"minute":"56","player_in":"merkulov","player_out":"Сергей Петерсон"},
+                {"minute":"56","player_in":"izotov_pavel","player_out":"Максим Тарасов"},
+                {"minute":"88","player_in":"leonov","player_out":"Иван Ставцев"}],
+             events=[
+                {"minute":"9","type":"yellow","player":"Сергей Петерсон","team":"orel"},
+                {"minute":"13","type":"goal","player":"Обрывков","team":"opponent","score":"0:1"},
+                {"minute":"31","type":"goal","player":"Хабибов","team":"opponent","score":"0:2"},
+                {"minute":"46","type":"yellow","player":"Игорь Бугаенко","team":"orel"},
+                {"minute":"54","type":"yellow","player":"Семён Черепанов","team":"orel"},
+                {"minute":"58","type":"yellow","player":"Сергей Лузин","team":"orel"},
+                {"minute":"64","type":"yellow","player":"Григорьев","team":"opponent"},
+                {"minute":"83","type":"goal","player":"Гоча Гогричиани","team":"orel","score":"1:2"},
+                {"minute":"89","type":"yellow","player":"Гоча Гогричиани","team":"orel"},
+                {"minute":"90","type":"yellow","player":"Данила Сокол","team":"orel"}])
+    ]
 
 def main():
     ap = argparse.ArgumentParser()
@@ -520,6 +597,24 @@ def main():
             })
         except Exception as e:
             errors.append({"game_id":game_id,"protocol_url":protocol_url,"error":str(e)})
+    fallback_records = historic_fallback_records(season)
+    for record in fallback_records:
+        old = next((m for m in current if str(m.get("season")) == str(season)
+                    and m.get("date") == record["date"]
+                    and norm_name(m.get("opponent")) == norm_name(record["opponent"])), None)
+        if old:
+            record["id"] = old["id"]
+            record["detail"] = old.get("detail") or record["detail"]
+            record["url"] = old.get("url") or record["url"]
+        candidates.append(record)
+        results.append({
+            "round": int(record["stage"].split("-")[0]), "date": record["date"],
+            "opponent": record["opponent"], "home": record["home"],
+            "score": f'{record["gf"]}:{record["ga"]}',
+            "lineup": len(record.get("lineup",[])), "bench": 0,
+            "subs": len(record.get("subs",[])), "events": len(record.get("events",[])),
+            "fallback_source": record["source"]
+        })
     merged = list(current)
     index = {m.get("id"):i for i,m in enumerate(merged)}
     current_ids = {m.get("id") for m in current}
@@ -540,6 +635,7 @@ def main():
         "orel_group3_protocols_found":len(found),
         "scan_failures":scan_failures,
         "candidate_records":len(candidates),
+        "fallback_records":len(fallback_records),
         "matches_added":sum(1 for x in candidates if x["id"] not in current_ids),
         "matches_updated":matches_updated,"has_changes":has_changes,
         "results":results,"errors":errors,
@@ -552,10 +648,12 @@ def main():
         expected = EXPECTED_HISTORIC_MATCHES[season]
         keys = [(r.get("date"), norm_name(r.get("opponent"))) for r in candidates]
         duplicates = sorted({k for k in keys if keys.count(k) > 1})
-        if len(candidates) != expected or scan_failures or errors or duplicates:
+        known_fallback_ids = set(HISTORIC_FALLBACK_IDS.get(season, []))
+        unresolved_scan_failures = [x for x in scan_failures if x.get("game_id") not in known_fallback_ids]
+        if len(candidates) != expected or unresolved_scan_failures or errors or duplicates:
             raise SystemExit(
                 f"Отмена записи: сезон {season}, кандидатов {len(candidates)}/{expected}, "
-                f"ошибок сканирования {len(scan_failures)}, ошибок протокола {len(errors)}, "
+                f"неразрешённых ошибок сканирования {len(unresolved_scan_failures)}, ошибок протокола {len(errors)}, "
                 f"дубликатов {len(duplicates)}. matches.json не изменён."
             )
     if args.apply:
