@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 matches = json.loads((ROOT / "data/matches.json").read_text(encoding="utf-8"))
-for year in (2024, 2025, 2026):
+for year in (2023, 2024, 2025, 2026):
     path = ROOT / f"data/seasons/{year}-player-stats.json"
     stats = json.loads(path.read_text(encoding="utf-8"))
     expected = sorted(m["id"] for m in matches if str(m.get("season")) == str(year))
