@@ -19,6 +19,10 @@ on:
       - 'assets/js/matches.js'
       - 'assets/js/match-template.js'
       - 'records.html'
+      - 'cups.html'
+      - 'match-template.html'
+      - 'seasons.html'
+      - 'matches.html'
       - '.github/workflows/cup-import.yml'
   workflow_dispatch:
     inputs:
