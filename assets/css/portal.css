@@ -1911,3 +1911,6 @@
  box-shadow:none!important;width:26px!important;height:26px!important;
 }
 .match-page .official-referee .official-icon .event-icon{filter:none!important;opacity:1!important}
+
+/* Индивидуальный масштаб эмблем соперников: учитываем прозрачные поля исходных PNG. */
+.match-crest[src*="rodina3.png"],.opponent-crest[src*="rodina3.png"]{transform:scale(1.28);transform-origin:center}
