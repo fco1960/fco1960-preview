@@ -1,6 +1,8 @@
 import json, re
 from urllib.parse import urljoin
 import requests
+from io import BytesIO
+from pypdf import PdfReader
 from bs4 import BeautifulSoup
 
 H={"User-Agent":"Mozilla/5.0 (compatible; ONTVF-FNL-Importer/1.0)"}
@@ -12,7 +14,7 @@ URLS=[
  "https://fnl.pro/leon-b/matches/49826",
  "https://fnl.pro/leon-b/matches/49813",
 ]
-out={"pages":[],"scripts":[]}
+out={"pages":[],"scripts":[],"protocol_tests":[]}
 seen=set()
 for url in URLS:
  try:
@@ -36,3 +38,18 @@ for url in URLS:
    except Exception as e: out["scripts"].append({"url":src,"error":str(e)})
  except Exception as e: out["pages"].append({"url":url,"error":str(e)})
 print(json.dumps(out,ensure_ascii=False,indent=2))
+
+for gid in (49160, 49619, 49635, 49813, 49826, 49829):
+ try:
+  url=f"https://api.2fnl.com/v1.2/proto/?game_id={gid}&type=get"
+  rr=requests.get(url,headers=H,timeout=20)
+  item={"game_id":gid,"status":rr.status_code,"content_type":rr.headers.get("content-type"),"bytes":len(rr.content)}
+  if rr.status_code==200 and rr.content[:4]==b"%PDF":
+   pdf=PdfReader(BytesIO(rr.content))
+   txt="\n".join((pg.extract_text() or "") for pg in pdf.pages[:2])
+   item["text"]=txt[:1500]
+   item["is_orel"]="орел" in txt.lower() or "орёл" in txt.lower()
+  out["protocol_tests"].append(item)
+ except Exception as e:
+  out["protocol_tests"].append({"game_id":gid,"error":str(e)})
+print(json.dumps(out["protocol_tests"],ensure_ascii=False,indent=2))
