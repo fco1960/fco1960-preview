@@ -2,6 +2,7 @@
 """Safe FNL importer for current and historical seasons in the preview archive."""
 # Apply only after a full-season dry run has no unresolved scan, score, roster, or card-row errors.
 # Season-specific application is gated by the historic 28-match safety check.
+# Validation pass: official protocols only; incomplete scans must never be applied.
 # Verified archive batch: 28 matches in season 2024; apply after complete dry-run.
 # Verified archive batch: 28 matches in season 2025; retry recovers transient PDF-renderer errors.
 import argparse, json, re, sys, time, unicodedata
