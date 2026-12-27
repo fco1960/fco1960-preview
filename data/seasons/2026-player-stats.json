@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "team": "Орёл",
-  "source": "Автоматический расчёт по матчам, составам, заявкам, заменам и событиям, внесённым в архив ОНТВФ.",
+  "source": "Автоматический расчёт по матчам, стартовым составам, заменам и событиям архива ОНТВФ.",
   "matches_in_archive": [
     "rodina-3-2026-10-31",
     "2drots-2026-07-28",
@@ -50,6 +50,7 @@
       "minutes": 2250,
       "goalActions": 0,
       "redCards": 1,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 5,
         "appearances": 9,
@@ -63,7 +64,8 @@
         "directRed": 1,
         "redCards": 1,
         "ownGoals": 3,
-        "minutes": 3
+        "minutes": 3,
+        "penaltiesWon": 2
       }
     },
     "kotov2002": {
@@ -80,6 +82,7 @@
       "minutes": 0,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 24,
         "appearances": 26,
@@ -93,7 +96,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 26
+        "minutes": 26,
+        "penaltiesWon": 2
       }
     },
     "zemskov": {
@@ -110,6 +114,7 @@
       "minutes": 576,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 1,
         "appearances": 21,
@@ -123,7 +128,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 20
+        "minutes": 20,
+        "penaltiesWon": 2
       }
     },
     "agakhanov": {
@@ -140,6 +146,7 @@
       "minutes": 1890,
       "goalActions": 2,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 17,
         "appearances": 12,
@@ -153,7 +160,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 6
+        "minutes": 6,
+        "penaltiesWon": 2
       }
     },
     "sokol": {
@@ -170,6 +178,7 @@
       "minutes": 2610,
       "goalActions": 1,
       "redCards": 1,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 5,
         "appearances": 2,
@@ -183,7 +192,8 @@
         "directRed": 1,
         "redCards": 1,
         "ownGoals": 3,
-        "minutes": 1
+        "minutes": 1,
+        "penaltiesWon": 2
       }
     },
     "khmelevskoy": {
@@ -200,6 +210,7 @@
       "minutes": 1610,
       "goalActions": 0,
       "redCards": 1,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 5,
         "appearances": 10,
@@ -213,7 +224,8 @@
         "directRed": 1,
         "redCards": 1,
         "ownGoals": 1,
-        "minutes": 9
+        "minutes": 9,
+        "penaltiesWon": 2
       }
     },
     "polyakov_dmitry": {
@@ -230,6 +242,7 @@
       "minutes": 5,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 20,
         "appearances": 25,
@@ -243,7 +256,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 25
+        "minutes": 25,
+        "penaltiesWon": 2
       }
     },
     "pyatin": {
@@ -260,6 +274,7 @@
       "minutes": 1291,
       "goalActions": 1,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 1,
         "appearances": 10,
@@ -273,7 +288,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 13
+        "minutes": 13,
+        "penaltiesWon": 2
       }
     },
     "kopylov": {
@@ -290,6 +306,7 @@
       "minutes": 853,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 16,
         "appearances": 18,
@@ -303,7 +320,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 16
+        "minutes": 16,
+        "penaltiesWon": 2
       }
     },
     "grezev": {
@@ -320,6 +338,7 @@
       "minutes": 10,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 22,
         "appearances": 22,
@@ -333,7 +352,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 24
+        "minutes": 24,
+        "penaltiesWon": 2
       }
     },
     "gordienko": {
@@ -350,6 +370,7 @@
       "minutes": 1626,
       "goalActions": 1,
       "redCards": 1,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 19,
         "appearances": 14,
@@ -363,7 +384,8 @@
         "directRed": 1,
         "redCards": 1,
         "ownGoals": 3,
-        "minutes": 8
+        "minutes": 8,
+        "penaltiesWon": 2
       }
     },
     "ushakov": {
@@ -380,6 +402,7 @@
       "minutes": 2380,
       "goalActions": 1,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 10,
         "appearances": 7,
@@ -393,7 +416,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 2
+        "minutes": 2,
+        "penaltiesWon": 2
       }
     },
     "nabatov": {
@@ -410,6 +434,7 @@
       "minutes": 2247,
       "goalActions": 2,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 5,
         "appearances": 2,
@@ -423,7 +448,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 1,
-        "minutes": 4
+        "minutes": 4,
+        "penaltiesWon": 2
       }
     },
     "kiselev_aleksey": {
@@ -440,6 +466,7 @@
       "minutes": 782,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 3,
         "appearances": 16,
@@ -453,7 +480,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 17
+        "minutes": 17,
+        "penaltiesWon": 2
       }
     },
     "tsygankov": {
@@ -470,6 +498,7 @@
       "minutes": 988,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 15,
         "appearances": 12,
@@ -483,7 +512,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 15
+        "minutes": 15,
+        "penaltiesWon": 2
       }
     },
     "merkulov": {
@@ -500,6 +530,7 @@
       "minutes": 14,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 26,
         "appearances": 23,
@@ -513,7 +544,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 22
+        "minutes": 22,
+        "penaltiesWon": 2
       }
     },
     "leonov": {
@@ -530,6 +562,7 @@
       "minutes": 14,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 18,
         "appearances": 23,
@@ -543,7 +576,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 22
+        "minutes": 22,
+        "penaltiesWon": 2
       }
     },
     "yakushin": {
@@ -560,6 +594,7 @@
       "minutes": 1270,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 14,
         "appearances": 14,
@@ -573,7 +608,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 14
+        "minutes": 14,
+        "penaltiesWon": 2
       }
     },
     "bekoev": {
@@ -590,6 +626,7 @@
       "minutes": 653,
       "goalActions": 1,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 23,
         "appearances": 19,
@@ -603,7 +640,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 19
+        "minutes": 19,
+        "penaltiesWon": 2
       }
     },
     "oshkin": {
@@ -620,6 +658,7 @@
       "minutes": 1570,
       "goalActions": 3,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 13,
         "appearances": 8,
@@ -633,7 +672,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 11
+        "minutes": 11,
+        "penaltiesWon": 2
       }
     },
     "fateev": {
@@ -650,6 +690,7 @@
       "minutes": 1413,
       "goalActions": 1,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 3,
         "appearances": 1,
@@ -663,7 +704,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 12
+        "minutes": 12,
+        "penaltiesWon": 2
       }
     },
     "bugaenko": {
@@ -680,6 +722,7 @@
       "minutes": 1604,
       "goalActions": 8,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 10,
         "appearances": 5,
@@ -693,7 +736,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 10
+        "minutes": 10,
+        "penaltiesWon": 2
       }
     },
     "arsentjev": {
@@ -710,6 +754,7 @@
       "minutes": 2225,
       "goalActions": 6,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 10,
         "appearances": 5,
@@ -723,7 +768,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 5
+        "minutes": 5,
+        "penaltiesWon": 2
       }
     },
     "dryaev": {
@@ -740,6 +786,7 @@
       "minutes": 351,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 24,
         "appearances": 20,
@@ -753,7 +800,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 21
+        "minutes": 21,
+        "penaltiesWon": 2
       }
     },
     "borisov_georgiy": {
@@ -770,6 +818,7 @@
       "minutes": 1681,
       "goalActions": 4,
       "redCards": 0,
+      "penaltiesWon": 1,
       "ranks": {
         "squad": 5,
         "appearances": 2,
@@ -783,7 +832,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 7
+        "minutes": 7,
+        "penaltiesWon": 1
       }
     },
     "izotov_pavel": {
@@ -800,6 +850,7 @@
       "minutes": 777,
       "goalActions": 0,
       "redCards": 0,
+      "penaltiesWon": 0,
       "ranks": {
         "squad": 21,
         "appearances": 17,
@@ -813,7 +864,8 @@
         "directRed": 1,
         "redCards": 5,
         "ownGoals": 3,
-        "minutes": 18
+        "minutes": 18,
+        "penaltiesWon": 2
       }
     }
   }
