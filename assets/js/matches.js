@@ -6,10 +6,10 @@
   function initials(name){return String(name||"?").replace(/[«»"]/g,"").split(/[\\s-]+/).filter(Boolean).slice(0,2).map(function(x){return x.charAt(0);}).join("").toUpperCase()||"?";}
   function safe(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
   function historicalHomeLogo(m){if(m.home_logo)return m.home_logo;var d=String(m.date||"");if(d>="1960-01-01"&&d<="1962-12-31")return "./assets/logos/orel/orel-1960.png";if(d>="1963-01-01"&&d<="1972-12-31")return "./assets/logos/orel/orel-1963.png";if(d>="1973-01-01"&&d<="1975-06-23")return "./assets/logos/orel/orel-1972.png";if(d>="1975-06-24"&&d<="1992-12-31")return "./assets/logos/orel/orel-1963.png";return "";}
+  function opponentLogo(name,m,all){var date=String(m.date||"");if(/^Родина(?:$|[-\\s])/i.test(String(name||""))&&date<"2026-06-01")return "./assets/logos/opponents/rodina-2015.png";var src=m.opponent_logo;if(!src){var known=all.find(function(x){return x.opponent===name&&x.opponent_logo;});src=known&&known.opponent_logo;}return src||"";}
   function logo(name,m,all){
     if(name===(m.home_team||"Орёл")){var historicalLogo=historicalHomeLogo(m);if(historicalLogo)return '<img class="match-crest" src="'+safe(historicalLogo)+'" alt="Эмблема '+safe(name)+'" loading="lazy">';if(m.home_logo)return '<img class="match-crest" src="'+safe(m.home_logo)+'" alt="Эмблема '+safe(name)+'" loading="lazy">';if(name==="Орёл")return '<img class="match-crest" src="./assets/icons1/fc-orel-logo.svg" alt="Эмблема Орла">';return '<span class="match-crest-fallback" aria-label="Эмблема '+safe(name)+'">'+safe(initials(name))+"</span>";}
-    var src=m.opponent_logo;
-    if(!src){var known=all.find(function(x){return x.opponent===name&&x.opponent_logo;});src=known&&known.opponent_logo;}
+    var src=opponentLogo(name,m,all);
     return src?'<img class="match-crest" src="'+safe(src)+'" alt="Эмблема '+safe(name)+'" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'match-crest-fallback\',textContent:\''+safe(initials(name))+'\'}))">':'<span class="match-crest-fallback" aria-label="Логотип '+safe(name)+'">'+safe(initials(name))+'</span>';
   }
   function team(name,m,all){return '<div class="match-card-team">'+logo(name,m,all)+'<b>'+safe(name)+'</b></div>';}
