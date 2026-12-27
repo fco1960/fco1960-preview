@@ -429,16 +429,16 @@
     "name": "Павел Изотов",
     "first_name": "Павел",
     "last_name": "Изотов",
-    "number": 11,
+    "number": 58,
     "birthdate": "2005-06-30",
     "height": 190,
     "weight": 80,
-    "position": "Полузащитник",
-    "position_group": "Полузащитники",
+    "position": "Нападающий",
+    "position_group": "Нападающие",
     "academy": false,
     "active": false,
     "status": "В аренде с лета 2026",
-    "transfermarkt": "https://matchtv.ru/athlete/pavel-izotov",
-    "transfermarkt_label": "Профиль игрока"
+    "transfermarkt": "https://fnl.pro/team/zenit-2?tab=roster",
+    "transfermarkt_label": "Профиль ФНЛ"
   }
 ]
