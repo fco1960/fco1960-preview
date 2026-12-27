@@ -22,7 +22,6 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ONTVF-FNL-Importer/1.0)"}
 BACKFILL_IDS_2026 = [49160,49611,49619,49623,49634,49637,49650,49659,49664,49670,49680,49688,49694,49705,49709,49723,49727,49738,49744,49753,49762,49768,49773,49785,49791,49799,49812,49814,49826,49829]
 HISTORIC_PROTOCOL_RANGES = {2024: (47000, 48499), 2025: (48000, 49159)}
 HISTORIC_EXTRA_IDS = {2024: [], 2025: [48516]}
-HISTORIC_FALLBACK_IDS = {2024: [], 2025: [48726, 48869, 48951]}
 HISTORIC_PROTOCOL_IDS = {
     2024: [47688,47699,47703,47713,47718,47727,47733,47741,47748,47755,47763,47777,47778,47790,47797,47801,47811,47816,47825,47831,47839,47846,47853,47861,47875,47876,47884,47891],
     2025: [48258,48285,48315,48343,48389,48399,48428,48458,48486,48516,48553,48595,48603,48646,48692,48726,48751,48784,48810,48842,48869,48900,48928,48951,48973,48995,49018,49054]
@@ -417,97 +416,6 @@ def discover_recent_ids():
                 ids.add(m.group(1))
     return sorted((int(x) for x in ids), reverse=True)[:12]
 
-def historic_fallback_records(season):
-    """Verified non-PDF fallbacks for FNL protocols whose PDF renderer is broken."""
-    if season != 2025:
-        return []
-    tournament = "Вторая лига «Б», группа 3"
-    def make(mid, date, rnd, opponent, home, gf, ga, page, lineup=None, subs=None, events=None):
-        record = {
-            "id": mid, "date": date, "season": "2025", "tournament": tournament,
-            "stage": f"{rnd}-й тур", "opponent": opponent, "home": home,
-            "gf": gf, "ga": ga, "status": "played", "source": page,
-            "match_page_url": page, "source_name": "ФНЛ / официальный отчёт ФК «Орёл»",
-            "detail": f"./match-template.html?id={mid}", "url": f"./match-template.html?id={mid}",
-            "level": "pro", "competition_type": "championship",
-            "source_label": "МАТЧЕВЫЙ ОТЧЁТ (ФНЛ / ФК «ОРЁЛ»)",
-            "import_source": "fnl_2025_verified_fallback",
-            "lineup": lineup or [], "subs": sorted(subs or [], key=lambda s: int(str(s.get("minute","0")).split("+")[0])),
-            "events": events or []
-        }
-        metadata = {
-            "fnl-spartak-tambov-2025-2025-08-03": {
-                "attendance": 3372, "referee": "Сергей Колесник",
-                "stadium": "Центральный стадион им. В.И. Ленина, Орёл"
-            },
-            "fnl-rotor-2-2025-2025-09-06": {
-                "attendance": 215, "referee": "Семён Медведев",
-                "stadium": "Стадион «Зенит», Волгоград"
-            },
-            "fnl-arsenal-2-2025-2025-09-27": {
-                "attendance": 3433, "referee": "Дмитрий Прокопов",
-                "stadium": "Центральный стадион им. В.И. Ленина, Орёл"
-            }
-        }
-        record.update(metadata.get(mid, {}))
-        return record
-    return [
-        make("fnl-spartak-tambov-2025-2025-08-03","2025-08-03",17,"Спартак Тамбов",True,0,2,
-             "https://fnl.pro/leon-b/matches/48726",
-             lineup=["zemskov","kopylov","Семён Черепанов","sokol","khmelevskoy","Иван Ставцев","yakushin","izotov_pavel","borisov_georgiy","Артём Лукша","Гоча Гогричиани"],
-             subs=[
-                {"minute":"46","player_in":"Максим Левин","player_out":"Александр Попович"},
-                {"minute":"57","player_in":"Максим Тарасов","player_out":"izotov_pavel"},
-                {"minute":"66","player_in":"gordienko","player_out":"kopylov"},
-                {"minute":"66","player_in":"Сергей Лузин","player_out":"khmelevskoy"},
-                {"minute":"66","player_in":"Сергей Петерсон","player_out":"yakushin"},
-                {"minute":"66","player_in":"merkulov","player_out":"Артём Лукша"}],
-             events=[
-                {"minute":"41","type":"yellow","player":"Александр Попович","team":"orel"},
-                {"minute":"55","type":"goal","player":"Антон Пенчелюзов","team":"opponent","score":"0:1"},
-                {"minute":"56","type":"yellow","player":"Роман Петров","team":"opponent"},
-                {"minute":"59","type":"goal","player":"Андрей Малолетов","team":"opponent","score":"0:2"},
-                {"minute":"64","type":"yellow","player":"Артём Миронов","team":"opponent"},
-                {"minute":"89","type":"yellow","player":"Сергей Лузин","team":"orel"},
-                {"minute":"90+3","type":"yellow","player":"Семён Черепанов","team":"orel"}]),
-        make("fnl-rotor-2-2025-2025-09-06","2025-09-06",22,"Ротор-2",False,2,1,
-             "https://www.fc-orel.ru/press-center/news/pobeda-na-beregu-volgi-rotor-2-oryel-1-2/",
-             lineup=["zemskov","gordienko","sokol","kopylov","Семён Черепанов","Сергей Лузин",
-                     "Иван Ставцев","Иван Щербаков","Максим Тарасов","Артём Лукша","Гоча Гогричиани"],
-             subs=[
-                {"minute":"65","player_in":"khmelevskoy","player_out":"Сергей Лузин"},
-                {"minute":"86","player_in":"Сергей Петерсон","player_out":"Иван Щербаков"},
-                {"minute":"86","player_in":"merkulov","player_out":"Максим Тарасов"},
-                {"minute":"72","player_in":"borisov_georgiy","player_out":"Артём Лукша"},
-                {"minute":"72","player_in":"bugaenko","player_out":"Гоча Гогричиани"}],
-             events=[
-                {"minute":"25","type":"goal","player":"Максим Тарасов","team":"orel","score":"0:1"},
-                {"minute":"41","type":"yellow","player":"Гоча Гогричиани","team":"orel"},
-                {"minute":"44","type":"yellow","player":"Мальцев","team":"opponent"},
-                {"minute":"68","type":"goal","player":"Ципуштанов","team":"opponent","score":"1:1"},
-                {"minute":"84","type":"goal","player":"bugaenko","team":"orel","score":"1:2"}]),
-        make("fnl-arsenal-2-2025-2025-09-27","2025-09-27",25,"Арсенал-2",True,1,2,
-             "https://www.fc-orel.ru/press-center/news/vsem-seriyam-prihodit-konets-ustupaem-na-svoem-pole-arsenalu-2/",
-             lineup=["zemskov","sokol","gordienko","Иван Ставцев","kopylov","Семён Черепанов",
-                     "Сергей Петерсон","Максим Тарасов","borisov_georgiy","Сергей Лузин","Гоча Гогричиани"],
-             subs=[
-                {"minute":"34","player_in":"bugaenko","player_out":"borisov_georgiy"},
-                {"minute":"56","player_in":"merkulov","player_out":"Сергей Петерсон"},
-                {"minute":"56","player_in":"izotov_pavel","player_out":"Максим Тарасов"},
-                {"minute":"88","player_in":"leonov","player_out":"Иван Ставцев"}],
-             events=[
-                {"minute":"9","type":"yellow","player":"Сергей Петерсон","team":"orel"},
-                {"minute":"13","type":"goal","player":"Обрывков","team":"opponent","score":"0:1"},
-                {"minute":"31","type":"goal","player":"Хабибов","team":"opponent","score":"0:2"},
-                {"minute":"46","type":"yellow","player":"bugaenko","team":"orel"},
-                {"minute":"54","type":"yellow","player":"Семён Черепанов","team":"orel"},
-                {"minute":"58","type":"yellow","player":"Сергей Лузин","team":"orel"},
-                {"minute":"64","type":"yellow","player":"Григорьев","team":"opponent"},
-                {"minute":"83","type":"goal","player":"Гоча Гогричиани","team":"orel","score":"1:2"},
-                {"minute":"89","type":"yellow","player":"Гоча Гогричиани","team":"orel"},
-                {"minute":"90","type":"yellow","player":"sokol","team":"orel"}])
-    ]
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true", help="write validated records to data/matches.json")
@@ -628,40 +536,6 @@ def main():
             })
         except Exception as e:
             errors.append({"game_id":game_id,"protocol_url":protocol_url,"error":str(e)})
-    fallback_records = historic_fallback_records(season)
-    fallbacks_added = 0
-    for record in fallback_records:
-        # Prefer a successfully parsed official PDF protocol; use the documented
-        # match-report fallback only when that exact match was not parsed.
-        if any(x.get("date") == record["date"]
-               and norm_name(x.get("opponent")) == norm_name(record["opponent"])
-               for x in candidates):
-            continue
-        old = next((m for m in current if str(m.get("season")) == str(season)
-                    and m.get("date") == record["date"]
-                    and norm_name(m.get("opponent")) == norm_name(record["opponent"])), None)
-        if old:
-            record["id"] = old["id"]
-            record["detail"] = old.get("detail") or record["detail"]
-            record["url"] = old.get("url") or record["url"]
-        if record["date"] == "2025-08-03":
-            record["secondary_source"] = "https://footballprogram.narod.ru/s2025.html"
-            record["source_name"] = "ФНЛ / архив программы матча"
-            record["source_label"] = "МАТЧЕВЫЙ ОТЧЁТ (ФНЛ / ПРОГРАММА)"
-        elif record["date"] == "2025-09-06":
-            record["match_page_url"] = "https://fnl.pro/leon-b/matches/48869"
-        elif record["date"] == "2025-09-27":
-            record["match_page_url"] = "https://fnl.pro/leon-b/matches/48951"
-        candidates.append(record)
-        fallbacks_added += 1
-        results.append({
-            "round": int(record["stage"].split("-")[0]), "date": record["date"],
-            "opponent": record["opponent"], "home": record["home"],
-            "score": f'{record["gf"]}:{record["ga"]}',
-            "lineup": len(record.get("lineup",[])), "bench": 0,
-            "subs": len(record.get("subs",[])), "events": len(record.get("events",[])),
-            "fallback_source": record["source"]
-        })
     merged = list(current)
     index = {m.get("id"):i for i,m in enumerate(merged)}
     current_ids = {m.get("id") for m in current}
@@ -682,30 +556,26 @@ def main():
         "orel_group3_protocols_found":len(found),
         "scan_failures":scan_failures,
         "candidate_records":len(candidates),
-        "fallback_records":fallbacks_added,
         "matches_added":sum(1 for x in candidates if x["id"] not in current_ids),
         "matches_updated":matches_updated,"has_changes":has_changes,
         "results":results,"errors":errors,
-        "safety":"Official FNL Group 3 protocols are imported where available; documented match-report fallbacks are labelled separately. Existing editorial fields are preserved. Default mode never changes matches.json."
+        "safety":"Only official FNL Group 3 protocols are imported. TCPDF renderer errors are retried and reported; any unresolved scan or parse error blocks --apply. Existing editorial fields are preserved. Default mode never changes matches.json."
     }
     report_path = ROOT / f"data/import-pilot/fnl-{season}-latest.json"
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    if args.apply and args.recent and scan_failures:
+    if args.apply and (scan_failures or errors):
         raise SystemExit(
-            f"Отмена записи: недоступны протоколы последних матчей: {len(scan_failures)}. "
-            "Проверьте отчёт сканирования; архив не изменён."
+            f"Отмена записи: ошибок сканирования {len(scan_failures)}, "
+            f"ошибок разбора протоколов {len(errors)}. matches.json не изменён."
         )
     if args.apply and season in EXPECTED_HISTORIC_MATCHES:
         expected = EXPECTED_HISTORIC_MATCHES[season]
         keys = [(r.get("date"), norm_name(r.get("opponent"))) for r in candidates]
         duplicates = sorted({k for k in keys if keys.count(k) > 1})
-        known_fallback_ids = set(HISTORIC_FALLBACK_IDS.get(season, []))
-        unresolved_scan_failures = [x for x in scan_failures if x.get("game_id") not in known_fallback_ids]
-        if len(candidates) != expected or unresolved_scan_failures or errors or duplicates:
+        if len(candidates) != expected or duplicates:
             raise SystemExit(
                 f"Отмена записи: сезон {season}, кандидатов {len(candidates)}/{expected}, "
-                f"неразрешённых ошибок сканирования {len(unresolved_scan_failures)}, ошибок протокола {len(errors)}, "
                 f"дубликатов {len(duplicates)}. matches.json не изменён."
             )
     if args.apply:
