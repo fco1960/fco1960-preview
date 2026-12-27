@@ -1885,3 +1885,29 @@
   width:24px!important;height:24px!important;min-width:24px!important;
   margin:0!important;
 }
+
+
+/* Match cards: show both club crests in the archive and season lists */
+.match-card-score{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;align-items:center!important;gap:12px!important}
+.match-card-team{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-width:0!important;text-align:center!important}
+.match-card-team>b{font-size:.88rem!important;line-height:1.2!important;overflow-wrap:anywhere!important}
+.match-crest,.match-crest-fallback{display:flex!important;align-items:center!important;justify-content:center!important;width:54px!important;height:54px!important;flex:0 0 54px!important;object-fit:contain!important}
+.match-crest-fallback{border:1px solid #ffffff50!important;border-radius:50%!important;background:#ffffff12!important;color:#e8f4eb!important;font:900 1rem 'Russo One',sans-serif!important;letter-spacing:.04em!important}
+.match-card-score>strong{white-space:nowrap!important}
+.last-match-teams{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;align-items:center!important;gap:12px!important;margin:14px 0!important}
+.last-match-teams .match-card-team{color:inherit!important}
+.last-match-result{font:1.35rem 'Russo One',sans-serif!important;color:#b9efc9!important;white-space:nowrap!important}
+@media(max-width:600px){
+ .match-card-score{gap:6px!important}
+ .match-crest,.match-crest-fallback{width:42px!important;height:42px!important;flex-basis:42px!important}
+ .match-card-team>b{font-size:.72rem!important}
+ .match-card-score>strong{font-size:1.25rem!important}
+ .last-match-teams{gap:6px!important}
+}
+
+/* Whistle icon: remove the decorative circular badge around it */
+.match-page .official-referee .official-icon{
+ background:transparent!important;border:0!important;border-radius:0!important;
+ box-shadow:none!important;width:26px!important;height:26px!important;
+}
+.match-page .official-referee .official-icon .event-icon{filter:none!important;opacity:1!important}
