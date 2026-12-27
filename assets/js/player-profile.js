@@ -8,6 +8,38 @@ const compact=n=>Number(n||0).toLocaleString('ru-RU',{maximumFractionDigits:2});
 const meta=(s,key,denom=s.appearances)=>{const v=s[key]??0,r=s.ranks?.[key];const a=denom>0?compact(v/denom)+'/матч':null;return (a?a+' · ':'')+(r?'#'+r:'');};
 const mainTile=(s,key,label,denom=s.appearances)=>'<div class="profile-stat-tile"><b>'+compact(s[key])+'</b><span>'+label+'</span><small>'+meta(s,key,denom)+'</small></div>';
 const mini=(s,key,label,denom=s.appearances,extra='')=>'<span class="profile-mini-stat"><b>'+compact(s[key])+'</b><span>'+label+'</span><small>'+(extra||meta(s,key,denom))+'</small></span>';
+function keeperStats(games,pid,players){
+ const byId={};players.forEach(x=>byId[x.id]=x);
+ const out={appearances:0,starts:0,goalsConceded:0,cleanSheets:0,incompleteMatches:0};
+ const minute=v=>{const z=String(v??"0").match(/^(\d+)(?:\+(\d*))?/);return z?Number(z[1])+Number(z[2]||0):0;};
+ games.forEach(m=>{
+  const starters=m.lineup||[],subs=(m.subs||[]).filter(x=>(x.team||"orel")==="orel").slice().sort((a,b)=>minute(a.minute)-minute(b.minute));
+  const startKeeper=starters.find(x=>byId[x]?.position==="Вратарь");
+  const keeperSubs=subs.filter(x=>byId[x.player_in]?.position==="Вратарь"||byId[x.player_out]?.position==="Вратарь");
+  const segments=[];
+  if(startKeeper)segments.push({id:startKeeper,start:0,end:10000});
+  let current=startKeeper;
+  keeperSubs.forEach(x=>{
+   if(x.player_out===current&&byId[x.player_in]?.position==="Вратарь"){
+    segments[segments.length-1].end=minute(x.minute);
+    segments.push({id:x.player_in,start:minute(x.minute),end:10000});current=x.player_in;
+   }
+  });
+  if(!segments.some(x=>x.id===pid))return;
+  out.appearances++;if(startKeeper===pid)out.starts++;
+  const goals=(m.events||[]).filter(e=>(e.team==="opponent"&&["goal","penalty_goal"].includes(e.type))||(e.team==="orel"&&e.type==="own_goal"));
+  const changed=segments.length>1;
+  if(changed&&Number(m.ga||0)>goals.length){out.incompleteMatches++;return;}
+  let conceded=0,known=true;
+  if(Number(m.ga||0)===0){conceded=0;}
+  else if(!changed){conceded=Number(m.ga||0);}
+  else if(goals.length===Number(m.ga||0)){
+   goals.forEach(e=>{const t=minute(e.minute),seg=segments.find(x=>t>=x.start&&t<x.end);if(seg&&seg.id===pid)conceded++;});
+  }else{known=false;out.incompleteMatches++;}
+  if(known){out.goalsConceded+=conceded;if(conceded===0)out.cleanSheets++;}
+ });
+ return out;
+}
 Promise.all([
  fetch('./data/players.json').then(r=>r.json()),
  fetch('./data/matches.json').then(r=>r.json()),
@@ -23,6 +55,7 @@ Promise.all([
  ['assists','goalActions','penaltiesWon'].forEach(k=>{const vals=players.map(x=>eventTotals[x.id][k]);players.forEach(x=>eventTotals[x.id].ranks[k]=1+vals.filter(v=>v>eventTotals[x.id][k]).length);});
  const s=Object.assign({},stats[id]||{},eventTotals[id]||{});s.ranks=Object.assign({},stats[id]?.ranks||{},eventTotals[id]?.ranks||{});
  if(!p){root.innerHTML='<div class="eyebrow">ОНТВФ · ПРОФИЛЬ ИГРОКА</div><h1>Игрок не найден</h1><a class="text-link" href="./matches.html">← К матчам</a>';return;}
+ const isKeeper=p.position==="Вратарь";
  const mfy=p.birthdate&&Number(p.birthdate.slice(0,4))>=season-22;
  const mine=games.filter(m=>(m.lineup||[]).includes(p.id)||(m.subs||[]).some(x=>x.team!=='opponent'&&(x.player_in===p.id||x.player_out===p.id))||(m.events||[]).some(e=>(e.team||'orel')!=='opponent'&&(e.player===p.id||e.assist===p.id||e.earned_by===p.id))).sort((a,b)=>b.date.localeCompare(a.date));
  const career={squad:0,appearances:0,starts:0,subApps:0,goals:0,assists:0,yellow:0,secondYellow:0,directRed:0,redCards:0,ownGoals:0,penaltiesWon:0,minutes:0};
@@ -62,10 +95,17 @@ Promise.all([
  });
  career.goalActions=career.goals+career.assists;
  career.redCards=career.secondYellow+career.directRed;
- const careerMarkup='<section class="profile-section career-stats"><div class="section-head"><div><small>CAREER TOTALS</small><h2>Статистика за всё время в клубе</h2></div></div><div class="profile-stat-grid">'+mainTile(career,'appearances','Матчи',null)+mainTile(career,'starts','В старте')+mainTile(career,'goals','Голы')+mainTile(career,'assists','Ассисты')+mainTile(career,'yellow','Жёлтые')+'</div><div class="profile-mini-stats">'+mini(career,'subApps','Выходы на замену')+mini(career,'goalActions','Результативные действия')+mini(career,'redCards','Красные',career.appearances,compact(career.secondYellow)+' · 2Ж / '+compact(career.directRed)+' · ПР')+mini(career,'ownGoals','Автоголы')+mini(career,'penaltiesWon','Заработанные пенальти')+mini(career,'minutes','Минуты')+'</div><p class="profile-footnote">Сумма по всем оцифрованным матчам клуба, в которых игрок выходил на поле. Заявка без выхода на поле не считается матчем.</p></section>';
+ const keeperCareer=isKeeper?keeperStats(games,p.id,players):null;
+ const careerMain=isKeeper?'<div class="profile-stat-grid">'+tileKeeper(keeperCareer.appearances,'Матчи')+tileKeeper(keeperCareer.goalsConceded,'Пропущено')+tileKeeper(keeperCareer.cleanSheets,'Сухие матчи')+tileKeeper(keeperCareer.appearances?(keeperCareer.goalsConceded/keeperCareer.appearances).toFixed(2).replace(".",","):"—","Пропущено за матч")+'</div>':'<div class="profile-stat-grid">'+mainTile(career,'appearances','Матчи',null)+mainTile(career,'starts','В старте')+mainTile(career,'goals','Голы')+mainTile(career,'assists','Ассисты')+mainTile(career,'yellow','Жёлтые')+'</div>';
+ const careerExtra=isKeeper?'<div class="profile-mini-stats">'+mini(career,'goals','Голы')+mini(career,'assists','Ассисты')+mini(career,'starts','Матчи в старте')+mini(career,'minutes','Минуты')+'</div>':'<div class="profile-mini-stats">'+mini(career,'subApps','Выходы на замену')+mini(career,'goalActions','Результативные действия')+mini(career,'redCards','Красные',career.appearances,compact(career.secondYellow)+' · 2Ж / '+compact(career.directRed)+' · ПР')+mini(career,'ownGoals','Автоголы')+mini(career,'penaltiesWon','Заработанные пенальти')+mini(career,'minutes','Минуты')+'</div>';
+ const careerMarkup='<section class="profile-section career-stats"><div class="section-head"><div><small>CAREER TOTALS</small><h2>Статистика за всё время в клубе</h2></div></div>'+careerMain+careerExtra+'<p class="profile-footnote">Сумма по всем оцифрованным матчам клуба. Вратарские пропущенные распределяются по игровому времени из протоколов; если замена вратаря есть, но хронология голов неполная, матч отмечается как неполный и не распределяется наугад.</p></section>';
+ function tileKeeper(value,label){return '<div class="profile-stat-tile"><b>'+value+'</b><span>'+label+'</span></div>';}
+
  const academy=p.academy?'<span class="profile-academy-logo" title="Академия им. Ю.П. Сёмина">АФС</span>':'';
  const mf=mfy?'<span class="profile-mf" tabindex="0" aria-label="МФ — молодой футболист">МФ<span class="profile-mark-tip"><b>Молодой футболист</b><br>Игрок, которому в год турнира исполняется не более 22 лет и который имеет право выступать за сборные России. В сезоне '+season+' — футболист не старше '+(season-22)+' года рождения.</span></span>':'';
- const reds=mini(s,'redCards','Красные',s.appearances,compact(s.appearances?s.redCards/s.appearances:0)+'/матч · 2Ж '+compact(s.secondYellow)+' · ПР '+compact(s.directRed)+(s.ranks?.redCards?' · #'+s.ranks.redCards:''));
+ const keeperSeason= isKeeper?keeperStats(games.filter(m=>String(m.season)===String(season)),p.id,players):null;
+ const keeperSeasonMarkup=isKeeper?'<div class="profile-stat-grid">'+tileKeeper(keeperSeason.appearances,'Матчи')+tileKeeper(keeperSeason.goalsConceded,'Пропущено')+tileKeeper(keeperSeason.cleanSheets,'Сухие матчи')+tileKeeper(keeperSeason.appearances?(keeperSeason.goalsConceded/keeperSeason.appearances).toFixed(2).replace(".",","):"—","Пропущено за матч")+'</div><div class="profile-mini-stats">'+mini(s,"goals","Голы")+mini(s,"assists","Ассисты")+mini(s,"starts","Матчи в старте")+mini(s,"minutes","Минуты")+'</div><p class="profile-footnote">Если в матче была замена вратаря, пропущенные распределяются по минутам голов. При неполной хронологии голов статистика пропущенных за такой матч не приписывается наугад. Неполных матчей: '+keeperSeason.incompleteMatches+'.</p>':"";
+const reds=mini(s,'redCards','Красные',s.appearances,compact(s.appearances?s.redCards/s.appearances:0)+'/матч · 2Ж '+compact(s.secondYellow)+' · ПР '+compact(s.directRed)+(s.ranks?.redCards?' · #'+s.ranks.redCards:''));
  const extras='<div class="profile-mini-stats">'+
  mini(s,'squad','В заявке',null)+
  mini(s,'goalActions','Результативные действия')+
@@ -76,7 +116,7 @@ Promise.all([
  root.innerHTML='<div class="eyebrow">ОНТВФ · ПРОФИЛЬ ИГРОКА</div>'+
  '<section class="player-profile-hero"><div class="player-number"><span>'+esc(p.number??'—')+'</span></div><div class="player-profile-name"><div class="player-name-line"><span class="player-name-stack"><span>'+esc(p.first_name).toLocaleUpperCase('ru-RU')+'</span><h1>'+esc(p.last_name).toLocaleUpperCase('ru-RU')+'</h1></span><span class="player-badges">'+mf+academy+'</span></div><small>'+esc(p.position||'Позиция уточняется')+'</small>'+(p.status?'<small class="player-status">'+esc(p.status)+'</small>':'')+'</div><img src="'+esc(p.photo)+'" alt="'+esc(p.name)+'" onerror="this.style.display=\'none\'"></section>'+
  '<div class="section-head profile-stat-heading"><div><small>SEASON '+season+'</small><h2>Статистика сезона</h2></div><span class="profile-team-rank">МЕСТО В КОМАНДЕ</span></div>'+
- '<div class="profile-stat-grid">'+mainTile(s,'appearances','Матчи',null)+mainTile(s,'starts','В старте')+mainTile(s,'goals','Голы')+mainTile(s,'assists','Ассисты')+mainTile(s,'yellow','Жёлтые')+'</div>'+extras+
+ (isKeeper?keeperSeasonMarkup:'<div class="profile-stat-grid">'+mainTile(s,'appearances','Матчи',null)+mainTile(s,'starts','В старте')+mainTile(s,'goals','Голы')+mainTile(s,'assists','Ассисты')+mainTile(s,'yellow','Жёлтые')+'</div>'+extras)+
  careerMarkup+'<section class="profile-section"><div class="section-head"><div><h2>Данные игрока</h2></div></div><div class="profile-bio"><span class="birthdate-line">Дата рождения <b>'+esc(fmtDate(p.birthdate))+' <span class="profile-age" id="player-age">('+ageText(p.birthdate)+')</span></b></span><span>Рост <b>'+(p.height?esc(p.height)+' см':'—')+'</b></span><span>Вес <b>'+(p.weight?esc(p.weight)+' кг':'—')+'</b></span></div></section>'+
  '<section class="profile-section"><div class="section-head"><div><small>RECENT FORM</small><h2>Последние матчи</h2></div></div><div class="profile-matches">'+mine.slice(0,5).map(row).join('')+'</div></section>'+
  '<details class="profile-expand"><summary>Все матчи, в которых выходил на поле</summary><div class="profile-expand-content"><div class="profile-matches">'+mine.map(row).join('')+'</div></div></details>'+

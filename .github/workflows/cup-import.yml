@@ -6,6 +6,7 @@ on:
       - main
       - archive/cups-and-opponent-aliases-2026
       - archive/full-cup-protocols-season-view
+      - feature/coach-goalkeeper-profiles
     paths:
       - 'data/cup-import-manifest.json'
       - 'data/matches.json'
@@ -16,9 +17,13 @@ on:
       - 'scripts/validate_season_stats.py'
       - 'scripts/import_fnl_2026.py'
       - 'scripts/test_opponent_aliases.py'
+      - 'scripts/validate_staff_profiles.py'
       - 'assets/js/records.js'
       - 'assets/js/matches.js'
       - 'assets/js/match-template.js'
+      - 'assets/js/staff-profile.js'
+      - 'assets/js/player-profile.js'
+      - 'data/staff.json'
       - 'records.html'
       - 'cups.html'
       - 'match-template.html'
@@ -49,7 +54,7 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     env:
-      APPLY: ${{ (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && (github.ref_name == 'archive/cups-and-opponent-aliases-2026' || github.ref_name == 'archive/full-cup-protocols-season-view')) }}
+      APPLY: ${{ (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && (github.ref_name == 'archive/cups-and-opponent-aliases-2026' || github.ref_name == 'archive/full-cup-protocols-season-view' || github.ref_name == 'feature/coach-goalkeeper-profiles')) }}
     steps:
       - uses: actions/checkout@v4
       - name: Sync checkout to latest branch head
@@ -68,11 +73,14 @@ jobs:
         run: python scripts/validate_archive.py
       - name: Check Python and JavaScript syntax
         run: |
-          python -m py_compile scripts/import_cups.py scripts/import_fnl_2026.py scripts/validate_archive.py scripts/validate_season_stats.py scripts/test_opponent_aliases.py
+          python -m py_compile scripts/import_cups.py scripts/import_fnl_2026.py scripts/validate_archive.py scripts/validate_season_stats.py scripts/test_opponent_aliases.py scripts/validate_staff_profiles.py
           node --check assets/js/records.js
           node --check assets/js/matches.js
           node --check assets/js/match-template.js
+          node --check assets/js/staff-profile.js
+          node --check assets/js/player-profile.js
           python scripts/test_opponent_aliases.py
+          python scripts/validate_staff_profiles.py
       - name: Apply verified cup matches
         if: env.APPLY == 'true'
         run: python scripts/import_cups.py --apply
