@@ -42,7 +42,13 @@ def find_date(text):
             if month:
                 return f"2026-{month:02d}-{int(m.group(1)):02d}"
     m = re.search(r"2026-(\d{2})-(\d{2})", text)
-    return f"2026-{m.group(1)}-{m.group(2)}" if m else None
+    if m:
+        return f"2026-{m.group(1)}-{m.group(2)}"
+    # Match pages often print a date without repeating the season year next to it.
+    m = re.search(r"(\d{1,2})\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)", text, re.I)
+    if m and "2026" in text:
+        return f"2026-{FULL_MONTHS[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
+    return None
 
 def discover_pages():
     queue = ["https://fnl.pro/leon-b/matches", "https://tv.fnl.pro/team/orel", "https://fnl.pro/team/orel"]
@@ -72,27 +78,30 @@ def discover_pages():
 def parse_page(url):
     html = get(url).text
     soup = BeautifulSoup(html, "html.parser")
-    text = norm(soup.get_text(" ", strip=True))
-    scripts = " ".join(x.get_text(" ", strip=True) for x in soup.find_all("script"))
-    all_text = text + " " + scripts
+    visible = norm(soup.get_text(" ", strip=True))
+    inline = " ".join(x.get_text(" ", strip=True) for x in soup.find_all("script"))
+    all_text = visible + " " + inline
     h = soup.find(["h1", "h2"])
     title = norm(h.get_text(" ", strip=True)) if h else ""
+    if not title and soup.title:
+        title = norm(soup.title.get_text(" ", strip=True))
+    title = re.sub(r"\s*[—-]\s*счет матча.*$", "", title, flags=re.I)
     title = re.sub(r"^Матч\s+", "", title, flags=re.I)
     pair = re.search(r"(.{2,60}?)\s*[-–]\s*(.{2,60})", title)
     home_name, away_name = pair.groups() if pair else ("", "")
     home = bool(re.search(r"ор[её]л", home_name, re.I))
     opponent = away_name if home else home_name
     if not opponent:
-        m = re.search(r"(?:Орел|Ор[её]л)\s+(.{2,60}?)\s+(?:LEON|Сезон 2026|Матч окончен)", text, re.I)
+        m = re.search(r"(?:Орел|Ор[её]л)\s+(.{2,60}?)\s+(?:LEON|Сезон 2026|Матч окончен)", all_text, re.I)
         opponent = norm(m.group(1)) if m else ""
-    sm = re.search(r"(?<!\d)(\d{1,2})\s*:\s*(\d{1,2})(?!\d)", text)
+    sm = re.search(r"(?<!\d)(\d{1,2})\s*:\s*(\d{1,2})(?!\d)", all_text)
     gf, ga = (int(sm.group(1)), int(sm.group(2))) if sm else (None, None)
     if not home and gf is not None:
         gf, ga = ga, gf
     rm = re.search(r"(\d{1,2})[- ]й тур", all_text, re.I)
-    am = re.search(r"([\d\s\u00a0]+)\s+зрител", text, re.I)
-    ref = re.search(r"Судья:\s*([^|.]{3,80})", text, re.I)
-    proto = next(iter(PROTO_RE.findall(html + " " + scripts)), None)
+    am = re.search(r"([\d\s\u00a0]+)\s+зрител", all_text, re.I)
+    ref = re.search(r"Судья:\s*([^|.]{3,80})", all_text, re.I)
+    proto = next(iter(PROTO_RE.findall(html + " " + inline)), None)
     if not proto:
         for a in soup.select("a[href]"):
             href = urljoin(url, a.get("href", ""))
@@ -103,9 +112,8 @@ def parse_page(url):
     if not proto:
         proto = "https://api.2fnl.com/v1.2/proto/?game_id=" + page_id + "&type=get"
     return {
-        "source": url, "fnl_match_id": page_id,
-        "date": find_date(all_text), "opponent": norm(opponent),
-        "home": home, "gf": gf, "ga": ga,
+        "source": url, "fnl_match_id": page_id, "date": find_date(all_text),
+        "opponent": norm(opponent), "home": home, "gf": gf, "ga": ga,
         "round": int(rm.group(1)) if rm else None,
         "attendance": int(re.sub(r"\D", "", am.group(1))) if am else None,
         "referee": norm(ref.group(1)).split("[")[0] if ref else None,
