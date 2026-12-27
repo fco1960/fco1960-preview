@@ -23,6 +23,10 @@ on:
       - 'cups.html'
       - 'match-template.html'
       - 'seasons.html'
+      - 'season-2023.html'
+      - 'season-2024.html'
+      - 'season-2025.html'
+      - 'season-2026.html'
       - 'matches.html'
       - '.github/workflows/cup-import.yml'
   workflow_dispatch:
@@ -67,7 +71,7 @@ jobs:
       - name: Apply verified cup matches
         if: env.APPLY == 'true'
         run: python scripts/import_cups.py --apply
-      - name: Rebuild 2024-2026 player stats
+      - name: Rebuild 2023-2026 player stats
         if: env.APPLY == 'true'
         run: |
           python scripts/rebuild_2026_stats.py --season 2023
