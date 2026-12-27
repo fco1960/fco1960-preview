@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+"""Static integrity checks for the combined match archive."""
+import json
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+matches = json.loads((ROOT / "data/matches.json").read_text(encoding="utf-8"))
+opponents = json.loads((ROOT / "data/opponents.json").read_text(encoding="utf-8"))["opponents"]
+ids = [m.get("id") for m in matches]
+assert len(ids) == len(set(ids)), "Duplicate match IDs"
+cups = [m for m in matches if m.get("competition_type") == "cup"]
+assert len(cups) == 10, f"Expected 10 cup matches, got {len(cups)}"
+assert len([m for m in cups if m.get("competition_season") == "2024/2025"]) == 3
+assert len([m for m in cups if m.get("competition_season") == "2025/2026"]) == 1
+assert len([m for m in cups if m.get("competition_season") == "2026/2027"]) == 1
+assert len([m for m in cups if m.get("competition_season") == "2023"]) == 5
+for match in cups:
+    for key in ("date", "opponent", "gf", "ga", "source", "protocol_url", "detail", "stage"):
+        assert match.get(key) not in (None, ""), f"{match.get('id')} missing {key}"
+    assert match.get("status") == "played"
+    assert match.get("protocol_url", "").startswith("https://www.rfs.ru/")
+rodina = next(x for x in opponents if x["id"] == "rodina-youth")
+assert {x["name"] for x in rodina["aliases"]} == {"Родина-М", "Родина-3"}
+rodina_matches = [m for m in matches if m.get("opponent_id") == "rodina-youth"]
+assert len(rodina_matches) == 4, f"Expected 4 Rodina-M/Rodina-3 matches, got {len(rodina_matches)}"
+assert all(m.get("opponent") == "Родина-М" for m in rodina_matches if str(m.get("season")) == "2025")
+assert all(m.get("opponent") == "Родина-3" for m in rodina_matches if str(m.get("season")) == "2026")
+assert not any(m.get("opponent_id") == "rodina-youth" and m.get("opponent") in ("Родина", "Родина-2") for m in matches)
+for year in ("2024", "2025", "2026"):
+    assert (ROOT / f"season-{year}.html").exists(), f"Missing FNL season page {year}"
+assert (ROOT / "matches.html").exists()
+assert (ROOT / "records.html").exists()
+print(f"OK: {len(matches)} total matches, {len(cups)} cup matches, {len(rodina_matches)} Rodina alias matches.")
