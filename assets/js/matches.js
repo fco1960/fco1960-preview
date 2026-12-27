@@ -6,14 +6,14 @@
   function initials(name){return String(name||"?").replace(/[«»"]/g,"").split(/[\\s-]+/).filter(Boolean).slice(0,2).map(function(x){return x.charAt(0);}).join("").toUpperCase()||"?";}
   function safe(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
   function logo(name,m,all){
-    if(name==="Орёл")return '<img class="match-crest" src="./assets/icons1/fc-orel-logo.svg" alt="Эмблема Орла">';
+    if(name===(m.home_team||"Орёл")){if(m.home_logo)return '<img class="match-crest" src="'+safe(m.home_logo)+'" alt="Эмблема '+safe(name)+'" loading="lazy">';if(name==="Орёл")return '<img class="match-crest" src="./assets/icons1/fc-orel-logo.svg" alt="Эмблема Орла">';return '<span class="match-crest-fallback" aria-label="Эмблема '+safe(name)+'">'+safe(initials(name))+"</span>";}
     var src=m.opponent_logo;
     if(!src){var known=all.find(function(x){return x.opponent===name&&x.opponent_logo;});src=known&&known.opponent_logo;}
     return src?'<img class="match-crest" src="'+safe(src)+'" alt="Эмблема '+safe(name)+'" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'match-crest-fallback\',textContent:\''+safe(initials(name))+'\'}))">':'<span class="match-crest-fallback" aria-label="Логотип '+safe(name)+'">'+safe(initials(name))+'</span>';
   }
   function team(name,m,all){return '<div class="match-card-team">'+logo(name,m,all)+'<b>'+safe(name)+'</b></div>';}
   function card(m,all,featured){
-    var t=m.home?["Орёл",m.opponent]:[m.opponent,"Орёл"];
+    var homeName=m.home_team||"Орёл",t=m.home?[homeName,m.opponent]:[m.opponent,homeName];
     return '<a class="match-card'+(featured?' match-card-featured':'')+'" href="'+safe(m.detail||m.url||"#")+'"><div class="match-card-top"><div class="match-card-meta">'+safe(tournament(m.tournament))+' · '+safe(m.stage||"")+'</div><time class="match-card-date">'+fmtDate(m.date)+'<small>'+weekday(m.date)+'</small></time></div><div class="match-card-score">'+team(t[0],m,all)+'<strong>'+score(m)+'</strong>'+team(t[1],m,all)+'</div></a>';
   }
   function quickProtocol(m){
@@ -29,7 +29,7 @@
     var seasonRoot=document.querySelector("[data-season-matches]");
     if(seasonRoot){var year=seasonRoot.getAttribute("data-season")||"2026",rows=sorted.filter(function(m){return String(m.season)===year;});seasonRoot.innerHTML=rows.map(function(m){return card(m,data,false);}).join("")||"<p>Матчи сезона пока не внесены.</p>";var count=document.getElementById("season-match-count");if(count)count.textContent="В архиве сезона: "+rows.length+" матч(ей).";}
     var last=document.querySelector("[data-last-match]");
-    if(last&&sorted.length){var m=sorted[0],t=m.home?["Орёл",m.opponent]:[m.opponent,"Орёл"];last.href=m.detail||m.url;last.innerHTML='<small>ПОСЛЕДНИЙ МАТЧ · '+fmtDate(m.date)+'</small><div class="last-match-teams">'+team(t[0],m,data)+'<b class="last-match-result">'+score(m)+'</b>'+team(t[1],m,data)+'</div><em>'+safe(m.tournament)+' · '+safe(m.stage)+'</em>'+quickProtocol(m)+'<span class="match-card-foot">Открыть матчевый центр →</span>';}
+    if(last&&sorted.length){var m=sorted[0],homeName=m.home_team||"Орёл",t=m.home?[homeName,m.opponent]:[m.opponent,homeName];last.href=m.detail||m.url;last.innerHTML='<small>ПОСЛЕДНИЙ МАТЧ · '+fmtDate(m.date)+'</small><div class="last-match-teams">'+team(t[0],m,data)+'<b class="last-match-result">'+score(m)+'</b>'+team(t[1],m,data)+'</div><em>'+safe(m.tournament)+' · '+safe(m.stage)+'</em>'+quickProtocol(m)+'<span class="match-card-foot">Открыть матчевый центр →</span>';}
     var s=document.querySelector("[data-stats]");
     if(s){var played=data.filter(function(m){return m.status==="played";}),w=0,d=0,l=0,gf=0,ga=0;played.forEach(function(m){var x=m.gf,y=m.ga;gf+=x;ga+=y;if(x>y)w++;else if(x===y)d++;else l++;});s.innerHTML=[[played.length,"Матчей"],[w,"Побед"],[d,"Ничьих"],[l,"Поражений"],[gf,"Забито"],[ga,"Пропущено"]].map(function(x){return '<div class="stat-chip"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>';}).join("");}
   }).catch(function(e){console.warn("Не удалось загрузить архив матчей",e);});
