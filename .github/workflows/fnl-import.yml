@@ -32,6 +32,8 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r scripts/requirements-fnl.txt
+      - name: Probe FNL data endpoints
+        run: python scripts/probe_fnl_sources.py
       - name: Run importer
         env:
           APPLY: ${{ github.event_name == 'workflow_dispatch' && inputs.apply == 'true' }}
@@ -47,7 +49,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: fnl-2026-import-report
-          path: data/import-pilot/fnl-2026-latest.json
+          path: data/import-pilot/
           if-no-files-found: warn
       - name: Commit imported matches
         if: github.event_name == 'workflow_dispatch' && inputs.apply == 'true'
