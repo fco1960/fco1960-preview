@@ -52,7 +52,13 @@ else if(t==="goal"||t==="penalty_goal"||t==="own_goal")detail=(t==="penalty_goal
 else if(t==="yellow")detail="Жёлтая карточка";
 else if(red)detail=t==="second_yellow"?"Вторая жёлтая · удаление":"Красная карточка";
 else detail=e.detail||"";
-var isGoal=["goal","penalty_goal","own_goal"].indexOf(t)>=0,eventIcon=icon(t),assistLine=(isGoal&&e.assist)?'<small class="event-assist">Ассистент: '+escapeHtml(playerName(e.assist))+'</small>':"",earnedLine=(t==="penalty_goal"&&e.earned_by)?'<small class="event-earned">Заработан: '+escapeHtml(playerName(e.earned_by))+'</small>':"",goalText=t==="penalty_goal"?'<span class="goal-label-full">ГОЛ С ПЕНАЛЬТИ!</span><span class="goal-label-short">ГОЛ! (П)</span>':t==="own_goal"?"АВТОГОЛ!":"ГОЛ!",goalLine=isGoal?goalText+' <span class="goal-score">'+escapeHtml(e.score||"")+'</span>! <span class="goal-player-full">'+escapeHtml(nm)+'</span><span class="goal-player-short">'+escapeHtml(playerSurname(e.player))+'</span>':'<b>'+escapeHtml(nm)+'</b><small>'+escapeHtml(detail)+'</small>';
+var isGoal=["goal","penalty_goal","own_goal"].indexOf(t)>=0,eventIcon=icon(t),assistLine=(isGoal&&e.assist)?'<small class="event-assist">Ассистент: '+escapeHtml(playerName(e.assist))+'</small>':"",earnedLine=(t==="penalty_goal"&&e.earned_by)?'<small class="event-earned">Заработан: '+escapeHtml(playerName(e.earned_by))+'</small>':"",scoreText=escapeHtml(e.score||""),fullName=escapeHtml(nm),shortName=escapeHtml(playerSurname(e.player));
+var goalLine="";
+if(t==="penalty_goal")goalLine='<span class="goal-full">ГОЛ С ПЕНАЛЬТИ! '+scoreText+' '+fullName+'!</span><span class="goal-short">ГОЛ! (П) '+scoreText+' '+shortName+'!</span>';
+else if(t==="own_goal")goalLine='<span class="goal-full">АВТОГОЛ! '+scoreText+' '+fullName+'!</span><span class="goal-short">АВТОГОЛ! '+scoreText+' '+shortName+'!</span>';
+else if(t==="goal")goalLine='<span class="goal-full">ГОЛ! '+scoreText+' '+fullName+'!</span><span class="goal-short">ГОЛ! '+scoreText+' '+shortName+'!</span>';
+else if(t==="sub")goalLine='<b class="event-sub-in">Вышел: '+escapeHtml(playerName(e.player))+'</b><small class="event-sub-out">Ушёл: '+escapeHtml(playerName(e.player_out))+'</small>';
+else goalLine='<b>'+escapeHtml(nm)+'</b><small>'+escapeHtml(detail)+'</small>';
 return '<div class="match-event-row event-'+cls+' event-'+side(m,e.team||"orel")+'"><time class="event-minute">'+minute(e.minute)+'</time><span class="event-symbol '+cls+'">'+eventIcon+'</span><div class="event-copy">'+(isGoal?'<b class="event-goal-title">'+goalLine+'</b>':goalLine)+assistLine+earnedLine+(t==="sub"?'<small class="event-sub-out">Ушёл: '+escapeHtml(playerName(e.player_out))+'</small>':"")+'</div></div>';
 }).join("")+'</div>';
 }
