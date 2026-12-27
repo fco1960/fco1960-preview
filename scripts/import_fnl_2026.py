@@ -244,15 +244,34 @@ def parse_protocol_bytes(data, game_id, players, season=2026):
             events.append({"minute": minute, "type": "goal", "player": player, "team": "orel" if own_goal_team else "opponent", "score": f"{hscore}:{ascore}"})
     # Warnings and dismissals: player rows may wrap across lines in the PDF.
     def card_rows(section, team_label, kind):
-        flat = norm(section)
-        pattern = r"(\d{1,3})\s+(.{3,100}?)\s+" + re.escape(team_label) + r"\s+(\d{1,3}(?:\+\d*)?)\s+(.{2,100}?)(?=\s+\d{1,3}\s+[А-ЯЁ]|$)"
-        for mm in re.finditer(pattern, flat, re.I):
-            number, name, minute, reason = mm.groups()
-            is_orel = bool(re.search(r"ор[её]л", team_label, re.I))
-            mapping = own_numbers if is_orel else opponent_numbers
+        # Parse each protocol row separately: PDF text can wrap names across lines.
+        # Shirt number is the stable key that maps to the official team application.
+        lines = section.splitlines()
+        blocks, current = [], []
+        for line in lines:
+            if re.match(r"^\s*\d{1,3}\s+", line):
+                if current:
+                    blocks.append(" ".join(current))
+                current = [line.strip()]
+            elif current and norm(line):
+                current.append(norm(line))
+        if current:
+            blocks.append(" ".join(current))
+        is_orel = bool(re.search(r"ор[её]л", team_label, re.I))
+        mapping = own_numbers if is_orel else opponent_numbers
+        for block in blocks:
+            start = re.match(r"^(\d{1,3})\s+(.+)$", norm(block))
+            if not start:
+                continue
+            number, rest = start.groups()
+            row = re.search(r"\b" + re.escape(team_label) + r"\s+(\d{1,3}(?:\+\d*)?)\s+(.+)$", rest, re.I)
+            if not row:
+                continue
+            minute, reason = row.groups()
+            name = re.split(r"\b" + re.escape(team_label) + r"\s+", rest, maxsplit=1, flags=re.I)[0]
             player = mapping.get(number) or player_ref(name, number, players)
             event_type = kind
-            if kind == "red" and re.search(r"втор|повтор|две желт", reason, re.I):
+            if kind == "red" and re.search(r"втор|повтор|две желт|2ЖК", reason, re.I):
                 event_type = "second_yellow"
             events.append({"minute": minute, "type": event_type, "player": player, "team": "orel" if is_orel else "opponent", "detail": norm(reason)})
     warn = full.split("Предупреждения",1)[1].split("Удаления",1)[0] if "Предупреждения" in full else ""
@@ -365,20 +384,28 @@ def main():
             if p.get("events"):
                 merged_events = []
                 old_events = list((old or {}).get("events", []))
+                card_types = ("yellow", "red", "second_yellow")
+                # Protocol card rows are authoritative; discard old card events,
+                # which may have been attached to a neighbouring player by the
+                # previous flattened-text parser.
+                old_non_cards = [oe for oe in old_events if oe.get("type") not in card_types]
                 used = set()
                 for event in p["events"]:
-                    match_index = next((i for i, oe in enumerate(old_events)
+                    if event.get("type") in card_types:
+                        merged_events.append(event)
+                        continue
+                    match_index = next((i for i, oe in enumerate(old_non_cards)
                         if i not in used and str(oe.get("minute")) == str(event.get("minute"))
                         and (oe.get("player") == event.get("player") or oe.get("team") == event.get("team"))), None)
                     if match_index is not None:
                         used.add(match_index)
                         merged = dict(event)
-                        merged.update(old_events[match_index])
+                        merged.update(old_non_cards[match_index])
                         merged.update({k:event[k] for k in ("minute","player","team","score") if k in event})
                         merged_events.append(merged)
                     else:
                         merged_events.append(event)
-                merged_events.extend(oe for i,oe in enumerate(old_events) if i not in used)
+                merged_events.extend(oe for i,oe in enumerate(old_non_cards) if i not in used)
                 record["events"] = merged_events
             elif old and old.get("events"):
                 record["events"] = old["events"]

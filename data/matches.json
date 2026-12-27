@@ -1233,21 +1233,21 @@
       {
         "minute": "32",
         "type": "yellow",
-        "player": "Кайков Денис Алексеевич (Кай) Волна 12 Неспортивное поведение 55 Копылов Дмитрий Константинович",
+        "player": "kopylov",
         "team": "orel",
         "detail": "срыв перспективной атаки"
       },
       {
         "minute": "36",
         "type": "yellow",
-        "player": "kopylov",
+        "player": "Рагулькин Евгений Сергеевич",
         "team": "opponent",
-        "detail": "Неспортивное поведение"
+        "detail": "неспортивное поведение"
       },
       {
         "minute": "37",
         "type": "yellow",
-        "player": "izotov_pavel",
+        "player": "nabatov",
         "team": "orel",
         "detail": "срыв перспективной атаки"
       },
@@ -1268,7 +1268,7 @@
       {
         "minute": "69",
         "type": "yellow",
-        "player": "срыв перспективной атаки 11 Изотов Павел Александрович Орел 62 Грубая игра 27 Казимир Михаил Юрьевич",
+        "player": "Казимир Михаил Юрьевич",
         "team": "opponent",
         "detail": "Неспортивное поведение"
       },
@@ -1841,7 +1841,7 @@
       {
         "minute": "34",
         "type": "yellow",
-        "player": "kopylov",
+        "player": "Насыров Тимур Ильдарович",
         "team": "opponent",
         "detail": "неспортивное поведение"
       },
@@ -1869,7 +1869,7 @@
       {
         "minute": "72",
         "type": "yellow",
-        "player": "izotov_pavel",
+        "player": "khmelevskoy",
         "team": "orel",
         "detail": "грубая игра"
       },
@@ -2121,7 +2121,7 @@
       {
         "minute": "73",
         "type": "yellow",
-        "player": "izotov_pavel",
+        "player": "arsentjev",
         "team": "orel",
         "detail": "Неспортивное поведение"
       },
@@ -2135,14 +2135,14 @@
       {
         "minute": "76",
         "type": "yellow",
-        "player": "arsentjev",
+        "player": "averkiev",
         "team": "orel",
         "detail": "Неспортивное поведение"
       },
       {
         "minute": "76",
         "type": "yellow",
-        "player": "Лоськов Григорий Дмитриевич",
+        "player": "Эльхан Шамсудинов",
         "team": "opponent",
         "detail": "Неспортивное поведение"
       },
