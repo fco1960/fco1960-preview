@@ -421,7 +421,7 @@ def historic_fallback_records(season):
         return []
     tournament = "Вторая лига «Б», группа 3"
     def make(mid, date, rnd, opponent, home, gf, ga, page, lineup=None, subs=None, events=None):
-        return {
+        record = {
             "id": mid, "date": date, "season": "2025", "tournament": tournament,
             "stage": f"{rnd}-й тур", "opponent": opponent, "home": home,
             "gf": gf, "ga": ga, "status": "played", "source": page,
@@ -430,8 +430,25 @@ def historic_fallback_records(season):
             "level": "pro", "competition_type": "championship",
             "source_label": "МАТЧЕВЫЙ ОТЧЁТ (ФНЛ / ФК «ОРЁЛ»)",
             "import_source": "fnl_2025_verified_fallback",
-            "lineup": lineup or [], "subs": subs or [], "events": events or []
+            "lineup": lineup or [], "subs": sorted(subs or [], key=lambda s: int(str(s.get("minute","0")).split("+")[0])),
+            "events": events or []
         }
+        metadata = {
+            "fnl-spartak-tambov-2025-2025-08-03": {
+                "attendance": 3372, "referee": "Сергей Колесник",
+                "stadium": "Центральный стадион им. В.И. Ленина, Орёл"
+            },
+            "fnl-rotor-2-2025-2025-09-06": {
+                "attendance": 215, "referee": "Семён Медведев",
+                "stadium": "Стадион «Зенит», Волгоград"
+            },
+            "fnl-arsenal-2-2025-2025-09-27": {
+                "attendance": 3433, "referee": "Дмитрий Прокопов",
+                "stadium": "Центральный стадион им. В.И. Ленина, Орёл"
+            }
+        }
+        record.update(metadata.get(mid, {}))
+        return record
     return [
         make("fnl-spartak-tambov-2025-2025-08-03","2025-08-03",17,"Спартак Тамбов",True,0,2,
              "https://fnl.pro/leon-b/matches/48726",
@@ -466,7 +483,7 @@ def historic_fallback_records(season):
                 {"minute":"41","type":"yellow","player":"Гоча Гогричиани","team":"orel"},
                 {"minute":"44","type":"yellow","player":"Мальцев","team":"opponent"},
                 {"minute":"68","type":"goal","player":"Ципуштанов","team":"opponent","score":"1:1"},
-                {"minute":"84","type":"goal","player":"Игорь Бугаенко","team":"orel","score":"1:2"}]),
+                {"minute":"84","type":"goal","player":"bugaenko","team":"orel","score":"1:2"}]),
         make("fnl-arsenal-2-2025-2025-09-27","2025-09-27",25,"Арсенал-2",True,1,2,
              "https://www.fc-orel.ru/press-center/news/vsem-seriyam-prihodit-konets-ustupaem-na-svoem-pole-arsenalu-2/",
              lineup=["zemskov","sokol","gordienko","Иван Ставцев","kopylov","Семён Черепанов",
@@ -480,13 +497,13 @@ def historic_fallback_records(season):
                 {"minute":"9","type":"yellow","player":"Сергей Петерсон","team":"orel"},
                 {"minute":"13","type":"goal","player":"Обрывков","team":"opponent","score":"0:1"},
                 {"minute":"31","type":"goal","player":"Хабибов","team":"opponent","score":"0:2"},
-                {"minute":"46","type":"yellow","player":"Игорь Бугаенко","team":"orel"},
+                {"minute":"46","type":"yellow","player":"bugaenko","team":"orel"},
                 {"minute":"54","type":"yellow","player":"Семён Черепанов","team":"orel"},
                 {"minute":"58","type":"yellow","player":"Сергей Лузин","team":"orel"},
                 {"minute":"64","type":"yellow","player":"Григорьев","team":"opponent"},
                 {"minute":"83","type":"goal","player":"Гоча Гогричиани","team":"orel","score":"1:2"},
                 {"minute":"89","type":"yellow","player":"Гоча Гогричиани","team":"orel"},
-                {"minute":"90","type":"yellow","player":"Данила Сокол","team":"orel"}])
+                {"minute":"90","type":"yellow","player":"sokol","team":"orel"}])
     ]
 
 def main():
