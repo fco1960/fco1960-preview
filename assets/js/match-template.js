@@ -120,8 +120,8 @@ return '<div class="tab-heading"><div><span>02 / LINE-UPS</span><h2>Старто
 function render(m,votes){
 var opponent=escapeHtml(m.opponent||"Соперник"),left=m.home?"ОРЁЛ":opponent.toUpperCase(),right=m.home?opponent.toUpperCase():"ОРЁЛ";
 var opponentCrest=m.opponent_logo?'<img src="'+escapeHtml(m.opponent_logo)+'" alt="Эмблема соперника">':'<div class="opponent-mark">'+escapeHtml((m.opponent||"?").slice(0,1))+'</div>';
-var crestLeft=m.home?'<img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/redesign/FC_Orel_Logo.svg" alt="Орёл">':opponentCrest;
-var crestRight=m.home?opponentCrest:'<img src="https://raw.githubusercontent.com/fco1960/fco1960.github.io/redesign/FC_Orel_Logo.svg" alt="Орёл">';
+var crestLeft=m.home?'<img src="./assets/icons1/fc-orel-logo.svg" alt="Орёл">':opponentCrest;
+var crestRight=m.home?opponentCrest:'<img src="./assets/icons1/fc-orel-logo.svg" alt="Орёл">';
 var scoreText=score(m);
 document.title=left+" — "+right+" "+scoreText+" · ОНТВФ";
 var source=m.source?'<a class="score-caption score-protocol-link" href="'+escapeHtml(m.source)+'" target="_blank" rel="noopener">'+escapeHtml(m.source_label||"ИСТОЧНИК")+' ↗</a>':"";
