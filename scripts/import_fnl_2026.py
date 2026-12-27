@@ -233,15 +233,50 @@ def parse_protocol_bytes(data, game_id, players, season=2026):
     # Goal table is on page 1. Its score is always home:away, independent of Orel's venue.
     goal_block = re.search(r"Номер игрока Команда Счет Минута.*?(?:Подпись судьи|$)", first, re.S | re.I)
     events = []
+    previous_score = (0, 0)
+    goal_rows = 0
     if goal_block:
         for line in goal_block.group(0).splitlines():
-            mm = re.search(r"^\s*(\d{1,3})\s+(.+?)\s+(\d+)\s*:\s*(\d+)\s+(\d{1,3}(?:\+\d*)?)\s*$", norm(line))
-            if not mm: continue
+            mm = re.search(r"^\\s*(\\d{1,3})\\s+(.+?)\\s+(\\d+)\\s*:\\s*(\\d+)\\s+(\\d{1,3}(?:\\+\\d*)?)\\s*$", norm(line))
+            if not mm:
+                continue
             number, team_name, hscore, ascore, minute = mm.groups()
-            own_goal_team = bool(re.search(r"ор[её]л", team_name, re.I))
-            mapping = own_numbers if own_goal_team else opponent_numbers
-            player = mapping.get(number, f"Игрок №{number}")
-            events.append({"minute": minute, "type": "goal", "player": player, "team": "orel" if own_goal_team else "opponent", "score": f"{hscore}:{ascore}"})
+            current_score = (int(hscore), int(ascore))
+            delta = (current_score[0] - previous_score[0], current_score[1] - previous_score[1])
+            if delta == (1, 0):
+                scoring_side = "home"
+            elif delta == (0, 1):
+                scoring_side = "away"
+            else:
+                raise ValueError(
+                    f"Нарушена последовательность счёта в таблице голов: {previous_score} -> {current_score} ({minute}')"
+                )
+            team_key = norm_name(team_name)
+            if team_key == norm_name(home_team):
+                player_side, player_is_orel = "home", norm_name(home_team) == norm_name("Орел")
+            elif team_key == norm_name(away_team):
+                player_side, player_is_orel = "away", norm_name(away_team) == norm_name("Орел")
+            else:
+                raise ValueError(f"Неизвестная команда в строке гола: {team_name!r}")
+            mapping = own_numbers if player_is_orel else opponent_numbers
+            player = mapping.get(number)
+            if not player:
+                raise ValueError(f"Не найден игрок №{number} в заявке команды {team_name}")
+            event_type = "own_goal" if player_side != scoring_side else "goal"
+            events.append({
+                "minute": minute, "type": event_type, "player": player,
+                "team": "orel" if player_is_orel else "opponent",
+                "score": f"{hscore}:{ascore}"
+            })
+            previous_score = current_score
+            goal_rows += 1
+    expected_home_score = int(sm.group(1)) if sm else 0
+    expected_away_score = int(sm.group(2)) if sm else 0
+    if previous_score != (expected_home_score, expected_away_score):
+        raise ValueError(
+            f"Счёт по таблице голов {previous_score[0]}:{previous_score[1]} не совпадает с шапкой "
+            f"{expected_home_score}:{expected_away_score}; строк голов: {goal_rows}"
+        )
     # Warnings and dismissals: player rows may wrap across lines in the PDF.
     parse_warnings = []
     def card_rows(section, team_label, kind):
@@ -424,10 +459,27 @@ def main():
                         merged = dict(event)
                         merged.update(old_non_cards[match_index])
                         merged.update({k:event[k] for k in ("minute","player","team","score") if k in event})
+                        if event.get("type") == "own_goal":
+                            merged["type"] = "own_goal"
                         merged_events.append(merged)
                     else:
                         merged_events.append(event)
-                merged_events.extend(oe for i,oe in enumerate(old_non_cards) if i not in used)
+                # Protocol goal rows are authoritative. Keep manual assists and penalty
+                # labels on exact minute/player matches, but never retain stale duplicate
+                # goal rows that the official score sequence does not contain.
+                protocol_goals = [e for e in p["events"] if e.get("type") in ("goal", "own_goal")]
+                for i, oe in enumerate(old_non_cards):
+                    if i in used:
+                        continue
+                    if oe.get("type") in ("goal", "penalty_goal", "own_goal"):
+                        if any(
+                            str(oe.get("player")) == str(pe.get("player"))
+                            and oe.get("team") == pe.get("team")
+                            and str(oe.get("score")) == str(pe.get("score"))
+                            for pe in protocol_goals
+                        ):
+                            continue
+                    merged_events.append(oe)
                 record["events"] = merged_events
             elif old and old.get("events"):
                 record["events"] = old["events"]
