@@ -36,6 +36,7 @@ Promise.all([
   const listed=new Set([...(m.lineup||[]),...(m.bench||[])]);ownSubs.forEach(x=>{if(x.player_in)listed.add(x.player_in);if(x.player_out)listed.add(x.player_out);});if(listed.has(p.id))career.squad++;
   const played=new Set(starters);
   ownSubs.forEach(x=>{if(x.player_in)played.add(x.player_in);});
+  careerEvents.forEach(e=>{if((e.team||"orel")==="orel"){if(e.player)played.add(e.player);if(e.assist)played.add(e.assist);if(e.earned_by)played.add(e.earned_by);}});
   played.forEach(pid=>{
    if(pid!==p.id)return;
    career.appearances++;
