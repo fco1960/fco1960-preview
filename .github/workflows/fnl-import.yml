@@ -39,6 +39,7 @@ permissions:
   id-token: write
 jobs:
   import:
+    if: github.event_name != 'push' || startsWith(github.event.head_commit.message, 'Apply FNL import')
     runs-on: ubuntu-latest
     outputs:
       applied: ${{ steps.importer.outputs.applied }}
