@@ -44,7 +44,7 @@ Promise.all([
    const start=started?0:(ins.length?Math.min.apply(null,ins):0);
    const red=careerEvents.filter(e=>(e.team||"orel")==="orel"&&e.player===pid&&(e.type==="red"||e.type==="second_yellow")).map(e=>minuteNumber(e.minute));
    const possibleEnds=outs.concat(red).filter(x=>x>=start);
-   const end=possibleEnds.length?Math.min.apply(null,possibleEnds):minuteNumber(m.fulltime_minute||"90");
+   const end=possibleEnds.length?Math.min.apply(null,possibleEnds):minuteNumber(saved&&saved.fulltime?saved.fulltime:(m.fulltime_minute||"90"));
    career.minutes+=Math.max(0,end-start);
   });
   careerEvents.forEach(e=>{
