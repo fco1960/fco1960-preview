@@ -17,6 +17,7 @@ PLAYERS = ROOT / "data/players.json"
 REPORT = ROOT / "data/import-pilot/fnl-2026-latest.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ONTVF-FNL-Importer/1.0)"}
 BACKFILL_IDS_2026 = [49160,49611,49619,49623,49634,49637,49650,49659,49664,49670,49680,49688,49694,49705,49709,49723,49727,49738,49744,49753,49762,49768,49773,49785,49791,49799,49812,49814,49826,49829]
+HISTORIC_PROTOCOL_RANGES = {2024: (47000, 48499), 2025: (48000, 49159)}
 MATCH_RE = re.compile(r"/leon-b/matches/(\d+)")
 PROTO_RE = re.compile(r"https?://(?:api(?:-2a)?\.2fnl\.com)/v\d+(?:\.\d+)?/proto/\?[^\"'<> ]*game_id=\d+[^\"'<> ]*", re.I)
 MONTHS = {"янв":1,"фев":2,"мар":3,"апр":4,"мая":5,"май":5,"июн":6,"июл":7,"авг":8,"сен":9,"окт":10,"ноя":11,"дек":12}
@@ -358,8 +359,10 @@ def scan_protocol_ids(ids, workers=16, season=2026):
                 response = requests.get(url, headers=HEADERS, timeout=(8,18))
                 if response.status_code in (400,404):
                     return "skip", gid, None
-                if response.status_code != 200 or "pdf" not in response.headers.get("content-type","").lower():
+                if response.status_code != 200:
                     raise RuntimeError(f"HTTP {response.status_code}, {response.headers.get('content-type')}")
+                if "pdf" not in response.headers.get("content-type","").lower():
+                    return "skip", gid, None
                 data = response.content
                 first = PdfReader(BytesIO(data)).pages[0].extract_text() or ""
                 if f"сезона {season} года" not in first.lower() or not re.search(r"группа\s*3", first, re.I):
@@ -408,10 +411,15 @@ def main():
     season = args.season
     current = json.loads(MATCHES.read_text(encoding="utf-8"))
     players = json.loads(PLAYERS.read_text(encoding="utf-8"))
-    if args.recent or season != 2026:
+    if args.recent:
         ids = discover_recent_ids()
-    else:
+    elif season in HISTORIC_PROTOCOL_RANGES:
+        first_id, last_id = HISTORIC_PROTOCOL_RANGES[season]
+        ids = list(range(first_id, last_id + 1))
+    elif season == 2026:
         ids = list(BACKFILL_IDS_2026)
+    else:
+        raise ValueError(f"Для сезона {season} не задан безопасный диапазон протоколов ФНЛ")
     if args.limit:
         ids = ids[:args.limit]
     found, scan_failures = scan_protocol_ids(ids, workers=args.workers, season=season)
