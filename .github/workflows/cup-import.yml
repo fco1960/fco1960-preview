@@ -17,6 +17,7 @@ on:
       - 'scripts/test_opponent_aliases.py'
       - 'assets/js/records.js'
       - 'assets/js/matches.js'
+      - 'assets/js/match-template.js'
       - 'records.html'
       - '.github/workflows/cup-import.yml'
   workflow_dispatch:
@@ -56,6 +57,7 @@ jobs:
           python -m py_compile scripts/import_cups.py scripts/import_fnl_2026.py scripts/validate_archive.py scripts/validate_season_stats.py scripts/test_opponent_aliases.py
           node --check assets/js/records.js
           node --check assets/js/matches.js
+          node --check assets/js/match-template.js
           python scripts/test_opponent_aliases.py
       - name: Apply verified cup matches
         if: env.APPLY == 'true'
