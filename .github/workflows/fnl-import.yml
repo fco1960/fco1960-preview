@@ -56,7 +56,7 @@ jobs:
         if: env.APPLY == 'true'
         run: python scripts/rebuild_2026_stats.py
       - name: Commit imported matches
-        if: github.event_name == 'workflow_dispatch' && inputs.apply == 'true'
+        if: env.APPLY == 'true'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Import verified FNL 2026 match data"
