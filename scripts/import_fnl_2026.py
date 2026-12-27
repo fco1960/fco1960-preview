@@ -121,6 +121,13 @@ def parse_page(url):
         "protocol_url": proto, "page_text": all_text, "title": title
     }
 
+def person_label(value):
+    parts = norm(value).split()
+    if len(parts) < 2:
+        return norm(value)
+    given = {"Петр":"Пётр", "Артем":"Артём"}.get(parts[1], parts[1])
+    return f"{given} {parts[0]}"
+
 def norm_name(value):
     return re.sub(r"[^а-яёa-z0-9]+", "", (value or "").casefold().replace("ё", "е"))
 
@@ -189,7 +196,7 @@ def parse_protocol_bytes(data, game_id, players):
         if digits:
             result["attendance"] = int(digits)
     m = re.search(r"Судья:\s*([А-ЯЁ][А-ЯЁа-яё -]+?)\s+кат\.", first, re.I)
-    if m: result["referee"] = norm(m.group(1))
+    if m: result["referee"] = person_label(m.group(1))
     # The official application is a separate PDF page for each side.
     own_page = next((p for p in pages if re.search(r"Команда\s*[«\"]?Ор[её]л", p, re.I)), "")
     opponent_page = next((p for p in pages if p != own_page and re.search(r"Команда\s*[«\"]?" + re.escape(away_team if is_home else home_team), p, re.I)), "")
@@ -206,7 +213,7 @@ def parse_protocol_bytes(data, game_id, players):
         if own_lineup: result["lineup"] = own_lineup
         if own_bench: result["bench"] = own_bench
         cm = re.search(r"\d+\s+([А-ЯЁ][А-ЯЁа-яё -]{4,70}?)\s+Главный тренер", own_page, re.I)
-        if cm: result["coach"] = norm(cm.group(1))
+        if cm: result["coach"] = person_label(cm.group(1))
         subblock = re.search(r"Замена\s+Ушел\s*№\s+Вышел\s*№\s+Минута(.*?)(?:Судья:|Подпись судьи)", own_page, re.S | re.I)
         subs = []
         if subblock:
