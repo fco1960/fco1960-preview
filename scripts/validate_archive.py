@@ -39,7 +39,7 @@ assert len(rodina_matches) == 4, f"Expected 4 Rodina-M/Rodina-3 matches, got {le
 assert all(m.get("opponent") == "Родина-М" for m in rodina_matches if str(m.get("season")) == "2025")
 assert all(m.get("opponent") == "Родина-3" for m in rodina_matches if str(m.get("season")) == "2026")
 assert not any(m.get("opponent_id") == "rodina-third-team" and m.get("opponent") in ("Родина", "Родина-2") for m in matches)
-for year in ("2024", "2025", "2026"):
+for year in ("2023", "2024", "2025", "2026"):
     assert (ROOT / f"season-{year}.html").exists(), f"Missing FNL season page {year}"
 assert (ROOT / "matches.html").exists()
 assert (ROOT / "records.html").exists()
