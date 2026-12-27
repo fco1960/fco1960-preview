@@ -9,6 +9,7 @@ on:
       - 'data/cup-import-manifest.json'
       - 'data/matches.json'
       - 'data/opponents.json'
+      - 'data/cup-protocol-audit.json'
       - 'scripts/import_cups.py'
       - 'scripts/validate_archive.py'
       - 'scripts/validate_season_stats.py'
