@@ -24,7 +24,14 @@ assert audit_ids == {m["id"] for m in cups}, "Protocol audit does not cover all 
 for item in audit["matches"]:
     assert item["official_protocol_available"]
     assert all(item["official_fields_available"].values()), f"Missing official protocol fields: {item['id']}"
-    assert item["local_status"] in ("full_local_lineup_and_event_data", "official_protocol_link_only")
+    assert item["local_status"] in ("full_local_lineup_and_event_data", "transcribed_from_official_protocol", "official_protocol_link_only")
+for match in cups:
+    if match["id"] != "2drots-2026-07-28":
+        assert len(match.get("lineup", [])) == 11, f"{match['id']} missing starting XI"
+        assert match.get("bench") is not None, f"{match['id']} missing bench"
+        assert match.get("subs") is not None, f"{match['id']} missing substitution list"
+        assert match.get("events") is not None, f"{match['id']} missing events"
+        assert match.get("local_detail_status") == "transcribed_from_official_protocol", f"{match['id']} not marked transcribed"
 rodina = next(x for x in opponents if x["id"] == "rodina-third-team")
 assert {x["name"] for x in rodina["aliases"]} == {"Родина-М", "Родина-3"}
 rodina_matches = [m for m in matches if m.get("opponent_id") == "rodina-third-team"]
