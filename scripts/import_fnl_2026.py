@@ -231,7 +231,7 @@ def parse_protocol_bytes(data, game_id, players, season=2026):
             _, op_bench_numbers = roster_page(op_parts[1].split("Тренерский",1)[0], players)
             opponent_numbers.update(op_bench_numbers)
     # Goal table is on page 1. Its score is always home:away, independent of Orel's venue.
-    goal_block = re.search(r"Номер\\s+игрока.*?(?:Подпись\\s+судьи|$)", first, re.S | re.I)
+    goal_block = re.search(r"Номер\s+игрока.*?(?:Подпись\s+судьи|$)", first, re.S | re.I)
     events = []
     previous_score = (0, 0)
     goal_rows = 0
