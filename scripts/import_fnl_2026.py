@@ -183,7 +183,10 @@ def parse_protocol_bytes(data, game_id, players):
     m = re.search(r"Город:\s*([А-ЯЁа-яё -]+)", first, re.I)
     if m: result["stadium"] = (result.get("stadium", "") + ", " + norm(m.group(1))).strip(", ")
     m = re.search(r"Количество зрителей:\s*([\d\s\u00a0]+)", first, re.I)
-    if m: result["attendance"] = int(re.sub(r"\D", "", m.group(1)))
+    if m:
+        digits = re.sub(r"\D", "", m.group(1))
+        if digits:
+            result["attendance"] = int(digits)
     m = re.search(r"Судья:\s*([А-ЯЁ][А-ЯЁа-яё -]+?)\s+кат\.", first, re.I)
     if m: result["referee"] = norm(m.group(1))
     # The official application is a separate PDF page for each side.
@@ -264,7 +267,10 @@ def scan_protocol_ids(start_id, end_id, workers=16):
                 return None
             data = response.content
             first = PdfReader(BytesIO(data)).pages[0].extract_text() or ""
-            if "сезона 2026 года" in first.lower() and re.search(r"группа\s*3", first, re.I) and re.search(r"ор[её]л", first, re.I):
+            if "сезона 2026 года" not in first.lower() or not re.search(r"группа\s*3", first, re.I):
+                return None
+            teams = re.search(r"«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+?)\s+«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+)", first)
+            if teams and (norm_name(teams.group(1)) == norm_name("Орел") or norm_name(teams.group(3)) == norm_name("Орел")):
                 return gid, data
         except Exception:
             return None
@@ -274,7 +280,8 @@ def scan_protocol_ids(start_id, end_id, workers=16):
         futures = [pool.submit(check, gid) for gid in range(start_id, end_id+1)]
         for future in as_completed(futures):
             item = future.result()
-            if item: found.append(item)
+            if item:
+                found.append(item)
     return sorted(found, key=lambda x:x[0])
 
 def main():
