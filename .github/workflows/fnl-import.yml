@@ -34,8 +34,8 @@ jobs:
         run: pip install -r scripts/requirements-fnl.txt
       - name: Run importer
         env:
-          APPLY: \${{ github.event_name == 'workflow_dispatch' && inputs.apply == 'true' }}
-          LIMIT: \${{ inputs.limit || '0' }}
+          APPLY: ${{ github.event_name == 'workflow_dispatch' && inputs.apply == 'true' }}
+          LIMIT: ${{ inputs.limit || '0' }}
         run: |
           if [ "$APPLY" = "true" ]; then
             python scripts/import_fnl_2026.py --apply --limit "$LIMIT"
