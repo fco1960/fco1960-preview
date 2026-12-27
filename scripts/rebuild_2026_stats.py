@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Rebuild season 2026 player totals from the match archive."""
-import json, re
+import argparse, json, re
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
+ap=argparse.ArgumentParser()
+ap.add_argument("--season",type=int,default=2026)
+SEASON=ap.parse_args().season
 MATCHES=json.loads((ROOT/"data/matches.json").read_text(encoding="utf-8"))
 PLAYERS=json.loads((ROOT/"data/players.json").read_text(encoding="utf-8"))
 player_ids=[p["id"] for p in PLAYERS]
@@ -14,7 +17,7 @@ def minute(value):
     return int(m.group(1))+(int(m.group(2) or 0) if m else 0) if m else 0
 
 for match in MATCHES:
-    if str(match.get("season",""))!="2026":
+    if str(match.get("season",""))!=str(SEASON):
         continue
     lineup=set(match.get("lineup") or [])
     bench=set(match.get("bench") or [])
@@ -69,7 +72,7 @@ for key in rank_keys:
     for t in totals.values():
         t["ranks"][key]=1+sum(1 for value in vals if value>t[key])
 
-matches_2026=[m for m in MATCHES if str(m.get("season",""))=="2026"]
-output={"season":2026,"team":"Орёл","source":"Автоматический расчёт по матчам, составам, заявкам, заменам и событиям, внесённым в архив ОНТВФ.","matches_in_archive":[m["id"] for m in matches_2026],"players":totals}
-(ROOT/"data/seasons/2026-player-stats.json").write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-print(f"Updated season stats for {len(totals)} players from {len(matches_2026)} 2026 matches.")
+matches_season=[m for m in MATCHES if str(m.get("season",""))==str(SEASON)]
+output={"season":SEASON,"team":"Орёл","source":"Автоматический расчёт по матчам, составам, заявкам, заменам и событиям, внесённым в архив ОНТВФ.","matches_in_archive":[m["id"] for m in matches_season],"players":totals}
+(ROOT/f"data/seasons/{SEASON}-player-stats.json").write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+print(f"Updated season stats for {len(totals)} players from {len(matches_season)} {SEASON} matches.")
