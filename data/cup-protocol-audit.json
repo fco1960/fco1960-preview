@@ -2,7 +2,7 @@
   "schema_version": 1,
   "checked_at": "2026-12-28",
   "source": "Российский футбольный союз — официальные страницы матчей",
-  "note": "Проверена доступность разделов протокола на официальной странице. Локальная транскрипция составов/событий отмечена отдельно; сама страница РФС остаётся первичным источником.",
+  "note": "Для всех десяти матчей данные составов, запасных, замен, голов и дисциплинарных событий перенесены в локальный архив; официальная страница РФС остаётся первичным источником для сверки.",
   "matches": [
     {
       "id": "rfs-cup-2024-54203",
@@ -18,8 +18,15 @@
         "goals": true,
         "disciplinary_events": true
       },
-      "locally_transcribed": false,
-      "local_status": "official_protocol_link_only"
+      "locally_transcribed": true,
+      "local_status": "transcribed_from_official_protocol",
+      "transcribed_fields": [
+        "starting_lineup",
+        "substitutes",
+        "substitutions",
+        "goals",
+        "disciplinary_events"
+      ]
     },
     {
       "id": "rfs-cup-2024-54225",
@@ -35,8 +42,15 @@
         "goals": true,
         "disciplinary_events": true
       },
-      "locally_transcribed": false,
-      "local_status": "official_protocol_link_only"
+      "locally_transcribed": true,
+      "local_status": "transcribed_from_official_protocol",
+      "transcribed_fields": [
+        "starting_lineup",
+        "substitutes",
+        "substitutions",
+        "goals",
+        "disciplinary_events"
+      ]
     },
     {
       "id": "rfs-cup-2024-54247",
@@ -52,8 +66,15 @@
         "goals": true,
         "disciplinary_events": true
       },
-      "locally_transcribed": false,
-      "local_status": "official_protocol_link_only"
+      "locally_transcribed": true,
+      "local_status": "transcribed_from_official_protocol",
+      "transcribed_fields": [
+        "starting_lineup",
+        "substitutes",
+        "substitutions",
+        "goals",
+        "disciplinary_events"
+      ]
     },
     {
       "id": "rfs-cup-2025-55791",
@@ -69,8 +90,15 @@
         "goals": true,
         "disciplinary_events": true
       },
-      "locally_transcribed": false,
-      "local_status": "official_protocol_link_only"
+      "locally_transcribed": true,
+      "local_status": "transcribed_from_official_protocol",
+      "transcribed_fields": [
+        "starting_lineup",
+        "substitutes",
+        "substitutions",
+        "goals",
+        "disciplinary_events"
+      ]
     },
     {
       "id": "2drots-2026-07-28",
@@ -87,7 +115,14 @@
         "disciplinary_events": true
       },
       "locally_transcribed": true,
-      "local_status": "full_local_lineup_and_event_data"
+      "local_status": "full_local_lineup_and_event_data",
+      "transcribed_fields": [
+        "starting_lineup",
+        "substitutes",
+        "substitutions",
+        "goals",
+        "disciplinary_events"
+      ]
     },
     {
       "id": "rfs-amcup-2023-53253",
@@ -103,8 +138,15 @@
         "goals": true,
         "disciplinary_events": true
       },
-      "locally_transcribed": false,
-      "local_status": "official_protocol_link_only"
+      "locally_transcribed": true,
+      "local_status": "transcribed_from_official_protocol",
+      "transcribed_fields": [
+        "starting_lineup",
+        "substitutes",
+        "substitutions",
+        "goals",
+        "disciplinary_events"
+      ]
     },
     {
       "id": "rfs-amcup-2023-53261",
@@ -120,8 +162,15 @@
         "goals": true,
         "disciplinary_events": true
       },
-      "locally_transcribed": false,
-      "local_status": "official_protocol_link_only"
+      "locally_transcribed": true,
+      "local_status": "transcribed_from_official_protocol",
+      "transcribed_fields": [
+        "starting_lineup",
+        "substitutes",
+        "substitutions",
+        "goals",
+        "disciplinary_events"
+      ]
     },
     {
       "id": "rfs-amcup-2023-53259",
@@ -137,8 +186,15 @@
         "goals": true,
         "disciplinary_events": true
       },
-      "locally_transcribed": false,
-      "local_status": "official_protocol_link_only"
+      "locally_transcribed": true,
+      "local_status": "transcribed_from_official_protocol",
+      "transcribed_fields": [
+        "starting_lineup",
+        "substitutes",
+        "substitutions",
+        "goals",
+        "disciplinary_events"
+      ]
     },
     {
       "id": "rfs-amcup-2023-53256",
@@ -154,8 +210,15 @@
         "goals": true,
         "disciplinary_events": true
       },
-      "locally_transcribed": false,
-      "local_status": "official_protocol_link_only"
+      "locally_transcribed": true,
+      "local_status": "transcribed_from_official_protocol",
+      "transcribed_fields": [
+        "starting_lineup",
+        "substitutes",
+        "substitutions",
+        "goals",
+        "disciplinary_events"
+      ]
     },
     {
       "id": "rfs-amcup-2023-53251",
@@ -171,8 +234,15 @@
         "goals": true,
         "disciplinary_events": true
       },
-      "locally_transcribed": false,
-      "local_status": "official_protocol_link_only"
+      "locally_transcribed": true,
+      "local_status": "transcribed_from_official_protocol",
+      "transcribed_fields": [
+        "starting_lineup",
+        "substitutes",
+        "substitutions",
+        "goals",
+        "disciplinary_events"
+      ]
     }
   ]
 }
