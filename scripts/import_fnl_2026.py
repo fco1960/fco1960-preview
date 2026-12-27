@@ -448,12 +448,19 @@ def main():
                 old_non_cards = [oe for oe in old_events if oe.get("type") not in card_types]
                 used = set()
                 for event in p["events"]:
-                    if event.get("type") in card_types:
-                        merged_events.append(event)
-                        continue
-                    match_index = next((i for i, oe in enumerate(old_non_cards)
-                        if i not in used and str(oe.get("minute")) == str(event.get("minute"))
-                        and (oe.get("player") == event.get("player") or oe.get("team") == event.get("team"))), None)
+                    is_goal = event.get("type") in ("goal", "own_goal")
+                    if is_goal:
+                        # The running score uniquely identifies a goal row, even
+                        # when an old manual entry used a different minute/player slug.
+                        match_index = next((i for i, oe in enumerate(old_non_cards)
+                            if i not in used and oe.get("type") in ("goal", "penalty_goal", "own_goal")
+                            and oe.get("team") == event.get("team")
+                            and str(oe.get("score")) == str(event.get("score"))), None)
+                    else:
+                        match_index = next((i for i, oe in enumerate(old_non_cards)
+                            if i not in used and str(oe.get("minute")) == str(event.get("minute"))
+                            and str(oe.get("player")) == str(event.get("player"))
+                            and oe.get("team") == event.get("team")), None)
                     if match_index is not None:
                         used.add(match_index)
                         merged = dict(event)
@@ -461,6 +468,8 @@ def main():
                         merged.update({k:event[k] for k in ("minute","player","team","score") if k in event})
                         if event.get("type") == "own_goal":
                             merged["type"] = "own_goal"
+                        elif old_non_cards[match_index].get("type") == "penalty_goal":
+                            merged["type"] = "penalty_goal"
                         merged_events.append(merged)
                     else:
                         merged_events.append(event)
@@ -473,8 +482,7 @@ def main():
                         continue
                     if oe.get("type") in ("goal", "penalty_goal", "own_goal"):
                         if any(
-                            str(oe.get("player")) == str(pe.get("player"))
-                            and oe.get("team") == pe.get("team")
+                            oe.get("team") == pe.get("team")
                             and str(oe.get("score")) == str(pe.get("score"))
                             for pe in protocol_goals
                         ):
