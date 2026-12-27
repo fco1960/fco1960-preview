@@ -10884,9 +10884,39 @@
     ],
     "subs": [
       {
+        "minute": "54",
+        "player_in": "Владислав Игнатенко",
+        "player_out": "Даниил Павлов",
+        "team": "opponent"
+      },
+      {
+        "minute": "54",
+        "player_in": "Дмитрий Савин",
+        "player_out": "Данила Князев",
+        "team": "opponent"
+      },
+      {
+        "minute": "63",
+        "player_in": "Дмитрий Малыхин",
+        "player_out": "Роман Изотов",
+        "team": "opponent"
+      },
+      {
+        "minute": "63",
+        "player_in": "Иван Матюшенко",
+        "player_out": "Эмрах Набатов",
+        "team": "opponent"
+      },
+      {
         "minute": "73",
         "player_in": "Максим Дмитриев",
         "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "77",
+        "player_in": "Радий Ямлиханов",
+        "player_out": "Сергей Чибисов",
+        "team": "opponent"
       },
       {
         "minute": "80",
@@ -10894,14 +10924,14 @@
         "player_out": "Максим Ставцев"
       },
       {
-        "minute": "88",
+        "minute": "87",
         "player_in": "Данил Кузьмин",
-        "player_out": "Артем Лукша"
+        "player_out": "Максим Тарасов"
       },
       {
-        "minute": "88",
+        "minute": "87",
         "player_in": "Сергей Лузин",
-        "player_out": "Сергей Петерсон"
+        "player_out": "Артем Лукша"
       }
     ],
     "events": [
@@ -11007,12 +11037,52 @@
       {
         "minute": "46",
         "player_in": "Максим Дмитриев",
-        "player_out": "Максим Ставцев"
+        "player_out": "Иван Ставцев"
       },
       {
-        "minute": "88",
+        "minute": "64",
+        "player_in": "Дмитрий Шилов",
+        "player_out": "Кирилл Гордеев",
+        "team": "opponent"
+      },
+      {
+        "minute": "64",
+        "player_in": "Данила Матвевнин",
+        "player_out": "Александр Канищев",
+        "team": "opponent"
+      },
+      {
+        "minute": "70",
+        "player_in": "Богдан Кузьменко",
+        "player_out": "Илья Визнович",
+        "team": "opponent"
+      },
+      {
+        "minute": "87",
+        "player_in": "Евгений Мерцалов",
+        "player_out": "Артем Лукша"
+      },
+      {
+        "minute": "87",
         "player_in": "Никита Фрасинюк",
+        "player_out": "Максим Тарасов"
+      },
+      {
+        "minute": "87",
+        "player_in": "Данил Кузьмин",
         "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "90",
+        "player_in": "Тимофей Костенко",
+        "player_out": "Илья Винников",
+        "team": "opponent"
+      },
+      {
+        "minute": "90",
+        "player_in": "Денис Белобаев",
+        "player_out": "Илья Винников",
+        "team": "opponent"
       }
     ],
     "events": [
@@ -11143,6 +11213,18 @@
       "Максим Ставцев"
     ],
     "subs": [
+      {
+        "minute": "19",
+        "player_in": "Иван Мокшин",
+        "player_out": "Никита Капленко",
+        "team": "opponent"
+      },
+      {
+        "minute": "46",
+        "player_in": "Данил Кузьмин",
+        "player_out": "Руслан Чобанов",
+        "team": "opponent"
+      },
       {
         "minute": "68",
         "player_in": "merkulov",
@@ -11444,22 +11526,22 @@
       {
         "minute": "76",
         "player_in": "Максим Широков",
-        "player_out": "Евгений Рагулькин"
+        "player_out": "Егор Ручкин"
       },
       {
         "minute": "77",
         "player_in": "Данил Свиридов",
-        "player_out": "Егор Ручкин"
+        "player_out": "Сергей Полосин"
       },
       {
         "minute": "79",
         "player_in": "Евгений Мерцалов",
-        "player_out": "Иван Щербаков"
+        "player_out": "Сергей Лузин"
       },
       {
         "minute": "79",
         "player_in": "kopylov",
-        "player_out": "Сергей Лузин"
+        "player_out": "Иван Щербаков"
       }
     ],
     "events": [
@@ -11705,39 +11787,37 @@
     ],
     "subs": [
       {
+        "minute": "36",
+        "player_in": "Илья Соколов",
+        "player_out": "Денис Ковалевский",
+        "team": "opponent"
+      },
+      {
         "minute": "46",
-        "player_in": "kopylov",
-        "player_out": "Сергей Полосин"
+        "player_in": "Олег Кринкин",
+        "player_out": "Никита Пичугин",
+        "team": "opponent"
       },
       {
         "minute": "46",
         "player_in": "Сергей Лузин",
-        "player_out": "Иван Щербаков"
-      },
-      {
-        "minute": "50",
-        "player_in": "Максим Широков",
-        "player_out": "borisov_georgiy"
-      },
-      {
-        "minute": "54",
-        "player_in": "zemskov",
-        "player_out": "kotov2002"
-      },
-      {
-        "minute": "54",
-        "player_in": "Мухтар Аднан Мухаммад",
-        "player_out": "Артем Лукша"
-      },
-      {
-        "minute": "60",
-        "player_in": "Евгений Мерцалов",
-        "player_out": "Данил Свиридов"
+        "player_out": "Сергей Полосин"
       },
       {
         "minute": "46",
         "player_in": "merkulov",
-        "player_out": "Егор Ручкин"
+        "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "46",
+        "player_in": "kopylov",
+        "player_out": "Дмитрий Мироненко"
+      },
+      {
+        "minute": "49",
+        "player_in": "Дмитрий Попов",
+        "player_out": "Ярослав Шкамарда",
+        "team": "opponent"
       }
     ],
     "events": [
@@ -11873,19 +11953,26 @@
     ],
     "subs": [
       {
-        "minute": "44",
-        "player_in": "merkulov",
-        "player_out": "Евгений Рагулькин"
-      },
-      {
         "minute": "62",
         "player_in": "Сергей Лузин",
-        "player_out": "Данил Свиридов"
+        "player_out": "Сергей Полосин"
       },
       {
         "minute": "63",
         "player_in": "Мухтар Аднан Мухаммад",
         "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "66",
+        "player_in": "Михаил Матвеев",
+        "player_out": "Денис Поярков",
+        "team": "opponent"
+      },
+      {
+        "minute": "76",
+        "player_in": "Даниил Зуев",
+        "player_out": "Андрей Федотов",
+        "team": "opponent"
       },
       {
         "minute": "78",
@@ -11901,6 +11988,18 @@
         "minute": "83",
         "player_in": "Данил Умрихин",
         "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "85",
+        "player_in": "Андрей Папырин",
+        "player_out": "Игорь Костин",
+        "team": "opponent"
+      },
+      {
+        "minute": "90",
+        "player_in": "Андрей Коковин",
+        "player_out": "Даниил Рубин",
+        "team": "opponent"
       }
     ],
     "events": [
@@ -12024,7 +12123,7 @@
       {
         "minute": "86",
         "player_in": "kopylov",
-        "player_out": "Сергей Полосин"
+        "player_out": "Данил Свиридов"
       }
     ],
     "events": [
