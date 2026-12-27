@@ -520,7 +520,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-04-04",
+    "id": "fnl-49611-2026-04-04",
     "date": "2026-04-04",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -533,8 +533,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49611&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49611",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-04-04",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-04-04",
+    "detail": "./match-template.html?id=fnl-49611-2026-04-04",
+    "url": "./match-template.html?id=fnl-49611-2026-04-04",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -669,7 +669,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-04-11",
+    "id": "fnl-49619-2026-04-11",
     "date": "2026-04-11",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -682,8 +682,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49619&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49619",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-04-11",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-04-11",
+    "detail": "./match-template.html?id=fnl-49619-2026-04-11",
+    "url": "./match-template.html?id=fnl-49619-2026-04-11",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -761,7 +761,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-04-18",
+    "id": "fnl-49623-2026-04-18",
     "date": "2026-04-18",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -774,8 +774,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49623&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49623",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-04-18",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-04-18",
+    "detail": "./match-template.html?id=fnl-49623-2026-04-18",
+    "url": "./match-template.html?id=fnl-49623-2026-04-18",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -1020,7 +1020,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-05-01",
+    "id": "fnl-49637-2026-05-01",
     "date": "2026-05-01",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -1033,8 +1033,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49637&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49637",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-05-01",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-05-01",
+    "detail": "./match-template.html?id=fnl-49637-2026-05-01",
+    "url": "./match-template.html?id=fnl-49637-2026-05-01",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -1150,7 +1150,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-05-08",
+    "id": "fnl-49650-2026-05-08",
     "date": "2026-05-08",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -1163,8 +1163,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49650&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49650",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-05-08",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-05-08",
+    "detail": "./match-template.html?id=fnl-49650-2026-05-08",
+    "url": "./match-template.html?id=fnl-49650-2026-05-08",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -1296,7 +1296,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-05-16",
+    "id": "fnl-49659-2026-05-16",
     "date": "2026-05-16",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -1309,8 +1309,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49659&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49659",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-05-16",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-05-16",
+    "detail": "./match-template.html?id=fnl-49659-2026-05-16",
+    "url": "./match-template.html?id=fnl-49659-2026-05-16",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -1386,7 +1386,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-05-23",
+    "id": "fnl-49664-2026-05-23",
     "date": "2026-05-23",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -1399,8 +1399,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49664&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49664",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-05-23",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-05-23",
+    "detail": "./match-template.html?id=fnl-49664-2026-05-23",
+    "url": "./match-template.html?id=fnl-49664-2026-05-23",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -1539,7 +1539,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-05-31",
+    "id": "fnl-49670-2026-05-31",
     "date": "2026-05-31",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -1552,8 +1552,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49670&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49670",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-05-31",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-05-31",
+    "detail": "./match-template.html?id=fnl-49670-2026-05-31",
+    "url": "./match-template.html?id=fnl-49670-2026-05-31",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -1762,7 +1762,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-06-13",
+    "id": "fnl-49688-2026-06-13",
     "date": "2026-06-13",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -1775,8 +1775,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49688&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49688",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-06-13",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-06-13",
+    "detail": "./match-template.html?id=fnl-49688-2026-06-13",
+    "url": "./match-template.html?id=fnl-49688-2026-06-13",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -2041,7 +2041,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-06-27",
+    "id": "fnl-49705-2026-06-27",
     "date": "2026-06-27",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -2054,8 +2054,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49705&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49705",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-06-27",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-06-27",
+    "detail": "./match-template.html?id=fnl-49705-2026-06-27",
+    "url": "./match-template.html?id=fnl-49705-2026-06-27",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -2170,7 +2170,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-07-04",
+    "id": "fnl-49709-2026-07-04",
     "date": "2026-07-04",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -2183,8 +2183,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49709&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49709",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-07-04",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-07-04",
+    "detail": "./match-template.html?id=fnl-49709-2026-07-04",
+    "url": "./match-template.html?id=fnl-49709-2026-07-04",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -2293,7 +2293,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-07-25",
+    "id": "fnl-49723-2026-07-25",
     "date": "2026-07-25",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -2306,8 +2306,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49723&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49723",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-07-25",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-07-25",
+    "detail": "./match-template.html?id=fnl-49723-2026-07-25",
+    "url": "./match-template.html?id=fnl-49723-2026-07-25",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -2415,7 +2415,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-08-01",
+    "id": "fnl-49727-2026-08-01",
     "date": "2026-08-01",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -2428,8 +2428,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49727&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49727",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-08-01",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-08-01",
+    "detail": "./match-template.html?id=fnl-49727-2026-08-01",
+    "url": "./match-template.html?id=fnl-49727-2026-08-01",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -2534,7 +2534,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-08-08",
+    "id": "fnl-49738-2026-08-08",
     "date": "2026-08-08",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -2547,8 +2547,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49738&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49738",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-08-08",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-08-08",
+    "detail": "./match-template.html?id=fnl-49738-2026-08-08",
+    "url": "./match-template.html?id=fnl-49738-2026-08-08",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -2756,7 +2756,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-08-22",
+    "id": "fnl-49753-2026-08-22",
     "date": "2026-08-22",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -2769,8 +2769,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49753&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49753",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-08-22",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-08-22",
+    "detail": "./match-template.html?id=fnl-49753-2026-08-22",
+    "url": "./match-template.html?id=fnl-49753-2026-08-22",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -2889,7 +2889,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-08-30",
+    "id": "fnl-49762-2026-08-30",
     "date": "2026-08-30",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -2902,8 +2902,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49762&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49762",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-08-30",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-08-30",
+    "detail": "./match-template.html?id=fnl-49762-2026-08-30",
+    "url": "./match-template.html?id=fnl-49762-2026-08-30",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -2982,7 +2982,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-09-05",
+    "id": "fnl-49768-2026-09-05",
     "date": "2026-09-05",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -2995,8 +2995,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49768&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49768",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-09-05",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-09-05",
+    "detail": "./match-template.html?id=fnl-49768-2026-09-05",
+    "url": "./match-template.html?id=fnl-49768-2026-09-05",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -3162,7 +3162,7 @@
     "attendance_status": "closed_to_spectators"
   },
   {
-    "id": "fnl-unknown-2026-2026-09-12",
+    "id": "fnl-49773-2026-09-12",
     "date": "2026-09-12",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -3175,8 +3175,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49773&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49773",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-09-12",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-09-12",
+    "detail": "./match-template.html?id=fnl-49773-2026-09-12",
+    "url": "./match-template.html?id=fnl-49773-2026-09-12",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -3281,7 +3281,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-09-17",
+    "id": "fnl-49785-2026-09-17",
     "date": "2026-09-17",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -3294,8 +3294,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49785&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49785",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-09-17",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-09-17",
+    "detail": "./match-template.html?id=fnl-49785-2026-09-17",
+    "url": "./match-template.html?id=fnl-49785-2026-09-17",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -3511,7 +3511,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-10-03",
+    "id": "fnl-49799-2026-10-03",
     "date": "2026-10-03",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -3524,8 +3524,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49799&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49799",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-10-03",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-10-03",
+    "detail": "./match-template.html?id=fnl-49799-2026-10-03",
+    "url": "./match-template.html?id=fnl-49799-2026-10-03",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
@@ -3739,7 +3739,7 @@
     ]
   },
   {
-    "id": "fnl-unknown-2026-2026-10-17",
+    "id": "fnl-49814-2026-10-17",
     "date": "2026-10-17",
     "season": "2026",
     "tournament": "Вторая лига «Б», группа 3",
@@ -3752,8 +3752,8 @@
     "source": "https://api.2fnl.com/v1.2/proto/?game_id=49814&type=get",
     "match_page_url": "https://fnl.pro/leon-b/matches/49814",
     "source_name": "ФНЛ",
-    "detail": "./match-template.html?id=fnl-unknown-2026-2026-10-17",
-    "url": "./match-template.html?id=fnl-unknown-2026-2026-10-17",
+    "detail": "./match-template.html?id=fnl-49814-2026-10-17",
+    "url": "./match-template.html?id=fnl-49814-2026-10-17",
     "level": "pro",
     "competition_type": "championship",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
