@@ -6,8 +6,8 @@ agakhanov:["Арсен","Агаханов",70],sokol:["Данила","Сокол
 polyakov_dmitry:["Дмитрий","Поляков",0],pyatin:["Степан","Пятин",45],kopylov:["Дмитрий","Копылов",55],
 grezev:["Кирилл","Грезев",77],gordienko:["Вячеслав","Гордиенко",14],ushakov:["Евгений","Ушаков",5],
 nabatov:["Эмрах","Набатов",10],kiselev_aleksey:["Алексей","Киселёв",99],tsygankov:["Матвей","Цыганков",24],
-merkulov:["","Меркулов",0],leonov:["","Леонов",0],yakushin:["Андрей","Якушин",3],
-bekoev:["Давид","Бекоев",66],oshkin:["","Ошкин",9],fateev:["Максим","Фатеев",17],
+merkulov:["Дмитрий","Меркулов",8],leonov:["","Леонов",0],yakushin:["Андрей","Якушин",3],
+bekoev:["Давид","Бекоев",66],oshkin:["Артём","Ошкин",9],fateev:["Максим","Фатеев",17],
 bugaenko:["Игорь","Бугаенко",31],arsentjev:["Даниил","Арсентьев",7],dryaev:["Арсен","Дряев",61],
 borisov_georgiy:["Георгий","Борисов",19],mazurov:["Илья","Мазуров",0],chernomyrdin:["Михаил","Черномырдин",0],
 frolov:["Максим","Фролов",0],tokarev:["Артём","Токарев",0],kurnev:["Алексей","Курзенев",0],
@@ -18,9 +18,9 @@ podzolkov:["Захар","Подзолков",0],potapov:["Савва","Пота�
 chernyakov:["Даниил","Черняков",0],ivashov:["Матвей","Ивашов",0],grigoriev:["Даниил","Григорьев",0],gorbenko:["Сергей","Горбенко",0],kononenko:["Никита","Кононенко",0]
 };
 function person(id){var p=PLAYER[id];return p?{first:p[0],last:p[1],num:p[2]}:{first:"",last:String(id||"").replace(/_/g," "),num:""};}
-function playerName(id){var p=person(id);return (p.first+" "+p.last).trim()||"Игрок";}
+function playerName(id){var p=person(id);if(p.first||PLAYER[id])return (p.first+" "+p.last).trim()||"Игрок";var raw=String(id||"").trim().split(/\s+/);if(raw.length>=2)return raw[1]+" "+raw[0];return raw[0]||"Игрок";}
 function fmtDate(d){if(!d)return "";var p=d.split("-");return p[2]+"."+p[1]+"."+p[0];}
-function minute(v){return String(v).indexOf("′")>=0?String(v):String(v)+"′";}
+function minute(v){var s=String(v==null?"":v);return /′$/.test(s)||/\+$/.test(s)?s:s+"′";}
 function escapeHtml(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function score(m){return m.home?m.gf+" : "+m.ga:m.ga+" : "+m.gf;}
 function side(m,team){return (team==="orel")?(m.home?"home":"away"):(m.home?"away":"home");}
@@ -35,7 +35,7 @@ return "";
 function goalEvents(m){return (m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal"].indexOf(e.type)>=0;});}
 function keyEvents(m){var es=(m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal","red","second_yellow"].indexOf(e.type)>=0;});var goals=es.filter(function(e){return ["goal","penalty_goal","own_goal"].indexOf(e.type)>=0;}),reds=es.filter(function(e){return e.type==="red"||e.type==="second_yellow";});var items=goals.map(function(e){return '<span class="key-goal">'+minute(e.minute)+' '+icon("goal")+' <b>'+escapeHtml(playerName(e.player))+'</b> · '+escapeHtml(e.score||"гол")+'</span>';}).concat(reds.map(function(e){return '<span class="key-red">'+minute(e.minute)+' '+icon("red")+' <b>'+escapeHtml(playerName(e.player))+'</b> · удаление</span>';}));if(!items.length)return "";return '<div class="match-key-events"><span class="key-events-label">ОСНОВНЫЕ СОБЫТИЯ</span>'+items.join("")+'</div>';}
 function timeline(m){
-function minuteValue(v){var match=String(v==null?"0":v).match(/^(\d+)(?:\+(\d+))?$/);return match?(Number(match[1])*100+Number(match[2]||0)):0;}
+function minuteValue(v){var match=String(v==null?"0":v).match(/^(\d+)(?:\+(\d*))?$/);return match?(Number(match[1])*100+(match[2]===""?1:Number(match[2]||0))):0;}
 var eventRows=(m.events||[]).map(function(e){return Object.assign({kind:"event"},e,{type:e.type==="substitution"?"sub":e.type});});
 (m.subs||[]).forEach(function(s){var exists=eventRows.some(function(e){return e.type==="sub"&&String(e.minute)===String(s.minute)&&e.player===s.player_in;});if(!exists)eventRows.push({kind:"sub",type:"sub",minute:s.minute,player:s.player_in,player_out:s.player_out,team:s.team||"orel"});});
 var maxEventMinute=eventRows.reduce(function(max,e){return Math.max(max,minuteValue(e.minute));},9000);
@@ -45,14 +45,14 @@ all.sort(function(a,b){var delta=minuteValue(a.minute)-minuteValue(b.minute);if(
 if(!all.length)return '<div class="timeline-card event-timeline"><p class="empty-state">Подробная хронология пока не заполнена.</p></div>';
 return '<div class="timeline-card event-timeline">'+all.map(function(e){
 if(e.kind==="whistle")return '<div class="timeline-whistle"><span>'+escapeHtml(e.label)+'</span><time>'+minute(e.minute)+'</time></div>';var t=e.type==="sub"?"sub":e.type,red=t==="red"||t==="second_yellow",cls=red?"red":t==="yellow"?"yellow":t==="sub"?"sub":"goal";
-var nm=e.kind==="sub"?playerName(e.player):playerName(e.player),detail="";
+var nm=playerName(e.player),detail="";
 if(t==="sub")detail="Вместо "+playerName(e.player_out);
 else if(t==="goal"||t==="penalty_goal"||t==="own_goal")detail=(t==="penalty_goal"?"ГОЛ С ПЕНАЛЬТИ":t==="own_goal"?"АВТОГОЛ":"ГОЛ")+(e.score?" · "+e.score:"");
 else if(t==="yellow")detail="Жёлтая карточка";
 else if(red)detail=t==="second_yellow"?"Вторая жёлтая · удаление":"Красная карточка";
 else detail=e.detail||"";
-var eventIcon=icon(t),assistLine=(["goal","penalty_goal","own_goal"].indexOf(t)>=0&&e.assist)?'<small class="event-assist">Ассистент: '+escapeHtml(playerName(e.assist))+'</small>':"",isGoal=["goal","penalty_goal","own_goal"].indexOf(t)>=0;
-return '<div class="match-event-row event-'+cls+' event-'+side(m,e.team||"orel")+'"><time class="event-minute">'+minute(e.minute)+'</time><span class="event-symbol '+cls+'">'+eventIcon+'</span><div class="event-copy">'+(isGoal?'<b>'+escapeHtml(detail)+' · '+escapeHtml(nm)+'</b>':'<b>'+escapeHtml(nm)+'</b><small>'+escapeHtml(detail)+'</small>')+assistLine+'</div></div>';
+var isGoal=["goal","penalty_goal","own_goal"].indexOf(t)>=0,eventIcon=icon(t),assistLine=(isGoal&&e.assist)?'<small class="event-assist">Ассистент: '+escapeHtml(playerName(e.assist))+'</small>':"",earnedLine=(t==="penalty_goal"&&e.earned_by)?'<small class="event-earned">Заработан: '+escapeHtml(playerName(e.earned_by))+'</small>':"",goalText=t==="penalty_goal"?'<span class="goal-label-full">ГОЛ С ПЕНАЛЬТИ!</span><span class="goal-label-short">ГОЛ! (П)</span>':t==="own_goal"?"АВТОГОЛ!":"ГОЛ!",goalLine=isGoal?goalText+' <span class="goal-score">'+escapeHtml(e.score||"")+'</span>! <span class="goal-player-full">'+escapeHtml(nm)+'</span><span class="goal-player-short">'+escapeHtml(person(e.player).last||nm.split(" ").slice(-1)[0])+'</span>':'<b>'+escapeHtml(nm)+'</b><small>'+escapeHtml(detail)+'</small>';
+return '<div class="match-event-row event-'+cls+' event-'+side(m,e.team||"orel")+'"><time class="event-minute">'+minute(e.minute)+'</time><span class="event-symbol '+cls+'">'+eventIcon+'</span><div class="event-copy">'+(isGoal?'<b class="event-goal-title">'+goalLine+'</b>':goalLine)+assistLine+earnedLine+(t==="sub"?'<small class="event-sub-out">Ушёл: '+escapeHtml(playerName(e.player_out))+'</small>':"")+'</div></div>';
 }).join("")+'</div>';
 }
 function positions(m){
