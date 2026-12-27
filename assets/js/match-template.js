@@ -118,10 +118,11 @@ return '<div class="tab-heading"><div><span>02 / LINE-UPS</span><h2>Старто
 }
 
 function render(m,votes){
-var opponent=escapeHtml(m.opponent||"Соперник"),left=m.home?"ОРЁЛ":opponent.toUpperCase(),right=m.home?opponent.toUpperCase():"ОРЁЛ";
-var opponentCrest=m.opponent_logo?'<img src="'+escapeHtml(m.opponent_logo)+'" alt="Эмблема соперника">':'<div class="opponent-mark">'+escapeHtml((m.opponent||"?").slice(0,1))+'</div>';
-var crestLeft=m.home?'<img src="./assets/icons1/fc-orel-logo.svg" alt="Орёл">':opponentCrest;
-var crestRight=m.home?opponentCrest:'<img src="./assets/icons1/fc-orel-logo.svg" alt="Орёл">';
+var opponent=escapeHtml(m.opponent||"Соперник"),homeName=m.home_team||"Орёл",homeLabel=escapeHtml(homeName).toUpperCase(),left=m.home?homeLabel:opponent.toUpperCase(),right=m.home?opponent.toUpperCase():homeLabel;
+var opponentCrest=m.opponent_logo?'<img class="opponent-crest" src="'+escapeHtml(m.opponent_logo)+'" alt="Эмблема соперника">':'<div class="opponent-mark">'+escapeHtml((m.opponent||"?").slice(0,1))+'</div>';
+var homeCrest=m.home_logo?'<img class="home-crest" src="'+escapeHtml(m.home_logo)+'" alt="Эмблема '+escapeHtml(homeName)+'">':(homeName==="Орёл"?'<img class="home-crest" src="./assets/icons1/fc-orel-logo.svg" alt="Орёл">':'<div class="opponent-mark historical-home-mark">'+escapeHtml(homeName.slice(0,1))+'</div>');
+var crestLeft=m.home?homeCrest:opponentCrest;
+var crestRight=m.home?opponentCrest:homeCrest;
 var scoreText=score(m);
 document.title=left+" — "+right+" "+scoreText+" · ОНТВФ";
 var source=m.source?'<a class="score-caption score-protocol-link" href="'+escapeHtml(m.source)+'" target="_blank" rel="noopener">'+escapeHtml(m.source_label||"ИСТОЧНИК")+' ↗</a>':"";
