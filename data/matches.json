@@ -7281,5 +7281,3549 @@
         "detail": "Грубая игра"
       }
     ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-03-29",
+    "date": "2025-03-29",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "1-й тур",
+    "opponent": "Рязань",
+    "home": false,
+    "gf": 2,
+    "ga": 3,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48258&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48258",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-03-29",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-03-29",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48258&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "Черепанов Семен Евгеньевич",
+      "Ставцев Иван Алексеевич",
+      "pyatin",
+      "Лузин Сергей Сергеевич",
+      "Петерсон Сергей Владиславович",
+      "Щербаков Иван Сергеевич",
+      "Тарасов Максим Романович",
+      "borisov_georgiy",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "khmelevskoy",
+      "leonov",
+      "Красов Никита Борисович",
+      "Кузьмин Данил Андреевич",
+      "Мальцев Лев Витальевич",
+      "Симаков Евгений Алексеевич"
+    ],
+    "subs": [
+      {
+        "minute": "64",
+        "player_in": "khmelevskoy",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "84",
+        "player_in": "Симаков Евгений Алексеевич",
+        "player_out": "pyatin"
+      },
+      {
+        "minute": "84",
+        "player_in": "leonov",
+        "player_out": "Лукша Артем Андреевич"
+      }
+    ],
+    "stadium": "Рязань Арена, Рязань",
+    "attendance": 801,
+    "referee": "Дмитрий Матвеев",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "26",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "41",
+        "type": "yellow",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "49",
+        "type": "yellow",
+        "player": "Перфилов Денис Олегович",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "56",
+        "type": "goal",
+        "player": "Погребнев Никита Максимович",
+        "team": "opponent",
+        "score": "1:1"
+      },
+      {
+        "minute": "58",
+        "type": "yellow",
+        "player": "Чамжаев Дмитрий Юрьевич",
+        "team": "opponent",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "59",
+        "type": "goal",
+        "player": "Ставцев Иван Алексеевич",
+        "team": "orel",
+        "score": "1:2"
+      },
+      {
+        "minute": "72",
+        "type": "goal",
+        "player": "Погребнев Никита Максимович",
+        "team": "opponent",
+        "score": "2:2"
+      },
+      {
+        "minute": "75",
+        "type": "yellow",
+        "player": "Погребнев Никита Максимович",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "75",
+        "type": "second_yellow",
+        "player": "Петерсон Сергей Владиславович",
+        "team": "orel",
+        "detail": "агрессивное поведение (удар соперника ногой в момент остановки игры) Подпись судьи: электронная подпись верна / Матвеев Дмитрий / Замечания по проведению игры нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): нет Подпись судьи: электронная подпись верна / Матвеев Дмитрий / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2025 года Приложение к протоколу Дата: «29» Мар 2025 г. Команда «Рязань» г. Рязань Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: белые Цвет гетр: белые Номер игрока Фамилия, имя (псевдоним)"
+      },
+      {
+        "minute": "86",
+        "type": "yellow",
+        "player": "Симаков Евгений Алексеевич",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "87",
+        "type": "goal",
+        "player": "Сулайманов Нуртилек Жоргошбаевич",
+        "team": "opponent",
+        "score": "3:2"
+      }
+    ]
+  },
+  {
+    "id": "fnl-3-2025-2025-04-05",
+    "date": "2025-04-05",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "2-й тур",
+    "opponent": "Родина-3",
+    "home": true,
+    "gf": 0,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48285&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48285",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-3-2025-2025-04-05",
+    "url": "./match-template.html?id=fnl-3-2025-2025-04-05",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48285&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "Черепанов Семен Евгеньевич",
+      "Ставцев Иван Алексеевич",
+      "pyatin",
+      "Лузин Сергей Сергеевич",
+      "Кузьмин Данил Андреевич",
+      "Щербаков Иван Сергеевич",
+      "borisov_georgiy",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Мальцев Лев Витальевич",
+      "kopylov",
+      "merkulov",
+      "leonov",
+      "Красов Никита Борисович",
+      "khmelevskoy"
+    ],
+    "subs": [
+      {
+        "minute": "35",
+        "player_in": "leonov",
+        "player_out": "Щербаков Иван Сергеевич"
+      },
+      {
+        "minute": "71",
+        "player_in": "Мальцев Лев Витальевич",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "71",
+        "player_in": "khmelevskoy",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "78",
+        "player_in": "merkulov",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "78",
+        "player_in": "Красов Никита Борисович",
+        "player_out": "Тарасов Максим Романович"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 5386,
+    "referee": "Владислав Егоров",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "30",
+        "type": "yellow",
+        "player": "Евстратов Александр Владимирович",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "31",
+        "type": "yellow",
+        "player": "pyatin",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "68",
+        "type": "goal",
+        "player": "Белохонов Аким Вадимович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "81",
+        "type": "yellow",
+        "player": "leonov",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "86",
+        "type": "goal",
+        "player": "Постников Никита Алексеевич",
+        "team": "opponent",
+        "score": "0:2"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Постников Никита Алексеевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-04-12",
+    "date": "2025-04-12",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "3-й тур",
+    "opponent": "Спартак Тамбов",
+    "home": false,
+    "gf": 0,
+    "ga": 4,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48315&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48315",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-04-12",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-04-12",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48315&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "khmelevskoy",
+      "Черепанов Семен Евгеньевич",
+      "Ставцев Иван Алексеевич",
+      "Лузин Сергей Сергеевич",
+      "leonov",
+      "Кузьмин Данил Андреевич",
+      "Тарасов Максим Романович",
+      "borisov_georgiy",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Мальцев Лев Витальевич",
+      "yakushin",
+      "kopylov",
+      "merkulov",
+      "pyatin",
+      "Красов Никита Борисович"
+    ],
+    "subs": [
+      {
+        "minute": "29",
+        "player_in": "pyatin",
+        "player_out": "khmelevskoy"
+      },
+      {
+        "minute": "46",
+        "player_in": "yakushin",
+        "player_out": "leonov"
+      },
+      {
+        "minute": "55",
+        "player_in": "Мальцев Лев Витальевич",
+        "player_out": "Кузьмин Данил Андреевич"
+      },
+      {
+        "minute": "55",
+        "player_in": "kotov2002",
+        "player_out": "zemskov"
+      },
+      {
+        "minute": "74",
+        "player_in": "merkulov",
+        "player_out": "Лукша Артем Андреевич"
+      }
+    ],
+    "stadium": "Манеж «Тамбов, Тамбов",
+    "attendance": 1090,
+    "referee": "Дмитрий Прокопов",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "10",
+        "type": "goal",
+        "player": "Коржунов Артем Игоревич",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "16",
+        "type": "yellow",
+        "player": "Лузин Сергей Сергеевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "19",
+        "type": "goal",
+        "player": "Петров Роман Владимирович",
+        "team": "opponent",
+        "score": "2:0"
+      },
+      {
+        "minute": "26",
+        "type": "yellow",
+        "player": "Коржунов Артем Игоревич",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "51",
+        "type": "goal",
+        "player": "Турсунов Игорь Эркинджанович",
+        "team": "opponent",
+        "score": "3:0"
+      },
+      {
+        "minute": "58",
+        "type": "yellow",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "58",
+        "type": "yellow",
+        "player": "Турсунов Игорь Эркинджанович",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "63",
+        "type": "goal",
+        "player": "Евгеньев Евгений Александрович",
+        "team": "opponent",
+        "score": "4:0"
+      },
+      {
+        "minute": "68",
+        "type": "yellow",
+        "player": "Востриков Илья Сергеевич",
+        "team": "opponent",
+        "detail": "Симуляция"
+      },
+      {
+        "minute": "69",
+        "type": "yellow",
+        "player": "Евгеньев Евгений Александрович",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "75",
+        "type": "yellow",
+        "player": "merkulov",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2025-2025-04-19",
+    "date": "2025-04-19",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "4-й тур",
+    "opponent": "СКА-Хабаровск-2",
+    "home": true,
+    "gf": 4,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48343&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48343",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2025-2025-04-19",
+    "url": "./match-template.html?id=fnl-2-2025-2025-04-19",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48343&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "kotov2002",
+      "Лузин Сергей Сергеевич",
+      "Черепанов Семен Евгеньевич",
+      "Ставцев Иван Алексеевич",
+      "Бобрышов Илья Михайлович",
+      "Кузьмин Данил Андреевич",
+      "Петерсон Сергей Владиславович",
+      "borisov_georgiy",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "zemskov",
+      "Мальцев Лев Витальевич",
+      "kopylov",
+      "Симаков Евгений Алексеевич",
+      "pyatin",
+      "leonov",
+      "Красов Никита Борисович",
+      "Мерцалов Евгений Александрович",
+      "merkulov",
+      "yakushin"
+    ],
+    "subs": [
+      {
+        "minute": "55",
+        "player_in": "yakushin",
+        "player_out": "Петерсон Сергей Владиславович"
+      },
+      {
+        "minute": "75",
+        "player_in": "Мальцев Лев Витальевич",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "75",
+        "player_in": "kopylov",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "84",
+        "player_in": "leonov",
+        "player_out": "Лукша Артем Андреевич"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 2692,
+    "referee": "Андрей Стрелков",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "23",
+        "type": "yellow",
+        "player": "Секерин Артур Дмитриевич",
+        "team": "opponent",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "35",
+        "type": "goal",
+        "player": "Лукша Артем Андреевич",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "38",
+        "type": "goal",
+        "player": "Бобрышов Илья Михайлович",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "45",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "48",
+        "type": "yellow",
+        "player": "Петерсон Сергей Владиславович",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "54",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "4:0"
+      },
+      {
+        "minute": "55",
+        "type": "yellow",
+        "player": "Черепанов Семен Евгеньевич",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "65",
+        "type": "goal",
+        "player": "Першин Денис Константинович",
+        "team": "opponent",
+        "score": "4:1"
+      },
+      {
+        "minute": "68",
+        "type": "yellow",
+        "player": "Мордасов Кирилл Андреевич",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-04-27",
+    "date": "2025-04-27",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "5-й тур",
+    "opponent": "Знамя Труда",
+    "home": false,
+    "gf": 0,
+    "ga": 5,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48389&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48389",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-04-27",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-04-27",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48389&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "kotov2002",
+      "Лузин Сергей Сергеевич",
+      "Черепанов Семен Евгеньевич",
+      "Ставцев Иван Алексеевич",
+      "Бобрышов Илья Михайлович",
+      "Кузьмин Данил Андреевич",
+      "Петерсон Сергей Владиславович",
+      "borisov_georgiy",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "zemskov",
+      "yakushin",
+      "Мальцев Лев Витальевич",
+      "kopylov",
+      "Красов Никита Борисович",
+      "pyatin",
+      "leonov"
+    ],
+    "subs": [
+      {
+        "minute": "76",
+        "player_in": "yakushin",
+        "player_out": "Кузьмин Данил Андреевич"
+      },
+      {
+        "minute": "85",
+        "player_in": "Красов Никита Борисович",
+        "player_out": "Тарасов Максим Романович"
+      },
+      {
+        "minute": "85",
+        "player_in": "Мальцев Лев Витальевич",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "88",
+        "player_in": "leonov",
+        "player_out": "Петерсон Сергей Владиславович"
+      }
+    ],
+    "stadium": "Знамя Труда, Орехово-Зуево",
+    "attendance": 201,
+    "referee": "Сергей Осипов",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "19",
+        "type": "goal",
+        "player": "Жамалетдинов Тимур Абдурашитович",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "45+",
+        "type": "yellow",
+        "player": "Сабусов Денис Дмитриевич",
+        "team": "opponent",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "48",
+        "type": "goal",
+        "player": "Жамалетдинов Тимур Абдурашитович",
+        "team": "opponent",
+        "score": "2:0"
+      },
+      {
+        "minute": "51",
+        "type": "yellow",
+        "player": "Ставцев Иван Алексеевич",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "62",
+        "type": "own_goal",
+        "player": "Черепанов Семен Евгеньевич",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "67",
+        "type": "yellow",
+        "player": "Кубышкин Илья Анатольевич",
+        "team": "opponent",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "68",
+        "type": "yellow",
+        "player": "Лузин Сергей Сергеевич",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "78",
+        "type": "yellow",
+        "player": "Кистенев Кирилл Владимирович",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "80",
+        "type": "goal",
+        "player": "Жамалетдинов Тимур Абдурашитович",
+        "team": "opponent",
+        "score": "4:0"
+      },
+      {
+        "minute": "83",
+        "type": "yellow",
+        "player": "Петерсон Сергей Владиславович",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "90+",
+        "type": "goal",
+        "player": "Кайков Денис Алексеевич",
+        "team": "opponent",
+        "score": "5:0"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-05-03",
+    "date": "2025-05-03",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "6-й тур",
+    "opponent": "Салют Белгород",
+    "home": true,
+    "gf": 0,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48399&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48399",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-05-03",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-05-03",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48399&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "kopylov",
+      "Бобрышов Илья Михайлович",
+      "Лузин Сергей Сергеевич",
+      "Ставцев Иван Алексеевич",
+      "yakushin",
+      "Петерсон Сергей Владиславович",
+      "borisov_georgiy",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Черепанов Семен Евгеньевич",
+      "Кузьмин Данил Андреевич",
+      "Мальцев Лев Витальевич",
+      "Красов Никита Борисович",
+      "pyatin",
+      "Мерцалов Евгений Александрович",
+      "leonov",
+      "Щербаков Иван Сергеевич",
+      "khmelevskoy"
+    ],
+    "subs": [
+      {
+        "minute": "63",
+        "player_in": "khmelevskoy",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "78",
+        "player_in": "Мальцев Лев Витальевич",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "78",
+        "player_in": "Красов Никита Борисович",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "87",
+        "player_in": "Черепанов Семен Евгеньевич",
+        "player_out": "Ставцев Иван Алексеевич"
+      },
+      {
+        "minute": "87",
+        "player_in": "Щербаков Иван Сергеевич",
+        "player_out": "Петерсон Сергей Владиславович"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 5214,
+    "referee": "Пётр Шилин",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "15",
+        "type": "yellow",
+        "player": "Зернаев Владислав Сергеевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "35",
+        "type": "yellow",
+        "player": "yakushin",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "50",
+        "type": "goal",
+        "player": "Волков Антон Александрович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "67",
+        "type": "yellow",
+        "player": "nabatov",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "82",
+        "type": "yellow",
+        "player": "Петерсон Сергей Владиславович",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-05-10",
+    "date": "2025-05-10",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "7-й тур",
+    "opponent": "Зенит Пенза",
+    "home": false,
+    "gf": 1,
+    "ga": 3,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48428&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48428",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-05-10",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-05-10",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48428&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "Бобрышов Илья Михайлович",
+      "Ставцев Иван Алексеевич",
+      "kopylov",
+      "khmelevskoy",
+      "yakushin",
+      "Петерсон Сергей Владиславович",
+      "Лузин Сергей Сергеевич",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Кузьмин Данил Андреевич",
+      "Красов Никита Борисович",
+      "Мальцев Лев Витальевич",
+      "borisov_georgiy",
+      "pyatin",
+      "Симаков Евгений Алексеевич"
+    ],
+    "subs": [
+      {
+        "minute": "23",
+        "player_in": "Симаков Евгений Алексеевич",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "46",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "46",
+        "player_in": "Мальцев Лев Витальевич",
+        "player_out": "Симаков Евгений Алексеевич"
+      },
+      {
+        "minute": "69",
+        "player_in": "Кузьмин Данил Андреевич",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "73",
+        "player_in": "pyatin",
+        "player_out": "kopylov"
+      }
+    ],
+    "stadium": "Зенит, Пенза",
+    "attendance": 150,
+    "referee": "Анастасия Варфоломеева",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "1",
+        "type": "goal",
+        "player": "Королев Дмитрий Александрович",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "20",
+        "type": "goal",
+        "player": "Коноплев Даниил Сергеевич",
+        "team": "opponent",
+        "score": "2:0"
+      },
+      {
+        "minute": "33",
+        "type": "yellow",
+        "player": "Макаров Павел Олегович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "35",
+        "type": "yellow",
+        "player": "Коноплев Даниил Сергеевич",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "52",
+        "type": "yellow",
+        "player": "Петерсон Сергей Владиславович",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "56",
+        "type": "goal",
+        "player": "Мальцев Лев Витальевич",
+        "team": "orel",
+        "score": "2:1"
+      },
+      {
+        "minute": "72",
+        "type": "goal",
+        "player": "Клейнер Максим Семенович",
+        "team": "opponent",
+        "score": "3:1"
+      },
+      {
+        "minute": "88",
+        "type": "yellow",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2025-2025-05-16",
+    "date": "2025-05-16",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "8-й тур",
+    "opponent": "Ротор-2",
+    "home": true,
+    "gf": 1,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48458&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48458",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2025-2025-05-16",
+    "url": "./match-template.html?id=fnl-2-2025-2025-05-16",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48458&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "Бобрышов Илья Михайлович",
+      "kopylov",
+      "Лузин Сергей Сергеевич",
+      "Ставцев Иван Алексеевич",
+      "khmelevskoy",
+      "yakushin",
+      "Тарасов Максим Романович",
+      "Мальцев Лев Витальевич",
+      "Гогричиани Гоча Гочаевич",
+      "pyatin"
+    ],
+    "bench": [
+      "kotov2002",
+      "Черепанов Семен Евгеньевич",
+      "leonov",
+      "Кузьмин Данил Андреевич",
+      "Лукша Артем Андреевич",
+      "Красов Никита Борисович",
+      "merkulov",
+      "borisov_georgiy"
+    ],
+    "subs": [
+      {
+        "minute": "32",
+        "player_in": "Черепанов Семен Евгеньевич",
+        "player_out": "Бобрышов Илья Михайлович"
+      },
+      {
+        "minute": "68",
+        "player_in": "Лукша Артем Андреевич",
+        "player_out": "Мальцев Лев Витальевич"
+      },
+      {
+        "minute": "68",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "82",
+        "player_in": "Кузьмин Данил Андреевич",
+        "player_out": "Гогричиани Гоча Гочаевич"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 2018,
+    "referee": "Владислав Демянчук",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "36",
+        "type": "yellow",
+        "player": "yakushin",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "44",
+        "type": "yellow",
+        "player": "Дударин Кирилл Олегович",
+        "team": "opponent",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "70",
+        "type": "goal",
+        "player": "Лукша Артем Андреевич",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "86",
+        "type": "yellow",
+        "player": "Зубарев Семён Александрович",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Дудкин Кирилл Игоревич",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-05-24",
+    "date": "2025-05-24",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "9-й тур",
+    "opponent": "Металлург",
+    "home": false,
+    "gf": 0,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48486&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48486",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-05-24",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-05-24",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48486&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "khmelevskoy",
+      "pyatin",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "Лузин Сергей Сергеевич",
+      "yakushin",
+      "Ставцев Иван Алексеевич",
+      "Тарасов Максим Романович",
+      "Мальцев Лев Витальевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Красов Никита Борисович",
+      "Кузьмин Данил Андреевич",
+      "merkulov",
+      "Лукша Артем Андреевич",
+      "borisov_georgiy",
+      "Петерсон Сергей Владиславович"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "46",
+        "player_in": "Лукша Артем Андреевич",
+        "player_out": "Мальцев Лев Витальевич"
+      },
+      {
+        "minute": "66",
+        "player_in": "Петерсон Сергей Владиславович",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "85",
+        "player_in": "merkulov",
+        "player_out": "kopylov"
+      },
+      {
+        "minute": "85",
+        "player_in": "Красов Никита Борисович",
+        "player_out": "Тарасов Максим Романович"
+      }
+    ],
+    "stadium": "Металлург, Липецк",
+    "attendance": 2980,
+    "referee": "Владислав Харитонов",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "9",
+        "type": "yellow",
+        "player": "kopylov",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "26",
+        "type": "yellow",
+        "player": "Коротких Илья Алексеевич",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "35",
+        "type": "goal",
+        "player": "Агеев Михаил Андреевич",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "45+",
+        "type": "goal",
+        "player": "Кононенко Никита Владимирович",
+        "team": "opponent",
+        "score": "2:0"
+      },
+      {
+        "minute": "62",
+        "type": "yellow",
+        "player": "Тарасов Максим Романович",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "74",
+        "type": "yellow",
+        "player": "Гайдук Сергей Сергеевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "81",
+        "type": "yellow",
+        "player": "Ставцев Иван Алексеевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "84",
+        "type": "yellow",
+        "player": "Пахомов Дмитрий Алексеевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-06-01",
+    "date": "2025-06-01",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "10-й тур",
+    "opponent": "Динамо-СПб",
+    "home": true,
+    "gf": 1,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48516&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48516",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-06-01",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-06-01",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48516&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "pyatin",
+      "khmelevskoy",
+      "Ставцев Иван Алексеевич",
+      "yakushin",
+      "Тарасов Максим Романович",
+      "borisov_georgiy",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Бобрышов Илья Михайлович",
+      "Лузин Сергей Сергеевич",
+      "Кузьмин Данил Андреевич",
+      "Петерсон Сергей Владиславович",
+      "merkulov",
+      "Щербаков Иван Сергеевич",
+      "Королев Никита Сергеевич"
+    ],
+    "subs": [
+      {
+        "minute": "72",
+        "player_in": "Бобрышов Илья Михайлович",
+        "player_out": "kopylov"
+      },
+      {
+        "minute": "83",
+        "player_in": "Щербаков Иван Сергеевич",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "83",
+        "player_in": "merkulov",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "83",
+        "player_in": "Лузин Сергей Сергеевич",
+        "player_out": "khmelevskoy"
+      },
+      {
+        "minute": "90+",
+        "player_in": "Петерсон Сергей Владиславович",
+        "player_out": "Бобрышов Илья Михайлович"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 3086,
+    "referee": "Артур Сагдиев",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "43",
+        "type": "yellow",
+        "player": "Шиков Николай Николаевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "51",
+        "type": "yellow",
+        "player": "Казаринов Алексей Сергеевич",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "63",
+        "type": "goal",
+        "player": "Демин Вячеслав Павлович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "70",
+        "type": "yellow",
+        "player": "Масалов Александр Александрович",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "89",
+        "type": "second_yellow",
+        "player": "Масалов Александр Александрович",
+        "team": "opponent",
+        "detail": "2ЖК Неспортивное поведение Подпись судьи: электронная подпись верна / Сагдиев Артур / Замечания по проведению игры На 94 минуте матча игра была приостановлена на 3 минуты в связи с выездом на футбольное поле машины скорой помощи. Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): На 94 минуте матча игрок команды \\\"Орел\\\" Бобрышов Илья получил травму. Предварительный диагноз со слов врача Коробова Александра Сергеевича: открытый перелом левого голеностопа не осложненный шоком. Оказанная первая медицинская помощь: Иммобилизация, транспортировка на скорой помощи в СМП. Подпись судьи: электронная подпись верна / Сагдиев Артур / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2025 года Приложение к протоколу Дата: «01» Июн 2025 г. Команда «Орел» г. Орел Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: Зелёные Цвет гетр: Зелёные Номер игрока Фамилия, имя (псевдоним)"
+      },
+      {
+        "minute": "90+",
+        "type": "goal",
+        "player": "Щербаков Иван Сергеевич",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "merkulov",
+        "team": "orel",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2025-2025-06-08",
+    "date": "2025-06-08",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "11-й тур",
+    "opponent": "Арсенал-2",
+    "home": false,
+    "gf": 0,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48553&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48553",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2025-2025-06-08",
+    "url": "./match-template.html?id=fnl-2-2025-2025-06-08",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48553&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "pyatin",
+      "khmelevskoy",
+      "Ставцев Иван Алексеевич",
+      "Петерсон Сергей Владиславович",
+      "borisov_georgiy",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Лузин Сергей Сергеевич",
+      "merkulov",
+      "Кузьмин Данил Андреевич",
+      "Красов Никита Борисович",
+      "Щербаков Иван Сергеевич",
+      "Мерцалов Евгений Александрович",
+      "Климов Тимофей Валерьевич"
+    ],
+    "subs": [
+      {
+        "minute": "50",
+        "player_in": "Лузин Сергей Сергеевич",
+        "player_out": "Тарасов Максим Романович"
+      },
+      {
+        "minute": "66",
+        "player_in": "Щербаков Иван Сергеевич",
+        "player_out": "Петерсон Сергей Владиславович"
+      },
+      {
+        "minute": "80",
+        "player_in": "merkulov",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "80",
+        "player_in": "Красов Никита Борисович",
+        "player_out": "borisov_georgiy"
+      }
+    ],
+    "stadium": "Академии «Арсенал, Тула",
+    "attendance": 257,
+    "referee": "Владислав Быков",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "17",
+        "type": "yellow",
+        "player": "Ставцев Иван Алексеевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "63",
+        "type": "yellow",
+        "player": "Парсегов Борис Сергеевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "64",
+        "type": "yellow",
+        "player": "Ладин Григорий Олегович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "75",
+        "type": "yellow",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "82",
+        "type": "yellow",
+        "player": "Григорьев Денис Александрович",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-06-15",
+    "date": "2025-06-15",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "12-й тур",
+    "opponent": "Динамо-Брянск",
+    "home": true,
+    "gf": 0,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48595&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48595",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-06-15",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-06-15",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48595&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "pyatin",
+      "Черепанов Семен Евгеньевич",
+      "kopylov",
+      "khmelevskoy",
+      "Ставцев Иван Алексеевич",
+      "Петерсон Сергей Владиславович",
+      "Щербаков Иван Сергеевич",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Лузин Сергей Сергеевич",
+      "merkulov",
+      "Кузьмин Данил Андреевич",
+      "Климов Тимофей Валерьевич",
+      "Красов Никита Борисович",
+      "Мерцалов Евгений Александрович"
+    ],
+    "subs": [
+      {
+        "minute": "55",
+        "player_in": "merkulov",
+        "player_out": "Гогричиани Гоча Гочаевич"
+      },
+      {
+        "minute": "81",
+        "player_in": "Лузин Сергей Сергеевич",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "86",
+        "player_in": "Мерцалов Евгений Александрович",
+        "player_out": "kopylov"
+      },
+      {
+        "minute": "86",
+        "player_in": "Кузьмин Данил Андреевич",
+        "player_out": "Щербаков Иван Сергеевич"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 3541,
+    "referee": "Юрий Матвеев",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "6",
+        "type": "yellow",
+        "player": "Щербаков Иван Сергеевич",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "52",
+        "type": "yellow",
+        "player": "khmelevskoy",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "65",
+        "type": "yellow",
+        "player": "Лукша Артем Андреевич",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "69",
+        "type": "yellow",
+        "player": "kopylov",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "88",
+        "type": "yellow",
+        "player": "Лопатин Даниил Александрович",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-06-21",
+    "date": "2025-06-21",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "13-й тур",
+    "opponent": "Квант",
+    "home": false,
+    "gf": 1,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48603&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48603",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-06-21",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-06-21",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48603&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "pyatin",
+      "khmelevskoy",
+      "Ставцев Иван Алексеевич",
+      "Петерсон Сергей Владиславович",
+      "Тарасов Максим Романович",
+      "Щербаков Иван Сергеевич",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Кузьмин Данил Андреевич",
+      "Красов Никита Борисович",
+      "merkulov",
+      "Мерцалов Евгений Александрович",
+      "Лузин Сергей Сергеевич",
+      "borisov_georgiy"
+    ],
+    "subs": [
+      {
+        "minute": "18",
+        "player_in": "borisov_georgiy",
+        "player_out": "Тарасов Максим Романович"
+      },
+      {
+        "minute": "66",
+        "player_in": "merkulov",
+        "player_out": "Петерсон Сергей Владиславович"
+      },
+      {
+        "minute": "74",
+        "player_in": "Лузин Сергей Сергеевич",
+        "player_out": "khmelevskoy"
+      }
+    ],
+    "stadium": "Труд, Обнинск",
+    "attendance": 510,
+    "referee": "Виталий Евдокимов",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "11",
+        "type": "yellow",
+        "player": "Щербаков Иван Сергеевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "36",
+        "type": "yellow",
+        "player": "Шаповалов Егор Викторович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "39",
+        "type": "yellow",
+        "player": "pyatin",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "39",
+        "type": "yellow",
+        "player": "Юлдашев Азим Каримжонович",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "64",
+        "type": "yellow",
+        "player": "Драгой Виктор Саввович",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "66",
+        "type": "yellow",
+        "player": "Лукша Артем Андреевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "70",
+        "type": "second_yellow",
+        "player": "Драгой Виктор Саввович",
+        "team": "opponent",
+        "detail": "2ЖК Грубая игра Подпись судьи: электронная подпись верна / Евдокимов Виталий / Замечания по проведению игры Замечаний нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): Нет Подпись судьи: электронная подпись верна / Евдокимов Виталий / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2025 года Приложение к протоколу Дата: «21» Июн 2025 г. Команда «Квант» г. Обнинск Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: Синий Цвет гетр: Синий Номер игрока Фамилия, имя (псевдоним) МФ 1 Побережный Никита Андреевич К 26 Драгой Виктор Саввович"
+      },
+      {
+        "minute": "81",
+        "type": "yellow",
+        "player": "Софин Максим Павлович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "87",
+        "type": "yellow",
+        "player": "Садовский Данил Витальевич",
+        "team": "opponent",
+        "detail": "Симуляция"
+      },
+      {
+        "minute": "89",
+        "type": "goal",
+        "player": "kopylov",
+        "team": "orel",
+        "score": "0:1"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-06-29",
+    "date": "2025-06-29",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "14-й тур",
+    "opponent": "Строгино",
+    "home": false,
+    "gf": 4,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48646&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48646",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-06-29",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-06-29",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48646&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "Мерцалов Евгений Александрович",
+      "Черепанов Семен Евгеньевич",
+      "pyatin",
+      "khmelevskoy",
+      "Ставцев Иван Алексеевич",
+      "Щербаков Иван Сергеевич",
+      "Петерсон Сергей Владиславович",
+      "borisov_georgiy",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Лузин Сергей Сергеевич",
+      "yakushin",
+      "Королев Никита Сергеевич",
+      "Красов Никита Борисович",
+      "Кузьмин Данил Андреевич",
+      "merkulov"
+    ],
+    "subs": [
+      {
+        "minute": "70",
+        "player_in": "yakushin",
+        "player_out": "Петерсон Сергей Владиславович"
+      },
+      {
+        "minute": "79",
+        "player_in": "merkulov",
+        "player_out": "Щербаков Иван Сергеевич"
+      },
+      {
+        "minute": "79",
+        "player_in": "Лузин Сергей Сергеевич",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "84",
+        "player_in": "Королев Никита Сергеевич",
+        "player_out": "Гогричиани Гоча Гочаевич"
+      }
+    ],
+    "stadium": "Янтарь, Москва",
+    "attendance": 150,
+    "referee": "Семен Медведев",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "3",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "25",
+        "type": "goal",
+        "player": "Алексеенков Андрей Юрьевич",
+        "team": "opponent",
+        "score": "1:1"
+      },
+      {
+        "minute": "27",
+        "type": "yellow",
+        "player": "Лукша Артем Андреевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "34",
+        "type": "yellow",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "38",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "1:2"
+      },
+      {
+        "minute": "58",
+        "type": "yellow",
+        "player": "Скульмовский Ян Евгеньевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "59",
+        "type": "goal",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "score": "1:3"
+      },
+      {
+        "minute": "66",
+        "type": "goal",
+        "player": "Соловьев Вадим Дмитриевич",
+        "team": "opponent",
+        "score": "2:3"
+      },
+      {
+        "minute": "78",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "2:4"
+      },
+      {
+        "minute": "85",
+        "type": "yellow",
+        "player": "Соловьев Вадим Дмитриевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "87",
+        "type": "yellow",
+        "player": "Торосян Роман Варужанович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Манукян Ваган Геворгович",
+        "team": "opponent",
+        "detail": "Симуляция"
+      },
+      {
+        "minute": "90+",
+        "type": "second_yellow",
+        "player": "pyatin",
+        "team": "orel",
+        "detail": "Лишение явной возможности забить гол Подпись судьи: электронная подпись верна / Медведев Семен / Замечания по проведению игры Нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): Нет Подпись судьи: электронная подпись верна / Медведев Семен / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2025 года Приложение к протоколу Дата: «29» Июн 2025 г. Команда «Строгино» г. Москва Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: Желтые Цвет гетр: Желтые Номер игрока Фамилия, имя (псевдоним) Воронов Илья Алексеевич МФ 5 Скульмовский Ян Евгеньевич МФ 79 Шоронов Константин Дмитриевич МФ 66 Тарнолицкий Константин К МФ 8 Саушкин Владислав Александрович МФ 4 Чехлов Серафим Денисович МФ 7 Хуранов Рамиль Артурович МФ 11 Гузюк Сергей Олегович МФ 77 Торосян Роман Варужанович МФ 97 Алексеенков Андрей Юрьевич МФ 13 Соловьев Вадим Дмитриевич Запасные игроки МФ 31 Драган Денис Иванович МФ 2 Белентьев Матвей Дмитриевич МФ 34 Ганеев Эмиль Эльдарович МФ 26 Манукян Ваган Геворгович МФ 9 Микаэльян Михаил Михайлович МФ 20 Молибог Илья Николаевич МФ 3 Мулдаров Алексей Алексеевич МФ 33 Перинский Никита Андреевич МФ 17 Соловьев Альберт Дмитриевич Тренерский состав и персонал Фамилия И.О. Должность"
+      }
+    ]
+  },
+  {
+    "id": "fnl-3-2025-2025-07-26",
+    "date": "2025-07-26",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "16-й тур",
+    "opponent": "Родина-3",
+    "home": false,
+    "gf": 2,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48692&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48692",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-3-2025-2025-07-26",
+    "url": "./match-template.html?id=fnl-3-2025-2025-07-26",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48692&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "khmelevskoy",
+      "Ставцев Иван Алексеевич",
+      "yakushin",
+      "izotov_pavel",
+      "borisov_georgiy",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Красов Никита Борисович",
+      "Кузьмин Данил Андреевич",
+      "Лузин Сергей Сергеевич",
+      "Мальцев Лев Витальевич",
+      "merkulov",
+      "Петерсон Сергей Владиславович"
+    ],
+    "subs": [
+      {
+        "minute": "70",
+        "player_in": "Лузин Сергей Сергеевич",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "72",
+        "player_in": "Петерсон Сергей Владиславович",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "77",
+        "player_in": "merkulov",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "77",
+        "player_in": "Красов Никита Борисович",
+        "player_out": "khmelevskoy"
+      }
+    ],
+    "stadium": "Спартак, Москва",
+    "attendance": 124,
+    "referee": "Давуд Магомедов",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "7",
+        "type": "goal",
+        "player": "Макаров Иван Дмитриевич",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "34",
+        "type": "yellow",
+        "player": "Горбачев Илья Романович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "37",
+        "type": "second_yellow",
+        "player": "Горбачев Илья Романович",
+        "team": "opponent",
+        "detail": "2ЖК Лишение явной возможности забить гол при попытке сыграть в мяч Подпись судьи: электронная подпись верна / Магомедов Давуд / Замечания по проведению игры Нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): Нет Подпись судьи: электронная подпись верна / Магомедов Давуд / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2025 года Приложение к протоколу Дата: «26» Июл 2025 г. Команда «Родина-3» г. Москва Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: черный Цвет гетр: черный Номер игрока Фамилия, имя (псевдоним) МФ 35 Тарасов Роман Игоревич"
+      },
+      {
+        "minute": "38",
+        "type": "goal",
+        "player": "Лукша Артем Андреевич",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "57",
+        "type": "goal",
+        "player": "Газиев Азиз Махачевич",
+        "team": "opponent",
+        "score": "2:1"
+      },
+      {
+        "minute": "75",
+        "type": "yellow",
+        "player": "Петерсон Сергей Владиславович",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "83",
+        "type": "goal",
+        "player": "merkulov",
+        "team": "orel",
+        "score": "2:2"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Газиев Азиз Махачевич",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-08-03",
+    "date": "2025-08-03",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "17-й тур",
+    "opponent": "Спартак Тамбов",
+    "home": true,
+    "gf": 0,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48726&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48726",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-08-03",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-08-03",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48726&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "khmelevskoy",
+      "yakushin",
+      "Ставцев Иван Алексеевич",
+      "izotov_pavel",
+      "borisov_georgiy",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "gordienko",
+      "merkulov",
+      "Тарасов Максим Романович",
+      "Петерсон Сергей Владиславович",
+      "Лузин Сергей Сергеевич",
+      "Кузьмин Данил Андреевич",
+      "Мальцев Лев Витальевич"
+    ],
+    "subs": [
+      {
+        "minute": "57",
+        "player_in": "Тарасов Максим Романович",
+        "player_out": "izotov_pavel"
+      },
+      {
+        "minute": "66",
+        "player_in": "gordienko",
+        "player_out": "kopylov"
+      },
+      {
+        "minute": "66",
+        "player_in": "Петерсон Сергей Владиславович",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "66",
+        "player_in": "Лузин Сергей Сергеевич",
+        "player_out": "khmelevskoy"
+      },
+      {
+        "minute": "66",
+        "player_in": "merkulov",
+        "player_out": "Лукша Артем Андреевич"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 3372,
+    "referee": "Сергей Колесник",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "41",
+        "type": "yellow",
+        "player": "Попович Александр Павлович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "55",
+        "type": "goal",
+        "player": "Пенчелюзов Антон Михайлович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "56",
+        "type": "yellow",
+        "player": "Петров Роман Владимирович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "59",
+        "type": "goal",
+        "player": "Малолетов Андрей Сергеевич",
+        "team": "opponent",
+        "score": "0:2"
+      },
+      {
+        "minute": "64",
+        "type": "yellow",
+        "player": "Миронов Артем Сергеевич",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "89",
+        "type": "yellow",
+        "player": "Лузин Сергей Сергеевич",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Черепанов Семен Евгеньевич",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2025-2025-08-09",
+    "date": "2025-08-09",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "18-й тур",
+    "opponent": "СКА-Хабаровск-2",
+    "home": false,
+    "gf": 2,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48751&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48751",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2025-2025-08-09",
+    "url": "./match-template.html?id=fnl-2-2025-2025-08-09",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48751&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "gordienko",
+      "Лузин Сергей Сергеевич",
+      "Ставцев Иван Алексеевич",
+      "yakushin",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "borisov_georgiy",
+      "izotov_pavel",
+      "Красов Никита Борисович",
+      "Кузьмин Данил Андреевич",
+      "merkulov",
+      "Петерсон Сергей Владиславович",
+      "khmelevskoy"
+    ],
+    "subs": [
+      {
+        "minute": "71",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "71",
+        "player_in": "Кузьмин Данил Андреевич",
+        "player_out": "Ставцев Иван Алексеевич"
+      },
+      {
+        "minute": "71",
+        "player_in": "izotov_pavel",
+        "player_out": "Гогричиани Гоча Гочаевич"
+      },
+      {
+        "minute": "82",
+        "player_in": "Петерсон Сергей Владиславович",
+        "player_out": "Тарасов Максим Романович"
+      },
+      {
+        "minute": "90+",
+        "player_in": "Красов Никита Борисович",
+        "player_out": "izotov_pavel"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Хабаровск",
+    "attendance": 157,
+    "referee": "Михаил Яковлев",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "21",
+        "type": "goal",
+        "player": "Черепанов Семен Евгеньевич",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "23",
+        "type": "goal",
+        "player": "Лукша Артем Андреевич",
+        "team": "orel",
+        "score": "0:2"
+      },
+      {
+        "minute": "30",
+        "type": "yellow",
+        "player": "Черепанов Семен Евгеньевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "46",
+        "type": "yellow",
+        "player": "Ставцев Иван Алексеевич",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "66",
+        "type": "goal",
+        "player": "Купеев Станислав Игоревич",
+        "team": "opponent",
+        "score": "1:2"
+      },
+      {
+        "minute": "75",
+        "type": "yellow",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-08-16",
+    "date": "2025-08-16",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "19-й тур",
+    "opponent": "Знамя Труда",
+    "home": true,
+    "gf": 1,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48784&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48784",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-08-16",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-08-16",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48784&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "Гогричиани Гоча Гочаевич",
+      "gordienko",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "kopylov",
+      "Лузин Сергей Сергеевич",
+      "Петерсон Сергей Владиславович",
+      "yakushin",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Кузьмин Данил Андреевич",
+      "khmelevskoy",
+      "borisov_georgiy",
+      "merkulov",
+      "Мерцалов Евгений Александрович",
+      "izotov_pavel",
+      "Щербаков Иван Сергеевич"
+    ],
+    "subs": [
+      {
+        "minute": "65",
+        "player_in": "khmelevskoy",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "65",
+        "player_in": "Щербаков Иван Сергеевич",
+        "player_out": "Петерсон Сергей Владиславович"
+      },
+      {
+        "minute": "65",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "69",
+        "player_in": "Мерцалов Евгений Александрович",
+        "player_out": "Черепанов Семен Евгеньевич"
+      },
+      {
+        "minute": "84",
+        "player_in": "merkulov",
+        "player_out": "Тарасов Максим Романович"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 2731,
+    "referee": "Даниил Логвинов",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "22",
+        "type": "yellow",
+        "player": "sokol",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "28",
+        "type": "goal",
+        "player": "Савин Дмитрий Вячеславович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "45+",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "53",
+        "type": "yellow",
+        "player": "Кайков Денис Алексеевич",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "65",
+        "type": "yellow",
+        "player": "Голубцов Александр Андреевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "88",
+        "type": "yellow",
+        "player": "Игнатович Евгений Вадимович",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "merkulov",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "second_yellow",
+        "player": "merkulov",
+        "team": "orel",
+        "detail": "2ЖК Неспортивное поведение Подпись судьи: электронная подпись верна / Логвинов Даниил / Замечания по проведению игры Нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): Нет Подпись судьи: электронная подпись верна / Логвинов Даниил / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2025 года Приложение к протоколу Дата: «16» Авг 2025 г. Команда «Орел» г. Орел Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: зеленый Цвет гетр: зеленый Номер игрока Фамилия, имя (псевдоним)"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-08-23",
+    "date": "2025-08-23",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "20-й тур",
+    "opponent": "Салют Белгород",
+    "home": false,
+    "gf": 0,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48810&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48810",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-08-23",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-08-23",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48810&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "Лузин Сергей Сергеевич",
+      "Ставцев Иван Алексеевич",
+      "yakushin",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "Петерсон Сергей Владиславович",
+      "borisov_georgiy",
+      "Щербаков Иван Сергеевич",
+      "izotov_pavel",
+      "khmelevskoy",
+      "bugaenko"
+    ],
+    "subs": [
+      {
+        "minute": "70",
+        "player_in": "khmelevskoy",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "77",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "81",
+        "player_in": "bugaenko",
+        "player_out": "Гогричиани Гоча Гочаевич"
+      },
+      {
+        "minute": "81",
+        "player_in": "Щербаков Иван Сергеевич",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "81",
+        "player_in": "izotov_pavel",
+        "player_out": "Тарасов Максим Романович"
+      }
+    ],
+    "stadium": "Спартак, Старый Оскол",
+    "attendance": 310,
+    "referee": "Данил Ткаченко",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "90",
+        "type": "yellow",
+        "player": "Бояркин Николай Александрович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-08-31",
+    "date": "2025-08-31",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "21-й тур",
+    "opponent": "Зенит Пенза",
+    "home": true,
+    "gf": 1,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48842&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48842",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-08-31",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-08-31",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48842&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "Лузин Сергей Сергеевич",
+      "Ставцев Иван Алексеевич",
+      "Щербаков Иван Сергеевич",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "izotov_pavel",
+      "khmelevskoy",
+      "merkulov",
+      "Мерцалов Евгений Александрович",
+      "Петерсон Сергей Владиславович",
+      "Кузьмин Данил Андреевич",
+      "bugaenko",
+      "borisov_georgiy"
+    ],
+    "subs": [
+      {
+        "minute": "70",
+        "player_in": "Петерсон Сергей Владиславович",
+        "player_out": "Щербаков Иван Сергеевич"
+      },
+      {
+        "minute": "70",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "70",
+        "player_in": "khmelevskoy",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "74",
+        "player_in": "bugaenko",
+        "player_out": "Гогричиани Гоча Гочаевич"
+      },
+      {
+        "minute": "80",
+        "player_in": "izotov_pavel",
+        "player_out": "Тарасов Максим Романович"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 2856,
+    "referee": "Артём Клюев",
+    "events": [
+      {
+        "minute": "45",
+        "type": "goal",
+        "player": "Щербаков Иван Сергеевич",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "56",
+        "type": "yellow",
+        "player": "Колесин Никита Андреевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "bugaenko",
+        "team": "orel",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2025-2025-09-06",
+    "date": "2025-09-06",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "22-й тур",
+    "opponent": "Ротор-2",
+    "home": false,
+    "gf": 2,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48869&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48869",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2025-2025-09-06",
+    "url": "./match-template.html?id=fnl-2-2025-2025-09-06",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48869&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "Лузин Сергей Сергеевич",
+      "Ставцев Иван Алексеевич",
+      "Щербаков Иван Сергеевич",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "merkulov",
+      "borisov_georgiy",
+      "izotov_pavel",
+      "Петерсон Сергей Владиславович",
+      "bugaenko",
+      "khmelevskoy"
+    ],
+    "subs": [
+      {
+        "minute": "65",
+        "player_in": "khmelevskoy",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "72",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "72",
+        "player_in": "bugaenko",
+        "player_out": "Гогричиани Гоча Гочаевич"
+      },
+      {
+        "minute": "86",
+        "player_in": "Петерсон Сергей Владиславович",
+        "player_out": "Щербаков Иван Сергеевич"
+      },
+      {
+        "minute": "86",
+        "player_in": "merkulov",
+        "player_out": "Тарасов Максим Романович"
+      }
+    ],
+    "stadium": "Зенит, Волгоград",
+    "attendance": 215,
+    "referee": "Семен Медведев",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "25",
+        "type": "goal",
+        "player": "Тарасов Максим Романович",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "41",
+        "type": "yellow",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "44",
+        "type": "yellow",
+        "player": "Мальцев Максим Сергеевич",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "68",
+        "type": "goal",
+        "player": "Ципуштанов Михаил Александрович",
+        "team": "opponent",
+        "score": "1:1"
+      },
+      {
+        "minute": "84",
+        "type": "goal",
+        "player": "bugaenko",
+        "team": "orel",
+        "score": "1:2"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-09-13",
+    "date": "2025-09-13",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "23-й тур",
+    "opponent": "Металлург",
+    "home": true,
+    "gf": 0,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48900&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48900",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-09-13",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-09-13",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48900&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "Лузин Сергей Сергеевич",
+      "Ставцев Иван Алексеевич",
+      "Щербаков Иван Сергеевич",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "izotov_pavel",
+      "khmelevskoy",
+      "merkulov",
+      "Петерсон Сергей Владиславович",
+      "bugaenko",
+      "borisov_georgiy",
+      "leonov"
+    ],
+    "subs": [
+      {
+        "minute": "61",
+        "player_in": "bugaenko",
+        "player_out": "Гогричиани Гоча Гочаевич"
+      },
+      {
+        "minute": "75",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "75",
+        "player_in": "izotov_pavel",
+        "player_out": "Тарасов Максим Романович"
+      },
+      {
+        "minute": "75",
+        "player_in": "khmelevskoy",
+        "player_out": "Лузин Сергей Сергеевич"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 2463,
+    "referee": "Андрей Стрелков",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "13",
+        "type": "yellow",
+        "player": "Бадртдинов Ильнур Зульфирович",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "24",
+        "type": "yellow",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "89",
+        "type": "yellow",
+        "player": "Щербаков Иван Сергеевич",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-09-20",
+    "date": "2025-09-20",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "24-й тур",
+    "opponent": "Динамо-СПб",
+    "home": false,
+    "gf": 1,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48928&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48928",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-09-20",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-09-20",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48928&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "Лузин Сергей Сергеевич",
+      "Ставцев Иван Алексеевич",
+      "Щербаков Иван Сергеевич",
+      "borisov_georgiy",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "merkulov",
+      "leonov",
+      "izotov_pavel",
+      "Петерсон Сергей Владиславович",
+      "khmelevskoy",
+      "bugaenko"
+    ],
+    "subs": [
+      {
+        "minute": "79",
+        "player_in": "bugaenko",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "79",
+        "player_in": "Петерсон Сергей Владиславович",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "84",
+        "player_in": "khmelevskoy",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "90+",
+        "player_in": "merkulov",
+        "player_out": "Гогричиани Гоча Гочаевич"
+      }
+    ],
+    "stadium": "Nova Arena, Санкт-Петербург",
+    "attendance": 870,
+    "referee": "Александр Ануфриев",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "50",
+        "type": "goal",
+        "player": "gordienko",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "51",
+        "type": "yellow",
+        "player": "kopylov",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "51",
+        "type": "yellow",
+        "player": "Баев Алексей Александрович",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "57",
+        "type": "yellow",
+        "player": "Торосян Роман Варужанович",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "60",
+        "type": "yellow",
+        "player": "Лукша Артем Андреевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "62",
+        "type": "yellow",
+        "player": "gordienko",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "72",
+        "type": "yellow",
+        "player": "Щербаков Иван Сергеевич",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "77",
+        "type": "yellow",
+        "player": "Ставцев Иван Алексеевич",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "79",
+        "type": "yellow",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2025-2025-09-27",
+    "date": "2025-09-27",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "25-й тур",
+    "opponent": "Арсенал-2",
+    "home": true,
+    "gf": 1,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48951&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48951",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2025-2025-09-27",
+    "url": "./match-template.html?id=fnl-2-2025-2025-09-27",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48951&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "kopylov",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "Лузин Сергей Сергеевич",
+      "Ставцев Иван Алексеевич",
+      "Петерсон Сергей Владиславович",
+      "Тарасов Максим Романович",
+      "borisov_georgiy",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "merkulov",
+      "Кузьмин Данил Андреевич",
+      "leonov",
+      "izotov_pavel",
+      "bugaenko",
+      "khmelevskoy",
+      "Мерцалов Евгений Александрович"
+    ],
+    "subs": [
+      {
+        "minute": "34",
+        "player_in": "bugaenko",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "56",
+        "player_in": "izotov_pavel",
+        "player_out": "Тарасов Максим Романович"
+      },
+      {
+        "minute": "56",
+        "player_in": "merkulov",
+        "player_out": "Петерсон Сергей Владиславович"
+      },
+      {
+        "minute": "88",
+        "player_in": "leonov",
+        "player_out": "Ставцев Иван Алексеевич"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 3433,
+    "referee": "Дмитрий Прокопов",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "9",
+        "type": "yellow",
+        "player": "Петерсон Сергей Владиславович",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "13",
+        "type": "goal",
+        "player": "Обрывков Степан Максимович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "31",
+        "type": "goal",
+        "player": "Хабибов Ансор Мухамаддовудович",
+        "team": "opponent",
+        "score": "0:2"
+      },
+      {
+        "minute": "46",
+        "type": "yellow",
+        "player": "bugaenko",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "54",
+        "type": "yellow",
+        "player": "Черепанов Семен Евгеньевич",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "58",
+        "type": "yellow",
+        "player": "Лузин Сергей Сергеевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "64",
+        "type": "yellow",
+        "player": "Григорьев Денис Александрович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "83",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "1:2"
+      },
+      {
+        "minute": "89",
+        "type": "yellow",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-10-04",
+    "date": "2025-10-04",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "26-й тур",
+    "opponent": "Динамо-Брянск",
+    "home": false,
+    "gf": 0,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48973&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48973",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-10-04",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-10-04",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48973&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "kopylov",
+      "Ставцев Иван Алексеевич",
+      "sokol",
+      "khmelevskoy",
+      "Петерсон Сергей Владиславович",
+      "Щербаков Иван Сергеевич",
+      "borisov_georgiy",
+      "Тарасов Максим Романович",
+      "Лукша Артем Андреевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "izotov_pavel",
+      "Кузьмин Данил Андреевич",
+      "leonov",
+      "Красов Никита Борисович",
+      "merkulov",
+      "Мерцалов Евгений Александрович"
+    ],
+    "subs": [
+      {
+        "minute": "56",
+        "player_in": "izotov_pavel",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "56",
+        "player_in": "Мерцалов Евгений Александрович",
+        "player_out": "kopylov"
+      },
+      {
+        "minute": "76",
+        "player_in": "merkulov",
+        "player_out": "khmelevskoy"
+      },
+      {
+        "minute": "89",
+        "player_in": "Красов Никита Борисович",
+        "player_out": "Тарасов Максим Романович"
+      }
+    ],
+    "stadium": "Динамо, Брянск",
+    "attendance": 4332,
+    "referee": "Владислав Быков",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "7",
+        "type": "goal",
+        "player": "Коноплев Даниил Сергеевич",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "11",
+        "type": "goal",
+        "player": "Коноплев Даниил Сергеевич",
+        "team": "opponent",
+        "score": "2:0"
+      },
+      {
+        "minute": "20",
+        "type": "yellow",
+        "player": "kopylov",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "28",
+        "type": "yellow",
+        "player": "Рапаков Иван Николаевич",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "45",
+        "type": "yellow",
+        "player": "Петерсон Сергей Владиславович",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "55",
+        "type": "yellow",
+        "player": "Акмурзин Тимур Андреевич",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "62",
+        "type": "yellow",
+        "player": "sokol",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "63",
+        "type": "yellow",
+        "player": "Новиков Александр Андреевич",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-10-11",
+    "date": "2025-10-11",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "27-й тур",
+    "opponent": "Квант",
+    "home": true,
+    "gf": 5,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=48995&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/48995",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-10-11",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-10-11",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=48995&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "Ставцев Иван Алексеевич",
+      "Лузин Сергей Сергеевич",
+      "Щербаков Иван Сергеевич",
+      "Петерсон Сергей Владиславович",
+      "bugaenko",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "izotov_pavel",
+      "borisov_georgiy",
+      "merkulov",
+      "Кузьмин Данил Андреевич",
+      "khmelevskoy",
+      "pyatin",
+      "Красов Никита Борисович",
+      "Тарасов Максим Романович"
+    ],
+    "subs": [
+      {
+        "minute": "63",
+        "player_in": "Тарасов Максим Романович",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "63",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "67",
+        "player_in": "khmelevskoy",
+        "player_out": "Щербаков Иван Сергеевич"
+      },
+      {
+        "minute": "76",
+        "player_in": "merkulov",
+        "player_out": "Гогричиани Гоча Гочаевич"
+      },
+      {
+        "minute": "76",
+        "player_in": "izotov_pavel",
+        "player_out": "gordienko"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 974,
+    "referee": "Владислав Егоров",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "18",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "25",
+        "type": "yellow",
+        "player": "Щербаков Иван Сергеевич",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "33",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "48",
+        "type": "goal",
+        "player": "bugaenko",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "75",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "4:0"
+      },
+      {
+        "minute": "77",
+        "type": "yellow",
+        "player": "Юлдашев Азим Каримжонович",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "87",
+        "type": "goal",
+        "player": "Тарасов Максим Романович",
+        "team": "orel",
+        "score": "5:0"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-10-18",
+    "date": "2025-10-18",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "28-й тур",
+    "opponent": "Строгино",
+    "home": true,
+    "gf": 5,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49018&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49018",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-10-18",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-10-18",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49018&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "Ставцев Иван Алексеевич",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "Лузин Сергей Сергеевич",
+      "Щербаков Иван Сергеевич",
+      "Петерсон Сергей Владиславович",
+      "bugaenko",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "merkulov",
+      "Тарасов Максим Романович",
+      "Кузьмин Данил Андреевич",
+      "izotov_pavel",
+      "khmelevskoy",
+      "borisov_georgiy",
+      "yakushin",
+      "kopylov"
+    ],
+    "subs": [
+      {
+        "minute": "63",
+        "player_in": "Тарасов Максим Романович",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "63",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "68",
+        "player_in": "kopylov",
+        "player_out": "Щербаков Иван Сергеевич"
+      },
+      {
+        "minute": "77",
+        "player_in": "izotov_pavel",
+        "player_out": "gordienko"
+      },
+      {
+        "minute": "77",
+        "player_in": "merkulov",
+        "player_out": "Гогричиани Гоча Гочаевич"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 1500,
+    "referee": "Виктор Лацвиев",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "12",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "19",
+        "type": "goal",
+        "player": "Лукша Артем Андреевич",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "32",
+        "type": "goal",
+        "player": "Ставцев Иван Алексеевич",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "45",
+        "type": "yellow",
+        "player": "Соловьев Альберт Дмитриевич",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "48",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "4:0"
+      },
+      {
+        "minute": "55",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "5:0"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2025-2025-11-01",
+    "date": "2025-11-01",
+    "season": "2025",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "30-й тур",
+    "opponent": "Рязань",
+    "home": true,
+    "gf": 2,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49054&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49054",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2025-2025-11-01",
+    "url": "./match-template.html?id=fnl-unknown-2025-2025-11-01",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49054&type=get",
+    "import_source": "fnl_2025",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "Ставцев Иван Алексеевич",
+      "Черепанов Семен Евгеньевич",
+      "sokol",
+      "Лузин Сергей Сергеевич",
+      "Петерсон Сергей Владиславович",
+      "Щербаков Иван Сергеевич",
+      "bugaenko",
+      "Лукша Артем Андреевич",
+      "Гогричиани Гоча Гочаевич"
+    ],
+    "bench": [
+      "kotov2002",
+      "izotov_pavel",
+      "kopylov",
+      "merkulov",
+      "Тарасов Максим Романович",
+      "borisov_georgiy",
+      "Кузьмин Данил Андреевич",
+      "yakushin",
+      "khmelevskoy"
+    ],
+    "subs": [
+      {
+        "minute": "67",
+        "player_in": "kopylov",
+        "player_out": "Петерсон Сергей Владиславович"
+      },
+      {
+        "minute": "67",
+        "player_in": "Тарасов Максим Романович",
+        "player_out": "Лукша Артем Андреевич"
+      },
+      {
+        "minute": "74",
+        "player_in": "borisov_georgiy",
+        "player_out": "Лузин Сергей Сергеевич"
+      },
+      {
+        "minute": "83",
+        "player_in": "merkulov",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "83",
+        "player_in": "yakushin",
+        "player_out": "Щербаков Иван Сергеевич"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 2479,
+    "referee": "Никита Морозов",
+    "coach": "Евгений Поляков",
+    "events": [
+      {
+        "minute": "9",
+        "type": "yellow",
+        "player": "Лукша Артем Андреевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "15",
+        "type": "goal",
+        "player": "Авдюхин Степан Александрович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "52",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "61",
+        "type": "yellow",
+        "player": "sokol",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "62",
+        "type": "goal",
+        "player": "Боровицкий Артём Анатольевич",
+        "team": "opponent",
+        "score": "1:2"
+      },
+      {
+        "minute": "66",
+        "type": "goal",
+        "player": "Черепанов Семен Евгеньевич",
+        "team": "orel",
+        "score": "2:2"
+      },
+      {
+        "minute": "75",
+        "type": "yellow",
+        "player": "Боровицкий Артём Анатольевич",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "81",
+        "type": "yellow",
+        "player": "Евгеньев Евгений Александрович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "88",
+        "type": "yellow",
+        "player": "merkulov",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "89",
+        "type": "yellow",
+        "player": "Петрухин Роман Васильевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Тарасов Максим Романович",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      }
+    ]
   }
 ]
