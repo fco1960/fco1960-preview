@@ -121,7 +121,7 @@ function historicalHomeLogo(m){if(m.home_logo)return m.home_logo;var d=String(m.
 function render(m,votes){
 var opponent=escapeHtml(m.opponent||"Соперник"),homeName=m.home_team||"Орёл",homeLabel=escapeHtml(homeName).toUpperCase(),left=m.home?homeLabel:opponent.toUpperCase(),right=m.home?opponent.toUpperCase():homeLabel;
 var opponentLogo=(/^Родина(?:$|[-\s])/i.test(String(m.opponent||""))&&String(m.date||"")<"2026-06-01")?"./assets/logos/opponents/rodina-2015.png":(m.opponent_logo||"");var opponentCrest=opponentLogo?'<img class="opponent-crest" src="'+escapeHtml(opponentLogo)+'" alt="Эмблема соперника">':'<div class="opponent-mark">'+escapeHtml((m.opponent||"?").slice(0,1))+'</div>';
-var historicalLogo=historicalHomeLogo(m);var homeCrest=historicalLogo?'<img class="home-crest" src="'+escapeHtml(historicalLogo)+'" alt="Эмблема '+escapeHtml(homeName)+'">':(homeName==="Орёл"?'<img class="home-crest" src="./assets/icons1/fc-orel-logo.svg" alt="Орёл">':'<div class="opponent-mark historical-home-mark">'+escapeHtml(homeName.slice(0,1))+'</div>');
+var historicalLogo=historicalHomeLogo(m);var homeCrest=historicalLogo?'<img class="home-crest" src="'+escapeHtml(historicalLogo)+'" alt="Эмблема '+escapeHtml(homeName)+'">':(homeName==="Орёл"?'<img class="home-crest" src="./assets/logos/orel/orel.png" alt="Орёл">':'<div class="opponent-mark historical-home-mark">'+escapeHtml(homeName.slice(0,1))+'</div>');
 var crestLeft=m.home?homeCrest:opponentCrest;
 var crestRight=m.home?opponentCrest:homeCrest;
 var scoreText=score(m);
