@@ -321,7 +321,8 @@
         "type": "penalty_goal",
         "player": "arsentjev",
         "team": "orel",
-        "score": "0:2"
+        "score": "0:2",
+        "earned_by": "borisov_georgiy"
       },
       {
         "minute": "83",
