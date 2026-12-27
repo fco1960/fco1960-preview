@@ -52,6 +52,11 @@ jobs:
       APPLY: ${{ (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && (github.ref_name == 'archive/cups-and-opponent-aliases-2026' || github.ref_name == 'archive/full-cup-protocols-season-view')) }}
     steps:
       - uses: actions/checkout@v4
+      - name: Sync checkout to latest branch head
+        if: github.event_name == 'push'
+        run: |
+          git fetch origin "${GITHUB_REF_NAME}"
+          git reset --hard "origin/${GITHUB_REF_NAME}"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
