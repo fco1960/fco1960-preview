@@ -1,0 +1,314 @@
+{
+  "title": "Пилот автоматического переноса матчевых данных — сезон 2026",
+  "generated_at": "2026-12-27",
+  "purpose": "Проверка доступности источников и сопоставление опубликованных данных с текущими записями data/matches.json. Это аудит, не автоматическая перезапись карточек.",
+  "matches": [
+    {
+      "id": "2drots-2026-07-28",
+      "source": "https://www.rfs.ru/cup/tournament/match/57074",
+      "source_type": "official_rfs",
+      "extraction": {
+        "status": "complete_for_core_match_data",
+        "score": "2:0",
+        "venue": "Cosmos Arena, Москва",
+        "attendance": 1400,
+        "referee": "Владислав Егоров",
+        "coach": "Пётр Немов",
+        "lineup": [
+          "zemskov",
+          "agakhanov",
+          "khmelevskoy",
+          "sokol",
+          "kiselev_aleksey",
+          "nabatov",
+          "gordienko",
+          "ushakov",
+          "fateev",
+          "arsentjev",
+          "oshkin"
+        ],
+        "bench": [
+          "averkiev",
+          "pyatin",
+          "kopylov",
+          "tsygankov",
+          "borisov_georgiy",
+          "yakushin",
+          "bugaenko"
+        ],
+        "substitutions": [
+          {
+            "minute": 46,
+            "player_in": "borisov_georgiy",
+            "player_out": "nabatov",
+            "team": "orel"
+          },
+          {
+            "minute": 75,
+            "player_in": "pyatin",
+            "player_out": "gordienko",
+            "team": "orel"
+          },
+          {
+            "minute": 75,
+            "player_in": "tsygankov",
+            "player_out": "khmelevskoy",
+            "team": "orel"
+          },
+          {
+            "minute": 19,
+            "player_in": "kurnev",
+            "player_out": "abdullaev",
+            "team": "opponent"
+          },
+          {
+            "minute": 61,
+            "player_in": "sakadeev",
+            "player_out": "mazurov",
+            "team": "opponent"
+          },
+          {
+            "minute": 81,
+            "player_in": "klimov",
+            "player_out": "kurnev",
+            "team": "opponent"
+          },
+          {
+            "minute": 81,
+            "player_in": "shikhbabaev",
+            "player_out": "drozdov",
+            "team": "opponent"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 30,
+            "player": "mazurov",
+            "team": "opponent",
+            "score": "1:0"
+          },
+          {
+            "minute": 37,
+            "player": "chernomyrdin",
+            "team": "opponent",
+            "assist": "mazurov",
+            "score": "2:0"
+          }
+        ],
+        "cards": [
+          {
+            "minute": 5,
+            "type": "yellow",
+            "player": "agakhanov",
+            "team": "orel"
+          },
+          {
+            "minute": 12,
+            "type": "yellow",
+            "player": "frolov",
+            "team": "opponent"
+          },
+          {
+            "minute": 33,
+            "type": "yellow",
+            "player": "tokarev",
+            "team": "opponent"
+          },
+          {
+            "minute": 74,
+            "type": "yellow",
+            "player": "ushakov",
+            "team": "orel"
+          },
+          {
+            "minute": 84,
+            "type": "yellow",
+            "player": "kiselev_aleksey",
+            "team": "orel"
+          },
+          {
+            "minute": 90,
+            "type": "second_yellow",
+            "player": "frolov",
+            "team": "opponent"
+          },
+          {
+            "minute": "90+4",
+            "type": "yellow",
+            "player": "sokol",
+            "team": "orel"
+          }
+        ]
+      },
+      "comparison": {
+        "current_record_matches": [
+          "score",
+          "venue",
+          "attendance",
+          "referee",
+          "coach",
+          "bench",
+          "goals",
+          "most_cards",
+          "most_substitutions"
+        ],
+        "issues": [
+          "В текущей записи добавлена замена Бугаенко вместо Фатеева на 46-й минуте; официальный протокол её не показывает.",
+          "В официальном протоколе в старте указан Киселёв, а порядок игроков в текущей записи отличается от порядка протокола.",
+          "В официальном протоколе указаны 7 заменённых/неиспользованных запасных и точные минуты; требуется нормализовать только фактически вышедших игроков отдельно от полного списка скамейки."
+        ]
+      }
+    },
+    {
+      "id": "metallurg-2026-10-24",
+      "source": "https://fcmetallurg-lp.ru/fc_news/prervali-pobednuyu-seriyu/",
+      "source_type": "official_club_report",
+      "extraction": {
+        "status": "complete_for_match_report_fields",
+        "score": "1:2",
+        "venue": "Центральный стадион «Металлург», Липецк",
+        "attendance": 2360,
+        "referee": "Артём Клюев",
+        "goals": [
+          {
+            "minute": 41,
+            "player": "borisov_georgiy",
+            "team": "orel",
+            "assist": "gordienko",
+            "score": "0:1"
+          },
+          {
+            "minute": 78,
+            "player": "arsentjev",
+            "team": "orel",
+            "type": "penalty_goal",
+            "score": "0:2"
+          },
+          {
+            "minute": "90+1",
+            "player": "pakhomov",
+            "team": "opponent",
+            "type": "penalty_goal",
+            "score": "1:2"
+          }
+        ],
+        "orel_substitutions": [
+          {
+            "minute": 68,
+            "player_in": "khmelevskoy",
+            "player_out": "borisov_georgiy"
+          },
+          {
+            "minute": 74,
+            "player_in": "kiselev_aleksey",
+            "player_out": "dryaev"
+          },
+          {
+            "minute": 87,
+            "player_in": "yakushin",
+            "player_out": "nabatov"
+          },
+          {
+            "minute": 87,
+            "player_in": "grezev",
+            "player_out": "arsentjev"
+          },
+          {
+            "minute": 87,
+            "player_in": "pyatin",
+            "player_out": "fateev"
+          }
+        ],
+        "orel_lineup": [
+          "averkiev",
+          "sokol",
+          "agakhanov",
+          "gordienko",
+          "tsygankov",
+          "ushakov",
+          "borisov_georgiy",
+          "nabatov",
+          "arsentjev",
+          "dryaev",
+          "fateev"
+        ],
+        "cards": [
+          {
+            "minute": 89,
+            "type": "yellow",
+            "player": "pyatin",
+            "team": "orel"
+          },
+          {
+            "minute": 75,
+            "type": "yellow",
+            "player": "vedeneev",
+            "team": "opponent"
+          },
+          {
+            "minute": 83,
+            "type": "yellow",
+            "player": "sazonov",
+            "team": "opponent"
+          }
+        ]
+      },
+      "comparison": {
+        "current_record_matches": [
+          "score",
+          "venue",
+          "attendance",
+          "referee",
+          "goals",
+          "assists",
+          "orel_substitutions",
+          "lineup"
+        ],
+        "issues": [
+          "В текущей записи состав и замены в целом совпадают с отчётом; требуется сверить хронологию карточек и отображаемые минуты.",
+          "Отчёт клуба называет стадион Центральным стадионом «Металлург»; использовать это название вместо сокращённого варианта."
+        ]
+      }
+    },
+    {
+      "id": "rodina-3-2026-10-31",
+      "source": "https://fnl.pro/leon-b/matches/49829",
+      "source_type": "league_match_page",
+      "extraction": {
+        "status": "partial_due_to_source_page_rendering",
+        "score": "0:0",
+        "venue": "Стадион имени В. И. Ленина, Орёл",
+        "attendance": 3786,
+        "referee": "Пётр Шилин",
+        "visible_substitution_minutes_and_names": [
+          "74′ Набатов Эмрах",
+          "80′ Борисов Георгий",
+          "90′ Бекоев Давид",
+          "90′ Фатеев Максим"
+        ],
+        "note": "Страница ФНЛ открывается, но основная часть протокола отрисовывается динамически и в доступном текстовом представлении видна не полностью. Для полной автоматизации нужен отдельный сетевой endpoint или альтернативный источник протокола."
+      },
+      "comparison": {
+        "current_record_matches": [
+          "score",
+          "attendance",
+          "venue",
+          "referee"
+        ],
+        "issues": [
+          "Состав, список запасных и замены нельзя считать полностью автоматически подтверждёнными только по доступному HTML-тексту страницы."
+        ]
+      }
+    }
+  ],
+  "pilot_conclusion": {
+    "feasible": true,
+    "reliable_sources_found": [
+      "РФС — официальный протокол Кубка России",
+      "Официальный сайт ФК «Металлург» — подробный отчёт матча"
+    ],
+    "source_limitation": "Страницы ФНЛ могут отдавать основную информацию через динамический интерфейс; понадобится поиск API/JSON endpoint или резервный источник.",
+    "safety_rule": "Не перезаписывать вручную подтверждённые поля, если новый импорт не прошёл проверку источника и сопоставление идентификаторов игроков.",
+    "next_step": "Реализовать адаптеры источников и dry-run импорт: получать данные, преобразовывать их в схему matches.json, показывать diff и только после подтверждения применять изменения."
+  }
+}
