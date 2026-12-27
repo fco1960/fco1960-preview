@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Safe FNL 2026 match importer for the ONTVF preview site."""
 import argparse, json, re, sys, time, unicodedata
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from io import BytesIO
 from pathlib import Path
@@ -120,71 +121,159 @@ def parse_page(url):
         "protocol_url": proto, "page_text": all_text, "title": title
     }
 
-def parse_pdf(url, players):
-    response = get(url)
-    reader = PdfReader(BytesIO(response.content))
+def norm_name(value):
+    return re.sub(r"[^а-яёa-z0-9]+", "", (value or "").casefold().replace("ё", "е"))
+
+def player_ref(name, number, players):
+    tokens = re.findall(r"[А-ЯЁа-яё-]+", name or "")
+    if len(tokens) >= 2:
+        surname, first = norm_name(tokens[0]), norm_name(tokens[1])
+        for p in players:
+            if norm_name(p.get("last_name")) == surname and norm_name(p.get("first_name")) == first:
+                return p["id"]
+    return name.strip() if name else f"Игрок №{number}"
+
+def roster_page(page, players):
+    lines = [norm(x) for x in page.splitlines() if norm(x)]
+    roster = []
+    by_num = {}
+    for line in lines:
+        m = re.search(r"(?:(?:МФ|К|ВР)\s+)?(\d{1,3})\s+([А-ЯЁ][А-ЯЁа-яё-]+(?:\s+[А-ЯЁ][А-ЯЁа-яё-]+){1,3})", line)
+        if m:
+            num, name = m.groups()
+            ref = player_ref(name, num, players)
+            if num not in by_num:
+                by_num[num] = ref
+                roster.append(ref)
+    # A player can be split over two extracted PDF lines (surname/name, then patronymic).
+    return roster, by_num
+
+def parse_protocol_bytes(data, game_id, players):
+    reader = PdfReader(BytesIO(data))
     pages = [p.extract_text() or "" for p in reader.pages]
+    first = pages[0] if pages else ""
     full = "\n".join(pages)
-    if "2026" not in full or not re.search(r"группа\s*3", full, re.I) or not re.search(r"ор[её]л", full, re.I):
+    if "сезона 2026 года" not in full.lower() or not re.search(r"группа\s*3", first, re.I) or not re.search(r"ор[её]л", first, re.I):
         raise ValueError("PDF не подтверждает сезон 2026, группу 3 и участие Орла")
-    result = {}
-    date = find_date(full)
+    result = {"game_id": game_id, "protocol_url": f"https://api.2fnl.com/v1.2/proto/?game_id={game_id}&type=get"}
+    m = re.search(r"Группа\s*3,\s*(\d{1,2})-й\s*тур", first, re.I)
+    if m: result["round"] = int(m.group(1))
+    date = find_date(first)
     if date: result["date"] = date
-    m = re.search(r"Стадион:\s*[«\"]?([^»\n]+)", full, re.I)
+    teams = re.search(r"«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+?)\s+«([^»]+)»\s+г\.\s*([А-ЯЁа-яё -]+)", first)
+    if not teams:
+        raise ValueError("Не удалось прочитать названия команд из шапки протокола")
+    home_team, home_city, away_team, away_city = [norm(x) for x in teams.groups()]
+    is_home = bool(re.search(r"ор[её]л", home_team, re.I))
+    if is_home:
+        result["home"], result["opponent"] = True, away_team
+        result["opponent_city"] = away_city
+    else:
+        result["home"], result["opponent"] = False, home_team
+        result["opponent_city"] = home_city
+    result["home_team"], result["away_team"] = home_team, away_team
+    sm = re.search(r"Результат\s+(\d+)\s*[-–:]\s*(\d+)", first, re.I)
+    if sm:
+        home_goals, away_goals = int(sm.group(1)), int(sm.group(2))
+        result["gf"], result["ga"] = (home_goals, away_goals) if is_home else (away_goals, home_goals)
+    m = re.search(r"Стадион:\s*[«\"]?([^»\n]+)", first, re.I)
     if m: result["stadium"] = norm(m.group(1)).strip("»\" ")
-    m = re.search(r"Количество зрителей:\s*([\d\s\u00a0]+)", full, re.I)
+    m = re.search(r"Город:\s*([А-ЯЁа-яё -]+)", first, re.I)
+    if m: result["stadium"] = (result.get("stadium", "") + ", " + norm(m.group(1))).strip(", ")
+    m = re.search(r"Количество зрителей:\s*([\d\s\u00a0]+)", first, re.I)
     if m: result["attendance"] = int(re.sub(r"\D", "", m.group(1)))
-    m = re.search(r"Судья:\s*([А-ЯЁ][А-ЯЁа-яё -]{2,60})", full)
+    m = re.search(r"Судья:\s*([А-ЯЁ][А-ЯЁа-яё -]+?)\s+кат\.", first, re.I)
     if m: result["referee"] = norm(m.group(1))
-    m = re.search(r"([А-ЯЁ][А-ЯЁа-яё -]{4,70})\s+Главный тренер", full)
-    if m: result["coach"] = norm(m.group(1))
-    by_num = {str(p.get("number")): p["id"] for p in players if p.get("number") is not None}
-    own = next((p for p in pages if re.search(r"Команда\s*[«\"]?Ор[её]л", p, re.I)), "")
-    if own:
-        section = re.split(r"Состав команды", own, maxsplit=1, flags=re.I)[-1]
+    # The official application is a separate PDF page for each side.
+    own_page = next((p for p in pages if re.search(r"Команда\s*[«\"]?Ор[её]л", p, re.I)), "")
+    opponent_page = next((p for p in pages if p != own_page and re.search(r"Команда\s*[«\"]?" + re.escape(away_team if is_home else home_team), p, re.I)), "")
+    own_lineup, own_numbers = [], {}
+    opponent_lineup, opponent_numbers = [], {}
+    if own_page:
+        section = re.split(r"Команда\s*[«\"]?Ор[её]л[»\"]?", own_page, maxsplit=1, flags=re.I)[-1]
         parts = re.split(r"Запасные игроки", section, maxsplit=1, flags=re.I)
-        starter_text = parts[0]
-        bench_text = parts[1].split("Тренерский состав", 1)[0] if len(parts) > 1 else ""
-        def roster(txt):
-            found = []
-            for line in txt.splitlines():
-                mm = re.search(r"(?:(?:МФ|К|ВР)\s+)?(\d{1,3})\s+([А-ЯЁ][А-ЯЁа-яё -]+)", norm(line))
-                if mm and mm.group(1) in by_num and by_num[mm.group(1)] not in found:
-                    found.append(by_num[mm.group(1)])
-            return found
-        lineup, bench = roster(starter_text), roster(bench_text)
-        if lineup: result["lineup"] = lineup
-        if bench: result["bench"] = bench
-        subblock = re.search(r"Замены(.*?)(?:Судейская информация|Судья:|Подпись судьи)", own, re.S | re.I)
+        starters_text = parts[0]
+        bench_text = parts[1].split("Тренерский", 1)[0] if len(parts) > 1 else ""
+        own_lineup, own_numbers = roster_page(starters_text, players)
+        own_bench, bench_numbers = roster_page(bench_text, players)
+        own_numbers.update(bench_numbers)
+        if own_lineup: result["lineup"] = own_lineup
+        if own_bench: result["bench"] = own_bench
+        cm = re.search(r"\d+\s+([А-ЯЁ][А-ЯЁа-яё -]{4,70}?)\s+Главный тренер", own_page, re.I)
+        if cm: result["coach"] = norm(cm.group(1))
+        subblock = re.search(r"Замена\s+Ушел\s*№\s+Вышел\s*№\s+Минута(.*?)(?:Судья:|Подпись судьи)", own_page, re.S | re.I)
         subs = []
         if subblock:
-            for line in subblock.group(1).splitlines():
-                mm = re.search(r"^\s*\d+\s+(\d{1,3})\s+(\d{1,3})\s+(\d{1,3}(?:\+\d+)?)\s*$", line)
-                if mm:
-                    outn, inn, minute = mm.groups()
-                    if outn in by_num and inn in by_num:
-                        subs.append({"minute": minute, "player_in": by_num[inn], "player_out": by_num[outn]})
+            for mm in re.finditer(r"(?m)^\s*\d+\s+(\d{1,3})\s+(\d{1,3})\s+(\d{1,3}(?:\+\d+)?)\s*$", subblock.group(1)):
+                outn, inn, minute = mm.groups()
+                if outn in own_numbers and inn in own_numbers:
+                    subs.append({"minute": minute, "player_in": own_numbers[inn], "player_out": own_numbers[outn]})
         if subs: result["subs"] = subs
-    # Official warning table. Keep only records explicitly assigned to Orel.
+    if opponent_page:
+        op_section = re.split(r"Команда\s*[«\"]?" + re.escape(away_team if is_home else home_team) + r"[»\"]?", opponent_page, maxsplit=1, flags=re.I)[-1]
+        op_parts = re.split(r"Запасные игроки", op_section, maxsplit=1, flags=re.I)
+        opponent_lineup, opponent_numbers = roster_page(op_parts[0], players)
+        if len(op_parts) > 1:
+            _, op_bench_numbers = roster_page(op_parts[1].split("Тренерский",1)[0], players)
+            opponent_numbers.update(op_bench_numbers)
+    # Goal table is on page 1. Its score is always home:away, independent of Orel's venue.
+    goal_block = re.search(r"Номер игрока Команда Счет Минута.*?(?:Подпись судьи|$)", first, re.S | re.I)
     events = []
-    for page in pages[:3]:
-        lines = [norm(x) for x in page.splitlines()]
-        for i, line in enumerate(lines):
-            mm = re.search(r"(\d{1,3})\s+([А-ЯЁ][А-ЯЁа-яё -]{2,65})", line)
-            if mm and i + 1 < len(lines) and re.search(r"ор[её]л", lines[i+1], re.I):
-                minute = re.search(r"(\d{1,3}(?:\+\d+)?)$", lines[i+1])
-                if minute:
-                    pid = by_num.get(mm.group(1)) or slug(mm.group(2))
-                    events.append({"minute": minute.group(1), "type": "yellow", "player": pid, "team": "orel"})
-    # Goal rows may be split by PDF extraction, so parse rows that stay on one line.
-    for line in [norm(x) for x in (pages[0] if pages else "").splitlines()]:
-        mm = re.search(r"(\d{1,3})\s+(.{2,45}?)\s+(\d+\s*:\s*\d+)\s+(\d{1,3}(?:\+\d+)?)$", line)
-        if mm:
-            num, teamname, score, minute = mm.groups()
-            is_orel = bool(re.search(r"ор[её]л", teamname, re.I))
-            events.append({"minute": minute, "type": "goal", "player": by_num.get(num, f"opponent-{num}") if is_orel else f"opponent-{num}", "team": "orel" if is_orel else "opponent", "score": score.replace(" ", "")})
-    if events: result["events"] = events
+    if goal_block:
+        for line in goal_block.group(0).splitlines():
+            mm = re.search(r"^\s*(\d{1,3})\s+(.+?)\s+(\d+)\s*:\s*(\d+)\s+(\d{1,3}(?:\+\d+)?)\s*$", norm(line))
+            if not mm: continue
+            number, team_name, hscore, ascore, minute = mm.groups()
+            own_goal_team = bool(re.search(r"ор[её]л", team_name, re.I))
+            mapping = own_numbers if own_goal_team else opponent_numbers
+            player = mapping.get(number, f"Игрок №{number}")
+            events.append({"minute": minute, "type": "goal", "player": player, "team": "orel" if own_goal_team else "opponent", "score": f"{hscore}:{ascore}"})
+    # Warnings and dismissals: player rows may wrap across lines in the PDF.
+    def card_rows(section, team_label, kind):
+        flat = norm(section)
+        pattern = r"(\d{1,3})\s+(.{3,100}?)\s+" + re.escape(team_label) + r"\s+(\d{1,3}(?:\+\d+)?)\s+(.{2,100}?)(?=\s+\d{1,3}\s+[А-ЯЁ]|$)"
+        for mm in re.finditer(pattern, flat, re.I):
+            number, name, minute, reason = mm.groups()
+            is_orel = bool(re.search(r"ор[её]л", team_label, re.I))
+            mapping = own_numbers if is_orel else opponent_numbers
+            player = mapping.get(number) or player_ref(name, number, players)
+            event_type = kind
+            if kind == "red" and re.search(r"втор|повтор|две желт", reason, re.I):
+                event_type = "second_yellow"
+            events.append({"minute": minute, "type": event_type, "player": player, "team": "orel" if is_orel else "opponent", "detail": norm(reason)})
+    warn = full.split("Предупреждения",1)[1].split("Удаления",1)[0] if "Предупреждения" in full else ""
+    dismiss = full.split("Удаления",1)[1] if "Удаления" in full else ""
+    card_rows(warn, "Орел", "yellow")
+    card_rows(warn, result["opponent"], "yellow")
+    card_rows(dismiss, "Орел", "red")
+    card_rows(dismiss, result["opponent"], "red")
+    def minute_key(e):
+        parts = str(e["minute"]).split("+")
+        return int(parts[0])*100 + (int(parts[1]) if len(parts)>1 else 0)
+    if events: result["events"] = sorted(events, key=minute_key)
     return result
+
+def scan_protocol_ids(start_id, end_id, workers=16):
+    def check(gid):
+        url = f"https://api.2fnl.com/v1.2/proto/?game_id={gid}&type=get"
+        try:
+            response = requests.get(url, headers=HEADERS, timeout=12)
+            if response.status_code != 200 or "pdf" not in response.headers.get("content-type","").lower():
+                return None
+            data = response.content
+            first = PdfReader(BytesIO(data)).pages[0].extract_text() or ""
+            if "сезона 2026 года" in first.lower() and re.search(r"группа\s*3", first, re.I) and re.search(r"ор[её]л", first, re.I):
+                return gid, data
+        except Exception:
+            return None
+        return None
+    found = []
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = [pool.submit(check, gid) for gid in range(start_id, end_id+1)]
+        for future in as_completed(futures):
+            item = future.result()
+            if item: found.append(item)
+    return sorted(found, key=lambda x:x[0])
 
 def main():
     ap = argparse.ArgumentParser()
