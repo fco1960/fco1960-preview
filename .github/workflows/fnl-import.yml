@@ -46,7 +46,7 @@ jobs:
       APPLY: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && github.event.head_commit.message == 'Apply FNL import now') }}
       LIMIT: ${{ inputs.limit || '0' }}
       SEASON: ${{ inputs.season || '2026' }}
-      RECENT: ${{ github.event_name == 'schedule' || inputs.recent == 'true' }}
+      RECENT: ${{ github.event_name == 'schedule' || inputs.recent == 'true' || (github.event_name == 'push' && github.event.head_commit.message == 'Test FNL recent discovery') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
