@@ -16,7 +16,7 @@ on:
       - 'scripts/validate_archive.py'
       - 'scripts/validate_season_stats.py'
       - 'scripts/import_fnl_2026.py'
-      - 'scripts/test_opponent_aliases.py'
+      - 'scripts/test_opponent_aliases.py scripts/validate_staff_profiles.py'
       - 'assets/js/records.js'
       - 'assets/js/matches.js'
       - 'assets/js/match-template.js'
@@ -79,6 +79,7 @@ jobs:
           node --check assets/js/staff-profile.js
           node --check assets/js/player-profile.js
           python scripts/test_opponent_aliases.py
+          python scripts/validate_staff_profiles.py
       - name: Apply verified cup matches
         if: env.APPLY == 'true'
         run: python scripts/import_cups.py --apply
