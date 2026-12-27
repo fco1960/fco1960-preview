@@ -95,5 +95,15 @@
     "birthdate": "",
     "source": "https://www.fc-orel.ru/team/staff/",
     "photo": "https://fc-orel.ru/upload/iblock/054/ln2l05q726zmlk7ao793admsbo1c28f6.png"
+  },
+  {
+    "id": "evgeny-polyakov",
+    "name": "Евгений Викторович Поляков",
+    "first_name": "Евгений",
+    "last_name": "Поляков",
+    "role": "Главный тренер (2023–2025)",
+    "department": "Тренерский штаб",
+    "birthdate": "1980-09-29",
+    "source": "https://news.sportbox.ru/Vidy_sporta/Futbol/Evgeniy-Viktorovich-Polyakov-Futbol-29091980/turnir_219"
   }
 ]
