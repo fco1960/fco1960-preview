@@ -13,7 +13,7 @@ player_ids=[p["id"] for p in PLAYERS]
 ALIASES={"Изотов Павел Александрович":"izotov_pavel"}
 def canonical(value):
     return ALIASES.get(value,value)
-totals={pid:{k:0 for k in ("squad","appearances","starts","subApps","goals","assists","yellow","secondYellow","directRed","ownGoals","minutes","goalActions","redCards")} for pid in player_ids}
+totals={pid:{k:0 for k in ("squad","appearances","starts","subApps","goals","assists","yellow","secondYellow","directRed","ownGoals","minutes","goalActions","redCards","penaltiesWon")} for pid in player_ids}
 
 def minute(value):
     m=re.match(r"^(\d+)(?:\+(\d+))?",str(value or "0"))
@@ -31,8 +31,8 @@ for match in MATCHES:
         if in_squad:
             totals[pid]["squad"]+=1
         started=pid in lineup
-        entered=[s for s in subs if canonical(s.get("player_in"))==pid]
-        exited=[s for s in subs if canonical(s.get("player_out"))==pid]
+        entered=[s for s in subs if s.get("team","orel")!="opponent" and canonical(s.get("player_in"))==pid]
+        exited=[s for s in subs if s.get("team","orel")!="opponent" and canonical(s.get("player_out"))==pid]
         appeared=started or bool(entered)
         if started:
             totals[pid]["starts"]+=1
@@ -62,12 +62,15 @@ for match in MATCHES:
         assist=canonical(event.get("assist"))
         if assist in totals:
             totals[assist]["assists"]+=1
+        earned=canonical(event.get("earned_by"))
+        if earned in totals and kind=="penalty_goal":
+            totals[earned]["penaltiesWon"]+=1
 
 for pid,t in totals.items():
     t["goalActions"]=t["goals"]+t["assists"]
     t["redCards"]=t["secondYellow"]+t["directRed"]
 
-rank_keys=("squad","appearances","starts","goals","assists","yellow","subApps","goalActions","secondYellow","directRed","redCards","ownGoals","minutes")
+rank_keys=("squad","appearances","starts","goals","assists","yellow","subApps","goalActions","secondYellow","directRed","redCards","ownGoals","minutes","penaltiesWon")
 for t in totals.values():
     t["ranks"]={}
 for key in rank_keys:
