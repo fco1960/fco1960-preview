@@ -295,6 +295,7 @@ def parse_protocol_bytes(data, game_id, players, season=2026):
             blocks.append(" ".join(current))
         is_orel = bool(re.search(r"ор[её]л", team_label, re.I))
         mapping = own_numbers if is_orel else opponent_numbers
+        parsed_rows = 0
         for block in blocks:
             start = re.match(r"^(\d{1,3})\s+(.+)$", norm(block))
             if not start:
@@ -329,6 +330,10 @@ def parse_protocol_bytes(data, game_id, players, season=2026):
             if kind == "red" and re.search(r"втор|повтор|две желт|2ЖК", reason, re.I):
                 event_type = "second_yellow"
             events.append({"minute": minute, "type": event_type, "player": player, "team": "orel" if is_orel else "opponent", "detail": norm(reason)})
+            parsed_rows += 1
+        expected_rows = len(re.findall(r"\\b" + re.escape(team_label) + r"\\s+\\d{1,3}(?:\\+\\d*)?\\s+\\S+", norm(section), re.I))
+        if parsed_rows != expected_rows:
+            parse_warnings.append(f"Количество карточек не совпало для {team_label}: распознано {parsed_rows}, строк протокола {expected_rows}")
     warn = full.split("Предупреждения",1)[1].split("Удаления",1)[0] if "Предупреждения" in full else ""
     dismiss = full.split("Удаления",1)[1] if "Удаления" in full else ""
     card_rows(warn, "Орел", "yellow")
@@ -498,6 +503,8 @@ def main():
                 "score":f'{p["gf"]}:{p["ga"]}',
                 "lineup":len(p.get("lineup",[])),"bench":len(p.get("bench",[])),
                 "subs":len(p.get("subs",[])),"events":len(p.get("events",[])),
+                "cards":[{"minute":e.get("minute"),"type":e.get("type"),"player":e.get("player"),"team":e.get("team")} for e in p.get("events",[]) if e.get("type") in ("yellow","red","second_yellow")],
+                "goals":[{"minute":e.get("minute"),"type":e.get("type"),"player":e.get("player"),"team":e.get("team"),"score":e.get("score")} for e in p.get("events",[]) if e.get("type") in ("goal","own_goal")],
                 "attendance":p.get("attendance"),"referee":p.get("referee")
             })
         except Exception as e:
