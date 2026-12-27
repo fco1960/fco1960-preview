@@ -250,7 +250,7 @@
     "match_page_url": "https://www.rfs.ru/cup/tournament/match/57074",
     "import_source": "rfs_cup_2026_2027",
     "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol"
+    "local_detail_status": "fully_transcribed"
   },
   {
     "id": "metallurg-2026-10-24",
@@ -11842,6 +11842,26 @@
         "player_in": "Дмитрий Попов",
         "player_out": "Ярослав Шкамарда",
         "team": "opponent"
+      },
+      {
+        "minute": "50",
+        "player_in": "Максим Широков",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "54",
+        "player_in": "zemskov",
+        "player_out": "kotov2002"
+      },
+      {
+        "minute": "54",
+        "player_in": "Мухтар Аднан Мухаммад",
+        "player_out": "Артем Лукша"
+      },
+      {
+        "minute": "60",
+        "player_in": "Евгений Мерцалов",
+        "player_out": "Данил Свиридов"
       }
     ],
     "events": [
@@ -12059,9 +12079,15 @@
         "team": "opponent"
       },
       {
+        "minute": "87",
+        "type": "yellow",
+        "player": "kopylov",
+        "team": "orel"
+      },
+      {
         "minute": "90",
         "type": "yellow",
-        "player": "Дмитрий Копылов",
+        "player": "Кирилл Лукьянчиков",
         "team": "orel"
       }
     ],
