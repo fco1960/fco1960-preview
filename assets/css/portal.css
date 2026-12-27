@@ -445,8 +445,8 @@
 .match-page .player-shield img,
 .match-page .player-shield .shield-photo-fallback,
 .match-page .player-shield .bench-photo{
- position:relative!important;z-index:2!important;display:block!important;
- width:78%!important;height:91px!important;max-height:91px!important;min-height:0!important;
+ position:absolute!important;z-index:2!important;left:0!important;right:0!important;bottom:27px!important;
+ display:block!important;width:100%!important;height:112px!important;max-height:none!important;min-height:0!important;
  margin:0 auto!important;object-fit:contain!important;object-position:center bottom!important;
  border:0!important;border-radius:0!important;background:transparent!important;mix-blend-mode:multiply!important;
 }
