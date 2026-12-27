@@ -11,9 +11,9 @@
     "ga": 0,
     "status": "played",
     "attendance": 3786,
-    "stadium": "Стадион имени В. И. Ленина, Орёл",
-    "source": "https://fnl.pro/leon-b/matches/49829",
-    "source_name": "ФНЛ × RuStat",
+    "stadium": "Имени В.И. Ленина, Орел",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49829&type=get",
+    "source_name": "ФНЛ",
     "telegram": "https://t.me/eagles_in_Orel",
     "detail": "./match-template.html?id=rodina-3-2026-10-31",
     "lineup": [
@@ -23,32 +23,32 @@
       "agakhanov",
       "gordienko",
       "ushakov",
-      "borisov_georgiy",
-      "bekoev",
       "nabatov",
+      "bekoev",
       "arsentjev",
+      "borisov_georgiy",
       "fateev"
     ],
     "subs": [
       {
-        "minute": 74,
+        "minute": "74",
         "player_in": "dryaev",
         "player_out": "nabatov"
       },
       {
-        "minute": 80,
+        "minute": "80",
         "player_in": "bugaenko",
         "player_out": "borisov_georgiy"
       },
       {
-        "minute": 90,
-        "player_in": "pyatin",
-        "player_out": "fateev"
-      },
-      {
-        "minute": 90,
+        "minute": "90",
         "player_in": "kiselev_aleksey",
         "player_out": "bekoev"
+      },
+      {
+        "minute": "90",
+        "player_in": "pyatin",
+        "player_out": "fateev"
       }
     ],
     "events": [],
@@ -64,16 +64,23 @@
     "bench": [
       "zemskov",
       "kotov2002",
-      "grezev",
-      "kopylov",
+      "pyatin",
       "khmelevskoy",
-      "yakushin"
+      "kiselev_aleksey",
+      "grezev",
+      "bugaenko",
+      "dryaev",
+      "yakushin",
+      "kopylov"
     ],
     "opponent_city": "Москва",
     "opponent_logo": "./assets/icons1/rodina3.png",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
     "halftime_minute": null,
-    "fulltime_minute": null
+    "fulltime_minute": null,
+    "match_page_url": "https://fnl.pro/leon-b/matches/49829",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49829&type=get",
+    "import_source": "fnl_2026"
   },
   {
     "id": "2drots-2026-07-28",
@@ -249,9 +256,9 @@
     "ga": 1,
     "status": "played",
     "attendance": 2360,
-    "stadium": "Стадион «Металлург», Липецк",
-    "source": "https://fnl.pro/leon-b/matches/49826",
-    "source_name": "ФК «Металлург»",
+    "stadium": "Металлург, Липецк",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49826&type=get",
+    "source_name": "ФНЛ",
     "detail": "./match-template.html?id=metallurg-2026-10-24",
     "lineup": [
       "averkiev",
@@ -261,41 +268,41 @@
       "tsygankov",
       "ushakov",
       "nabatov",
-      "borisov_georgiy",
       "arsentjev",
       "dryaev",
+      "borisov_georgiy",
       "fateev"
     ],
     "subs": [
       {
-        "minute": 68,
+        "minute": "68",
         "player_in": "khmelevskoy",
         "player_out": "borisov_georgiy"
       },
       {
-        "minute": 74,
+        "minute": "74",
         "player_in": "kiselev_aleksey",
         "player_out": "dryaev"
       },
       {
-        "minute": 87,
+        "minute": "87",
+        "player_in": "pyatin",
+        "player_out": "fateev"
+      },
+      {
+        "minute": "87",
         "player_in": "yakushin",
         "player_out": "nabatov"
       },
       {
-        "minute": 87,
+        "minute": "87",
         "player_in": "grezev",
         "player_out": "arsentjev"
-      },
-      {
-        "minute": 87,
-        "player_in": "pyatin",
-        "player_out": "fateev"
       }
     ],
     "events": [
       {
-        "minute": 41,
+        "minute": "41",
         "type": "goal",
         "player": "borisov_georgiy",
         "team": "orel",
@@ -303,29 +310,39 @@
         "assist": "gordienko"
       },
       {
-        "minute": 75,
+        "minute": "75",
         "type": "yellow",
-        "player": "vedeneev",
-        "team": "opponent"
+        "player": "Веденеев Максим Вадимович",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
       },
       {
-        "minute": 78,
+        "minute": "78",
         "type": "penalty_goal",
         "player": "arsentjev",
         "team": "orel",
         "score": "0:2"
       },
       {
-        "minute": 83,
+        "minute": "83",
         "type": "yellow",
-        "player": "sazonov",
-        "team": "opponent"
+        "player": "Сазонов Иван Андреевич",
+        "team": "opponent",
+        "detail": "Грубая игра"
       },
       {
-        "minute": 89,
+        "minute": "89",
         "type": "yellow",
-        "player": "pyatin",
-        "team": "orel"
+        "player": "zemskov",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "90+",
+        "type": "goal",
+        "player": "Пахомов Дмитрий Алексеевич",
+        "team": "opponent",
+        "score": "1:2"
       },
       {
         "minute": "90+1",
@@ -378,16 +395,20 @@
     "url": "./match-template.html?id=metallurg-2026-10-24",
     "competition_type": "championship",
     "bench": [
-      "khmelevskoy",
-      "kiselev_aleksey",
-      "yakushin",
+      "zemskov",
       "grezev",
-      "pyatin"
+      "yakushin",
+      "pyatin",
+      "khmelevskoy",
+      "kiselev_aleksey"
     ],
     "opponent_city": "Липецк",
     "source_label": "ПРОТОКОЛ (ФНЛ)",
     "halftime_minute": null,
-    "fulltime_minute": null
+    "fulltime_minute": null,
+    "match_page_url": "https://fnl.pro/leon-b/matches/49826",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49826&type=get",
+    "import_source": "fnl_2026"
   },
   {
     "id": "ilmen-1960-05-02",
@@ -416,5 +437,3346 @@
     "notes": "В архив перенесены подтверждённые сведения из исторического протокола; состав и хронология требуют отдельной оцифровки.",
     "halftime_minute": null,
     "fulltime_minute": null
+  },
+  {
+    "id": "fnl-3-2026-2026-03-28",
+    "date": "2026-03-28",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "1-й тур",
+    "opponent": "Родина-3",
+    "home": false,
+    "gf": 1,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49160&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49160",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-3-2026-2026-03-28",
+    "url": "./match-template.html?id=fnl-3-2026-2026-03-28",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49160&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "sokol",
+      "agakhanov",
+      "khmelevskoy",
+      "yakushin",
+      "ushakov",
+      "nabatov",
+      "borisov_georgiy",
+      "arsentjev",
+      "bugaenko"
+    ],
+    "bench": [
+      "averkiev",
+      "pyatin",
+      "fateev",
+      "kiselev_aleksey",
+      "oshkin",
+      "merkulov",
+      "Изотов Павел Александрович"
+    ],
+    "subs": [
+      {
+        "minute": "76",
+        "player_in": "Изотов Павел Александрович",
+        "player_out": "arsentjev"
+      },
+      {
+        "minute": "81",
+        "player_in": "fateev",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "90",
+        "player_in": "oshkin",
+        "player_out": "borisov_georgiy"
+      }
+    ],
+    "stadium": "Родина, Москва",
+    "attendance": 242,
+    "referee": "Кристина Душкова",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "59",
+        "type": "goal",
+        "player": "bugaenko",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "82",
+        "type": "yellow",
+        "player": "yakushin",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "84",
+        "type": "yellow",
+        "player": "Колобов Ефим Дмитриевич",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-04-04",
+    "date": "2026-04-04",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "2-й тур",
+    "opponent": "Сатурн",
+    "home": false,
+    "gf": 3,
+    "ga": 4,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49611&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49611",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-04-04",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-04-04",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49611&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "zemskov",
+      "gordienko",
+      "agakhanov",
+      "sokol",
+      "khmelevskoy",
+      "nabatov",
+      "yakushin",
+      "arsentjev",
+      "ushakov",
+      "borisov_georgiy",
+      "bugaenko"
+    ],
+    "bench": [
+      "averkiev",
+      "Изотов Павел Александрович",
+      "kiselev_aleksey",
+      "merkulov",
+      "oshkin",
+      "pyatin",
+      "fateev"
+    ],
+    "subs": [
+      {
+        "minute": "63",
+        "player_in": "pyatin",
+        "player_out": "khmelevskoy"
+      },
+      {
+        "minute": "68",
+        "player_in": "Изотов Павел Александрович",
+        "player_out": "arsentjev"
+      },
+      {
+        "minute": "78",
+        "player_in": "oshkin",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "78",
+        "player_in": "fateev",
+        "player_out": "yakushin"
+      }
+    ],
+    "stadium": "Сатурн, Раменское",
+    "attendance": 1120,
+    "referee": "Никита Четкин",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "18",
+        "type": "goal",
+        "player": "bugaenko",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "28",
+        "type": "yellow",
+        "player": "yakushin",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "29",
+        "type": "goal",
+        "player": "nabatov",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "34",
+        "type": "goal",
+        "player": "Мацола Богдан Угочукович",
+        "team": "opponent",
+        "score": "2:1"
+      },
+      {
+        "minute": "46",
+        "type": "yellow",
+        "player": "Бирюков Дмитрий Сергеевич",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "52",
+        "type": "goal",
+        "player": "Богданец Максим Викторович",
+        "team": "opponent",
+        "score": "3:1"
+      },
+      {
+        "minute": "58",
+        "type": "goal",
+        "player": "Бескоровайный Денис Витальевич",
+        "team": "opponent",
+        "score": "4:1"
+      },
+      {
+        "minute": "61",
+        "type": "goal",
+        "player": "arsentjev",
+        "team": "orel",
+        "score": "4:2"
+      },
+      {
+        "minute": "76",
+        "type": "goal",
+        "player": "nabatov",
+        "team": "orel",
+        "score": "4:3"
+      },
+      {
+        "minute": "79",
+        "type": "yellow",
+        "player": "merkulov",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "90",
+        "type": "yellow",
+        "player": "Богданец Максим Викторович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-04-11",
+    "date": "2026-04-11",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "3-й тур",
+    "opponent": "Салют Белгород",
+    "home": true,
+    "gf": 1,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49619&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49619",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-04-11",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-04-11",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49619&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "sokol",
+      "gordienko",
+      "agakhanov",
+      "pyatin",
+      "yakushin",
+      "nabatov",
+      "borisov_georgiy",
+      "arsentjev",
+      "bugaenko",
+      "ushakov"
+    ],
+    "bench": [
+      "zemskov",
+      "merkulov",
+      "Изотов Павел Александрович",
+      "kiselev_aleksey",
+      "polyakov_dmitry",
+      "khmelevskoy",
+      "fateev",
+      "oshkin",
+      "tsygankov"
+    ],
+    "subs": [
+      {
+        "minute": "81",
+        "player_in": "Изотов Павел Александрович",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "87",
+        "player_in": "fateev",
+        "player_out": "bugaenko"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 1950,
+    "referee": "Михаил Яковлев",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "17",
+        "type": "goal",
+        "player": "Винников Илья Романович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "36",
+        "type": "yellow",
+        "player": "gordienko",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "49",
+        "type": "goal",
+        "player": "sokol",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "84",
+        "type": "yellow",
+        "player": "yakushin",
+        "team": "orel",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-04-18",
+    "date": "2026-04-18",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "4-й тур",
+    "opponent": "Квант",
+    "home": false,
+    "gf": 5,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49623&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49623",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-04-18",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-04-18",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49623&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "sokol",
+      "agakhanov",
+      "gordienko",
+      "pyatin",
+      "ushakov",
+      "yakushin",
+      "nabatov",
+      "borisov_georgiy",
+      "Изотов Павел Александрович",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "kiselev_aleksey",
+      "khmelevskoy",
+      "tsygankov",
+      "oshkin",
+      "fateev",
+      "merkulov"
+    ],
+    "subs": [
+      {
+        "minute": "45",
+        "player_in": "khmelevskoy",
+        "player_out": "gordienko"
+      },
+      {
+        "minute": "74",
+        "player_in": "fateev",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "74",
+        "player_in": "oshkin",
+        "player_out": "Изотов Павел Александрович"
+      },
+      {
+        "minute": "74",
+        "player_in": "kiselev_aleksey",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "77",
+        "player_in": "merkulov",
+        "player_out": "borisov_georgiy"
+      }
+    ],
+    "stadium": "Труд, Обнинск",
+    "attendance": 350,
+    "referee": "Владислав Демянчук",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "5",
+        "type": "yellow",
+        "player": "Акулов Лев Сергеевич",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "14",
+        "type": "goal",
+        "player": "Чаплыгин Алексей Витальевич",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "24",
+        "type": "goal",
+        "player": "bugaenko",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "28",
+        "type": "yellow",
+        "player": "yakushin",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "35",
+        "type": "goal",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "score": "1:2"
+      },
+      {
+        "minute": "40",
+        "type": "goal",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "score": "1:3"
+      },
+      {
+        "minute": "42",
+        "type": "yellow",
+        "player": "Волков Марат Рустамович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "52",
+        "type": "goal",
+        "player": "bugaenko",
+        "team": "orel",
+        "score": "1:4"
+      },
+      {
+        "minute": "90+",
+        "type": "goal",
+        "player": "oshkin",
+        "team": "orel",
+        "score": "1:5"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2026-2026-04-25",
+    "date": "2026-04-25",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "5-й тур",
+    "opponent": "Ротор-2",
+    "home": true,
+    "gf": 0,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49634&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49634",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2026-2026-04-25",
+    "url": "./match-template.html?id=fnl-2-2026-2026-04-25",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49634&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "sokol",
+      "agakhanov",
+      "pyatin",
+      "khmelevskoy",
+      "ushakov",
+      "yakushin",
+      "nabatov",
+      "borisov_georgiy",
+      "Изотов Павел Александрович",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "kotov2002",
+      "polyakov_dmitry",
+      "tsygankov",
+      "oshkin",
+      "kiselev_aleksey",
+      "merkulov",
+      "fateev",
+      "leonov",
+      "kopylov"
+    ],
+    "subs": [
+      {
+        "minute": "60",
+        "player_in": "fateev",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "78",
+        "player_in": "oshkin",
+        "player_out": "Изотов Павел Александрович"
+      },
+      {
+        "minute": "89",
+        "player_in": "merkulov",
+        "player_out": "borisov_georgiy"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 2736,
+    "referee": "Андрей Мешков",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "17",
+        "type": "yellow",
+        "player": "Литенко Роман Сергеевич",
+        "team": "opponent",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "25",
+        "type": "yellow",
+        "player": "Фальченко Тимофей Сергеевич",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "27",
+        "type": "yellow",
+        "player": "Фальченко Тимофей Сергеевич Ротор-2 25 срыв перспективной атаки 11 Изотов Павел Александрович",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "39",
+        "type": "yellow",
+        "player": "Логиш Никита Александрович",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "46",
+        "type": "yellow",
+        "player": "agakhanov",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "60",
+        "type": "yellow",
+        "player": "Погудин Алексей Алексеевич",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-05-01",
+    "date": "2026-05-01",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "6-й тур",
+    "opponent": "Рязань",
+    "home": false,
+    "gf": 1,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49637&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49637",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-05-01",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-05-01",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49637&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "agakhanov",
+      "sokol",
+      "pyatin",
+      "khmelevskoy",
+      "nabatov",
+      "ushakov",
+      "yakushin",
+      "borisov_georgiy",
+      "Изотов Павел Александрович",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "kiselev_aleksey",
+      "oshkin",
+      "fateev",
+      "arsentjev",
+      "kopylov",
+      "merkulov"
+    ],
+    "subs": [
+      {
+        "minute": "61",
+        "player_in": "arsentjev",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "80",
+        "player_in": "oshkin",
+        "player_out": "pyatin"
+      },
+      {
+        "minute": "80",
+        "player_in": "fateev",
+        "player_out": "nabatov"
+      }
+    ],
+    "stadium": "Рязань Арена, Рязань",
+    "attendance": 1450,
+    "referee": "Павел Клипиков",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "9",
+        "type": "yellow",
+        "player": "pyatin",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "12",
+        "type": "yellow",
+        "player": "sokol",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "22",
+        "type": "goal",
+        "player": "Евгеньев Евгений Александрович",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "76",
+        "type": "yellow",
+        "player": "arsentjev",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "78",
+        "type": "yellow",
+        "player": "nabatov",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "86",
+        "type": "yellow",
+        "player": "nabatov",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "88",
+        "type": "goal",
+        "player": "bugaenko",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "88",
+        "type": "yellow",
+        "player": "Петрухин Роман Васильевич Рязань 86 неспортивное поведение 11 Изотов Павел Александрович",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-05-08",
+    "date": "2026-05-08",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "7-й тур",
+    "opponent": "Волна",
+    "home": true,
+    "gf": 0,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49650&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49650",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-05-08",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-05-08",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49650&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "khmelevskoy",
+      "kopylov",
+      "yakushin",
+      "pyatin",
+      "nabatov",
+      "oshkin",
+      "arsentjev",
+      "borisov_georgiy",
+      "Изотов Павел Александрович",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "tsygankov",
+      "polyakov_dmitry",
+      "leonov",
+      "kiselev_aleksey",
+      "merkulov",
+      "fateev"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "fateev",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "82",
+        "player_in": "tsygankov",
+        "player_out": "kopylov"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 5729,
+    "referee": "Евгений Логвиненко",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "6",
+        "type": "yellow",
+        "player": "Гаврилов Максим Дмитриевич",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "10",
+        "type": "red",
+        "player": "Гаврилов Максим Дмитриевич",
+        "team": "opponent",
+        "detail": "2ЖК грубая игра"
+      },
+      {
+        "minute": "12",
+        "type": "yellow",
+        "player": "Кайков Денис Алексеевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "25",
+        "type": "goal",
+        "player": "Гогричиани Гоча Гочаевич",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "32",
+        "type": "yellow",
+        "player": "Кайков Денис Алексеевич (Кай) Волна 12 Неспортивное поведение 55 Копылов Дмитрий Константинович",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "36",
+        "type": "yellow",
+        "player": "kopylov",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "37",
+        "type": "yellow",
+        "player": "Изотов Павел Александрович",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "39",
+        "type": "goal",
+        "player": "Ягодкин Арсений Ильич",
+        "team": "opponent",
+        "score": "0:2"
+      },
+      {
+        "minute": "62",
+        "type": "yellow",
+        "player": "Изотов Павел Александрович",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "69",
+        "type": "yellow",
+        "player": "срыв перспективной атаки 11 Изотов Павел Александрович Орел 62 Грубая игра 27 Казимир Михаил Юрьевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Заботкин Михаил Андреевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-05-16",
+    "date": "2026-05-16",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "8-й тур",
+    "opponent": "Авангард",
+    "home": true,
+    "gf": 1,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49659&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49659",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-05-16",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-05-16",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49659&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "sokol",
+      "kopylov",
+      "pyatin",
+      "khmelevskoy",
+      "yakushin",
+      "nabatov",
+      "arsentjev",
+      "borisov_georgiy",
+      "oshkin",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "kotov2002",
+      "kiselev_aleksey",
+      "fateev",
+      "polyakov_dmitry",
+      "tsygankov",
+      "leonov"
+    ],
+    "subs": [
+      {
+        "minute": "67",
+        "player_in": "fateev",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "78",
+        "player_in": "tsygankov",
+        "player_out": "borisov_georgiy"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 3754,
+    "referee": "Павел Поляничко",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "5",
+        "type": "goal",
+        "player": "oshkin",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "20",
+        "type": "yellow",
+        "player": "Кумсаров Дмитрий Эролович",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "41",
+        "type": "yellow",
+        "player": "Кумсаров Дмитрий Эролович Авангард 20 срыв перспективной атаки 97 Сокол Данила Александрович",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "61",
+        "type": "yellow",
+        "player": "nabatov",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-05-23",
+    "date": "2026-05-23",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "9-й тур",
+    "opponent": "Спартак Тамбов",
+    "home": true,
+    "gf": 1,
+    "ga": 5,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49664&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49664",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-05-23",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-05-23",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49664&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "khmelevskoy",
+      "sokol",
+      "pyatin",
+      "kopylov",
+      "yakushin",
+      "nabatov",
+      "arsentjev",
+      "oshkin",
+      "Изотов Павел Александрович",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "kotov2002",
+      "tsygankov",
+      "polyakov_dmitry",
+      "leonov",
+      "borisov_georgiy",
+      "kiselev_aleksey",
+      "fateev",
+      "ushakov"
+    ],
+    "subs": [
+      {
+        "minute": "67",
+        "player_in": "borisov_georgiy",
+        "player_out": "Изотов Павел Александрович"
+      },
+      {
+        "minute": "67",
+        "player_in": "fateev",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "83",
+        "player_in": "tsygankov",
+        "player_out": "pyatin"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 3265,
+    "referee": "Георгий Мусиенко",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "18",
+        "type": "goal",
+        "player": "Петров Роман Владимирович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "33",
+        "type": "goal",
+        "player": "Петров Роман Владимирович",
+        "team": "opponent",
+        "score": "0:2"
+      },
+      {
+        "minute": "35",
+        "type": "goal",
+        "player": "Купцов Дмитрий Александрович",
+        "team": "opponent",
+        "score": "0:3"
+      },
+      {
+        "minute": "43",
+        "type": "yellow",
+        "player": "Купцов Дмитрий Александрович",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "48",
+        "type": "yellow",
+        "player": "Купцов Дмитрий Александрович Спартак Тамбов 43 Неспортивное поведение 3 Якушин Андрей Андреевич",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "50",
+        "type": "yellow",
+        "player": "arsentjev",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "58",
+        "type": "yellow",
+        "player": "nabatov",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "73",
+        "type": "goal",
+        "player": "pyatin",
+        "team": "orel",
+        "score": "1:3"
+      },
+      {
+        "minute": "79",
+        "type": "yellow",
+        "player": "Срыв перспективной атаки 10 Набатов Эмрах Пунхан оглы Орел 58 Грубая игра 5 Омаров Мурад Нариманович",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "81",
+        "type": "goal",
+        "player": "Часовских Андрей Юрьевич",
+        "team": "opponent",
+        "score": "1:4"
+      },
+      {
+        "minute": "88",
+        "type": "yellow",
+        "player": "Бзикадзе Иван Дмитриевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "goal",
+        "player": "Бзикадзе Иван Дмитриевич",
+        "team": "opponent",
+        "score": "1:5"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-05-31",
+    "date": "2026-05-31",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "10-й тур",
+    "opponent": "Шумбрат",
+    "home": false,
+    "gf": 0,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49670&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49670",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-05-31",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-05-31",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49670&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "kopylov",
+      "sokol",
+      "pyatin",
+      "khmelevskoy",
+      "ushakov",
+      "borisov_georgiy",
+      "oshkin",
+      "arsentjev",
+      "Изотов Павел Александрович",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "tsygankov",
+      "polyakov_dmitry",
+      "leonov",
+      "kiselev_aleksey",
+      "fateev"
+    ],
+    "subs": [
+      {
+        "minute": "58",
+        "player_in": "fateev",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "69",
+        "player_in": "tsygankov",
+        "player_out": "Изотов Павел Александрович"
+      },
+      {
+        "minute": "85",
+        "player_in": "polyakov_dmitry",
+        "player_out": "khmelevskoy"
+      },
+      {
+        "minute": "85",
+        "player_in": "kiselev_aleksey",
+        "player_out": "pyatin"
+      }
+    ],
+    "stadium": "Старт, Саранск",
+    "attendance": 834,
+    "referee": "Алексей Морозан",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "6",
+        "type": "goal",
+        "player": "Абросимов Дмитрий Владимирович",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "13",
+        "type": "yellow",
+        "player": "khmelevskoy",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "76",
+        "type": "goal",
+        "player": "Ломухин Артем Валерьевич",
+        "team": "opponent",
+        "score": "2:0"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2026-2026-06-06",
+    "date": "2026-06-06",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "11-й тур",
+    "opponent": "СКА-Хабаровск-2",
+    "home": true,
+    "gf": 1,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49680&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49680",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2026-2026-06-06",
+    "url": "./match-template.html?id=fnl-2-2026-2026-06-06",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49680&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "ushakov",
+      "kopylov",
+      "sokol",
+      "pyatin",
+      "khmelevskoy",
+      "nabatov",
+      "yakushin",
+      "oshkin",
+      "fateev",
+      "arsentjev"
+    ],
+    "bench": [
+      "zemskov",
+      "kotov2002",
+      "Изотов Павел Александрович",
+      "kiselev_aleksey",
+      "leonov",
+      "borisov_georgiy",
+      "polyakov_dmitry",
+      "tsygankov"
+    ],
+    "subs": [
+      {
+        "minute": "28",
+        "player_in": "Изотов Павел Александрович",
+        "player_out": "pyatin"
+      },
+      {
+        "minute": "78",
+        "player_in": "borisov_georgiy",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "83",
+        "player_in": "tsygankov",
+        "player_out": "khmelevskoy"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 3157,
+    "referee": "Сергей Колесник",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "5",
+        "type": "goal",
+        "player": "Аванесян Григорий Вадимович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "17",
+        "type": "yellow",
+        "player": "Прищепов Роман Максимович",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "37",
+        "type": "yellow",
+        "player": "Прищепов Роман Максимович СКА-Хабаровск-2 17 Неспортивное поведение 97 Сокол Данила Александрович",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "51",
+        "type": "goal",
+        "player": "arsentjev",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "58",
+        "type": "yellow",
+        "player": "Зых Владислав Константинович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "59",
+        "type": "yellow",
+        "player": "Борисов Даниил Александрович СКА-Хабаровск-2 58 Грубая игра 3 Якушин Андрей Андреевич",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "64",
+        "type": "yellow",
+        "player": "nabatov",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "67",
+        "type": "yellow",
+        "player": "nabatov",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "86",
+        "type": "yellow",
+        "player": "khmelevskoy",
+        "team": "orel",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-06-13",
+    "date": "2026-06-13",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "12-й тур",
+    "opponent": "Строгино",
+    "home": false,
+    "gf": 3,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49688&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49688",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-06-13",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-06-13",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49688&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "zemskov",
+      "sokol",
+      "kopylov",
+      "khmelevskoy",
+      "ushakov",
+      "yakushin",
+      "nabatov",
+      "oshkin",
+      "Изотов Павел Александрович",
+      "arsentjev",
+      "fateev"
+    ],
+    "bench": [
+      "averkiev",
+      "tsygankov",
+      "bugaenko",
+      "leonov",
+      "pyatin",
+      "kiselev_aleksey",
+      "borisov_georgiy"
+    ],
+    "subs": [
+      {
+        "minute": "61",
+        "player_in": "borisov_georgiy",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "66",
+        "player_in": "bugaenko",
+        "player_out": "Изотов Павел Александрович"
+      },
+      {
+        "minute": "90+",
+        "player_in": "kiselev_aleksey",
+        "player_out": "oshkin"
+      },
+      {
+        "minute": "90+",
+        "player_in": "tsygankov",
+        "player_out": "fateev"
+      }
+    ],
+    "stadium": "Янтарь, Москва",
+    "attendance": 136,
+    "referee": "Виталий Евдокимов",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "4",
+        "type": "goal",
+        "player": "Алексеенков Андрей Юрьевич",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "20",
+        "type": "goal",
+        "player": "arsentjev",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "32",
+        "type": "yellow",
+        "player": "kopylov",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "34",
+        "type": "yellow",
+        "player": "kopylov",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "57",
+        "type": "yellow",
+        "player": "Иванов Кирилл Владимирович",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "59",
+        "type": "goal",
+        "player": "khmelevskoy",
+        "team": "orel",
+        "score": "2:1"
+      },
+      {
+        "minute": "69",
+        "type": "yellow",
+        "player": "Озеров Валерий Александрович",
+        "team": "opponent",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "72",
+        "type": "yellow",
+        "player": "Изотов Павел Александрович",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "76",
+        "type": "goal",
+        "player": "arsentjev",
+        "team": "orel",
+        "score": "2:2"
+      },
+      {
+        "minute": "85",
+        "type": "yellow",
+        "player": "nabatov",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "90",
+        "type": "goal",
+        "player": "bugaenko",
+        "team": "orel",
+        "score": "2:3"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2026-2026-06-20",
+    "date": "2026-06-20",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "13-й тур",
+    "opponent": "Арсенал-2",
+    "home": true,
+    "gf": 4,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49694&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49694",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2026-2026-06-20",
+    "url": "./match-template.html?id=fnl-2-2026-2026-06-20",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49694&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "khmelevskoy",
+      "sokol",
+      "kopylov",
+      "ushakov",
+      "nabatov",
+      "yakushin",
+      "oshkin",
+      "arsentjev",
+      "Изотов Павел Александрович",
+      "fateev"
+    ],
+    "bench": [
+      "zemskov",
+      "kotov2002",
+      "tsygankov",
+      "polyakov_dmitry",
+      "leonov",
+      "borisov_georgiy",
+      "pyatin",
+      "kiselev_aleksey",
+      "bugaenko"
+    ],
+    "subs": [
+      {
+        "minute": "57",
+        "player_in": "borisov_georgiy",
+        "player_out": "Изотов Павел Александрович"
+      },
+      {
+        "minute": "75",
+        "player_in": "bugaenko",
+        "player_out": "fateev"
+      },
+      {
+        "minute": "81",
+        "player_in": "tsygankov",
+        "player_out": "khmelevskoy"
+      },
+      {
+        "minute": "81",
+        "player_in": "leonov",
+        "player_out": "nabatov"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 2579,
+    "referee": "Ислам Газиев",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "32",
+        "type": "goal",
+        "player": "nabatov",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "40",
+        "type": "yellow",
+        "player": "khmelevskoy",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "43",
+        "type": "goal",
+        "player": "oshkin",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "51",
+        "type": "yellow",
+        "player": "yakushin",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "59",
+        "type": "goal",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "72",
+        "type": "yellow",
+        "player": "Неспортивное поведение 3 Якушин Андрей Андреевич Орел 51 Грубая игра 87 Гиголаев Давид Теймуразович",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "76",
+        "type": "goal",
+        "player": "bugaenko",
+        "team": "orel",
+        "score": "4:0"
+      },
+      {
+        "minute": "84",
+        "type": "goal",
+        "player": "Гусаров Дмитрий Николаевич",
+        "team": "opponent",
+        "score": "4:1"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-06-27",
+    "date": "2026-06-27",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "14-й тур",
+    "opponent": "Зенит Пенза",
+    "home": false,
+    "gf": 1,
+    "ga": 3,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49705&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49705",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-06-27",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-06-27",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49705&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "sokol",
+      "khmelevskoy",
+      "kopylov",
+      "ushakov",
+      "nabatov",
+      "yakushin",
+      "oshkin",
+      "Изотов Павел Александрович",
+      "arsentjev",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "tsygankov",
+      "polyakov_dmitry",
+      "leonov",
+      "pyatin",
+      "borisov_georgiy"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "borisov_georgiy",
+        "player_out": "Изотов Павел Александрович"
+      },
+      {
+        "minute": "52",
+        "player_in": "tsygankov",
+        "player_out": "khmelevskoy"
+      },
+      {
+        "minute": "73",
+        "player_in": "pyatin",
+        "player_out": "kopylov"
+      }
+    ],
+    "stadium": "Зенит, Пенза",
+    "attendance": 136,
+    "referee": "Иван Герасимов",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "23",
+        "type": "goal",
+        "player": "Родионов Александр Александрович",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "24",
+        "type": "yellow",
+        "player": "Колесин Никита Андреевич",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "54",
+        "type": "goal",
+        "player": "Попцов Максим Александрович",
+        "team": "opponent",
+        "score": "2:0"
+      },
+      {
+        "minute": "57",
+        "type": "goal",
+        "player": "Колесин Никита Андреевич",
+        "team": "opponent",
+        "score": "3:0"
+      },
+      {
+        "minute": "73",
+        "type": "yellow",
+        "player": "Изотов Павел Александрович",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "74",
+        "type": "yellow",
+        "player": "pyatin",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "76",
+        "type": "yellow",
+        "player": "arsentjev",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "76",
+        "type": "yellow",
+        "player": "Лоськов Григорий Дмитриевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "81",
+        "type": "goal",
+        "player": "arsentjev",
+        "team": "orel",
+        "score": "3:1"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-07-04",
+    "date": "2026-07-04",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "15-й тур",
+    "opponent": "Металлург",
+    "home": true,
+    "gf": 0,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49709&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49709",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-07-04",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-07-04",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49709&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "khmelevskoy",
+      "sokol",
+      "kopylov",
+      "ushakov",
+      "yakushin",
+      "nabatov",
+      "arsentjev",
+      "oshkin",
+      "borisov_georgiy",
+      "fateev"
+    ],
+    "bench": [
+      "zemskov",
+      "tsygankov",
+      "polyakov_dmitry",
+      "leonov",
+      "kiselev_aleksey",
+      "bugaenko",
+      "agakhanov",
+      "pyatin",
+      "Изотов Павел Александрович"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "pyatin",
+        "player_out": "kopylov"
+      },
+      {
+        "minute": "57",
+        "player_in": "bugaenko",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "57",
+        "player_in": "Изотов Павел Александрович",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "71",
+        "player_in": "tsygankov",
+        "player_out": "fateev"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 1775,
+    "referee": "Роман Марнавский",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "39",
+        "type": "yellow",
+        "player": "yakushin",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "45",
+        "type": "goal",
+        "player": "Семин Денис Витальевич",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "50",
+        "type": "yellow",
+        "player": "yakushin",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "50",
+        "type": "yellow",
+        "player": "Ананьев Егор Максимович",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "64",
+        "type": "yellow",
+        "player": "Ананьев Егор Максимович Металлург 50 срыв перспективной атаки 10 Набатов Эмрах Пунхан оглы",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "73",
+        "type": "goal",
+        "player": "Сазонов Иван Андреевич",
+        "team": "opponent",
+        "score": "0:2"
+      },
+      {
+        "minute": "84",
+        "type": "yellow",
+        "player": "khmelevskoy",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-07-25",
+    "date": "2026-07-25",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "16-й тур",
+    "opponent": "Сатурн",
+    "home": true,
+    "gf": 0,
+    "ga": 4,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49723&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49723",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-07-25",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-07-25",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49723&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "sokol",
+      "agakhanov",
+      "gordienko",
+      "ushakov",
+      "yakushin",
+      "kiselev_aleksey",
+      "oshkin",
+      "borisov_georgiy",
+      "arsentjev",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "tsygankov",
+      "polyakov_dmitry",
+      "leonov",
+      "nabatov",
+      "kopylov",
+      "pyatin",
+      "fateev"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "nabatov",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "54",
+        "player_in": "zemskov",
+        "player_out": "oshkin"
+      },
+      {
+        "minute": "69",
+        "player_in": "fateev",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "69",
+        "player_in": "tsygankov",
+        "player_out": "borisov_georgiy"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 2570,
+    "referee": "Павел Поляничко",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "29",
+        "type": "goal",
+        "player": "Тюрин Владислав Вадимович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "55",
+        "type": "goal",
+        "player": "Максимчук Артур Анатольевич",
+        "team": "opponent",
+        "score": "0:2"
+      },
+      {
+        "minute": "66",
+        "type": "yellow",
+        "player": "ushakov",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "76",
+        "type": "goal",
+        "player": "Максимчук Артур Анатольевич",
+        "team": "opponent",
+        "score": "0:3"
+      },
+      {
+        "minute": "83",
+        "type": "goal",
+        "player": "Гетьман Никита Сергеевич",
+        "team": "opponent",
+        "score": "0:4"
+      },
+      {
+        "minute": "88",
+        "type": "yellow",
+        "player": "agakhanov",
+        "team": "orel",
+        "detail": "грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-08-01",
+    "date": "2026-08-01",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "17-й тур",
+    "opponent": "Салют Белгород",
+    "home": false,
+    "gf": 0,
+    "ga": 3,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49727&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49727",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-08-01",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-08-01",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49727&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "zemskov",
+      "sokol",
+      "agakhanov",
+      "pyatin",
+      "gordienko",
+      "ushakov",
+      "kiselev_aleksey",
+      "oshkin",
+      "nabatov",
+      "borisov_georgiy",
+      "bugaenko"
+    ],
+    "bench": [
+      "kotov2002",
+      "fateev",
+      "khmelevskoy",
+      "leonov",
+      "arsentjev",
+      "yakushin",
+      "kopylov"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "arsentjev",
+        "player_out": "kiselev_aleksey"
+      },
+      {
+        "minute": "62",
+        "player_in": "fateev",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "62",
+        "player_in": "khmelevskoy",
+        "player_out": "oshkin"
+      },
+      {
+        "minute": "73",
+        "player_in": "yakushin",
+        "player_out": "gordienko"
+      },
+      {
+        "minute": "73",
+        "player_in": "kopylov",
+        "player_out": "pyatin"
+      }
+    ],
+    "stadium": "Спартак, Старый Оскол",
+    "attendance": 450,
+    "referee": "Андрей Стрелков",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "1",
+        "type": "goal",
+        "player": "Винников Илья Романович",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "53",
+        "type": "goal",
+        "player": "Фасхутдинов Владислав Александрович",
+        "team": "opponent",
+        "score": "2:0"
+      },
+      {
+        "minute": "65",
+        "type": "yellow",
+        "player": "gordienko",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "81",
+        "type": "yellow",
+        "player": "gordienko",
+        "team": "opponent",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "88",
+        "type": "yellow",
+        "player": "Зернаев Владислав Сергеевич Салют Белгород 81 неспортивное поведение 17 Фатеев Максим Александрович",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "goal",
+        "player": "Бояркин Николай Александрович",
+        "team": "opponent",
+        "score": "3:0"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-08-08",
+    "date": "2026-08-08",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "18-й тур",
+    "opponent": "Квант",
+    "home": true,
+    "gf": 2,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49738&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49738",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-08-08",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-08-08",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49738&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "sokol",
+      "gordienko",
+      "agakhanov",
+      "pyatin",
+      "ushakov",
+      "nabatov",
+      "kiselev_aleksey",
+      "arsentjev",
+      "oshkin",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "kopylov",
+      "khmelevskoy",
+      "borisov_georgiy",
+      "yakushin",
+      "fateev",
+      "polyakov_dmitry",
+      "leonov"
+    ],
+    "subs": [
+      {
+        "minute": "63",
+        "player_in": "borisov_georgiy",
+        "player_out": "nabatov"
+      },
+      {
+        "minute": "84",
+        "player_in": "khmelevskoy",
+        "player_out": "pyatin"
+      },
+      {
+        "minute": "84",
+        "player_in": "fateev",
+        "player_out": "oshkin"
+      },
+      {
+        "minute": "90+",
+        "player_in": "kopylov",
+        "player_out": "bugaenko"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 2138,
+    "referee": "Платон Платонов",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "25",
+        "type": "goal",
+        "player": "bugaenko",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "43",
+        "type": "goal",
+        "player": "Демидов Анатолий Сергеевич",
+        "team": "opponent",
+        "score": "1:1"
+      },
+      {
+        "minute": "73",
+        "type": "yellow",
+        "player": "kiselev_aleksey",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "87",
+        "type": "yellow",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "detail": "симуляция"
+      },
+      {
+        "minute": "90+",
+        "type": "goal",
+        "player": "ushakov",
+        "team": "orel",
+        "score": "2:1"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "fateev",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2026-2026-08-15",
+    "date": "2026-08-15",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "19-й тур",
+    "opponent": "Ротор-2",
+    "home": false,
+    "gf": 0,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49744&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49744",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2026-2026-08-15",
+    "url": "./match-template.html?id=fnl-2-2026-2026-08-15",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49744&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "gordienko",
+      "sokol",
+      "agakhanov",
+      "pyatin",
+      "ushakov",
+      "nabatov",
+      "kiselev_aleksey",
+      "oshkin",
+      "arsentjev",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "kopylov",
+      "khmelevskoy",
+      "leonov",
+      "fateev",
+      "yakushin",
+      "borisov_georgiy"
+    ],
+    "subs": [
+      {
+        "minute": "40",
+        "player_in": "khmelevskoy",
+        "player_out": "ushakov"
+      },
+      {
+        "minute": "68",
+        "player_in": "borisov_georgiy",
+        "player_out": "oshkin"
+      },
+      {
+        "minute": "82",
+        "player_in": "fateev",
+        "player_out": "pyatin"
+      },
+      {
+        "minute": "82",
+        "player_in": "yakushin",
+        "player_out": "kiselev_aleksey"
+      }
+    ],
+    "stadium": "Зенит, Волгоград",
+    "attendance": 118,
+    "referee": "Иван Петров",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "34",
+        "type": "yellow",
+        "player": "kiselev_aleksey",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "61",
+        "type": "yellow",
+        "player": "Лисицын Олег Евгеньевич",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "75",
+        "type": "yellow",
+        "player": "Литвенок Иван Александрович Ротор-2 61 Срыв перспективной атаки 97 Сокол Данила Александрович",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "84",
+        "type": "yellow",
+        "player": "nabatov",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "89",
+        "type": "yellow",
+        "player": "Кычанов Егор Александрович",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-08-22",
+    "date": "2026-08-22",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "20-й тур",
+    "opponent": "Рязань",
+    "home": true,
+    "gf": 0,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49753&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49753",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-08-22",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-08-22",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49753&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "agakhanov",
+      "gordienko",
+      "sokol",
+      "khmelevskoy",
+      "kiselev_aleksey",
+      "yakushin",
+      "oshkin",
+      "bekoev",
+      "arsentjev",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "borisov_georgiy",
+      "fateev",
+      "leonov",
+      "pyatin",
+      "polyakov_dmitry",
+      "kopylov"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "pyatin",
+        "player_out": "arsentjev"
+      },
+      {
+        "minute": "61",
+        "player_in": "borisov_georgiy",
+        "player_out": "yakushin"
+      },
+      {
+        "minute": "61",
+        "player_in": "fateev",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "85",
+        "player_in": "leonov",
+        "player_out": "oshkin"
+      },
+      {
+        "minute": "85",
+        "player_in": "kopylov",
+        "player_out": "bekoev"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 1934,
+    "referee": "Александр Перепелков",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "24",
+        "type": "yellow",
+        "player": "arsentjev",
+        "team": "orel",
+        "detail": "неспортивное поведение"
+      },
+      {
+        "minute": "29",
+        "type": "yellow",
+        "player": "gordienko",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "37",
+        "type": "yellow",
+        "player": "gordienko",
+        "team": "opponent",
+        "detail": "симуляция"
+      },
+      {
+        "minute": "38",
+        "type": "goal",
+        "player": "Евгеньев Евгений Александрович",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "52",
+        "type": "yellow",
+        "player": "Погребнев Никита Максимович Рязань 37 симуляция 3 Якушин Андрей Андреевич",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "80",
+        "type": "goal",
+        "player": "Котов Артем Александрович",
+        "team": "opponent",
+        "score": "0:2"
+      },
+      {
+        "minute": "88",
+        "type": "yellow",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "detail": "срыв перспективной атаки"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-08-30",
+    "date": "2026-08-30",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "21-й тур",
+    "opponent": "Волна",
+    "home": false,
+    "gf": 0,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49762&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49762",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-08-30",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-08-30",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49762&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "khmelevskoy",
+      "sokol",
+      "agakhanov",
+      "kopylov",
+      "tsygankov",
+      "ushakov",
+      "kiselev_aleksey",
+      "oshkin",
+      "borisov_georgiy",
+      "bugaenko"
+    ],
+    "bench": [
+      "zemskov",
+      "pyatin",
+      "leonov",
+      "fateev",
+      "grezev",
+      "bekoev",
+      "nabatov"
+    ],
+    "subs": [
+      {
+        "minute": "63",
+        "player_in": "nabatov",
+        "player_out": "oshkin"
+      },
+      {
+        "minute": "63",
+        "player_in": "bekoev",
+        "player_out": "tsygankov"
+      },
+      {
+        "minute": "63",
+        "player_in": "fateev",
+        "player_out": "bugaenko"
+      },
+      {
+        "minute": "89",
+        "player_in": "pyatin",
+        "player_out": "borisov_georgiy"
+      }
+    ],
+    "stadium": "Заволжский, Заволжье",
+    "attendance": 428,
+    "referee": "Пётр Шилин",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "12",
+        "type": "goal",
+        "player": "Северьянов Иван Евгеньевич",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "68",
+        "type": "yellow",
+        "player": "Ребров Дмитрий Павлович",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Кайков Денис Алексеевич",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-09-05",
+    "date": "2026-09-05",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "22-й тур",
+    "opponent": "Авангард",
+    "home": false,
+    "gf": 2,
+    "ga": 3,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49768&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49768",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-09-05",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-09-05",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49768&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "sokol",
+      "agakhanov",
+      "khmelevskoy",
+      "gordienko",
+      "kiselev_aleksey",
+      "ushakov",
+      "borisov_georgiy",
+      "nabatov",
+      "arsentjev",
+      "fateev"
+    ],
+    "bench": [
+      "zemskov",
+      "leonov",
+      "grezev",
+      "dryaev",
+      "bugaenko",
+      "bekoev",
+      "tsygankov",
+      "oshkin",
+      "yakushin",
+      "kopylov",
+      "pyatin"
+    ],
+    "subs": [
+      {
+        "minute": "42",
+        "player_in": "tsygankov",
+        "player_out": "nabatov"
+      },
+      {
+        "minute": "53",
+        "player_in": "bekoev",
+        "player_out": "kiselev_aleksey"
+      },
+      {
+        "minute": "53",
+        "player_in": "oshkin",
+        "player_out": "arsentjev"
+      },
+      {
+        "minute": "84",
+        "player_in": "dryaev",
+        "player_out": "oshkin"
+      },
+      {
+        "minute": "84",
+        "player_in": "bugaenko",
+        "player_out": "borisov_georgiy"
+      }
+    ],
+    "stadium": "Трудовые резервы, Курск",
+    "referee": "Олег Макин",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "4",
+        "type": "yellow",
+        "player": "khmelevskoy",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "20",
+        "type": "goal",
+        "player": "Захаров Дмитрий Сергеевич",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "31",
+        "type": "yellow",
+        "player": "khmelevskoy",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "39",
+        "type": "yellow",
+        "player": "arsentjev",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "45+",
+        "type": "yellow",
+        "player": "nabatov",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "48",
+        "type": "goal",
+        "player": "Князев Данила Сергеевич",
+        "team": "opponent",
+        "score": "2:0"
+      },
+      {
+        "minute": "57",
+        "type": "goal",
+        "player": "agakhanov",
+        "team": "orel",
+        "score": "2:1"
+      },
+      {
+        "minute": "60",
+        "type": "yellow",
+        "player": "Седов Даниил Сергеевич",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "62",
+        "type": "yellow",
+        "player": "pyatin",
+        "team": "orel",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "63",
+        "type": "goal",
+        "player": "Захаров Дмитрий Сергеевич",
+        "team": "opponent",
+        "score": "3:1"
+      },
+      {
+        "minute": "66",
+        "type": "goal",
+        "player": "fateev",
+        "team": "orel",
+        "score": "3:2"
+      },
+      {
+        "minute": "80",
+        "type": "yellow",
+        "player": "ushakov",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "88",
+        "type": "yellow",
+        "player": "ushakov",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-09-12",
+    "date": "2026-09-12",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "23-й тур",
+    "opponent": "Спартак Тамбов",
+    "home": false,
+    "gf": 0,
+    "ga": 3,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49773&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49773",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-09-12",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-09-12",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49773&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "zemskov",
+      "agakhanov",
+      "sokol",
+      "gordienko",
+      "tsygankov",
+      "ushakov",
+      "borisov_georgiy",
+      "bekoev",
+      "nabatov",
+      "arsentjev",
+      "fateev"
+    ],
+    "bench": [
+      "kotov2002",
+      "oshkin",
+      "kiselev_aleksey",
+      "grezev",
+      "bugaenko",
+      "dryaev",
+      "pyatin"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "oshkin",
+        "player_out": "arsentjev"
+      },
+      {
+        "minute": "61",
+        "player_in": "bugaenko",
+        "player_out": "nabatov"
+      },
+      {
+        "minute": "68",
+        "player_in": "kiselev_aleksey",
+        "player_out": "bekoev"
+      },
+      {
+        "minute": "68",
+        "player_in": "dryaev",
+        "player_out": "borisov_georgiy"
+      },
+      {
+        "minute": "83",
+        "player_in": "grezev",
+        "player_out": "gordienko"
+      }
+    ],
+    "stadium": "Спартак, Тамбов",
+    "attendance": 1350,
+    "referee": "Владислав Демянчук",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "22",
+        "type": "yellow",
+        "player": "Бзикадзе Иван Дмитриевич",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "32",
+        "type": "goal",
+        "player": "Купцов Дмитрий Александрович",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "40",
+        "type": "yellow",
+        "player": "Бзикадзе Иван Дмитриевич Спартак Тамбов 22 Грубая игра 97 Сокол Данила Александрович",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "45+",
+        "type": "yellow",
+        "player": "sokol",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "49",
+        "type": "goal",
+        "player": "Малолетов Андрей Сергеевич",
+        "team": "opponent",
+        "score": "2:0"
+      },
+      {
+        "minute": "80",
+        "type": "goal",
+        "player": "Миронов Артем Сергеевич",
+        "team": "opponent",
+        "score": "3:0"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-09-17",
+    "date": "2026-09-17",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "24-й тур",
+    "opponent": "Шумбрат",
+    "home": true,
+    "gf": 0,
+    "ga": 2,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49785&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49785",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-09-17",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-09-17",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49785&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "gordienko",
+      "agakhanov",
+      "pyatin",
+      "tsygankov",
+      "ushakov",
+      "arsentjev",
+      "nabatov",
+      "bekoev",
+      "borisov_georgiy",
+      "fateev"
+    ],
+    "bench": [
+      "zemskov",
+      "grezev",
+      "kopylov",
+      "khmelevskoy",
+      "yakushin",
+      "dryaev",
+      "oshkin",
+      "kiselev_aleksey",
+      "bugaenko"
+    ],
+    "subs": [
+      {
+        "minute": "53",
+        "player_in": "bugaenko",
+        "player_out": "fateev"
+      },
+      {
+        "minute": "61",
+        "player_in": "dryaev",
+        "player_out": "nabatov"
+      },
+      {
+        "minute": "73",
+        "player_in": "oshkin",
+        "player_out": "borisov_georgiy"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 1731,
+    "referee": "Богдан Константинов",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "30",
+        "type": "yellow",
+        "player": "Карпов Кирилл Анатольевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "50",
+        "type": "yellow",
+        "player": "Карпов Кирилл Анатольевич Шумбрат 30 Неспортивное поведение 24 Цыганков Матвей Алексеевич",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "51",
+        "type": "goal",
+        "player": "Ломухин Артем Валерьевич",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "51",
+        "type": "yellow",
+        "player": "borisov_georgiy",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "88",
+        "type": "goal",
+        "player": "Абросимов Дмитрий Владимирович",
+        "team": "opponent",
+        "score": "0:2"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2026-2026-09-26",
+    "date": "2026-09-26",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "25-й тур",
+    "opponent": "СКА-Хабаровск-2",
+    "home": false,
+    "gf": 2,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49791&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49791",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2026-2026-09-26",
+    "url": "./match-template.html?id=fnl-2-2026-2026-09-26",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49791&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "gordienko",
+      "agakhanov",
+      "sokol",
+      "tsygankov",
+      "ushakov",
+      "nabatov",
+      "bekoev",
+      "oshkin",
+      "arsentjev",
+      "fateev"
+    ],
+    "bench": [
+      "zemskov",
+      "khmelevskoy",
+      "grezev",
+      "pyatin",
+      "kiselev_aleksey"
+    ],
+    "subs": [
+      {
+        "minute": "66",
+        "player_in": "khmelevskoy",
+        "player_out": "oshkin"
+      },
+      {
+        "minute": "77",
+        "player_in": "kiselev_aleksey",
+        "player_out": "bekoev"
+      },
+      {
+        "minute": "90+",
+        "player_in": "grezev",
+        "player_out": "arsentjev"
+      },
+      {
+        "minute": "90+",
+        "player_in": "pyatin",
+        "player_out": "fateev"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Хабаровск",
+    "attendance": 176,
+    "referee": "Леонид Воробьев",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "3",
+        "type": "yellow",
+        "player": "arsentjev",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "6",
+        "type": "goal",
+        "player": "agakhanov",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "17",
+        "type": "goal",
+        "player": "Кураленя Николай Евгеньевич",
+        "team": "opponent",
+        "score": "0:2"
+      },
+      {
+        "minute": "32",
+        "type": "yellow",
+        "player": "arsentjev",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "60",
+        "type": "yellow",
+        "player": "Кураленя Николай Евгеньевич",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "69",
+        "type": "yellow",
+        "player": "Кураленя Николай Евгеньевич СКА-Хабаровск-2 60 Неспортивное поведение 97 Сокол Данила Александрович",
+        "team": "orel",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Мордасов Кирилл Андреевич СКА-Хабаровск-2 90+ Грубая игра 99 Киселев Алексей Михайлович",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Зых Владислав Константинович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-10-03",
+    "date": "2026-10-03",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "26-й тур",
+    "opponent": "Строгино",
+    "home": true,
+    "gf": 1,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49799&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49799",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-10-03",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-10-03",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49799&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "gordienko",
+      "sokol",
+      "agakhanov",
+      "tsygankov",
+      "ushakov",
+      "oshkin",
+      "nabatov",
+      "bekoev",
+      "arsentjev",
+      "fateev"
+    ],
+    "bench": [
+      "zemskov",
+      "borisov_georgiy",
+      "pyatin",
+      "khmelevskoy",
+      "kiselev_aleksey",
+      "grezev",
+      "bugaenko",
+      "dryaev",
+      "leonov",
+      "polyakov_dmitry"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "borisov_georgiy",
+        "player_out": "oshkin"
+      },
+      {
+        "minute": "66",
+        "player_in": "dryaev",
+        "player_out": "arsentjev"
+      },
+      {
+        "minute": "73",
+        "player_in": "kiselev_aleksey",
+        "player_out": "nabatov"
+      },
+      {
+        "minute": "73",
+        "player_in": "bugaenko",
+        "player_out": "fateev"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 1763,
+    "referee": "Павел Клипиков",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "17",
+        "type": "yellow",
+        "player": "Гузюк Сергей Олегович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "23",
+        "type": "yellow",
+        "player": "Дашкин Владислав Павлович",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "31",
+        "type": "yellow",
+        "player": "Гогидзе Георгий Сосоевич",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      },
+      {
+        "minute": "43",
+        "type": "yellow",
+        "player": "Иванов Кирилл Владимирович",
+        "team": "opponent",
+        "detail": "срыв перспективной атаки"
+      },
+      {
+        "minute": "46",
+        "type": "yellow",
+        "player": "Иванов Кирилл Владимирович Строгино 43 срыв перспективной атаки 17 Фатеев Максим Александрович",
+        "team": "orel",
+        "detail": "грубая игра"
+      },
+      {
+        "minute": "58",
+        "type": "yellow",
+        "player": "agakhanov",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "69",
+        "type": "goal",
+        "player": "bekoev",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "90",
+        "type": "yellow",
+        "player": "грубая игра 70 Агаханов Арсен Эльбрусович Орел 58 Неспортивное поведение 10 Цечоев Альберт Олегович",
+        "team": "opponent",
+        "detail": "Грубая игра"
+      }
+    ]
+  },
+  {
+    "id": "fnl-2-2026-2026-10-11",
+    "date": "2026-10-11",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "27-й тур",
+    "opponent": "Арсенал-2",
+    "home": false,
+    "gf": 0,
+    "ga": 1,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49812&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49812",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-2-2026-2026-10-11",
+    "url": "./match-template.html?id=fnl-2-2026-2026-10-11",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49812&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "gordienko",
+      "sokol",
+      "pyatin",
+      "tsygankov",
+      "ushakov",
+      "kiselev_aleksey",
+      "arsentjev",
+      "nabatov",
+      "dryaev",
+      "fateev"
+    ],
+    "bench": [
+      "zemskov",
+      "khmelevskoy",
+      "yakushin",
+      "grezev",
+      "bugaenko",
+      "kopylov",
+      "leonov"
+    ],
+    "subs": [
+      {
+        "minute": "62",
+        "player_in": "bugaenko",
+        "player_out": "kiselev_aleksey"
+      },
+      {
+        "minute": "84",
+        "player_in": "khmelevskoy",
+        "player_out": "pyatin"
+      }
+    ],
+    "stadium": "Академии «Арсенал, Тула",
+    "attendance": 157,
+    "referee": "Иван Похитайло",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "11",
+        "type": "yellow",
+        "player": "Ефремов Арсений Александрович",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "16",
+        "type": "goal",
+        "player": "Исаев Артем Сергеевич",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "65",
+        "type": "yellow",
+        "player": "Григорьев Денис Александрович",
+        "team": "opponent",
+        "detail": "Срыв перспективной атаки"
+      },
+      {
+        "minute": "70",
+        "type": "yellow",
+        "player": "Григорьев Денис Александрович Арсенал-2 65 Срыв перспективной атаки 5 Ушаков Евгений Викторович",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "nabatov",
+        "team": "orel",
+        "detail": "Несогласие"
+      }
+    ]
+  },
+  {
+    "id": "fnl-unknown-2026-2026-10-17",
+    "date": "2026-10-17",
+    "season": "2026",
+    "tournament": "Вторая лига «Б», группа 3",
+    "stage": "28-й тур",
+    "opponent": "Зенит Пенза",
+    "home": true,
+    "gf": 0,
+    "ga": 0,
+    "status": "played",
+    "source": "https://api.2fnl.com/v1.2/proto/?game_id=49814&type=get",
+    "match_page_url": "https://fnl.pro/leon-b/matches/49814",
+    "source_name": "ФНЛ",
+    "detail": "./match-template.html?id=fnl-unknown-2026-2026-10-17",
+    "url": "./match-template.html?id=fnl-unknown-2026-2026-10-17",
+    "level": "pro",
+    "competition_type": "championship",
+    "source_label": "ПРОТОКОЛ (ФНЛ)",
+    "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49814&type=get",
+    "import_source": "fnl_2026",
+    "lineup": [
+      "averkiev",
+      "tsygankov",
+      "sokol",
+      "agakhanov",
+      "gordienko",
+      "ushakov",
+      "nabatov",
+      "bekoev",
+      "arsentjev",
+      "dryaev",
+      "fateev"
+    ],
+    "bench": [
+      "zemskov",
+      "kopylov",
+      "pyatin",
+      "polyakov_dmitry",
+      "khmelevskoy",
+      "kiselev_aleksey",
+      "grezev",
+      "leonov",
+      "yakushin",
+      "borisov_georgiy",
+      "bugaenko"
+    ],
+    "subs": [
+      {
+        "minute": "57",
+        "player_in": "bugaenko",
+        "player_out": "fateev"
+      },
+      {
+        "minute": "68",
+        "player_in": "borisov_georgiy",
+        "player_out": "nabatov"
+      },
+      {
+        "minute": "89",
+        "player_in": "pyatin",
+        "player_out": "bekoev"
+      }
+    ],
+    "stadium": "Имени В.И. Ленина, Орел",
+    "attendance": 1823,
+    "referee": "Ислам Газиев",
+    "coach": "Пётр Немов",
+    "events": [
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "agakhanov",
+        "team": "orel",
+        "detail": "Грубая игра"
+      }
+    ]
   }
 ]
