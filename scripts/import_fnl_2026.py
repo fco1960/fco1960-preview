@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Safe FNL 2026 match importer for the ONTVF preview site."""
+# Apply only after a full-season dry run has no scan, score, roster, or card-row errors.
 import argparse, json, re, sys, time, unicodedata
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
