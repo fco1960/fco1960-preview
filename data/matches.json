@@ -15082,12 +15082,12 @@
     "protocol_completeness": "partial_protocol_transcribed",
     "local_detail_status": "partial_transcription",
     "protocol_url": null,
-    "notes": "Отчёт InfoOrel: единственный гол забит со штрафного на 23-й минуте; Евгений Рагулькин удалён на 30-й минуте после второй жёлтой карточки. Со скамейки также удалён начальник «Металлурга-Оскол» за нецензурную брань, точная минута не указана. Состав и замены не восстановлены, прямой протокол СФФ не найден.",
+    "notes": "Отчёты АиФ-Черноземье и БелПрессы подтверждают: единственный гол со штрафного забил Сергей Кудрин на 23-й минуте; Евгений Рагулькин был удалён на 30-й минуте после второй жёлтой карточки. Состав и замены не восстановлены, прямая ссылка на индивидуальный протокол СФФ не найдена.",
     "events": [
       {
         "minute": "23",
         "type": "goal",
-        "player": "Игрок «Металлурга-Оскол»",
+        "player": "Сергей Кудрин",
         "team": "opponent",
         "score": "0:1"
       },
@@ -15103,6 +15103,16 @@
         "type": "article",
         "label": "Отчёт InfoOrel",
         "url": "https://www.infoorel.ru/news/fk-oryol-ne-smog-pereigrat-lidera.html"
+      },
+      {
+        "type": "article",
+        "label": "Отчёт АиФ-Черноземье",
+        "url": "https://chr.aif.ru/orel/events/fk_orel_ustupil_starooskolkomu_metallurgu_ustupiv_chempionstvo"
+      },
+      {
+        "type": "article",
+        "label": "Отчёт БелПрессы",
+        "url": "https://www.belpressa.ru/sport/futbol/55264.html"
       }
     ]
   },
