@@ -10,6 +10,7 @@ on:
       - 'assets/js/**'
       - 'cups.html'
       - 'matches.html'
+      - 'opponents.html'
       - 'records.html'
       - 'season-2023.html'
       - 'season-2024.html'
