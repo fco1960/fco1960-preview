@@ -13,8 +13,10 @@
       "home": false,
       "kickoff_time": "18:30",
       "protocol_url": "https://uffc.ru/tournaments/games/154877/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r02",
@@ -26,7 +28,9 @@
       "kickoff_time": "15:00",
       "protocol_url": null,
       "protocol_completeness": "metadata_only",
-      "reports": []
+      "reports": [],
+      "has_events": false,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r03",
@@ -49,7 +53,9 @@
           "label": "Обзор",
           "url": "https://regionorel.ru/news/fk-orel-so-scetom-32-obygral-urozaj-iz-elani/"
         }
-      ]
+      ],
+      "has_events": true,
+      "has_lineup": true
     },
     {
       "id": "sff-center-2023-r04",
@@ -60,8 +66,10 @@
       "home": false,
       "kickoff_time": "15:00",
       "protocol_url": "https://uffc.ru/tournaments/games/154914/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r05",
@@ -72,8 +80,10 @@
       "home": true,
       "kickoff_time": "18:30",
       "protocol_url": "https://uffc.ru/tournaments/games/154928/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r06",
@@ -84,8 +94,10 @@
       "home": false,
       "kickoff_time": "17:00",
       "protocol_url": "https://uffc.ru/tournaments/games/154933/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": true
     },
     {
       "id": "sff-center-2023-r08",
@@ -96,8 +108,10 @@
       "home": false,
       "kickoff_time": "15:00",
       "protocol_url": "https://uffc.ru/tournaments/games/154954/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r09",
@@ -109,7 +123,9 @@
       "kickoff_time": "18:30",
       "protocol_url": null,
       "protocol_completeness": "metadata_only",
-      "reports": []
+      "reports": [],
+      "has_events": false,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r10",
@@ -120,8 +136,10 @@
       "home": false,
       "kickoff_time": "16:00",
       "protocol_url": "https://uffc.ru/tournaments/games/154972/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r11",
@@ -132,8 +150,10 @@
       "home": true,
       "kickoff_time": "18:30",
       "protocol_url": "https://uffc.ru/tournaments/games/154977/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r12",
@@ -144,8 +164,10 @@
       "home": false,
       "kickoff_time": "16:00",
       "protocol_url": "https://uffc.ru/tournaments/games/154989/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r13",
@@ -156,8 +178,10 @@
       "home": true,
       "kickoff_time": "18:30",
       "protocol_url": "https://uffc.ru/tournaments/games/154992/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r14",
@@ -169,7 +193,9 @@
       "kickoff_time": "17:00",
       "protocol_url": "https://uffc.ru/tournaments/games/184403/",
       "protocol_completeness": "partial_protocol_transcribed",
-      "reports": []
+      "reports": [],
+      "has_events": true,
+      "has_lineup": true
     },
     {
       "id": "sff-center-2023-r15",
@@ -181,7 +207,9 @@
       "kickoff_time": "18:30",
       "protocol_url": "https://uffc.ru/tournaments/games/184412/",
       "protocol_completeness": "partial_protocol_transcribed",
-      "reports": []
+      "reports": [],
+      "has_events": true,
+      "has_lineup": true
     },
     {
       "id": "sff-center-2023-r16",
@@ -199,7 +227,9 @@
           "label": "Обзор",
           "url": "https://vestiorel.ru/novosti/109463.html"
         }
-      ]
+      ],
+      "has_events": false,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r17",
@@ -211,7 +241,9 @@
       "kickoff_time": "17:00",
       "protocol_url": "https://uffc.ru/tournaments/games/184421/",
       "protocol_completeness": "partial_protocol_transcribed",
-      "reports": []
+      "reports": [],
+      "has_events": true,
+      "has_lineup": true
     },
     {
       "id": "sff-center-2023-r18",
@@ -222,8 +254,10 @@
       "home": false,
       "kickoff_time": "12:00",
       "protocol_url": "https://uffc.ru/tournaments/games/184427/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r19",
@@ -234,8 +268,10 @@
       "home": true,
       "kickoff_time": "18:00",
       "protocol_url": "https://uffc.ru/tournaments/games/184432/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r21",
@@ -246,8 +282,10 @@
       "home": true,
       "kickoff_time": "18:00",
       "protocol_url": "https://uffc.ru/tournaments/games/184444/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r22",
@@ -259,7 +297,9 @@
       "kickoff_time": "15:00",
       "protocol_url": "https://uffc.ru/tournaments/games/184451/",
       "protocol_completeness": "partial_protocol_transcribed",
-      "reports": []
+      "reports": [],
+      "has_events": true,
+      "has_lineup": true
     },
     {
       "id": "sff-center-2023-r23",
@@ -270,8 +310,10 @@
       "home": true,
       "kickoff_time": "18:30",
       "protocol_url": "https://uffc.ru/tournaments/games/184460/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r24",
@@ -282,8 +324,10 @@
       "home": false,
       "kickoff_time": "15:00",
       "protocol_url": "https://uffc.ru/tournaments/games/184464/",
-      "protocol_completeness": "metadata_only",
-      "reports": []
+      "protocol_completeness": "partial_protocol_transcribed",
+      "reports": [],
+      "has_events": true,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r25",
@@ -295,7 +339,9 @@
       "kickoff_time": "14:00",
       "protocol_url": null,
       "protocol_completeness": "metadata_only",
-      "reports": []
+      "reports": [],
+      "has_events": false,
+      "has_lineup": false
     },
     {
       "id": "sff-center-2023-r26",
@@ -307,7 +353,9 @@
       "kickoff_time": "15:00",
       "protocol_url": "https://uffc.ru/tournaments/games/184477/",
       "protocol_completeness": "partial_protocol_transcribed",
-      "reports": []
+      "reports": [],
+      "has_events": true,
+      "has_lineup": true
     }
   ],
   "cup_matches": [
@@ -412,10 +460,12 @@
     "amateur_final_stage": 5,
     "total_calendar_2023": 34,
     "league_protocol_links": 21,
-    "league_partial_transcriptions": 6,
-    "full_transcriptions": 5
+    "league_partial_transcriptions": 20,
+    "full_transcriptions": 5,
+    "league_event_transcriptions": 20,
+    "league_lineup_transcriptions": 7
   },
-  "caveat": "All 24 league and 5 SFF Cup records are in the archive. Six league matches have partial local protocol transcription; all remaining lineups/events are still pending. 21 of 24 league protocol URLs are available; three remain unresolved. The five RFU amateur-cup protocols are fully transcribed and carry matchday times and RFU reports. Player statistics intentionally use only those five complete protocols until the rest are transcribed.",
+  "caveat": "All 24 league and 5 SFF Cup records are in the archive. 20 of 24 league matches now have partial local event transcription (goals/cards/notes); seven also have lineups, benches and substitutions. Four league matches still lack local event transcription. 21 of 24 direct protocol URLs are available; three remain unresolved. The five RFU amateur-cup protocols are fully transcribed and carry kickoff times and RFU match reports. Player statistics intentionally use only those five complete protocols until the rest are transcribed.",
   "amateur_cup_matches": [
     {
       "id": "rfs-amcup-2023-53253",
