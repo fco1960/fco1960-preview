@@ -117,7 +117,17 @@
     "gf": 4,
     "ga": 0,
     "level": "amateur",
-    "url": "https://www.rfs.ru/match/53253"
+    "url": "https://www.rfs.ru/match/53253",
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "venue": "Национальный футбольный центр, Сочи",
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт РФС",
+        "url": "https://www.rfs.ru/news/219307"
+      }
+    ]
   },
   {
     "id": "rfs-amcup-2023-53261",
@@ -137,7 +147,17 @@
     "gf": 5,
     "ga": 1,
     "level": "amateur",
-    "url": "https://www.rfs.ru/match/53261"
+    "url": "https://www.rfs.ru/match/53261",
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "venue": "Национальный футбольный центр, Сочи",
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт РФС",
+        "url": "https://www.rfs.ru/news/219329"
+      }
+    ]
   },
   {
     "id": "rfs-amcup-2023-53259",
@@ -157,7 +177,17 @@
     "gf": 9,
     "ga": 1,
     "level": "amateur",
-    "url": "https://www.rfs.ru/match/53259"
+    "url": "https://www.rfs.ru/match/53259",
+    "kickoff_time": "11:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "venue": "Национальный футбольный центр, Сочи",
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт РФС",
+        "url": "https://www.rfs.ru/news/219336"
+      }
+    ]
   },
   {
     "id": "rfs-amcup-2023-53256",
@@ -177,7 +207,17 @@
     "gf": 0,
     "ga": 1,
     "level": "amateur",
-    "url": "https://www.rfs.ru/match/53256"
+    "url": "https://www.rfs.ru/match/53256",
+    "kickoff_time": "11:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "venue": "Национальный футбольный центр, Сочи",
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт РФС",
+        "url": "https://www.rfs.ru/news/219356"
+      }
+    ]
   },
   {
     "id": "rfs-amcup-2023-53251",
@@ -197,6 +237,16 @@
     "gf": 1,
     "ga": 1,
     "level": "amateur",
-    "url": "https://www.rfs.ru/match/53251"
+    "url": "https://www.rfs.ru/match/53251",
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "venue": "Национальный футбольный центр, Сочи",
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт РФС",
+        "url": "https://www.rfs.ru/news/219375"
+      }
+    ]
   }
 ]
