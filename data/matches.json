@@ -1032,7 +1032,8 @@
         "detail": "срыв перспективной атаки"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "opponent_id": "rotor-second-team"
   },
   {
     "id": "fnl-49637-2026-05-01",
@@ -2776,7 +2777,8 @@
         "team": "opponent",
         "detail": "Неспортивное поведение"
       }
-    ]
+    ],
+    "opponent_id": "rotor-second-team"
   },
   {
     "id": "fnl-49753-2026-08-22",
@@ -8368,7 +8370,8 @@
         "detail": "неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "opponent_id": "rotor-second-team"
   },
   {
     "id": "fnl-unknown-2025-2025-05-24",
@@ -9953,7 +9956,8 @@
         "team": "orel",
         "score": "1:2"
       }
-    ]
+    ],
+    "opponent_id": "rotor-second-team"
   },
   {
     "id": "fnl-unknown-2025-2025-09-13",
@@ -14874,7 +14878,8 @@
       }
     ],
     "captain": "Артем Лукша",
-    "opponent_captain": "Дмитрий Пономарчук"
+    "opponent_captain": "Дмитрий Пономарчук",
+    "opponent_id": "rotor-second-team"
   },
   {
     "id": "sff-center-2023-r12",
@@ -17412,7 +17417,8 @@
         "name": "Андрей Николаевич Комаров",
         "city": "Волгоград"
       }
-    ]
+    ],
+    "opponent_id": "rotor-second-team"
   },
   {
     "id": "sff-center-2023-r25",

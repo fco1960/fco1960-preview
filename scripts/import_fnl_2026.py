@@ -146,16 +146,22 @@ def norm_name(value):
 
 # «Родина-М» was renamed «Родина-3» before the 2026 season.
 # Keep match-day names verbatim while linking both names to one opponent identity.
-OPPONENT_IDS = {"родинам": "rodina-third-team", "родина3": "rodina-third-team"}
+OPPONENT_IDS = {"родинам": "rodina-third-team", "родина3": "rodina-third-team", "ротор2": "rotor-second-team"}
 
-def opponent_identity(value):
+def opponent_identity(value, match_date=None):
     key = norm_name(value)
+    if key == "роторм":
+        return "rotor-second-team" if str(match_date or "2024-12-31") < "2025-01-01" else "rotor-m-youth"
     return OPPONENT_IDS.get(key, key)
 
 def historical_opponent_name(value, match_date):
-    identity = opponent_identity(value)
+    identity = opponent_identity(value, match_date)
     if identity == "rodina-third-team":
         return "Родина-М" if str(match_date) < "2026-01-01" else "Родина-3"
+    if identity == "rotor-second-team":
+        return "Ротор-М" if str(match_date) < "2025-01-01" else "Ротор-2"
+    if identity == "rotor-m-youth":
+        return "Ротор-М"
     return norm(value)
 
 def player_ref(name, number, players):
@@ -465,7 +471,7 @@ def main():
                 raise ValueError("В протоколе не хватает обязательных полей матча")
             match_url = f"https://fnl.pro/leon-b/matches/{game_id}"
             mid = f'fnl-{slug(p["opponent"])}-{season}-{p["date"]}'
-            old = next((m for m in current if str(m.get("season")) == str(season) and m.get("date") == p["date"] and opponent_identity(m.get("opponent")) == opponent_identity(p["opponent"])), None)
+            old = next((m for m in current if str(m.get("season")) == str(season) and m.get("date") == p["date"] and opponent_identity(m.get("opponent"), m.get("date")) == opponent_identity(p["opponent"], p.get("date"))), None)
             record = dict(old or {})
             record.update({
                 "id": old.get("id") if old else mid,
