@@ -72,4 +72,7 @@ assert (ROOT / "matches.html").exists()
 assert (ROOT / "records.html").exists()
 cups_page = (ROOT / "cups.html").read_text(encoding="utf-8")
 assert all(m["id"] in cups_page for m in cups), "Cup page is missing a local match link"
+assert "Broke Boys — Орёл</b><small>Путь регионов · Раунд 1 · 1 750 зрителей" in cups_page, "2025 Russian Cup attendance on the cup page must match the protocol (1,750)"
+assert "Авангард</b><small>Путь регионов · Раунд 2 · 5 759 зрителей · номинальный хозяин — «Авангард», матч в Орле" in cups_page, "Avangard legal and actual host distinction is missing"
+assert all(m.get("venue_type") == "neutral" for m in neutral_amateur_cup), "Neutral fixtures must remain explicitly neutral"
 print(f"OK: {len(matches)} total matches, {len(cups)} cup matches, {len(rodina_matches)} Rodina alias matches.")
