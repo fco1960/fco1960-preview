@@ -8,16 +8,19 @@ opponents = json.loads((ROOT / "data/opponents.json").read_text(encoding="utf-8"
 ids = [m.get("id") for m in matches]
 assert len(ids) == len(set(ids)), "Duplicate match IDs"
 cups = [m for m in matches if m.get("competition_type") == "cup"]
-assert len(cups) == 10, f"Expected 10 cup matches, got {len(cups)}"
+assert len(cups) == 15, f"Expected 15 cup matches, got {len(cups)}"
 assert len([m for m in cups if m.get("competition_season") == "2024/2025"]) == 3
 assert len([m for m in cups if m.get("competition_season") == "2025/2026"]) == 1
 assert len([m for m in cups if m.get("competition_season") == "2026/2027"]) == 1
-assert len([m for m in cups if m.get("competition_season") == "2023"]) == 5
+assert len([m for m in cups if m.get("competition_season") == "2023"]) == 10
+assert len([m for m in cups if m.get("tournament") == "Кубок среди любительских команд 2023"]) == 5
+assert len([m for m in cups if m.get("tournament") == "Кубок СФФ «Центр» 2023"]) == 5
 for match in cups:
     for key in ("date", "opponent", "gf", "ga", "source", "protocol_url", "detail", "stage"):
         assert match.get(key) not in (None, ""), f"{match.get('id')} missing {key}"
     assert match.get("status") == "played"
-    assert match.get("protocol_url", "").startswith("https://www.rfs.ru/")
+    if match.get("tournament") != "Кубок СФФ «Центр» 2023":
+        assert match.get("protocol_url", "").startswith("https://www.rfs.ru/")
 audit = json.loads((ROOT / "data/cup-protocol-audit.json").read_text(encoding="utf-8"))
 audit_ids = {x["id"] for x in audit["matches"]}
 assert audit_ids == {m["id"] for m in cups}, "Protocol audit does not cover all cup matches"
