@@ -124,3 +124,33 @@ assert "Авангард — Орёл</b><small>Путь регионов · Р�
 assert "Финал · домашний матч «Орла» · 9 150 зрителей" in cups_page, "2023 SFF Cup final must be identified as an Orel home match"
 assert all(m.get("venue_type") == "neutral" for m in neutral_amateur_cup), "Neutral fixtures must remain explicitly neutral"
 print(f"OK: {len(matches)} total matches, {len(cups)} cup matches, {len(rodina_matches)} Rodina alias matches.")
+
+# Explicit 2023 source-coverage audit: keep unresolved gaps visible in CI.
+control_audit = json.loads((ROOT / "data/sff-center-2023-control-audit.json").read_text(encoding="utf-8"))
+season_2023 = [m for m in matches if str(m.get("season")) == "2023"]
+assert control_audit.get("total_matches") == 34 and len(season_2023) == 34, "2023 control audit must cover all 34 matches"
+audit_groups = {
+    "league": [m for m in season_2023 if m.get("tournament") == "Первенство СФФ «Центр» 2023"],
+    "sff_cup": [m for m in season_2023 if m.get("tournament") == "Кубок СФФ «Центр» 2023"],
+    "amateur_final_stage": [m for m in season_2023 if m.get("tournament") == "Кубок среди любительских команд 2023"],
+}
+audit_checks = {
+    "protocol_url": lambda m: bool(m.get("protocol_url")),
+    "attendance": lambda m: m.get("attendance") is not None,
+    "starting_xi": lambda m: isinstance(m.get("lineup"), list) and len(m["lineup"]) == 11,
+    "bench": lambda m: isinstance(m.get("bench"), list),
+    "substitutions": lambda m: isinstance(m.get("subs"), list),
+    "referee": lambda m: bool(m.get("referee")),
+    "events": lambda m: isinstance(m.get("events"), list) and bool(m["events"]),
+    "kickoff_time": lambda m: bool(m.get("kickoff_time")),
+    "stadium": lambda m: bool(m.get("stadium")),
+}
+for group_key, group_matches in audit_groups.items():
+    group_audit = control_audit["groups"][group_key]
+    assert group_audit["total"] == len(group_matches), f"2023 audit group size mismatch: {group_key}"
+    for field, predicate in audit_checks.items():
+        actual = sum(1 for match in group_matches if predicate(match))
+        missing = sorted(match["id"] for match in group_matches if not predicate(match))
+        assert group_audit["coverage"][field] == actual, f"2023 {group_key} {field} coverage count mismatch"
+        assert sorted(group_audit["missing"][field]) == missing, f"2023 {group_key} {field} missing-ID list mismatch"
+assert control_audit.get("status") == "open_primary_source_gaps", "Do not mark 2023 complete while primary-source gaps remain"
