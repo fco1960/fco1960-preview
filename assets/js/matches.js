@@ -15,7 +15,9 @@
   function team(name,m,all){return '<div class="match-card-team">'+logo(name,m,all)+'<b>'+safe(name)+'</b></div>';}
   function card(m,all,featured){
     var homeName=m.home_team||"Орёл",t=m.home?[homeName,m.opponent]:[m.opponent,homeName];
-    return '<a class="match-card'+(featured?' match-card-featured':'')+'" href="'+safe(m.detail||m.url||"#")+'"><div class="match-card-top"><div class="match-card-meta">'+safe(tournament(m.tournament))+' · '+safe(m.stage||"")+'</div><time class="match-card-date">'+fmtDate(m.date)+'<small>'+weekday(m.date)+'</small></time></div><div class="match-card-score">'+team(t[0],m,all)+'<strong>'+score(m)+'</strong>'+team(t[1],m,all)+'</div></a>';
+    var venueTag=m.venue_type==="neutral"?' · НЕЙТРАЛЬНОЕ ПОЛЕ':(m.nominal_home_team?' · НОМИНАЛЬНЫЙ ХОЗЯИН: '+safe(m.nominal_home_team):'');
+    var attendanceTag=m.attendance!=null?' · '+safe(m.attendance_label||Number(m.attendance).toLocaleString("ru-RU"))+' зрителей':'';
+    return '<a class="match-card'+(featured?' match-card-featured':'')+'" href="'+safe(m.detail||m.url||"#")+'"><div class="match-card-top"><div class="match-card-meta">'+safe(tournament(m.tournament))+' · '+safe(m.stage||"")+venueTag+attendanceTag+'</div><time class="match-card-date">'+fmtDate(m.date)+'<small>'+weekday(m.date)+(m.kickoff_time?' · '+safe(m.kickoff_time):'')+'</small></time></div><div class="match-card-score">'+team(t[0],m,all)+'<strong>'+score(m)+'</strong>'+team(t[1],m,all)+'</div></a>';
   }
   function quickProtocol(m){
     var events=(m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal","red"].indexOf(e.type)>=0;}).sort(function(a,b){return parseInt(a.minute,10)-parseInt(b.minute,10);});
@@ -24,11 +26,38 @@
     return '<div class="match-card-quick">'+events.map(function(e){var red=e.type==="red";return '<span class="'+(red?"quick-red":"")+'"><time>'+safe(e.minute)+'′</time>'+(red?'<img class="event-icon" src="./assets/icons1/yellow-red-card.svg" alt="">':'<img class="event-icon" src="./assets/icons1/goal.png" alt="">')+' '+safe(names[e.player]||e.player)+(red?" · удаление":" · гол")+'</span>';}).join("")+'</div>';
   }
   fetch("./data/matches.json").then(function(r){if(!r.ok)throw Error("matches.json");return r.json();}).then(function(data){
-    var sorted=data.slice().sort(function(a,b){return b.date.localeCompare(a.date);});
+    var sorted=data.slice().sort(function(a,b){var d=b.date.localeCompare(a.date);if(d)return d;return String(b.kickoff_time||"").localeCompare(String(a.kickoff_time||""));});
     var root=document.querySelector("[data-match-list]");
-    if(root)root.innerHTML=sorted.map(function(m,i){return card(m,data,i===0);}).join("");
+    if(root){
+      var weekdayFilter=document.querySelector("[data-match-weekday]"),timeFilter=document.querySelector("[data-match-time]"),resetFilter=document.querySelector("[data-match-reset]"),countLabel=document.querySelector("[data-match-count]");
+      function filteredRows(){
+        var day=weekdayFilter?weekdayFilter.value:"all",time=timeFilter?timeFilter.value:"all";
+        return sorted.filter(function(m){
+          var n=new Date(m.date+"T12:00:00").getDay();
+          if(day==="weekdays"&&(n===0||n===6))return false;
+          if(day==="weekend"&&n!==0&&n!==6)return false;
+          if(day!=="all"&&day!=="weekdays"&&day!=="weekend"&&String(n)!==day)return false;
+          var has=!!m.kickoff_time,mins=has?Number(m.kickoff_time.split(":")[0])*60+Number(m.kickoff_time.split(":")[1]||0):null;
+          if(time==="unknown"&&has)return false;
+          if(time!=="all"&&time!=="unknown"&&!has)return false;
+          if(time==="morning"&&mins>=720)return false;
+          if(time==="day"&&(mins<720||mins>=1080))return false;
+          if(time==="evening"&&mins<1080)return false;
+          return true;
+        });
+      }
+      function renderList(){
+        var rows=filteredRows();
+        root.innerHTML=rows.map(function(m,i){return card(m,data,i===0);}).join("")||'<p class="data-empty">По выбранным условиям матчей не найдено.</p>';
+        if(countLabel)countLabel.textContent="Показано "+rows.length+" из "+sorted.length;
+      }
+      if(weekdayFilter)weekdayFilter.addEventListener("change",renderList);
+      if(timeFilter)timeFilter.addEventListener("change",renderList);
+      if(resetFilter)resetFilter.addEventListener("click",function(){if(weekdayFilter)weekdayFilter.value="all";if(timeFilter)timeFilter.value="all";renderList();});
+      renderList();
+    }
     var seasonRoot=document.querySelector("[data-season-matches]");
-    if(seasonRoot){var year=seasonRoot.getAttribute("data-season")||"2026",rows=sorted.filter(function(m){return String(m.season)===year&&m.status==="played";}),league=rows.filter(function(m){return m.competition_type!=="cup";}),cups=rows.filter(function(m){return m.competition_type==="cup";});function record(items){var w=0,d=0,l=0,gf=0,ga=0;items.forEach(function(m){gf+=Number(m.gf||0);ga+=Number(m.ga||0);if(m.gf>m.ga)w++;else if(m.gf===m.ga)d++;else l++;});return {played:items.length,w:w,d:d,l:l,gf:gf,ga:ga};}function chips(r){return [[r.played,"Матчей"],[r.w,"Побед"],[r.d,"Ничьих"],[r.l,"Поражений"],[r.gf,"Забито"],[r.ga,"Пропущено"]].map(function(x){return '<div class="stat-chip"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>';}).join("");}var total=record(rows),sum=seasonRoot.querySelector("[data-season-summary]");if(sum)sum.innerHTML='<h2>Общий итог сезона</h2><div class="stats-strip">'+chips(total)+'</div>';var leagueRoot=seasonRoot.querySelector('[data-season-competition="championship"]'),cupRoot=seasonRoot.querySelector('[data-season-competition="cup"]');if(leagueRoot)leagueRoot.innerHTML=league.map(function(m){return card(m,data,false);}).join("")||"<p>Матчи чемпионата пока не внесены.</p>";if(cupRoot)cupRoot.innerHTML=cups.map(function(m){return card(m,data,false);}).join("")||"<p>Кубковые матчи сезона пока не внесены.</p>";var count=document.getElementById("season-match-count");if(count)count.textContent="В сезоне: "+total.played+" матчей · чемпионат: "+league.length+" · кубки: "+cups.length+". Победы — "+total.w+", ничьи — "+total.d+", поражения — "+total.l+", мячи — "+total.gf+":"+total.ga+".";}
+    if(seasonRoot){var year=seasonRoot.getAttribute("data-season")||"2026",rows=sorted.filter(function(m){return String(m.season)===year&&m.status==="played";}),league=rows.filter(function(m){return m.competition_type!=="cup";}),cups=rows.filter(function(m){return m.competition_type==="cup";});function venueClass(m){if(m.venue_type==="neutral")return "neutral";if(m.venue_type==="home"||m.venue_type==="away")return m.venue_type;return m.home?"home":"away";}function record(items){var w=0,d=0,l=0,gf=0,ga=0,home=0,away=0,neutral=0;items.forEach(function(m){gf+=Number(m.gf||0);ga+=Number(m.ga||0);var venue=venueClass(m);if(venue==="neutral")neutral++;else if(venue==="home")home++;else away++;if(m.gf>m.ga)w++;else if(m.gf===m.ga)d++;else l++;});return {played:items.length,w:w,d:d,l:l,gf:gf,ga:ga,home:home,away:away,neutral:neutral};}function chips(r){return [[r.played,"Матчей"],[r.home,"Дома"],[r.away,"В гостях"],[r.neutral,"На нейтральном поле"],[r.w,"Побед"],[r.d,"Ничьих"],[r.l,"Поражений"],[r.gf,"Забито"],[r.ga,"Пропущено"]].map(function(x){return '<div class="stat-chip"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>';}).join("");}var total=record(rows),sum=seasonRoot.querySelector("[data-season-summary]");if(sum)sum.innerHTML='<h2>Общий итог сезона</h2><div class="stats-strip">'+chips(total)+'</div>';var leagueRoot=seasonRoot.querySelector('[data-season-competition="championship"]'),cupRoot=seasonRoot.querySelector('[data-season-competition="cup"]');if(leagueRoot)leagueRoot.innerHTML=league.map(function(m){return card(m,data,false);}).join("")||"<p>Матчи чемпионата пока не внесены.</p>";if(cupRoot)cupRoot.innerHTML=cups.map(function(m){return card(m,data,false);}).join("")||"<p>Кубковые матчи сезона пока не внесены.</p>";var count=document.getElementById("season-match-count");if(count)count.textContent="В сезоне: "+total.played+" матчей · чемпионат: "+league.length+" · кубки: "+cups.length+". Победы — "+total.w+", ничьи — "+total.d+", поражения — "+total.l+", мячи — "+total.gf+":"+total.ga+".";}
     var last=document.querySelector("[data-last-match]");
     if(last&&sorted.length){var m=sorted[0],homeName=m.home_team||"Орёл",t=m.home?[homeName,m.opponent]:[m.opponent,homeName];last.href=m.detail||m.url;last.innerHTML='<small>ПОСЛЕДНИЙ МАТЧ · '+fmtDate(m.date)+'</small><div class="last-match-teams">'+team(t[0],m,data)+'<b class="last-match-result">'+score(m)+'</b>'+team(t[1],m,data)+'</div><em>'+safe(m.tournament)+' · '+safe(m.stage)+'</em>'+quickProtocol(m)+'<span class="match-card-foot">Открыть матчевый центр →</span>';}
     var s=document.querySelector("[data-stats]");

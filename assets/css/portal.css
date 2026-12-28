@@ -882,6 +882,8 @@
  }
  .match-page .player-shield .change-arrow .event-icon{width:17px!important;height:17px!important}
 }
+.match-page .venue-status{display:block;color:#a6c8b0;font-size:.68rem;font-weight:800;letter-spacing:.08em;margin-top:5px;text-transform:uppercase;line-height:1.5}
+.match-page .venue-status{display:block;color:#a6c8b0;font-size:.68rem;font-weight:800;letter-spacing:.08em;margin-top:5px;text-transform:uppercase;line-height:1.5}
 .match-page .attendance-count{color:#87918a;font-weight:500;opacity:.82;font-size:.92em;margin-left:3px}
 .match-page .match-official .official-item:first-child b{
  font-weight:800;text-transform:uppercase;letter-spacing:.025em
@@ -1914,3 +1916,29 @@
 
 /* Индивидуальный масштаб эмблем соперников: учитываем прозрачные поля исходных PNG. */
 .match-crest[src*="rodina3.png"],.opponent-crest[src*="rodina3.png"]{transform:scale(1.28);transform-origin:center}
+
+/* Match resources: official protocol and editorial/video reviews */
+.match-resources{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin-top:9px}
+.match-resources a{display:inline-flex;align-items:center;gap:5px;padding:6px 9px;border:1px solid #ffffff38;border-radius:999px;color:#d7f1de;text-decoration:none;font-size:.62rem;font-weight:900;letter-spacing:.08em;background:#062b1a66}
+.match-resources a:hover{background:#ffffff18;border-color:#b9efc9}
+.score-date-extra{margin-top:5px;color:#c5dfcc;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:capitalize}
+.match-card-date small{display:block;margin-top:4px;color:#b9efc9;font-size:.67rem;font-weight:800;text-transform:capitalize}
+
+.match-filters{display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin:18px 0 14px;padding:14px;border:1px solid #e4ebe5;border-radius:14px;background:#f8faf8}
+.match-filters label{display:grid;gap:5px;font-size:12px;font-weight:700;color:#526257}
+.match-filters select{min-width:150px;padding:9px 30px 9px 10px;border:1px solid #d7e1d9;border-radius:8px;background:#fff;color:#173222;font:inherit}
+.filter-reset{padding:9px 12px;border:1px solid #cad7cd;border-radius:8px;background:#fff;color:#24432f;font:inherit;cursor:pointer}
+.filter-count{margin-left:auto;font-size:12px;color:#68786c}
+@media(max-width:560px){.match-filters{align-items:stretch}.match-filters label{width:100%}.match-filters select{width:100%}.filter-count{margin-left:0}}
+
+
+/* Expandable disciplinary footnote, using the same interaction pattern as the МФ marker */
+.match-page .disciplinary-marker{margin:8px 0 12px;color:#276b42;font-size:.72rem!important;letter-spacing:.07em}
+.match-page .disciplinary-marker .disciplinary-tip{width:360px;max-width:min(88vw,360px);max-height:70vh;overflow:auto;white-space:normal;cursor:auto}
+.match-page .disciplinary-marker:focus-within .disciplinary-tip{display:block}
+.match-page .disciplinary-tip b{display:block;margin:0 0 5px;color:#173b29;font-size:.76rem}
+.match-page .disciplinary-tip p{margin:5px 0 9px;color:#526357;font-size:.72rem;line-height:1.45}
+.match-page .disciplinary-tip ol,.match-page .disciplinary-tip ul{margin:5px 0 10px;padding-left:19px}
+.match-page .disciplinary-tip li{margin:0 0 8px;color:#526357;font-size:.7rem;line-height:1.4}
+.match-page .disciplinary-tip a{color:#176b3a;font-weight:800;text-decoration:underline}
+.match-page .disciplinary-tip .disciplinary-caveat{padding-top:8px;border-top:1px solid #e4ece5;font-weight:700}

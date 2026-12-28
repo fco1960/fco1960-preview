@@ -10,4 +10,7 @@ for year in (2023, 2024, 2025, 2026):
     expected = sorted(m["id"] for m in matches if str(m.get("season")) == str(year))
     actual = sorted(stats.get("matches_in_archive", []))
     assert actual == expected, f"{year}: stats refs {len(actual)} != archive matches {len(expected)}"
-    print(f"OK {year}: {len(actual)} match references")
+    if year == 2023:
+        transcribed = sorted(m["id"] for m in matches if str(m.get("season")) == str(year) and (m.get("protocol_completeness") == "official_full_protocol_transcribed" or m.get("local_detail_status") == "transcribed_from_official_protocol"))
+        assert sorted(stats.get("matches_used_for_player_stats", [])) == transcribed, "2023: player stats must use only fully transcribed protocols"
+    print(f"OK {year}: {len(actual)} archived match references")

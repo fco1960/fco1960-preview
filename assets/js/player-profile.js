@@ -55,21 +55,22 @@ Promise.all([
  ['assists','goalActions','penaltiesWon'].forEach(k=>{const vals=players.map(x=>eventTotals[x.id][k]);players.forEach(x=>eventTotals[x.id].ranks[k]=1+vals.filter(v=>v>eventTotals[x.id][k]).length);});
  const s=Object.assign({},stats[id]||{},eventTotals[id]||{});s.ranks=Object.assign({},stats[id]?.ranks||{},eventTotals[id]?.ranks||{});
  if(!p){root.innerHTML='<div class="eyebrow">ОНТВФ · ПРОФИЛЬ ИГРОКА</div><h1>Игрок не найден</h1><a class="text-link" href="./matches.html">← К матчам</a>';return;}
+ const isArchived=p.active===false,matchNames=new Set([p.id,p.name,...(p.aliases||[])]),isPlayer=value=>matchNames.has(value);
  const isKeeper=p.position==="Вратарь";
  const mfy=p.birthdate&&Number(p.birthdate.slice(0,4))>=season-22;
- const mine=games.filter(m=>(m.lineup||[]).includes(p.id)||(m.subs||[]).some(x=>x.team!=='opponent'&&(x.player_in===p.id||x.player_out===p.id))||(m.events||[]).some(e=>(e.team||'orel')!=='opponent'&&(e.player===p.id||e.assist===p.id||e.earned_by===p.id))).sort((a,b)=>b.date.localeCompare(a.date));
+ const mine=games.filter(m=>(m.lineup||[]).some(isPlayer)||(m.bench||[]).some(isPlayer)||(m.subs||[]).some(x=>x.team!=='opponent'&&(isPlayer(x.player_in)||isPlayer(x.player_out)))||(m.events||[]).some(e=>(e.team||'orel')!=='opponent'&&(isPlayer(e.player)||isPlayer(e.assist)||isPlayer(e.earned_by)))).sort((a,b)=>b.date.localeCompare(a.date));
  const career={squad:0,appearances:0,starts:0,subApps:0,goals:0,assists:0,yellow:0,secondYellow:0,directRed:0,redCards:0,ownGoals:0,penaltiesWon:0,minutes:0};
  const minuteNumber=v=>{const z=String(v??"0").match(/^(\d+)(?:\+(\d*))?/);return z?Number(z[1])+Number(z[2]||0):0;};
  games.forEach(m=>{
   const ownSubs=(m.subs||[]).filter(x=>(x.team||"orel")==="orel");
   const careerEvents=m.events||[];
   const starters=new Set(m.lineup||[]);
-  const listed=new Set([...(m.lineup||[]),...(m.bench||[])]);ownSubs.forEach(x=>{if(x.player_in)listed.add(x.player_in);if(x.player_out)listed.add(x.player_out);});if(listed.has(p.id))career.squad++;
+  const listed=new Set([...(m.lineup||[]),...(m.bench||[])]);ownSubs.forEach(x=>{if(x.player_in)listed.add(x.player_in);if(x.player_out)listed.add(x.player_out);});if([...matchNames].some(name=>listed.has(name)))career.squad++;
   const played=new Set(starters);
   ownSubs.forEach(x=>{if(x.player_in)played.add(x.player_in);});
   careerEvents.forEach(e=>{if((e.team||"orel")==="orel"){if(e.player)played.add(e.player);if(e.assist)played.add(e.assist);if(e.earned_by)played.add(e.earned_by);}});
   played.forEach(pid=>{
-   if(pid!==p.id)return;
+   if(!isPlayer(pid))return;
    career.appearances++;
    const started=starters.has(pid);if(started)career.starts++;else career.subApps++;
    const ins=ownSubs.filter(x=>x.player_in===pid).map(x=>minuteNumber(x.minute));
@@ -82,15 +83,15 @@ Promise.all([
   });
   careerEvents.forEach(e=>{
    if((e.team||"orel")!=="orel")return;
-   if(e.player===p.id){
+   if(isPlayer(e.player)){
     if(e.type==="goal"||e.type==="penalty_goal")career.goals++;
     else if(e.type==="own_goal")career.ownGoals++;
     else if(e.type==="yellow")career.yellow++;
     else if(e.type==="second_yellow")career.secondYellow++;
     else if(e.type==="red")career.directRed++;
    }
-   if(e.assist===p.id)career.assists++;
-   if(e.earned_by===p.id)career.penaltiesWon++;
+   if(isPlayer(e.assist))career.assists++;
+   if(isPlayer(e.earned_by))career.penaltiesWon++;
   });
  });
  career.goalActions=career.goals+career.assists;
@@ -102,7 +103,7 @@ Promise.all([
  function tileKeeper(value,label){return '<div class="profile-stat-tile"><b>'+value+'</b><span>'+label+'</span></div>';}
 
  const academy=p.academy?'<span class="profile-academy-logo" title="Академия им. Ю.П. Сёмина">АФС</span>':'';
- const mf=mfy?'<span class="profile-mf" tabindex="0" aria-label="МФ — молодой футболист">МФ<span class="profile-mark-tip"><b>Молодой футболист</b><br>Игрок, которому в год турнира исполняется не более 22 лет и который имеет право выступать за сборные России. В сезоне '+season+' — футболист не старше '+(season-22)+' года рождения.</span></span>':'';
+ const mf=!isArchived&&mfy?'<span class="profile-mf" tabindex="0" aria-label="МФ — молодой футболист">МФ<span class="profile-mark-tip"><b>Молодой футболист</b><br>Игрок, которому в год турнира исполняется не более 22 лет и который имеет право выступать за сборные России. В сезоне '+season+' — футболист не старше '+(season-22)+' года рождения.</span></span>':'';
  const keeperSeason= isKeeper?keeperStats(games.filter(m=>String(m.season)===String(season)),p.id,players):null;
  const keeperSeasonMarkup=isKeeper?'<div class="profile-stat-grid">'+tileKeeper(keeperSeason.appearances,'Матчи')+tileKeeper(keeperSeason.goalsConceded,'Пропущено')+tileKeeper(keeperSeason.cleanSheets,'Сухие матчи')+tileKeeper(keeperSeason.appearances?(keeperSeason.goalsConceded/keeperSeason.appearances).toFixed(2).replace(".",","):"—","Пропущено за матч")+'</div><div class="profile-mini-stats">'+mini(s,"goals","Голы")+mini(s,"assists","Ассисты")+mini(s,"starts","Матчи в старте")+mini(s,"minutes","Минуты")+'</div><p class="profile-footnote">Если в матче была замена вратаря, пропущенные распределяются по минутам голов. При неполной хронологии голов статистика пропущенных за такой матч не приписывается наугад. Неполных матчей: '+keeperSeason.incompleteMatches+'.</p>':"";
 const reds=mini(s,'redCards','Красные',s.appearances,compact(s.appearances?s.redCards/s.appearances:0)+'/матч · 2Ж '+compact(s.secondYellow)+' · ПР '+compact(s.directRed)+(s.ranks?.redCards?' · #'+s.ranks.redCards:''));
@@ -115,14 +116,13 @@ const reds=mini(s,'redCards','Красные',s.appearances,compact(s.appearance
  '</div>';
  root.innerHTML='<div class="eyebrow">ОНТВФ · ПРОФИЛЬ ИГРОКА</div>'+
  '<section class="player-profile-hero"><div class="player-number"><span>'+esc(p.number??'—')+'</span></div><div class="player-profile-name"><div class="player-name-line"><span class="player-name-stack"><span>'+esc(p.first_name).toLocaleUpperCase('ru-RU')+'</span><h1>'+esc(p.last_name).toLocaleUpperCase('ru-RU')+'</h1></span><span class="player-badges">'+mf+academy+'</span></div><small>'+esc(p.position||'Позиция уточняется')+'</small>'+(p.status?'<small class="player-status">'+esc(p.status)+'</small>':'')+'</div><img src="'+esc(p.photo)+'" alt="'+esc(p.name)+'" onerror="this.style.display=\'none\'"></section>'+
- '<div class="section-head profile-stat-heading"><div><small>SEASON '+season+'</small><h2>Статистика сезона</h2></div><span class="profile-team-rank">МЕСТО В КОМАНДЕ</span></div>'+
- (isKeeper?keeperSeasonMarkup:'<div class="profile-stat-grid">'+mainTile(s,'appearances','Матчи',null)+mainTile(s,'starts','В старте')+mainTile(s,'goals','Голы')+mainTile(s,'assists','Ассисты')+mainTile(s,'yellow','Жёлтые')+'</div>'+extras)+
- careerMarkup+'<section class="profile-section"><div class="section-head"><div><h2>Данные игрока</h2></div></div><div class="profile-bio"><span class="birthdate-line">Дата рождения <b>'+esc(fmtDate(p.birthdate))+' <span class="profile-age" id="player-age">('+ageText(p.birthdate)+')</span></b></span><span>Рост <b>'+(p.height?esc(p.height)+' см':'—')+'</b></span><span>Вес <b>'+(p.weight?esc(p.weight)+' кг':'—')+'</b></span></div></section>'+
+ (isArchived?'':'<div class="section-head profile-stat-heading"><div><small>SEASON '+season+'</small><h2>Статистика сезона</h2></div><span class="profile-team-rank">МЕСТО В КОМАНДЕ</span></div>'+(isKeeper?keeperSeasonMarkup:'<div class="profile-stat-grid">'+mainTile(s,'appearances','Матчи',null)+mainTile(s,'starts','В старте')+mainTile(s,'goals','Голы')+mainTile(s,'assists','Ассисты')+mainTile(s,'yellow','Жёлтые')+'</div>'+extras))+
+ careerMarkup+'<section class="profile-section"><div class="section-head"><div><h2>Данные игрока</h2></div></div><div class="profile-bio"><span class="birthdate-line">Дата рождения <b>'+esc(fmtDate(p.birthdate))+' <span class="profile-age" id="player-age">('+ageText(p.birthdate)+')</span></b></span>'+(isArchived?'<span>В «Орле» <b>с '+esc(fmtDate(p.joined))+' по '+esc(fmtDate(p.left))+'</b></span>':'<span>Рост <b>'+(p.height?esc(p.height)+' см':'—')+'</b></span><span>Вес <b>'+(p.weight?esc(p.weight)+' кг':'—')+'</b></span>')+'</div></section>'+
  '<section class="profile-section"><div class="section-head"><div><small>RECENT FORM</small><h2>Последние матчи</h2></div></div><div class="profile-matches">'+mine.slice(0,5).map(row).join('')+'</div></section>'+
  '<details class="profile-expand"><summary>Все матчи, в которых выходил на поле</summary><div class="profile-expand-content"><div class="profile-matches">'+mine.map(row).join('')+'</div></div></details>'+
- '<p class="profile-footnote">Среднее указано на один матч с участием игрока. # — место среди игроков «Орла» по соответствующему показателю; одинаковые значения занимают одно место. Статистика и места рассчитываются по оцифрованным матчам сезона '+season+' и обновляются вместе с архивом.</p><a class="text-link" href="./matches.html">← К матчам</a>';
+ (isArchived?'':'<p class="profile-footnote">Среднее указано на один матч с участием игрока. # — место среди игроков «Орла» по соответствующему показателю; одинаковые значения занимают одно место. Статистика и места рассчитываются по оцифрованным матчам сезона '+season+' и обновляются вместе с архивом.</p>')+'<a class="text-link" href="./matches.html">← К матчам</a>';
  const alignNumber=()=>{const num=root.querySelector('.player-number'),name=root.querySelector('.player-name-stack');if(num&&name){const h=name.getBoundingClientRect().height;num.style.setProperty('height',h+'px','important');num.style.setProperty('min-height','0','important');num.style.display='flex';num.style.alignItems='center';num.style.justifyContent='center';}};requestAnimationFrame(alignNumber);window.addEventListener('resize',alignNumber);
  setInterval(()=>{const el=document.getElementById('player-age');if(el)el.textContent='('+ageText(p.birthdate)+')';},60000);
- function row(m){const score=m.home?m.gf+' : '+m.ga:m.ga+' : '+m.gf,op=m.home?m.opponent+' (дома)':m.opponent+' (в гостях)';return '<a class="profile-match-row" href="'+esc(m.detail||'#')+'"><time>'+fmtDate(m.date)+'</time><span><b>'+esc(op)+'</b><small>'+esc(m.tournament||'')+' · '+esc(m.stage||'')+'</small></span><strong>'+score+'</strong></a>';}
+ function row(m){const score=m.home?m.gf+' : '+m.ga:m.ga+' : '+m.gf,venue=m.venue_type==='neutral'?'нейтральное поле':(m.venue_type==='home'?'дома':(m.venue_type==='away'?'в гостях':(m.home?'дома':'в гостях'))),op=m.opponent+' ('+venue+')';return '<a class="profile-match-row" href="'+esc(m.detail||'#')+'"><time>'+fmtDate(m.date)+'</time><span><b>'+esc(op)+'</b><small>'+esc(m.tournament||'')+' · '+esc(m.stage||'')+'</small></span><strong>'+score+'</strong></a>';}
 }).catch(()=>{root.innerHTML='<h1>Не удалось загрузить карточку</h1><a href="./matches.html">Вернуться к матчам</a>';});
 })();

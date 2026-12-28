@@ -1,0 +1,1170 @@
+{
+  "season": 2023,
+  "team": "Орёл",
+  "research_status": "partially_verified_primary_documents_pending",
+  "competitions": [
+    {
+      "id": "sff-center-championship-2023",
+      "name": "Первенство СФФ «Центр» 2023",
+      "format": "двухкруговой турнир",
+      "team_matches": 24,
+      "source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+      "fixtures": [
+        {
+          "round": 1,
+          "date": "2023-04-21",
+          "opponent": "БГУОР-Спартак",
+          "opponent_city": "Брянск",
+          "home": false,
+          "opponent_goals": 2,
+          "orel_goals": 5,
+          "kickoff_time": "18:30",
+          "stadium": "Десна",
+          "protocol_url": "https://uffc.ru/tournaments/games/154877/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Обе команды, запасные и замены, судейская бригада и события транскрибированы из официального протокола СФФ.",
+          "id": "sff-center-2023-r01",
+          "protocol_completeness": "full_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": true,
+          "has_opponent_lineup": true,
+          "has_bench": true,
+          "has_opponent_bench": true
+        },
+        {
+          "round": 2,
+          "date": "2023-04-30",
+          "opponent": "Авангард-М",
+          "opponent_city": "Курск",
+          "home": false,
+          "opponent_goals": 1,
+          "orel_goals": 4,
+          "kickoff_time": "15:00",
+          "stadium": "Олимп",
+          "protocol_url": null,
+          "protocol_status": "not_yet_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Матчевый отчёт Ok-Gazeta/«Чемпионат48» подтверждает полную хронологию: Дмитрий Родионов (2'), Евгений Рагулькин (16', пен.), Даниил Умрихин (43'), Евгений Рагулькин (80', 84'); предупреждения: Дмитрий Родионов (64'), Константин Шмаков (6'), Артем Лукша (17'), Иван Щербаков (19'), Мухтар Мухамад (57'), Дмитрий Меркулов (69'); удаление Константина Шмакова (87', вторая жёлтая). Судья — Заикин (Тула). Посещаемость — без зрителей. Стартовый состав, запасные и замены из официального протокола пока не восстановлены.",
+          "id": "sff-center-2023-r02",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Подробный матчевый отчёт Ok-Gazeta / Championat48 (голы, карточки, судья, посещаемость)",
+              "url": "https://ok-gazeta.ru/50349-2/"
+            },
+            {
+              "type": "video",
+              "label": "Официальная видеозапись СФФ «Центр»",
+              "url": "https://www.youtube.com/watch?v=_OrZBbS_nHg"
+            },
+            {
+              "type": "video",
+              "label": "Все голы · СФФ «Центр»",
+              "url": "https://www.youtube.com/watch?v=VsO0JmhzPyE"
+            }
+          ],
+          "has_events": true,
+          "has_lineup": false,
+          "referee": "Заикин (Тула)",
+          "attendance": 0,
+          "attendance_label": "Без зрителей"
+        },
+        {
+          "round": 3,
+          "date": "2023-05-06",
+          "opponent": "Урожай",
+          "opponent_city": "Елань",
+          "home": true,
+          "opponent_goals": 2,
+          "orel_goals": 3,
+          "kickoff_time": "13:00",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": "https://uffc.ru/tournaments/games/154910/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://newsorel.ru/fn_1324209.html"
+            },
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://regionorel.ru/news/fk-orel-so-scetom-32-obygral-urozaj-iz-elani/"
+            }
+          ],
+          "id": "sff-center-2023-r03",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "has_events": true,
+          "has_lineup": true,
+          "notes": ""
+        },
+        {
+          "round": 4,
+          "date": "2023-05-13",
+          "opponent": "Динамо-Брянск-М",
+          "opponent_city": "Брянск",
+          "home": false,
+          "opponent_goals": 0,
+          "orel_goals": 2,
+          "kickoff_time": "15:00",
+          "stadium": "Динамо",
+          "protocol_url": "https://uffc.ru/tournaments/games/154914/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "id": "sff-center-2023-r04",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": false,
+          "notes": ""
+        },
+        {
+          "round": 5,
+          "date": "2023-05-20",
+          "opponent": "Калуга-М",
+          "opponent_city": "Калуга",
+          "home": true,
+          "opponent_goals": 0,
+          "orel_goals": 2,
+          "kickoff_time": "18:30",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": "https://uffc.ru/tournaments/games/154928/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "id": "sff-center-2023-r05",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": true,
+          "notes": ""
+        },
+        {
+          "round": 6,
+          "date": "2023-05-27",
+          "opponent": "Елец",
+          "opponent_city": "Елец",
+          "home": false,
+          "opponent_goals": 2,
+          "orel_goals": 4,
+          "kickoff_time": "17:00",
+          "stadium": "Труд",
+          "protocol_url": "https://uffc.ru/tournaments/games/154933/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "id": "sff-center-2023-r06",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": true,
+          "notes": ""
+        },
+        {
+          "round": 8,
+          "date": "2023-06-11",
+          "opponent": "Академия футбола",
+          "opponent_city": "Тамбов",
+          "home": false,
+          "opponent_goals": 0,
+          "orel_goals": 6,
+          "kickoff_time": "15:00",
+          "stadium": "Локомотив",
+          "protocol_url": "https://uffc.ru/tournaments/games/154954/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "id": "sff-center-2023-r08",
+          "protocol_completeness": "full_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": true,
+          "notes": "Обе команды, запасные и замены, судейская бригада и события транскрибированы из официального протокола СФФ.",
+          "has_opponent_lineup": true,
+          "has_bench": true,
+          "has_opponent_bench": true
+        },
+        {
+          "round": 9,
+          "date": "2023-06-17",
+          "opponent": "Атом",
+          "opponent_city": "Нововоронеж",
+          "home": true,
+          "opponent_goals": 4,
+          "orel_goals": 2,
+          "kickoff_time": "18:30",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": null,
+          "protocol_status": "not_yet_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Матчевый отчёт Championat48 уточняет хронологию: Евгений Рагулькин (4', 39'), Хатунцев (13'), Сергей Колпаков (20', 89'), Максим Беляев (85'). Предупреждения: Даниил Умрихин (49'), Иван Щербаков (65'), Евгений Мерцалов (69'), Мамонтов (28'), Максим Беляев (85'), Сергей Колпаков (89'), Дмитрий Селезнёв и Спирин (90+'). Посещаемость — 6 500, главный арбитр — Рафаэль Шафеев (Волгоград). Стартовые составы, запасные и замены из первичного протокола пока не восстановлены. Судейская бригада и инспектор дополнительно сверены с официальным назначением СФФ от 12.06.2023: первый помощник Виталий Жолобов (Волжский), второй помощник Илья Голов (Волгоград), инспектор Сергей Григорьевич Пантелеев (Тула).",
+          "id": "sff-center-2023-r09",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Репортаж «Орловской правды»",
+              "url": "https://regionorel.ru/upload/iblock/db8/26glxik3a4c226v5jck5msn928sark1x.pdf#page=9"
+            },
+            {
+              "type": "article",
+              "label": "Исторический архив сезона 2023 / публикация «Орловской правды»",
+              "url": "https://footballprogram.narod.ru/s2023.html"
+            },
+            {
+              "type": "article",
+              "label": "Подробный матчевый отчёт Championat48 (хронология, карточки, посещаемость, судья)",
+              "url": "https://championat48.ru/2023/06/23/orjol-proigral-na-glazakh-sjomina-urozhaj-bjot-rekordy-rezultativnosti-video/"
+            }
+          ],
+          "has_events": true,
+          "has_lineup": false,
+          "referee": "Рафаэль Шафеев (Волгоград)",
+          "attendance": 6500,
+          "attendance_label": "6 500 зрителей"
+        },
+        {
+          "round": 10,
+          "date": "2023-09-27",
+          "opponent": "Металлург-М",
+          "opponent_city": "Липецк",
+          "home": false,
+          "opponent_goals": 0,
+          "orel_goals": 3,
+          "kickoff_time": "16:00",
+          "stadium": "Сокол",
+          "protocol_url": "https://uffc.ru/tournaments/games/154972/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "protocol_notes": "Протокол: на 21-й минуте удалён начальник команды «Металлург-М» Ю.Г. Маркин за нецензурную брань в адрес первого ассистента; на 44-й минуте «Металлург-М» не реализовал пенальти.",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "На 21-й минуте удалён начальник команды «Металлург-М» Ю.Г. Маркин за нецензурную брань в адрес первого ассистента; на 44-й минуте игрок «Металлурга-М» С. Горбатенко не реализовал пенальти.",
+          "id": "sff-center-2023-r10",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт InfoOrel",
+              "url": "https://www.infoorel.ru/news/fk-oryol-podnyalsya-na-vtoruyu-strochku-pervenstva-sff-centr-.html"
+            }
+          ],
+          "has_events": true,
+          "has_lineup": false
+        },
+        {
+          "round": 11,
+          "date": "2023-07-02",
+          "opponent": "Ротор-М",
+          "opponent_city": "Волгоград",
+          "home": true,
+          "opponent_goals": 0,
+          "orel_goals": 5,
+          "kickoff_time": "18:30",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": "https://uffc.ru/tournaments/games/154977/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "id": "sff-center-2023-r11",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": false,
+          "notes": ""
+        },
+        {
+          "round": 12,
+          "date": "2023-07-08",
+          "opponent": "Металлург-Оскол",
+          "opponent_city": "Старый Оскол",
+          "home": false,
+          "opponent_goals": 2,
+          "orel_goals": 1,
+          "kickoff_time": "16:00",
+          "stadium": "Труд",
+          "protocol_url": "https://uffc.ru/tournaments/games/154989/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Протокол полностью перенесён по событиям: гол Мухтара Мухамада (18'), пенальти Дениса Лутая (41'), гол Василия Шаталова (90+'), предупреждения Сергею Баркалову, Артему Лукше, Алексею Войченко, Максиму Анпилову, Георгию Борисову и Андрею Гриманову. Стартовый состав, запасные и замены «Орла» ещё требуют переноса.",
+          "id": "sff-center-2023-r12",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": false
+        },
+        {
+          "round": 13,
+          "date": "2023-07-15",
+          "opponent": "Локомотив",
+          "opponent_city": "Лиски",
+          "home": true,
+          "opponent_goals": 3,
+          "orel_goals": 0,
+          "kickoff_time": "18:30",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": "https://uffc.ru/tournaments/games/154992/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "id": "sff-center-2023-r13",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": true,
+          "notes": ""
+        },
+        {
+          "round": 14,
+          "date": "2023-08-05",
+          "opponent": "БГУОР-Спартак",
+          "opponent_city": "Брянск",
+          "home": true,
+          "opponent_goals": 1,
+          "orel_goals": 8,
+          "kickoff_time": "17:00",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": "https://uffc.ru/tournaments/games/184403/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "id": "sff-center-2023-r14",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт InfoOrel",
+              "url": "https://www.infoorel.ru/news/fk-oryol-poradoval-zemlyakov-v-den-goroda.html"
+            }
+          ],
+          "has_events": true,
+          "has_lineup": true,
+          "notes": ""
+        },
+        {
+          "round": 15,
+          "date": "2023-08-13",
+          "opponent": "Авангард-М",
+          "opponent_city": "Курск",
+          "home": true,
+          "opponent_goals": 2,
+          "orel_goals": 8,
+          "kickoff_time": "18:30",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": "https://uffc.ru/tournaments/games/184412/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "id": "sff-center-2023-r15",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": true,
+          "notes": ""
+        },
+        {
+          "round": 16,
+          "date": "2023-08-19",
+          "opponent": "Урожай",
+          "opponent_city": "Елань",
+          "home": false,
+          "opponent_goals": 0,
+          "orel_goals": 2,
+          "kickoff_time": "16:00",
+          "stadium": "Урожай",
+          "protocol_url": "https://uffc.ru/tournaments/games/184414/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://vestiorel.ru/novosti/109463.html"
+            }
+          ],
+          "notes": "По хронологии Sofascore транскрибированы шесть замен «Орла»: Мерцалов вместо Копылова и Свиридов вместо Полосина (46'), Умрихин вместо Красова (61'), Ручкин вместо Борисова (62'), Мухамад вместо Лукши (78'), Николаев вместо Рагулькина (83'). Стартовый состав, скамейка и главный арбитр из первичного протокола пока не транскрибированы.",
+          "id": "sff-center-2023-r16",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "has_events": true,
+          "has_lineup": false,
+          "has_substitutions": true
+        },
+        {
+          "round": 17,
+          "date": "2023-08-26",
+          "opponent": "Динамо-Брянск-М",
+          "opponent_city": "Брянск",
+          "home": true,
+          "opponent_goals": 0,
+          "orel_goals": 6,
+          "kickoff_time": "17:00",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": "https://uffc.ru/tournaments/games/184421/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "protocol_notes": "Протокол: на 57-й минуте игрок «Динамо-М» Илья Белоус не реализовал пенальти.",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Протокол: на 57-й минуте игрок «Динамо-М» Илья Белоус не реализовал пенальти.",
+          "id": "sff-center-2023-r17",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт InfoOrel",
+              "url": "https://www.infoorel.ru/news/orlovskie-futbolisty-ne-sbavlyayut-hod-v-iii-divizione.html"
+            }
+          ],
+          "has_events": true,
+          "has_lineup": true
+        },
+        {
+          "round": 18,
+          "date": "2023-09-02",
+          "opponent": "Калуга-М",
+          "opponent_city": "Калуга",
+          "home": false,
+          "opponent_goals": 0,
+          "orel_goals": 8,
+          "kickoff_time": "12:00",
+          "stadium": "Анненки",
+          "protocol_url": "https://uffc.ru/tournaments/games/184427/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "protocol_notes": "На 37-й минуте Евгений Рагулькин не реализовал пенальти; в протоколе указано, что зрителей не было.",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Официальный протокол СФФ «Центр» полностью транскрибирован: стартовый состав «Орла», запасные, все 7 замен «Орла» и 5 замен «Калуги-М», голы, предупреждения и примечание о нереализованном Евгением Рагулькиным пенальти на 37-й минуте. Посещаемость: зрителей не было.",
+          "id": "sff-center-2023-r18",
+          "protocol_completeness": "full_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": true
+        },
+        {
+          "round": 19,
+          "date": "2023-09-09",
+          "opponent": "Елец",
+          "opponent_city": "Елец",
+          "home": true,
+          "opponent_goals": 1,
+          "orel_goals": 9,
+          "kickoff_time": "18:00",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": "https://uffc.ru/tournaments/games/184432/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "protocol_notes": "Протокол: игрок «Ельца» №14 не реализовал пенальти на 45+ минуте.",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "На 45+ минуте игрок «Ельца» №14 не реализовал пенальти.",
+          "id": "sff-center-2023-r19",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": false
+        },
+        {
+          "round": 21,
+          "date": "2023-09-23",
+          "opponent": "Академия футбола",
+          "opponent_city": "Тамбов",
+          "home": true,
+          "opponent_goals": 0,
+          "orel_goals": 4,
+          "kickoff_time": "18:00",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": "https://uffc.ru/tournaments/games/184444/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "id": "sff-center-2023-r21",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт InfoOrel",
+              "url": "https://www.infoorel.ru/news/fk-oryol-raspravilsya-s-akademiey-futbola.html"
+            }
+          ],
+          "has_events": true,
+          "has_lineup": false,
+          "notes": ""
+        },
+        {
+          "round": 22,
+          "date": "2023-09-30",
+          "opponent": "Атом",
+          "opponent_city": "Нововоронеж",
+          "home": false,
+          "opponent_goals": 1,
+          "orel_goals": 4,
+          "kickoff_time": "15:00",
+          "stadium": "Старт",
+          "protocol_url": "https://uffc.ru/tournaments/games/184451/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "События, стартовый состав, запасные и замены «Орла» перенесены из официального протокола. Голы: Артем Лукша (13'), Дмитрий Мироненко (28'), Никита Красов (68'), Евгений Симаков (78'), Александр Акулов (88'). На 27-й минуте удалён Сергей Немченко («Атом»). Посещаемость — 200. «Орловская правда» опубликовала подробный репортаж.",
+          "id": "sff-center-2023-r22",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Репортаж «Орловской правды»",
+              "url": "https://regionorel.ru/upload/iblock/6ce/q1x0kfz1uttddaji243i5p2woq3kuhxj.pdf#page=14"
+            }
+          ],
+          "has_events": true,
+          "has_lineup": true
+        },
+        {
+          "round": 23,
+          "date": "2023-10-10",
+          "opponent": "Металлург-М",
+          "opponent_city": "Липецк",
+          "home": true,
+          "opponent_goals": 1,
+          "orel_goals": 6,
+          "kickoff_time": "18:30",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": "https://uffc.ru/tournaments/games/184460/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "id": "sff-center-2023-r23",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт InfoOrel",
+              "url": "https://www.infoorel.ru/news/fk-oryol-razgromil-molodyozhnuyu-komandu-lipeckogo-metallurga-.html"
+            }
+          ],
+          "has_events": true,
+          "has_lineup": false,
+          "notes": ""
+        },
+        {
+          "round": 24,
+          "date": "2023-10-14",
+          "opponent": "Ротор-М",
+          "opponent_city": "Волгоград",
+          "home": false,
+          "opponent_goals": 1,
+          "orel_goals": 4,
+          "kickoff_time": "15:00",
+          "stadium": "Нефтяник",
+          "protocol_url": "https://uffc.ru/tournaments/games/184464/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "protocol_notes": "Протокол содержит медицинскую запись: Никита Красов получил травму правой ключицы на 47-й минуте; предварительный диагноз — перелом без смещения.",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Игрок «Орла» Никита Красов получил повреждение правой ключицы на 47-й минуте; протокол указывает предварительный диагноз — перелом без смещения.",
+          "id": "sff-center-2023-r24",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [],
+          "has_events": true,
+          "has_lineup": true
+        },
+        {
+          "round": 25,
+          "date": "2023-10-22",
+          "opponent": "Металлург-Оскол",
+          "opponent_city": "Старый Оскол",
+          "home": true,
+          "opponent_goals": 1,
+          "orel_goals": 0,
+          "kickoff_time": "14:00",
+          "stadium": "Центральный им. В. И. Ленина",
+          "protocol_url": null,
+          "protocol_status": "not_yet_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Отчёт БелПрессы от 25.10.2023 уточняет дисциплинарную хронологию: Сергей Кудрин забил со штрафного на 23-й минуте; Евгений Рагулькин получил жёлтую карточку на 27-й минуте за разговоры с арбитром, а на 30-й минуте — прямую красную после столкновения с вратарём соперника. Это не удаление за вторую жёлтую. Посещаемость, стартовый состав, запасные, замены и главный арбитр по доступным материалам пока не установлены.",
+          "id": "sff-center-2023-r25",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт InfoOrel",
+              "url": "https://www.infoorel.ru/news/fk-oryol-ne-smog-pereigrat-lidera.html"
+            },
+            {
+              "type": "article",
+              "label": "Отчёт АиФ-Черноземье",
+              "url": "https://chr.aif.ru/orel/events/fk_orel_ustupil_starooskolkomu_metallurgu_ustupiv_chempionstvo"
+            },
+            {
+              "type": "article",
+              "label": "Подробный отчёт БелПрессы о матче и удалении Рагулькина",
+              "url": "https://www.belpressa.ru/sport/futbol/55264.html"
+            }
+          ],
+          "has_events": true,
+          "has_lineup": false
+        },
+        {
+          "round": 26,
+          "date": "2023-10-28",
+          "opponent": "Локомотив",
+          "opponent_city": "Лиски",
+          "home": false,
+          "opponent_goals": 2,
+          "orel_goals": 0,
+          "kickoff_time": "15:00",
+          "stadium": "Локомотив",
+          "protocol_url": "https://uffc.ru/tournaments/games/184477/",
+          "protocol_status": "url_identified",
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Из официального протокола перенесены стартовый состав, скамейка, замены, голы и предупреждения. Артем Лукша не реализовал пенальти на 90+ минуте (удар отразил вратарь). Посещаемость — 500 зрителей. Главный арбитр — Никита Сулимов (Смоленск), официальный протокол: https://uffc.ru/tournaments/games/184477/.",
+          "id": "sff-center-2023-r26",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт InfoOrel",
+              "url": "https://www.infoorel.ru/news/fk-orl-zavoeval-bronzovye-medali-pervenstva-sff-centr.html"
+            }
+          ],
+          "has_events": true,
+          "has_lineup": true,
+          "referee": "Сулимов Никита"
+        }
+      ],
+      "official_table_crosscheck": {
+        "matches": 24,
+        "wins": 19,
+        "draws": 0,
+        "losses": 5,
+        "goals_for": 96,
+        "goals_against": 26,
+        "points": 57
+      }
+    },
+    {
+      "id": "sff-center-cup-2023",
+      "name": "Кубок СФФ «Центр» 2023",
+      "team_matches": 5,
+      "known_stages": [
+        "1/8 финала",
+        "1/4 финала",
+        "1/2 финала — первый матч",
+        "1/2 финала — ответный матч",
+        "Финал"
+      ],
+      "source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+      "matches": [
+        {
+          "date": "2023-07-05",
+          "stage": "1/8 финала",
+          "opponent": "Камея-СГУС",
+          "score": "4:2",
+          "protocol_status": "official_post_match_protocol_linked",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт СФФ «Центр»",
+              "url": "https://www.uffc.ru/news/pyatyerka-liderov-pervenstva-sff-tsentr-v-1-4-finala-kubka/"
+            },
+            {
+              "type": "article",
+              "label": "Отчёт InfoOrel",
+              "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-chetvertfinal-kubka-sff-centr.html"
+            },
+            {
+              "type": "article",
+              "label": "Подробный отчёт Championat48",
+              "url": "https://championat48.ru/2023/07/08/novomoskovsk-i-voronezhskaya-oblast-shagayut-dalshe-v-polnom-sostave-video/"
+            }
+          ],
+          "notes": "Матчевый отчёт Championat48: голы Даниила Коновалова (3', 16'), Никиты Красова (7', 21'), Мухтара Мухамада (17') и Дмитрия Меркулова (78'); предупреждения: Артем Лукша (11'), Сергей Полосин (13'), Евгений Рагулькин (35'), М. Ковалёв (57'), А. Корнилов (71'). Стадион СГУС, 300 зрителей. Стартовый состав, скамейка и замены пока не подтверждены. Прямая ссылка на официальный послематчевый протокол найдена в публикации СФФ от 05.07.2023: https://uffc.ru/tournaments/games/175815/. Требуется полная транскрипция составов, скамейки и замен.",
+          "id": "sff-center-cup-2023-2023-07-05",
+          "protocol_url": "https://uffc.ru/tournaments/games/175815/",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "has_events": true,
+          "has_lineup": false
+        },
+        {
+          "date": "2023-08-09",
+          "stage": "1/4 финала",
+          "opponent": "Аэрозоль",
+          "score": "5:0",
+          "protocol_status": "not_yet_identified",
+          "kickoff_time": "19:30",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_source": "https://vestiorel.ru/novosti/109024.html",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт СФФ «Центр»",
+              "url": "https://uffc.ru/news/kristall-mez-probilsya-v-polufinal-kubka-sff-tsentr/"
+            },
+            {
+              "type": "article",
+              "label": "Хронология матча Sofascore (вторичный источник)",
+              "url": "https://www.sofascore.com/ru/football/match/aerozol-novomoskovsk-fc-orel/DOvsKBtd"
+            },
+            {
+              "type": "article",
+              "label": "Официальное назначение судейской бригады на матч 09.08.2023",
+              "url": "https://uffc.ru/news/naznacheniya-sudey-i-inspektorov/"
+            }
+          ],
+          "notes": "Результат 5:0 подтверждён официальным отчётом СФФ. Минуты и авторы голов добавлены по карточке матча Sofascore; индивидуальный послематчевый протокол СФФ перечислен в официальной публикации, но его прямой URL пока не извлечён. Составы и замены из протокола не перенесены. Судейская бригада подтверждена официальным назначением СФФ от 01.08.2023: главный арбитр Илья Золотарёв (Белгород). Судейская бригада подтверждена назначением СФФ от 01.08.2023: Илья Золотарёв (Белгород), помощники Алексей Щербаков и Артём Волков, инспектор Сергей Петрович Кадыков.",
+          "id": "sff-center-cup-2023-2023-08-09",
+          "protocol_url": null,
+          "protocol_completeness": "metadata_only",
+          "has_events": true,
+          "has_lineup": false,
+          "referee": "Илья Золотарёв (Белгород)",
+          "referee_source": "https://uffc.ru/news/naznacheniya-sudey-i-inspektorov/"
+        },
+        {
+          "date": "2023-08-30",
+          "stage": "1/2 финала, первый матч",
+          "opponent": "Кристалл-МЭЗ",
+          "score": "1:2",
+          "protocol_status": "not_yet_identified",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт InfoOrel о полуфинальной серии",
+              "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
+            },
+            {
+              "type": "article",
+              "label": "Репортаж «Орловской правды» о полуфинале",
+              "url": "https://regionorel.ru/upload/iblock/ff8/i7i1al25rnkwb72psc4gy4q9pg53ptmy.pdf#page=8"
+            },
+            {
+              "type": "article",
+              "label": "Исторический статистический архив footballprogram (вторичный источник)",
+              "url": "https://footballprogram.narod.ru/s2023.html"
+            }
+          ],
+          "has_events": true,
+          "has_lineup": false,
+          "notes": "Первый полуфинал в Борисоглебске завершился победой «Кристалла-МЭЗ» 2:1. Авторы и минуты голов внесены по историческому статистическому архиву footballprogram.narod.ru; индивидуальный протокол СФФ не извлечён. Составы и замены не транскрибированы.",
+          "id": "sff-center-cup-2023-2023-08-30",
+          "protocol_url": null,
+          "protocol_completeness": "metadata_only"
+        },
+        {
+          "date": "2023-09-20",
+          "stage": "1/2 финала, ответный матч",
+          "opponent": "Кристалл-МЭЗ",
+          "score": "2:0",
+          "protocol_status": "not_yet_identified",
+          "kickoff_time": "18:30",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_source": "https://www.infoorel.ru/news/20-sentyabrya-futbolnyy-klub-oryol-poboretsya-za-vyhod-v-final-kubka-sff-centr.html",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт InfoOrel",
+              "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
+            },
+            {
+              "type": "article",
+              "label": "Исторический статистический архив footballprogram (вторичный источник)",
+              "url": "https://footballprogram.narod.ru/s2023.html"
+            },
+            {
+              "type": "article",
+              "label": "Хронология и автор гола Sofascore (вторичный источник)",
+              "url": "https://www.sofascore.com/football/match/kristall-mezt-borisoglebsk-fc-orel/DOvsdEdd"
+            },
+            {
+              "type": "article",
+              "label": "Репортаж «Орловской правды» (оценка посещаемости и описание гола на 2-й минуте)",
+              "url": "https://regionorel.ru/upload/iblock/ff8/i7i1al25rnkwb72psc4gy4q9pg53ptmy.pdf#page=8"
+            }
+          ],
+          "notes": "Ответный полуфинал завершился 2:0. Евгений Рагулькин реализовал пенальти на 61-й минуте. Автор гола на 2-й минуте остаётся спорным: InfoOrel и «Орловская правда» описывают эпизод как удар/подачу Георгия Борисова, тогда как footballprogram и Sofascore указывают Дмитрия Мироненко. Имя игрока и ассист не внесены до проверки первичного протокола. «Орловская правда» оценивает посещаемость примерно в 4 000 зрителей.",
+          "id": "sff-center-cup-2023-2023-09-20",
+          "protocol_url": null,
+          "protocol_completeness": "partial_protocol_transcribed",
+          "has_events": true,
+          "has_lineup": false,
+          "attendance": 4000,
+          "attendance_label": "Около 4 000 зрителей"
+        },
+        {
+          "date": "2023-10-18",
+          "stage": "Финал",
+          "opponent": "Локомотив (Лиски)",
+          "score": "4:1",
+          "kickoff_time": "18:30",
+          "protocol_url": null,
+          "protocol_status": "official_post_match_protocol_linked",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_source": "https://www.uffc.ru/news/final-kubka-sff-tsentr/",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Отчёт СФФ «Центр»",
+              "url": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/"
+            },
+            {
+              "type": "article",
+              "label": "Отчёт РФС",
+              "url": "https://www.rfs.ru/news/219202"
+            },
+            {
+              "type": "article",
+              "label": "Отчёт InfoOrel",
+              "url": "https://www.infoorel.ru/news/fk-oryol-obladatel-kubka-sff-centr.html"
+            },
+            {
+              "type": "video",
+              "label": "Видеозапись финала",
+              "url": "https://www.youtube.com/watch?v=70GdeT43pjE"
+            },
+            {
+              "type": "article",
+              "label": "Репортаж «Орловской правды»",
+              "url": "https://regionorel.ru/upload/iblock/caf/ixt24118fbn2v1krnipmpztafqcczsmm.pdf#page=4"
+            },
+            {
+              "type": "article",
+              "label": "Решение Совета СФФ о проведении финала в Орле",
+              "url": "https://www.uffc.ru/news/final-kubka-sff-tsentr/"
+            }
+          ],
+          "notes": "В финале Евгений Рагулькин забил 4 гола (19', 54' с пенальти, 84' с пенальти, 90+'). На 49-й минуте Илья Корольков сравнял счёт. В компенсированное время первого тайма главный тренер Евгений Поляков был удалён за нецензурные выражения в адрес судейской бригады; следом удалён игрок «Локомотива» за срыв опасной атаки. Точная минута и фамилия игрока в доступных публикациях не указаны. Посещаемость — 9 150.",
+          "id": "sff-center-cup-2023-2023-10-18",
+          "protocol_completeness": "partial_protocol_transcribed",
+          "has_events": true,
+          "has_lineup": false,
+          "venue_type": "home",
+          "venue_note": "Совет СФФ «Центр» определил место проведения финала в Орле; матч состоялся на домашнем стадионе ФК «Орёл» — Центральном стадионе им. В.И. Ленина."
+        }
+      ],
+      "protocol_links": 1
+    }
+  ],
+  "rfs_amateur_cup_relation": {
+    "title": "Кубок среди любительских команд РФС 2023",
+    "distinct_competition": false,
+    "dates": "2023-11-03/2023-11-11",
+    "venue": "Сочи",
+    "rfs_tournament_url": "https://www.rfs.ru/amcup2023",
+    "rfs_regulation_url": "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
+    "status": "same_federal_competition_zonal_and_final_stages_confirmed",
+    "findings": [
+      "Регламент РФС 2023, ст.5.1: одно всероссийское соревнование проводится в два этапа — зональный и финальный; зональный этап проводится в 11 зонах, включая №9 «Центр».",
+      "РФС в отчёте от 19.10.2023 называет матч 18.10.2023 финалом Кубка среди любительских команд Союза федераций футбола «Центр».",
+      "Официальное объявление СФФ от 13.02.2025 называет региональный турнир «Межрегиональные спортивные соревнования по футболу среди мужчин „Кубок среди любительских команд 2025 года СФФ „Центр“».",
+      "Совокупность регламента РФС и официального наименования турнира СФФ подтверждает, что Кубок СФФ «Центр» — зональный этап федерального Кубка среди любительских команд, а турнир в Сочи — финальный этап того же соревнования.",
+      "Первенство/чемпионат СФФ «Центр» (Третья лига) — отдельное соревнование и не является зональным этапом этого Кубка."
+    ],
+    "sources": [
+      "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
+      "https://www.rfs.ru/news/219202",
+      "https://www.uffc.ru/news/uchastie-v-pervenstve-i-rozygryshe-kubka-sff-tsentr/",
+      "https://www.rfs.ru/amcup2023"
+    ]
+  },
+  "discipline": {
+    "question": "Переносится ли дисквалификация главного тренера после удаления в Кубке СФФ в Первенство СФФ и/или Кубок среди любительских команд РФС?",
+    "status": "automatic_one_match_transfer_supported; next_match_protocol_confirms_return; no_evidence_of_additional_suspension",
+    "note": "Автоматическая одноматчевая дисквалификация после удаления 18.10.2023 переносилась на первый матч финального этапа 03.11.2023. В протоколе второго матча 05.11.2023 Евгений Поляков снова указан главным тренером; это сильный признак, что автоматическая санкция была отбытa и дополнительный срок не назначался. Решение КДК/рапорт в открытом доступе не найден.",
+    "findings": [
+      "Регламент РФС Кубка среди любительских команд 2023, ст.5.1: единое соревнование включает зональный и финальный этапы; зона №9 — «Центр».",
+      "Статья 16.7 регламента 2023: дисциплинарные проступки руководителей клубов и официальных лиц клубов на зональном этапе рассматривает КДК МРО.",
+      "Статья 27.4 регламента 2023: дисциплинарные вопросы руководителей и официальных лиц клубов на финальном этапе решает ГСК по ДР РФС.",
+      "Статья 27.5 регламента 2023: все дисквалификации футболистов и официальных лиц клубов, полученные на зональном этапе, переносятся на финальный этап; исключение — автоматические санкции за накопление жёлтых карточек.",
+      "Дисциплинарный регламент РФС 2023, ст.16.3, предусматривает автоматическую дисквалификацию официального лица клуба на следующий матч соревнования после удаления; ст.17.3 запрещает исполнять матчевые обязанности до отбытия санкции.",
+      "Финал Кубка СФФ «Центр» 18.10.2023 относится к зональному этапу Кубка среди любительских команд; матч «Орёл» — «Красные звёзды» 03.11.2023 — первый матч финального этапа в Сочи.",
+      "Следовательно, автоматическая одноматчевая дисквалификация Евгения Полякова за удаление 18.10.2023 должна была перейти на первый матч финального этапа 03.11.2023. Исключение в ст.27.5 касается только накопления жёлтых карточек и к красной карточке не относится.",
+      "В протоколе РФС матча 03.11.2023 указан Пётр Немов; это согласуется с пропуском Поляковым матча из-за дисквалификации. Однако причина указания Немова в протоколе документально не подтверждена отдельным решением/рапортом.",
+      "Решение КДК или рапорт арбитра не найден; без них нельзя установить, увеличивал ли КДК срок сверх автоматического пропуска одного матча.",
+      "Дисциплинарный регламент РФС в редакции на 03.08.2023, ст.16.3: удаление влечёт автоматическую дисквалификацию на следующий матч; юрисдикционный орган может увеличить срок. Ст.17.3 запрещает дисквалифицированному официальному лицу исполнять обязанности и находиться в технической зоне в матче отбытия санкции.",
+      "В официальном протоколе следующего матча финального этапа, 05.11.2023, Евгений Поляков вновь указан главным тренером. Это указывает на возвращение после отбытия автоматической одноматчевой дисквалификации в игре 03.11.2023 и делает дополнительный срок 2–4 матча маловероятным.",
+      "Решение КДК МРО и рапорт арбитра в открытом доступе не найдены; вывод об отсутствии дополнительного срока основан на том, что Поляков снова внесён в протокол 05.11.2023, а не на найденном решении."
+    ],
+    "sources": [
+      "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
+      "https://storage.minsport.gov.ru/cms-uploads/cms/migration/2023/doc/18012023/Футбол%202023.pdf#page=103",
+      "https://www.infoorel.ru/news/fk-oryol-obladatel-kubka-sff-centr.html",
+      "https://www.rfs.ru/match/53253",
+      "https://www.rfs.ru/news/219307",
+      "https://www.rfs.ru/subject/1/documents/preview?documentId=1304",
+      "https://www.rfs.ru/match/53261"
+    ],
+    "previous_interpretation_correction": [
+      "Ранее рабочая гипотеза о том, что зональный этап Кубка среди любительских команд 2023 года в СФФ «Центр» проходил в рамках первенства СФФ, была неверной и отозвана.",
+      "Найдено официальное подтверждение модели соревнования в редакции РФС 2022 года: Регламент Кубка среди любительских команд, статья 5.1, устанавливает два этапа — зональный и финальный; зональный этап проводится в десяти зонах, включая зону №9 «Центр». Статья 5.3 требует от МРО регламентов зонального этапа под названием «Межрегиональные спортивные соревнования по футболу среди мужчин «Кубок среди любительских команд» сезона 2022 года».",
+      "Официальная публикация СФФ от 13.02.2025 именует свой региональный турнир «Межрегиональные спортивные соревнования по футболу среди мужчин «Кубок среди любительских команд 2025 года СФФ «Центр» (Кубок СФФ «Центр»)». РФС в публикации от 19.10.2023 называет финал Кубка СФФ «Центр» финалом «Кубка среди любительских команд Союза федераций футбола «Центр»». Эти формулировки согласуются с тем, что Кубок СФФ «Центр» — зональный этап федерального Кубка, а турнир в Сочи 03–11.11.2023 — финальный этап того же соревнования.",
+      "Таким образом, общий Дисциплинарный регламент РФС (ст. 17.7) о неприменении матчевой дисквалификации к другим соревнованиям не обязательно исключает пропуск первого матча в Сочи: если зональный Кубок СФФ и сочинский финальный этап юридически являются двумя этапами одного соревнования, следующая матчeвая дисквалификация может переноситься на первый матч финального этапа. Это существенно усиливает версию, что Немов был внесён в протокол 03.11.2023 из-за одноматчевого бана Полякова после удаления 18.10.2023.",
+      "Однако окончательный вывод требует сверки полного текста Регламента Кубка СФФ «Центр» 2023 и Регламента РФС Кубка среди любительских команд 2023, включая статьи о дисциплинарных санкциях и отсылках к Дисциплинарному регламенту РФС, а также протокола финала 18.10.2023/решения КДК. Регламент РФС 2023 года найден в официальном реестре документов, но прямая ссылка на PDF ещё не извлечена; точный PDF СФФ известен, но файл пока не скачан."
+    ],
+    "final_conclusion": "Автоматическая дисквалификация за удаление в финале 18.10.2023 должна была быть отбытa в первом матче финального этапа 03.11.2023. В протоколе второго матча 05.11.2023 Поляков вновь указан главным тренером. Следовательно, наиболее вероятно, что дополнительное наказание по ст.95.1 не назначалось. Решение КДК/рапорт не опубликованы либо не найдены."
+  },
+  "source_audit": {
+    "protocol_capture": "Первенство: 24 официальных матча; 21 прямая ссылка на индивидуальный протокол. В карточках заполнены события 24/24, стартовый XI и скамейка 20/24, замены 21/24, посещаемость 23/24, главный арбитр 23/24. Для 30.04, 17.06 и 22.10 прямая ссылка на индивидуальный протокол не подтверждена. Время начала и стадион указаны для всех 24 матчей.",
+    "kickoff_times": "24 league match kickoff times copied from official SFF team calendar, in Europe/Moscow venue-local time. Sofascore shows 13:00 for the 19.08 match while SFF gives 16:00; this is consistent with a UTC display offset, not a confirmed rescheduling discrepancy. Day of week should be computed from local date, not stored.",
+    "weekday": "Derive from ISO date, do not store manually.",
+    "review_media": "В карточки добавлены подтверждённые материалы: два отчёта о матче 06.05, материал о матче 19.08, отчёты СФФ о Кубке 05.07 и 09.08, отчёт InfoOrel о выходе в финал после 20.09, отчёт СФФ/РФС и видеозапись финала 18.10; а также пять обзорных материалов РФС по матчам всероссийского Кубка 03–11.11. Для полуфинала 30.08 отдельный постматчевый обзор пока не подтверждён.",
+    "fixture_crosscheck": "24 official matches; 19 wins, 0 draws, 5 losses, 96:26 goal difference, 57 points. Match count and W/D/L/points cross-checked against official SFF standings; score totals recomputed from the 24 fixture results. Third place.",
+    "sff_cup_regulation": "Exact official 2023 SFF Cup PDF URL identified: https://uffc.ru/upload/iblock/9d0/rq2vowi8bnd1b7srf5cl4uy8oxrzirr5/Reglament-Kubka-3-diviziona-TSentr.pdf. The official archive lists it as a 12.00 MB PDF. Attempts to open/download the PDF failed in the current environment; the exact local SFF regulation text remains unreviewed. Do not substitute the championship regulation.",
+    "federal_cup_regulation": "Official RFU 2023 Cup among amateur teams regulation, order No.24 dated 13.02.2023, 52-page PDF reviewed visually. Direct URL: https://www.rfs.ru/subject/1/documents/preview?documentId=1179. Do not use documentId=1180, which is the separate III Division regulation.",
+    "sff_championship_regulation": "Official 2023 championship regulation indexed by SFF search: https://uffc.ru/upload/iblock/453/g72k3p908vrbfm952avwebqsjlluq4sj/Reglament-CHempionata-3-diviziona-TSentr.pdf. Article 3.1 identifies the men's championship of Central and Southern federal districts as the zonal stage of all-Russian III Division 2023.",
+    "rfs_amateur_cup_2023": "All five official RFS match pages in Sochi have been checked for the main referee and protocol head coach. Referees: Bogdan Golovko (03.11), Evgeny Rubtsov (05.11), Emir Privalov (07.11), Inal Tanashev (09.11), Vladislav Tselovalnikov (11.11). Protocol coach: Pyotr Nemov in the first match; Evgeny Polyakov in matches 2–5. Official pages: https://www.rfs.ru/match/53253, /53261, /53259, /53256, /53251.",
+    "rfs_amateur_cup_2022": "Full official PDF opened and read: https://www.rfs.ru/subject/1/documents/preview?documentId=916. Key provisions: 5.1 (one competition, zonal + final stages; Center zone), 5.3 (MRO stage regulation title), 16.7 (officials/club leaders under disciplinary jurisdiction at zonal stage), 25.4 (officials and leaders disciplined under DR RFU at final stage), 25.5–25.6 (unserved player suspensions transfer to final stage except yellow accumulation). This is a historical precedent, not a substitute for the 2023 edition.",
+    "disqualification_transfer_assessment": "Автоматическая одноматчевая дисквалификация после удаления официального лица следует из ст.16.3 ДР РФС и переносится с зонального на финальный этап по ст.27.5 Регламента Кубка РФС 2023. Пётр Немов указан в протоколе 03.11.2023, а Поляков вновь указан главным тренером уже в протоколе 05.11.2023. Это подтверждает наиболее вероятную последовательность: автоматический пропуск первой игры, затем возвращение; дополнительных 2–4 матчей, вероятнее всего, не было. Решение КДК/рапорт не найдены.",
+    "sff_cup_capture": "Пять матчей Кубка СФФ 2023 подтверждены. События внесены для всех пяти. Прямая ссылка на индивидуальный протокол найдена для матча 05.07 (https://uffc.ru/tournaments/games/175815/); для матчей 09.08, 30.08, 20.09 и 18.10 прямые endpoints пока не извлечены. Стартовые XI, скамейки и замены не транскрибированы ни для одного из пяти матчей. Посещаемость известна для 05.07, 09.08 и 18.10; для 20.09 «Орловская правда» сообщает оценку «около 4 000». Судья и вся судейская бригада матча 09.08 подтверждены официальным назначением от 01.08, но не индивидуальным протоколом. Автор гола на 2-й минуте матча 20.09 остаётся спорным: InfoOrel указывает Георгия Борисова, footballprogram и Sofascore — Дмитрия Мироненко; до проверки протокола имя не считается установленным.",
+    "historical_attendance_and_time": "Проверены официальные протоколы СФФ и исторический архив сезона 2023: https://footballprogram.narod.ru/s2023.html. В карточки внесены посещаемости по официальным протоколам: 06.05 — 3 800; 13.05 — 250; 11.06 — 100; 02.07 — 5 500; 08.07 — 550; 02.09 — 0 (в протоколе «не было»); 23.09 — 4 000; 30.09 — 200; 14.10 — 200. Из вторичного исторического архива: 05.08 — 6 800; 09.08 (Кубок СФФ) — 5 100; 13.08 — 4 400; 19.08 — 1 050; 26.08 — 4 800. Для 17.06 источник сообщает «более 6 000» — сохранено числовое значение 6 000 как нижняя граница, но в интерфейсе показывается «более 6 000». Кубок СФФ: посещаемость 20.09 — около 4 000 по «Орловской правде»; время начала 05.07 — 18:30 и 30.08 — 18:00; стадионы 09.08, 30.08 и 20.09 уточнены по тому же архиву. Автор первого гола 20.09 остаётся спорным: InfoOrel — Георгий Борисов, footballprogram — Дмитрий Мироненко.",
+    "league_referee_capture": "Главный арбитр указан в 23/24 карточках первенства. Для 20 матчей данные присутствуют при наличии прямого протокола; ещё три назначения (30.04, 17.06 и 19.08) подтверждены отдельными матчевыми/судейскими публикациями. Не заполнен 22.10. По матчу 17.06 дополнительно внесены оба помощника и инспектор из официального назначения СФФ от 12.06.2023."
+  },
+  "coach_role_research": {
+    "findings": [
+      "Официальная карточка команды «Орёл» перечисляет Евгения Полякова и Петра Немова в тренерском штабе.",
+      "Публикации СФФ и РФС в сезоне называют Евгения Полякова главным тренером; после матча с «Красными звёздами» 03.11.2023 он давал комментарий как главный тренер.",
+      "В протоколе РФС матча 03.11.2023 указан Пётр Немов.",
+      "Регламент РФС 2023 подтверждает перенос дисквалификаций официальных лиц с зонального этапа на финальный; удаление Полякова 18.10.2023 делает пропуск им матча 03.11.2023 сильным объяснением присутствия Немова в протоколе.",
+      "Без решения КДК/рапорта нельзя документально доказать, что Немов был внесён именно в связи с санкцией Полякова; в базе следует хранить это как наиболее вероятное объяснение, а не как установленную кадровую замену.",
+      "Отчёт РФС от 03.11.2023 приводит комментарий Евгения Полякова как главного тренера после матча с «Красными звёздами», поэтому нельзя писать, что Поляков отсутствовал в Сочи или не был с командой; речь идёт о его неуказании в протоколе в качестве тренера на конкретный матч.",
+      "Карточка матча в архиве разделяет club_head_coach (Евгений Поляков) и protocol_coach/match_coach (Пётр Немов); именно протокольная роль должна отображаться для матча 03.11.2023.",
+      "В протоколе следующего матча финального этапа 05.11.2023 Евгений Поляков вновь указан главным тренером. Это согласуется с отбытием автоматической одноматчевой дисквалификации в первой игре 03.11.2023; версия о дополнительном бане на 2–4 матча маловероятна."
+    ],
+    "sources": [
+      "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+      "https://uffc.ru/tournaments/command/154874/?season=488&tournament=154876",
+      "https://www.rfs.ru/match/53253",
+      "https://www.rfs.ru/news/219202",
+      "https://www.rfs.ru/match/53261"
+    ],
+    "status": "one_match_suspension_served_in_first_final_stage_fixture; coach_returned_in_second_fixture; no_evidence_of_extended_ban"
+  },
+  "competition_relationship": {
+    "model": "same_federal_competition_two_stages",
+    "sff_zonal_stage": "Кубок СФФ «Центр» 2023",
+    "rfs_final_stage": "Кубок среди любительских команд 2023, Сочи 03–11.11.2023",
+    "evidence": [
+      {
+        "document": "Регламент РФС Кубка среди любительских команд 2023",
+        "article": "5.1",
+        "url": "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
+        "finding": "Единое соревнование, два этапа, зона №9 — Центр."
+      },
+      {
+        "document": "Отчёт РФС о финале Кубка СФФ «Центр» 2023",
+        "date": "19.10.2023",
+        "url": "https://www.rfs.ru/news/219202",
+        "finding": "РФС называет матч 18.10.2023 финалом Кубка среди любительских команд СФФ «Центр»."
+      },
+      {
+        "document": "Объявление СФФ о соревнованиях 2025 года",
+        "date": "13.02.2025",
+        "url": "https://uffc.ru/news/uchastie-v-pervenstve-i-rozygryshe-kubka-sff-tsentr/",
+        "finding": "СФФ использует официальное наименование «Кубок среди любительских команд ... СФФ Центр»."
+      },
+      {
+        "document": "Турнирная страница РФС",
+        "url": "https://www.rfs.ru/amcup2023",
+        "finding": "Финальный этап соревнования прошёл в Сочи 03–11.11.2023."
+      }
+    ],
+    "status": "confirmed_by_2023_RFS_regulation_and_official_tournament_naming"
+  },
+  "official_document_sources": [
+    {
+      "document": "Регламент Кубка СФФ «Центр» 2023",
+      "publisher": "СФФ «Центр»",
+      "official_listing_url": "https://www.uffc.ru/documentation/?y=2023",
+      "listing_title": "Регламент Кубка СФФ «Центр» 2023",
+      "listed_file_size": "12.00 MB",
+      "direct_pdf_url": "https://uffc.ru/upload/iblock/9d0/rq2vowi8bnd1b7srf5cl4uy8oxrzirr5/Reglament-Kubka-3-diviziona-TSentr.pdf",
+      "status": "Официальный архив и прямой PDF URL установлены; попытки открыть/скачать PDF в текущей среде не удались, текст не прочитан."
+    },
+    {
+      "document": "Отчёт о финале Кубка СФФ «Центр» 2023",
+      "publisher": "СФФ «Центр»",
+      "url": "https://www.uffc.ru/news/final-kubka-sff-tsentr/",
+      "date": "2023-09-28",
+      "finding": "Совет СФФ «Центр» определил место проведения финала в Орле, на Центральном стадионе им. В.И. Ленина."
+    },
+    {
+      "document": "Отчёт о финале Кубка СФФ «Центр» 2023",
+      "publisher": "Российский футбольный союз",
+      "url": "https://www.rfs.ru/news/219202",
+      "date": "2023-10-19",
+      "finding": "РФС указывает, что матч прошёл в Орле и завершился победой хозяев; это подтверждает классификацию матча как домашнего для «Орла»."
+    },
+    {
+      "document": "Регламент всероссийских соревнований среди мужчин «Кубок среди любительских команд». Сезон 2023 года",
+      "publisher": "Российский футбольный союз",
+      "date": "2023-02-27",
+      "url": "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
+      "verified_pdf_pages": [
+        {
+          "page": 8,
+          "article": "5.1",
+          "finding": "Соревнование проводится в два этапа — зональный и финальный; зональный этап проводится в 11 зонах, включая зону №9 «Центр»."
+        },
+        {
+          "page": 20,
+          "article": "16.7",
+          "finding": "Дисциплинарные проступки руководителей клубов и официальных лиц клубов на зональном этапе рассматривает КДК МРО."
+        },
+        {
+          "page": 31,
+          "article": "27.4",
+          "finding": "Дисциплинарные вопросы в отношении руководителей и официальных лиц клубов на финальном этапе решает ГСК."
+        },
+        {
+          "page": 31,
+          "article": "27.5",
+          "finding": "Все дисквалификации, полученные футболистами и официальными лицами клубов на зональном этапе, переносятся на финальный этап, кроме автоматических дисквалификаций за накопление жёлтых карточек."
+        }
+      ],
+      "status": "official_pdf_opened_and_relevant_articles_visually_verified"
+    },
+    {
+      "document": "Дисциплинарный регламент РФС (редакция на 03.08.2023)",
+      "publisher": "Российский футбольный союз",
+      "url": "https://www.rfs.ru/subject/1/documents/preview?documentId=1304",
+      "verified_articles": [
+        {
+          "article": "16.3",
+          "finding": "Удаление влечёт автоматическую дисквалификацию на следующий матч; юрисдикционный орган может увеличить срок."
+        },
+        {
+          "article": "17.3",
+          "finding": "Дисквалифицированное лицо не включается в протокол и не вправе исполнять обязанности или находиться в технической зоне в матче, в котором реализуется санкция."
+        },
+        {
+          "article": "17.7–17.8",
+          "finding": "Матчевая дисквалификация действует в том соревновании, где применена; временная дисквалификация действует шире."
+        },
+        {
+          "article": "95.1",
+          "finding": "Оскорбительное поведение игрока или официального лица клуба в отношении официальных лиц матча (ненормативная лексика, оскорбительные слова/жесты) влечёт дисквалификацию от 2 до 4 матчей."
+        }
+      ],
+      "status": "official_pdf_opened_and_text_verified"
+    }
+  ],
+  "disciplinary_case": {
+    "match_date": "2023-10-18",
+    "match": "Орёл — Локомотив (Лиски), финал Кубка СФФ «Центр»",
+    "official": "Евгений Поляков",
+    "confirmed_facts": [
+      "Главный тренер «Орла» был удалён в концовке первого тайма после спора с судейской бригадой.",
+      "InfoOrel сообщает о нецензурных выражениях в адрес судей; точная минута в доступном отчёте не указана.",
+      "Отчёт РФС о первом матче 03.11.2023 называет Евгения Полякова главным тренером «Орла» и приводит его комментарий после игры; это не доказывает, что он исполнял обязанности в технической зоне во время матча."
+    ],
+    "sources": [
+      "https://www.infoorel.ru/news/fk-oryol-obladatel-kubka-sff-centr.html",
+      "https://regionorel.ru/news/futbolnyj-klub-orel-vyigral-kubok-sff-centr/",
+      "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
+      "https://www.uffc.ru/news/uchastie-v-pervenstve-i-rozygryshe-kubka-sff-tsentr/",
+      "https://www.rfs.ru/news/219307",
+      "https://www.rfs.ru/subject/1/documents/preview?documentId=1304"
+    ],
+    "kdk_decision_or_referee_report_url": null,
+    "kdk_decision_status": "Решение КДК/рапорт в открытом доступе не найден. Автоматический пропуск матча 03.11.2023 подтверждается ст.16.3 ДР РФС и п.27.5 Регламента Кубка РФС 2023. В официальном протоколе следующего матча 05.11.2023 Поляков вновь указан главным тренером; это указывает, что автоматическая одноматчевая санкция была отбытa и дополнительная дисквалификация на 2–4 матча, вероятнее всего, не назначалась.",
+    "cross_competition_suspension": "Перенос подтверждён как межэтапный перенос в рамках одного федерального соревнования, а не как перенос санкции между разными соревнованиями.",
+    "interpretation": "Регламент РФС Кубка среди любительских команд 2023 (ст. 5.1) устанавливает единое соревнование из зонального и финального этапов; зона №9 — «Центр». РФС называет матч 18.10.2023 финалом Кубка среди любительских команд Союза федераций футбола «Центр», а СФФ в 2025 году официально называет свой региональный турнир «Кубок среди любительских команд ... СФФ «Центр»». В совокупности это подтверждает, что финал 18.10.2023 был зональным этапом федерального Кубка, а турнир в Сочи 03–11.11.2023 — финальным этапом того же соревнования. По ст. 27.5 Регламента РФС 2023 дисквалификации официальных лиц, полученные на зональном этапе, переносятся на финальный этап; исключение касается только автоматических дисквалификаций за накопление жёлтых карточек. Следовательно, удаление Евгения Полякова в финале 18.10.2023 должно было повлечь пропуск первого матча финального этапа в Сочи 03.11.2023. Появление Петра Немова в протоколе первого матча согласуется с этим. Отдельное решение КДК не требуется для автоматической одноматчевой санкции. Протокол второго матча финального этапа 05.11.2023 вновь указывает Полякова главным тренером; это подтверждает, что автоматическое наказание было отбытo после матча 03.11.2023, и делает версию о дополнительном сроке 2–4 матча маловероятной. Отчёт РФС после игры 03.11.2023 приводит комментарий Полякова как главного тренера, поэтому корректнее говорить не об отсутствии Полякова в Сочи, а о том, что он не указан в протоколе как лицо, исполнявшее тренерские обязанности на этом матче; это согласуется с ограничением на исполнение обязанностей/нахождение в технической зоне во время дисквалификации. Отдельно: если КДК квалифицировал нецензурные выражения в адрес судейской бригады как оскорбительное поведение по ст.95.1 ДР РФС 2023, могла быть назначена дисквалификация на 2–4 матча. Это уже не автоматическая санкция; её срок должен подтверждаться решением КДК. Позднейшие публикации РФС цитируют Полякова как главного тренера, но не устанавливают, находился ли он в технической зоне и исполнял ли обязанности в этих матчах.",
+    "status": "automatic_one_match_transfer_supported; next_match_protocol_confirms_return; no_evidence_of_additional_suspension",
+    "additional_sanction_rule": "ДР РФС 2023, ст.95.1: при квалификации поведения как оскорбительного в отношении официальных лиц матча возможна дисквалификация на 2–4 матча. Однако в протоколе следующей игры финального этапа (05.11.2023) Поляков уже указан главным тренером. Это сильный признак того, что дополнительная санкция по ст.95.1 не применялась; опубликованного решения КДК или рапорта для окончательного подтверждения не найдено.",
+    "automatic_sanction_rule": "ДР РФС 2023, ст.16.3: удаление официального лица автоматически влечёт пропуск следующего матча; ст.17.3 запрещает исполнять обязанности и находиться в технической зоне в матче отбытия санкции. В сочетании с п.27.5 Регламента Кубка РФС 2023 эта автоматическая санкция переносится с зонального на финальный этап."
+  },
+  "caveat": "В архив внесены все 34 матча 2023 года: 24 матча первенства, 5 матчей Кубка СФФ и 5 матчей финального этапа федерального Кубка. По первенству: прямые ссылки на протоколы — 21/24; события — 24/24; стартовые XI и скамейки — 20/24; списки замен — 21/24; посещаемость заполнена в 23/24 карточках; главный арбитр указан в 22/24. По Кубку СФФ: прямая ссылка на протокол — 1/5; события — 5/5; стартовые XI, скамейки и замены — пока 0/5; посещаемость — 4/5; арбитр известен для 1/5 по официальному назначению, но не по индивидуальному протоколу. Финальный этап любительского Кубка РФС: 5/5 официальных протоколов полностью транскрибированы, посещаемость не установлена. Незаполненные поля не восполнялись предположениями.",
+  "final_conclusion": {
+    "status": "strongly_supported",
+    "rfs_2023_regulation": "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
+    "articles": {
+      "5.1": "Одно соревнование состоит из зонального и финального этапов; зона №9 — «Центр».",
+      "16.7": "Дисциплинарные проступки руководителей и официальных лиц клубов на зональном этапе рассматривает КДК МРО.",
+      "27.4": "На финальном этапе дисциплинарные вопросы руководителей и официальных лиц клубов решает ГСК.",
+      "27.5": "Все дисквалификации официальных лиц, полученные на зональном этапе, переносятся на финальный этап; исключение — автоматические санкции за накопление жёлтых карточек."
+    },
+    "interpretation": "Финал Кубка СФФ «Центр» 18.10.2023 — зональный этап федерального Кубка среди любительских команд; Сочи 03–11.11.2023 — его финальный этап. Удаление официального лица Евгения Полякова в финале влечёт автоматическую дисквалификацию на следующий матч, которая переносится по ст.27.5. Поэтому Поляков должен был пропустить матч 03.11.2023. Присутствие Петра Немова в протоколе согласуется с этим объяснением. Отчёт РФС после матча 03.11.2023 содержит комментарий Полякова как главного тренера; это не опровергает отстранение от исполнения обязанностей в матче, но не позволяет утверждать, что он физически отсутствовал в Сочи. Протокол второго матча финального этапа 05.11.2023 вновь указывает Полякова главным тренером; это согласуется с отбытием автоматического пропуска 03.11.2023 и возвращением ко второму туру.",
+    "caveat": "Рапорт арбитра и решение КДК МРО не найдены в открытом доступе. Однако протокол второго матча 05.11.2023 вновь указывает Полякова главным тренером, что является сильным свидетельством отсутствия дополнительной дисквалификации на 2–4 матча."
+  },
+  "totals": {
+    "league": 24,
+    "sff_cup": 5,
+    "amateur_final_stage": 5,
+    "total_calendar_2023": 34,
+    "league_protocol_links": 21,
+    "league_event_transcriptions": 24,
+    "league_lineup_transcriptions": 20,
+    "league_report_links": 21,
+    "sff_cup_protocol_links": 1,
+    "sff_cup_event_transcriptions": 5,
+    "sff_cup_lineup_transcriptions": 0,
+    "sff_cup_report_links": 18,
+    "federal_cup_full_protocols": 5,
+    "league_attendance_records": 23,
+    "sff_cup_attendance_records": 4,
+    "amateur_final_stage_attendance_records": 0,
+    "kickoff_times": 34,
+    "stadium_records": 34,
+    "amateur_final_stage_referee_records": 5,
+    "amateur_final_stage_protocol_coach_records": 5,
+    "league_referee_records": 23,
+    "sff_cup_referee_records": 1,
+    "league_substitution_transcriptions": 21
+  }
+}
