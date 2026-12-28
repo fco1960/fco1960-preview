@@ -38,8 +38,14 @@ for match in cups:
     if match.get("tournament") != "Кубок СФФ «Центр» 2023":
         assert match.get("protocol_url", "").startswith("https://www.rfs.ru/")
     else:
-        assert match.get("protocol_completeness") == "metadata_only"
-        assert match.get("local_detail_status") == "awaiting_protocol_transcription"
+        completeness = match.get("protocol_completeness")
+        expected_status = {
+            "metadata_only": "awaiting_protocol_transcription",
+            "partial_protocol_transcribed": "partial_transcription",
+            "official_full_protocol_transcribed": "transcribed_from_official_protocol",
+        }
+        assert completeness in expected_status, f"{match.get('id')} has unknown SFF protocol completeness: {completeness}"
+        assert match.get("local_detail_status") == expected_status[completeness], f"{match.get('id')} protocol status mismatch"
 audit = json.loads((ROOT / "data/cup-protocol-audit.json").read_text(encoding="utf-8"))
 audit_ids = {x["id"] for x in audit["matches"]}
 rfs_cups = [m for m in cups if m.get("tournament") != "Кубок СФФ «Центр» 2023"]
