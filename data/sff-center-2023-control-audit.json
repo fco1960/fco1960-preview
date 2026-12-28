@@ -14,7 +14,7 @@
         "starting_xi": 20,
         "bench": 20,
         "substitutions": 21,
-        "referee": 22,
+        "referee": 23,
         "events": 24,
         "kickoff_time": 24,
         "stadium": 24
@@ -46,7 +46,6 @@
           "sff-center-2023-r25"
         ],
         "referee": [
-          "sff-center-2023-r16",
           "sff-center-2023-r25"
         ],
         "events": [],
