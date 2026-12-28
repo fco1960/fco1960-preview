@@ -216,8 +216,8 @@
           "orel_goals": 2,
           "kickoff_time": "16:00",
           "stadium": "Урожай",
-          "protocol_url": null,
-          "protocol_status": "not_yet_identified",
+          "protocol_url": "https://uffc.ru/tournaments/games/184414/",
+          "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
         },
         {
@@ -270,7 +270,7 @@
           "home": false,
           "opponent_goals": 1,
           "orel_goals": 2,
-          "kickoff_time": "17:00",
+          "kickoff_time": "16:00",
           "stadium": "Труд",
           "protocol_url": null,
           "protocol_status": "not_yet_identified",
@@ -472,7 +472,7 @@
     ]
   },
   "source_audit": {
-    "protocol_capture": "24 official fixtures identified. 20 direct SFF protocol URLs are identified in the inventory; four still need direct protocol URL resolution. The official championship regulation and 2023 RFU disciplinary regulation have been read. Cup SFF regulation PDF and all match protocols still require full capture and transcription.",
+    "protocol_capture": "24 official league fixtures, date/time/venue/results identified from SFF team calendar. 21 direct protocol URLs identified; three URLs (rounds 2, 9, 20, 25? review count) need resolution. Individual protocol pages and full transcription still pending.",
     "kickoff_times": "Official SFF team schedule provides match date, local kickoff time, and venue; values above copied from that schedule. Must cross-check against each protocol where available.",
     "weekday": "Derive from ISO date, do not store manually.",
     "review_media": "SFF articles provide embedded or linked video for selected Cup fixtures; match-by-match coverage still pending."
