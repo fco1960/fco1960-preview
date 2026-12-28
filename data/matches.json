@@ -13880,9 +13880,9 @@
     "ga": 1,
     "status": "played",
     "level": "amateur",
-    "source": "https://uffc.ru/documentation/?y=2023",
+    "source": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
     "source_name": "СФФ «Центр»",
-    "source_label": "АРХИВ СФФ «ЦЕНТР»",
+    "source_label": "МАТЕРИАЛЫ СФФ",
     "detail": "./match-template.html?id=sff-center-cup-2023-2023-10-18",
     "url": "./match-template.html?id=sff-center-cup-2023-2023-10-18",
     "competition_type": "cup",
@@ -13891,7 +13891,7 @@
     "notes": "Карточка матча импортирована по подтверждённому результату из материалов СФФ «Центр». Составы, запасные, замены и события требуют сверки с послематчевым протоколом.",
     "kickoff_time": "18:30",
     "kickoff_timezone": "Europe/Moscow",
-    "protocol_url": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
+    "protocol_url": null,
     "reports": [
       {
         "type": "article",
