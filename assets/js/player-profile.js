@@ -41,9 +41,9 @@ function keeperStats(games,pid,players){
  return out;
 }
 Promise.all([
- fetch('./data/players.json').then(r=>r.json()),
- fetch('./data/matches.json').then(r=>r.json()),
- fetch('./data/seasons/2026-player-stats.json').then(r=>r.json())
+ fetch('./data/players.json?v=20261229main1').then(r=>r.json()),
+ fetch('./data/matches.json?v=20261229main1').then(r=>r.json()),
+ fetch('./data/seasons/2026-player-stats.json?v=20261229main1').then(r=>r.json())
 ]).then(([players,games,seasonData])=>{
  const p=players.find(x=>x.id===id),stats=seasonData.players||{},eventTotals={};
  players.forEach(x=>eventTotals[x.id]={assists:0,penaltiesWon:0,goals:Number(stats[x.id]?.goals||0)});
