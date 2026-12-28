@@ -1081,7 +1081,7 @@
     "additional_sanction_rule": "ДР РФС 2023, ст.95.1: при квалификации поведения как оскорбительного в отношении официальных лиц матча возможна дисквалификация на 2–4 матча. Однако в протоколе следующей игры финального этапа (05.11.2023) Поляков уже указан главным тренером. Это сильный признак того, что дополнительная санкция по ст.95.1 не применялась; опубликованного решения КДК или рапорта для окончательного подтверждения не найдено.",
     "automatic_sanction_rule": "ДР РФС 2023, ст.16.3: удаление официального лица автоматически влечёт пропуск следующего матча; ст.17.3 запрещает исполнять обязанности и находиться в технической зоне в матче отбытия санкции. В сочетании с п.27.5 Регламента Кубка РФС 2023 эта автоматическая санкция переносится с зонального на финальный этап."
   },
-  "caveat": "24 championship matches, five SFF Cup matches and five federal Cup final-stage matches are archived. 21/24 direct championship protocol URLs are recorded; 23/24 have event-level data and 11/24 have a full Orel starting XI. Three league protocol URLs remain unresolved (30.04, 17.06 and 22.10). All five SFF Cup matches now have event-level data, but no direct individual SFF Cup protocol PDF/endpoint has been extracted; the 09.08 and 30.08 event details use secondary match databases/statistical archives, and the 20.09 first-goal attribution has a documented source conflict. Five federal Cup final-stage matches are fully transcribed from official RFU protocols. The official 2023 SFF Cup regulation PDF URL is identified, but the file could not be downloaded or text-extracted in this environment.",
+  "caveat": "24 матчa первенства, 5 матчей Кубка СФФ и 5 матчей финального этапа федерального Кубка внесены в архив. Первенство: 21/24 прямых ссылок на индивидуальные протоколы, события 23/24, стартовый XI 11/24, 21 ссылка на отчёты/материалы; посещаемость подтверждена у 8/24. Три прямые ссылки на протоколы (30.04, 17.06, 22.10) не найдены. Кубок СФФ: события есть у всех пяти матчей, 18 ссылок на материалы, но ни одного прямого индивидуального протокола и ни одного стартового XI; посещаемость есть у 3/5. Время начала указано у всех пяти после сверки исторического архива. Федеральный финальный этап в Сочи: 5/5 полных транскрипций официальных протоколов РФС, составы и замены перенесены; посещаемость не установлена. Для 09.08 и 30.08 события частично основаны на вторичных источниках; автор первого гола 20.09 остаётся спорным.",
   "final_conclusion": {
     "status": "strongly_supported",
     "rfs_2023_regulation": "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
@@ -1102,11 +1102,15 @@
     "league_protocol_links": 21,
     "league_event_transcriptions": 23,
     "league_lineup_transcriptions": 11,
-    "league_report_links": 15,
+    "league_report_links": 21,
     "sff_cup_protocol_links": 0,
     "sff_cup_event_transcriptions": 5,
     "sff_cup_lineup_transcriptions": 0,
-    "sff_cup_report_links": 16,
-    "federal_cup_full_protocols": 5
+    "sff_cup_report_links": 18,
+    "federal_cup_full_protocols": 5,
+    "league_attendance_records": 8,
+    "sff_cup_attendance_records": 3,
+    "amateur_final_stage_attendance_records": 0,
+    "kickoff_times": 34
   }
 }
