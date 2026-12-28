@@ -577,5 +577,21 @@
     "weekday": "Derive from ISO date, do not store manually.",
     "review_media": "Confirmed match-specific post-match articles/videos found for 06.05.2023 vs Урожай, 19.08.2023 vs Урожай, 05.07.2023 Cup 1/8 final, 20.09.2023 Cup semifinal return leg, and 18.10.2023 Cup final. Exact direct review link for the 09.08.2023 Cup quarterfinal is still unresolved; do not use a guessed URL.",
     "fixture_crosscheck": "24 official matches; 19 wins, 0 draws, 5 losses, 96:26 goal difference, 57 points. Match count and W/D/L/points cross-checked against official SFF standings; score totals recomputed from the 24 fixture results. Third place."
+  },
+  "coach_role_research": {
+    "findings": [
+      "Официальная карточка команды «Орёл» на сайте СФФ в контексте сезона 2023 перечисляет Евгения Полякова и Петра Немова в тренерском штабе, обоих с должностью «Тренер», без отдельного поля «Главный тренер».",
+      "Публикации СФФ и РФС в сезоне называют Евгения Полякова главным тренером команды; после первого матча с «Красными звёздами» 03.11.2023 он давал комментарий как главный тренер.",
+      "В протоколе РФС матча с «Красными звёздами» 03.11.2023 указан Пётр Немов. Это может означать, что протокол фиксирует тренера/представителя, фактически находившегося в технической зоне, а не назначенного главным тренером клуба.",
+      "Пока нет первичного подтверждения, что Немов был временно исполняющим обязанности именно из-за дисквалификации Полякова. Автоматическая одноматчевая санкция в рамках отдельного соревнования сама по себе не переносится в другое соревнование без специального решения КДК.",
+      "В архиве следует разнести должность главного тренера клуба на дату, фактического руководителя команды в конкретном матче, тренера/официальное лицо, записанного в протокол, и источниковое расхождение. Не подменять одну роль другой."
+    ],
+    "sources": [
+      "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+      "https://uffc.ru/tournaments/command/154874/?season=488&tournament=154876",
+      "https://www.rfs.ru/match/53253",
+      "https://www.rfs.ru/news/219202"
+    ],
+    "status": "role_difference_identified;_reason_for_nemov_in_protocol_not_yet_proven"
   }
 }
