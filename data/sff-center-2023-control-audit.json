@@ -1,0 +1,157 @@
+{
+  "season": 2023,
+  "team": "Орёл",
+  "generated_from": "data/matches.json",
+  "status": "open_primary_source_gaps",
+  "total_matches": 34,
+  "groups": {
+    "league": {
+      "name": "Первенство СФФ «Центр» 2023",
+      "total": 24,
+      "coverage": {
+        "protocol_url": 21,
+        "attendance": 22,
+        "starting_xi": 20,
+        "bench": 20,
+        "substitutions": 20,
+        "referee": 21,
+        "events": 24,
+        "kickoff_time": 24,
+        "stadium": 24
+      },
+      "missing": {
+        "protocol_url": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r09",
+          "sff-center-2023-r25"
+        ],
+        "attendance": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r25"
+        ],
+        "starting_xi": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r09",
+          "sff-center-2023-r16",
+          "sff-center-2023-r25"
+        ],
+        "bench": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r09",
+          "sff-center-2023-r16",
+          "sff-center-2023-r25"
+        ],
+        "substitutions": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r09",
+          "sff-center-2023-r16",
+          "sff-center-2023-r25"
+        ],
+        "referee": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r16",
+          "sff-center-2023-r25"
+        ],
+        "events": [],
+        "kickoff_time": [],
+        "stadium": []
+      }
+    },
+    "sff_cup": {
+      "name": "Кубок СФФ «Центр» 2023",
+      "total": 5,
+      "coverage": {
+        "protocol_url": 0,
+        "attendance": 3,
+        "starting_xi": 0,
+        "bench": 0,
+        "substitutions": 0,
+        "referee": 0,
+        "events": 5,
+        "kickoff_time": 5,
+        "stadium": 5
+      },
+      "missing": {
+        "protocol_url": [
+          "sff-center-cup-2023-2023-07-05",
+          "sff-center-cup-2023-2023-08-09",
+          "sff-center-cup-2023-2023-08-30",
+          "sff-center-cup-2023-2023-09-20",
+          "sff-center-cup-2023-2023-10-18"
+        ],
+        "attendance": [
+          "sff-center-cup-2023-2023-08-30",
+          "sff-center-cup-2023-2023-09-20"
+        ],
+        "starting_xi": [
+          "sff-center-cup-2023-2023-07-05",
+          "sff-center-cup-2023-2023-08-09",
+          "sff-center-cup-2023-2023-08-30",
+          "sff-center-cup-2023-2023-09-20",
+          "sff-center-cup-2023-2023-10-18"
+        ],
+        "bench": [
+          "sff-center-cup-2023-2023-07-05",
+          "sff-center-cup-2023-2023-08-09",
+          "sff-center-cup-2023-2023-08-30",
+          "sff-center-cup-2023-2023-09-20",
+          "sff-center-cup-2023-2023-10-18"
+        ],
+        "substitutions": [
+          "sff-center-cup-2023-2023-07-05",
+          "sff-center-cup-2023-2023-08-09",
+          "sff-center-cup-2023-2023-08-30",
+          "sff-center-cup-2023-2023-09-20",
+          "sff-center-cup-2023-2023-10-18"
+        ],
+        "referee": [
+          "sff-center-cup-2023-2023-07-05",
+          "sff-center-cup-2023-2023-08-09",
+          "sff-center-cup-2023-2023-08-30",
+          "sff-center-cup-2023-2023-09-20",
+          "sff-center-cup-2023-2023-10-18"
+        ],
+        "events": [],
+        "kickoff_time": [],
+        "stadium": []
+      }
+    },
+    "amateur_final_stage": {
+      "name": "Кубок среди любительских команд 2023",
+      "total": 5,
+      "coverage": {
+        "protocol_url": 5,
+        "attendance": 0,
+        "starting_xi": 5,
+        "bench": 5,
+        "substitutions": 5,
+        "referee": 5,
+        "events": 5,
+        "kickoff_time": 5,
+        "stadium": 5
+      },
+      "missing": {
+        "protocol_url": [],
+        "attendance": [
+          "rfs-amcup-2023-53253",
+          "rfs-amcup-2023-53261",
+          "rfs-amcup-2023-53259",
+          "rfs-amcup-2023-53256",
+          "rfs-amcup-2023-53251"
+        ],
+        "starting_xi": [],
+        "bench": [],
+        "substitutions": [],
+        "referee": [],
+        "events": [],
+        "kickoff_time": [],
+        "stadium": []
+      }
+    }
+  },
+  "notes": [
+    "This is a transparent coverage audit, not a claim that the season archive is complete.",
+    "A missing official protocol link does not mean that no protocol exists; it means no verified direct link is currently stored.",
+    "Do not infer lineups, substitutions, attendance or referees where primary evidence is unavailable."
+  ]
+}
