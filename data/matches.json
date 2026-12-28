@@ -14810,8 +14810,8 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "partial_protocol_transcribed",
-    "local_detail_status": "partial_transcription",
+    "protocol_completeness": "full_protocol_transcribed",
+    "local_detail_status": "full_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/184444/",
     "events": [
       {
@@ -14871,6 +14871,13 @@
         "type": "yellow",
         "player": "Александр Малин",
         "team": "opponent"
+      },
+      {
+        "minute": "45+",
+        "type": "red",
+        "player": "Кирилл Лукьянчиков",
+        "team": "orel",
+        "detail": "Оскорбительные высказывания в адрес арбитра"
       }
     ],
     "reports": [
@@ -14881,7 +14888,70 @@
       }
     ],
     "referee": "Саутин Андрей",
-    "attendance": 4000
+    "attendance": 4000,
+    "lineup": [
+      "Никита_Е. Котов",
+      "Евгений Мерцалов",
+      "Кирилл Лукьянчиков",
+      "Дмитрий Мироненко",
+      "Сергей Лузин",
+      "Иван Щербаков",
+      "Данил Кузьмин",
+      "Егор Ручкин",
+      "Максим Широков",
+      "Георгий Борисов",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "Павел Земсков",
+      "Мухтар Мухамад",
+      "Максим Николаев",
+      "Сергей Полосин",
+      "Дмитрий Копылов",
+      "Никита Красов",
+      "Дмитрий Меркулов",
+      "Иван Ставцев",
+      "Тимофей Климов",
+      "Евгений Симаков"
+    ],
+    "subs": [
+      {
+        "minute": "86",
+        "player_in": "Максим Николаев",
+        "player_out": "Евгений Мерцалов"
+      },
+      {
+        "minute": "46",
+        "player_in": "Дмитрий Копылов",
+        "player_out": "Сергей Лузин"
+      },
+      {
+        "minute": "79",
+        "player_in": "Дмитрий Меркулов",
+        "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "46",
+        "player_in": "Сергей Полосин",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "61",
+        "player_in": "Никита Красов",
+        "player_out": "Максим Широков"
+      },
+      {
+        "minute": "67",
+        "player_in": "Евгений Симаков",
+        "player_out": "Георгий Борисов"
+      },
+      {
+        "minute": "84",
+        "player_in": "Мухтар Мухамад",
+        "player_out": "Евгений Рагулькин"
+      }
+    ],
+    "notes": "Полная транскрипция протокола СФФ: стартовый состав, запасные, замены, голы, предупреждения, удаление, арбитр и посещаемость."
   },
   {
     "id": "sff-center-2023-r22",
