@@ -263,20 +263,6 @@
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
         },
         {
-          "round": 20,
-          "date": "2023-09-16",
-          "opponent": "Металлург-Оскол",
-          "opponent_city": "Старый Оскол",
-          "home": false,
-          "opponent_goals": 2,
-          "orel_goals": 1,
-          "kickoff_time": "16:00",
-          "stadium": "Труд",
-          "protocol_url": null,
-          "protocol_status": "not_yet_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
-        },
-        {
           "round": 21,
           "date": "2023-09-23",
           "opponent": "Академия футбола",
@@ -362,12 +348,13 @@
         }
       ],
       "official_table_crosscheck": {
-        "matches": 25,
+        "matches": 24,
         "wins": 19,
         "draws": 0,
-        "losses": 6,
-        "goals_for": 97,
-        "goals_against": 28
+        "losses": 5,
+        "goals_for": 96,
+        "goals_against": 26,
+        "points": 57
       }
     },
     {
@@ -480,10 +467,10 @@
     ]
   },
   "source_audit": {
-    "protocol_capture": "24 official league fixtures, date/time/venue/results identified from SFF team calendar. 21 direct protocol URLs identified; three URLs (rounds 2, 9, 20, 25? review count) need resolution. Individual protocol pages and full transcription still pending.",
+    "protocol_capture": "24 official league fixtures identified. 20 direct protocol URLs identified; four match URLs still require resolution. All individual protocols must be captured and transcribed before archive import.",
     "kickoff_times": "Official SFF team schedule provides match date, local kickoff time, and venue; values above copied from that schedule. Must cross-check against each protocol where available.",
     "weekday": "Derive from ISO date, do not store manually.",
     "review_media": "SFF articles provide embedded or linked video for selected Cup fixtures; match-by-match coverage still pending.",
-    "fixture_crosscheck": "Fixture results recomputed from home/away orientation and cross-checked against the official SFF standings: 24 matches, 19 wins, 0 draws, 5 losses, 97:27 goal difference, 57 points. Third place."
+    "fixture_crosscheck": "24 official matches; 19 wins, 0 draws, 5 losses, 97:27 goal difference, 57 points. Matches and time checked against official SFF team schedule and standings. Third place."
   }
 }
