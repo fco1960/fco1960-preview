@@ -55,7 +55,7 @@
           "reports": [
             {
               "type": "article",
-              "label": "Отчёт Ok-Gazeta / Championat48",
+              "label": "Подробный матчевый отчёт Ok-Gazeta / Championat48 (голы, карточки, судья, посещаемость)",
               "url": "https://ok-gazeta.ru/50349-2/"
             },
             {
@@ -67,11 +67,6 @@
               "type": "video",
               "label": "Все голы · СФФ «Центр»",
               "url": "https://www.youtube.com/watch?v=VsO0JmhzPyE"
-            },
-            {
-              "type": "article",
-              "label": "Подробный матчевый отчёт Ok-Gazeta / Championat48 (голы, карточки, судья, посещаемость)",
-              "url": "https://ok-gazeta.ru/50349-2/"
             }
           ],
           "has_events": true,
@@ -646,11 +641,6 @@
               "type": "article",
               "label": "Отчёт АиФ-Черноземье",
               "url": "https://chr.aif.ru/orel/events/fk_orel_ustupil_starooskolkomu_metallurgu_ustupiv_chempionstvo"
-            },
-            {
-              "type": "article",
-              "label": "Отчёт БелПрессы",
-              "url": "https://www.belpressa.ru/sport/futbol/55264.html"
             },
             {
               "type": "article",
