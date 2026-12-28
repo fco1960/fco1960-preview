@@ -26,12 +26,15 @@
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
           "kickoff_time_source": "official_sff_team_calendar",
-          "notes": "Официальный протокол также фиксирует удаление Максима Николаева на 87-й минуте за серьёзное нарушение правил игры и удаление Артура Ефременко на 90+ минуте после второй жёлтой карточки.",
+          "notes": "Обе команды, запасные и замены, судейская бригада и события транскрибированы из официального протокола СФФ.",
           "id": "sff-center-2023-r01",
-          "protocol_completeness": "partial_protocol_transcribed",
+          "protocol_completeness": "full_protocol_transcribed",
           "reports": [],
           "has_events": true,
-          "has_lineup": true
+          "has_lineup": true,
+          "has_opponent_lineup": true,
+          "has_bench": true,
+          "has_opponent_bench": true
         },
         {
           "round": 2,
@@ -195,11 +198,14 @@
           "kickoff_time_basis": "local_time_at_venue",
           "kickoff_time_source": "official_sff_team_calendar",
           "id": "sff-center-2023-r08",
-          "protocol_completeness": "partial_protocol_transcribed",
+          "protocol_completeness": "full_protocol_transcribed",
           "reports": [],
           "has_events": true,
-          "has_lineup": false,
-          "notes": ""
+          "has_lineup": true,
+          "notes": "Обе команды, запасные и замены, судейская бригада и события транскрибированы из официального протокола СФФ.",
+          "has_opponent_lineup": true,
+          "has_bench": true,
+          "has_opponent_bench": true
         },
         {
           "round": 9,

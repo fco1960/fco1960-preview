@@ -12,14 +12,17 @@
       "home": false,
       "kickoff_time": "18:30",
       "protocol_url": "https://uffc.ru/tournaments/games/154877/",
-      "protocol_completeness": "partial_protocol_transcribed",
+      "protocol_completeness": "full_protocol_transcribed",
       "has_events": true,
       "has_lineup": true,
       "notes": "Официальный протокол также фиксирует удаление Максима Николаева на 87-й минуте за серьёзное нарушение правил игры и удаление Артура Ефременко на 90+ минуте после второй жёлтой карточки.",
       "protocol_status": "url_identified",
       "stadium": "Десна",
       "attendance": 100,
-      "referee": "Акулинин Дмитрий"
+      "referee": "Акулинин Дмитрий",
+      "has_opponent_lineup": true,
+      "has_bench": true,
+      "has_opponent_bench": true
     },
     {
       "id": "sff-center-2023-r02",
@@ -139,13 +142,16 @@
       "home": false,
       "kickoff_time": "15:00",
       "protocol_url": "https://uffc.ru/tournaments/games/154954/",
-      "protocol_completeness": "partial_protocol_transcribed",
+      "protocol_completeness": "full_protocol_transcribed",
       "has_events": true,
-      "has_lineup": false,
+      "has_lineup": true,
       "protocol_status": "url_identified",
       "stadium": "Локомотив",
       "attendance": 100,
-      "referee": "Клюев Артём"
+      "referee": "Клюев Артём",
+      "has_opponent_lineup": true,
+      "has_bench": true,
+      "has_opponent_bench": true
     },
     {
       "id": "sff-center-2023-r09",
