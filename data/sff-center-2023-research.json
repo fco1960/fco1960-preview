@@ -601,17 +601,25 @@
       "https://www.infoorel.ru/news/fk-oryol-obladatel-kubka-sff-centr.html",
       "https://www.rfs.ru/news/219307",
       "https://www.rfs.ru/match/53253"
+    ],
+    "previous_interpretation_correction": [
+      "Ранее рабочая гипотеза о том, что зональный этап Кубка среди любительских команд 2023 года в СФФ «Центр» проходил в рамках первенства СФФ, была неверной и отозвана.",
+      "Найдено официальное подтверждение модели соревнования в редакции РФС 2022 года: Регламент Кубка среди любительских команд, статья 5.1, устанавливает два этапа — зональный и финальный; зональный этап проводится в десяти зонах, включая зону №9 «Центр». Статья 5.3 требует от МРО регламентов зонального этапа под названием «Межрегиональные спортивные соревнования по футболу среди мужчин «Кубок среди любительских команд» сезона 2022 года».",
+      "Официальная публикация СФФ от 13.02.2025 именует свой региональный турнир «Межрегиональные спортивные соревнования по футболу среди мужчин «Кубок среди любительских команд 2025 года СФФ «Центр» (Кубок СФФ «Центр»)». РФС в публикации от 19.10.2023 называет финал Кубка СФФ «Центр» финалом «Кубка среди любительских команд Союза федераций футбола «Центр»». Эти формулировки согласуются с тем, что Кубок СФФ «Центр» — зональный этап федерального Кубка, а турнир в Сочи 03–11.11.2023 — финальный этап того же соревнования.",
+      "Таким образом, общий Дисциплинарный регламент РФС (ст. 17.7) о неприменении матчевой дисквалификации к другим соревнованиям не обязательно исключает пропуск первого матча в Сочи: если зональный Кубок СФФ и сочинский финальный этап юридически являются двумя этапами одного соревнования, следующая матчeвая дисквалификация может переноситься на первый матч финального этапа. Это существенно усиливает версию, что Немов был внесён в протокол 03.11.2023 из-за одноматчевого бана Полякова после удаления 18.10.2023.",
+      "Однако окончательный вывод требует сверки полного текста Регламента Кубка СФФ «Центр» 2023 и Регламента РФС Кубка среди любительских команд 2023, включая статьи о дисциплинарных санкциях и отсылках к Дисциплинарному регламенту РФС, а также протокола финала 18.10.2023/решения КДК. Регламент РФС 2023 года найден в официальном реестре документов, но прямая ссылка на PDF ещё не извлечена; точный PDF СФФ известен, но файл пока не скачан."
     ]
   },
   "source_audit": {
-    "protocol_capture": "24 официальных матча первенства определены; 21 прямая ссылка на протокол найдена. Для 20 матчей частично перенесены голы, карточки и/или примечания; в семи из них также внесены стартовые составы, скамейки и замены. Четыре матча ещё не имеют локальной транскрипции событий. Три прямые ссылки (туры 2, 9 и 25) остаются нерешёнными.",
+    "protocol_capture": "24 official championship matches located; 21 direct protocol URLs in archive. Newly transcribed Orel lineups/bench/substitutions for rounds 1, 5, 13, 17, 24. Round 21 event data is available, but its lineup was not added because the retrieved source excerpt did not expose the full starting XI. Rounds 2, 9 and 25 still need direct protocol URLs; remaining lineups and events need complete transcription and independent review.",
     "kickoff_times": "24 league match kickoff times copied from official SFF team calendar, in Europe/Moscow venue-local time. Sofascore shows 13:00 for the 19.08 match while SFF gives 16:00; this is consistent with a UTC display offset, not a confirmed rescheduling discrepancy. Day of week should be computed from local date, not stored.",
     "weekday": "Derive from ISO date, do not store manually.",
     "review_media": "В карточки добавлены подтверждённые материалы: два отчёта о матче 06.05, материал о матче 19.08, отчёты СФФ о Кубке 05.07 и 09.08, отчёт InfoOrel о выходе в финал после 20.09, отчёт СФФ/РФС и видеозапись финала 18.10; а также пять обзорных материалов РФС по матчам всероссийского Кубка 03–11.11. Для полуфинала 30.08 отдельный постматчевый обзор пока не подтверждён.",
     "fixture_crosscheck": "24 official matches; 19 wins, 0 draws, 5 losses, 96:26 goal difference, 57 points. Match count and W/D/L/points cross-checked against official SFF standings; score totals recomputed from the 24 fixture results. Third place.",
-    "sff_cup_regulation": "Official SFF 2023 documentation page opened and exact PDF link identified: https://uffc.ru/upload/iblock/9d0/rq2vowi8bnd1b7srf5cl4uy8oxrzirr5/Reglament-Kubka-3-diviziona-TSentr.pdf (12.00 MB). PDF endpoint is currently inaccessible to browser extraction and direct download; its text has NOT been reviewed. Do not substitute the separate 2023 championship regulation.",
+    "sff_cup_regulation": "Exact official 2023 SFF Cup PDF identified on the SFF documentation page: https://uffc.ru/upload/iblock/9d0/rq2vowi8bnd1b7srf5cl4uy8oxrzirr5/Reglament-Kubka-3-diviziona-TSentr.pdf (12 MB). PDF has not yet been downloaded or text-extracted. Do not describe it as read.",
     "federal_cup_regulation": "Official RFU 2023 Cup regulation, order No.24 dated 13.02.2023, 52-page PDF reviewed visually on pages covering Articles 13, 16 and 17. Direct URL: https://www.rfs.ru/subject/1/documents/preview?documentId=1180",
-    "sff_championship_regulation": "Official 2023 championship regulation indexed by SFF search: https://uffc.ru/upload/iblock/453/g72k3p908vrbfm952avwebqsjlluq4sj/Reglament-CHempionata-3-diviziona-TSentr.pdf. Article 3.1 identifies the men's championship of Central and Southern federal districts as the zonal stage of all-Russian III Division 2023."
+    "sff_championship_regulation": "Official 2023 championship regulation indexed by SFF search: https://uffc.ru/upload/iblock/453/g72k3p908vrbfm952avwebqsjlluq4sj/Reglament-CHempionata-3-diviziona-TSentr.pdf. Article 3.1 identifies the men's championship of Central and Southern federal districts as the zonal stage of all-Russian III Division 2023.",
+    "rfs_amateur_cup_2023": "Official RFS documentation registry confirms the 2023 regulation exists and was dated 27.02.2023. The 2022 edition was opened and read: Articles 5.1 and 5.3 define a two-stage competition (zonal/final), with a Center zone and a required MRO regulation title. 2023 edition exact PDF URL/documentId remains to be retrieved. RFS 24.10.2023 news confirms the Sochi event is the final stage."
   },
   "coach_role_research": {
     "findings": [
@@ -628,5 +636,37 @@
       "https://www.rfs.ru/news/219202"
     ],
     "status": "role_difference_identified;_reason_for_nemov_in_protocol_not_yet_proven"
+  },
+  "competition_relationship": {
+    "model": "likely_same_competition_two_stages",
+    "sff_zonal_stage": "Кубок СФФ «Центр» 2023",
+    "rfs_final_stage": "Кубок среди любительских команд 2023, Сочи 03–11.11.2023",
+    "evidence": [
+      {
+        "document": "Регламент РФС Кубка среди любительских команд 2022",
+        "article": "5.1, 5.3",
+        "url": "https://www.rfs.ru/subject/1/documents/preview?documentId=916"
+      },
+      {
+        "document": "Публикация СФФ о соревнованиях 2025",
+        "date": "13.02.2025",
+        "url": "https://uffc.ru/news/uchastie-v-pervenstve-i-rozygryshe-kubka-sff-tsentr/"
+      },
+      {
+        "document": "Публикация РФС о финале Кубка СФФ 2023",
+        "date": "19.10.2023",
+        "url": "https://www.rfs.ru/news/219202"
+      },
+      {
+        "document": "Публикация РФС о финальном этапе в Сочи",
+        "date": "24.10.2023",
+        "url": "https://www.rfs.ru/news/219238"
+      },
+      {
+        "document": "Турнирная страница РФС",
+        "url": "https://www.rfs.ru/amcup2023"
+      }
+    ],
+    "status": "strong_cross-year_evidence_but_2023_regulation_text_still_required"
   }
 }
