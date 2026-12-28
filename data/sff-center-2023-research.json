@@ -134,7 +134,8 @@
           "stadium": "Сокол",
           "protocol_url": "https://uffc.ru/tournaments/games/154972/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "protocol_notes": "Протокол: на 21-й минуте удалён начальник команды «Металлург-М» Ю.Г. Маркин за нецензурную брань в адрес первого ассистента; на 44-й минуте «Металлург-М» не реализовал пенальти."
         },
         {
           "round": 11,
@@ -232,7 +233,8 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": "https://uffc.ru/tournaments/games/184421/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "protocol_notes": "Протокол: на 57-й минуте игрок «Динамо-М» Илья Белоус не реализовал пенальти."
         },
         {
           "round": 18,
@@ -246,7 +248,8 @@
           "stadium": "Анненки",
           "protocol_url": "https://uffc.ru/tournaments/games/184427/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "protocol_notes": "Протокол: на 37-й минуте Евгений Рагулькин не реализовал пенальти."
         },
         {
           "round": 19,
@@ -260,7 +263,8 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": "https://uffc.ru/tournaments/games/184432/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "protocol_notes": "Протокол: игрок «Ельца» №14 не реализовал пенальти на 45+ минуте."
         },
         {
           "round": 21,
@@ -316,7 +320,8 @@
           "stadium": "Нефтяник",
           "protocol_url": "https://uffc.ru/tournaments/games/184464/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "protocol_notes": "Протокол содержит медицинскую запись: Никита Красов получил травму правой ключицы на 47-й минуте; предварительный диагноз — перелом без смещения."
         },
         {
           "round": 25,
@@ -467,7 +472,7 @@
     ]
   },
   "source_audit": {
-    "protocol_capture": "24 official league fixtures identified. 21 direct protocol URLs identified; three match URLs (rounds 2, 9 and 25) still require resolution. The identified pages and all remaining source data must be captured and fully transcribed before archive import.",
+    "protocol_capture": "24 official league fixtures identified; 21 direct protocol URLs identified, with match events and several non-score protocol notes now extracted from indexed official protocol text. Three protocol URLs (rounds 2, 9 and 25) still need resolution. Full lineup/bench/substitution transcription remains in progress.",
     "kickoff_times": "Official SFF team schedule provides match date, local kickoff time, and venue; values above copied from that schedule. Must cross-check against each protocol where available.",
     "weekday": "Derive from ISO date, do not store manually.",
     "review_media": "SFF articles provide embedded or linked video for selected Cup fixtures; match-by-match coverage still pending.",
