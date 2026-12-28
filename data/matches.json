@@ -13355,8 +13355,8 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Локомотив",
     "competition_type": "league",
-    "protocol_completeness": "partial_protocol_transcribed",
-    "local_detail_status": "partial_transcription",
+    "protocol_completeness": "full_protocol_transcribed",
+    "local_detail_status": "full_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154954/",
     "events": [
       {
@@ -13448,10 +13448,79 @@
         "type": "yellow",
         "player": "Мухтар Мухамад",
         "team": "orel"
+      },
+      {
+        "minute": "33",
+        "type": "red",
+        "player": "Алексей Дубинин",
+        "team": "opponent",
+        "detail": "Лишение явной возможности забить гол"
+      },
+      {
+        "minute": "88",
+        "type": "red",
+        "player": "Денис Черемисин",
+        "team": "opponent",
+        "detail": "Лишение явной возможности забить гол"
       }
     ],
     "referee": "Клюев Артём",
-    "attendance": 100
+    "attendance": 100,
+    "lineup": [
+      "Никита_И. Котов",
+      "Евгений Симаков",
+      "Константин Шмаков",
+      "Евгений Мерцалов",
+      "Дмитрий Копылов",
+      "Егор Ручкин",
+      "Иван Щербаков",
+      "Георгий Борисов",
+      "Артем Лукша",
+      "Даниил Умрихин",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "Максим Сафонов",
+      "Илья Успенский",
+      "Сергей Полосин",
+      "Мухтар Мухамад",
+      "Иван Ставцев",
+      "Никита Красов",
+      "Максим Николаев"
+    ],
+    "subs": [
+      {
+        "minute": "55",
+        "player_in": "Сергей Полосин",
+        "player_out": "Константин Шмаков"
+      },
+      {
+        "minute": "78",
+        "player_in": "Илья Успенский",
+        "player_out": "Дмитрий Копылов"
+      },
+      {
+        "minute": "77",
+        "player_in": "Иван Ставцев",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "73",
+        "player_in": "Мухтар Мухамад",
+        "player_out": "Георгий Борисов"
+      },
+      {
+        "minute": "73",
+        "player_in": "Максим Николаев",
+        "player_out": "Артем Лукша"
+      },
+      {
+        "minute": "65",
+        "player_in": "Никита Красов",
+        "player_out": "Даниил Умрихин"
+      }
+    ],
+    "notes": "Полная транскрипция официального протокола СФФ: стартовый состав, запасные, замены, голы, предупреждения и два удаления."
   },
   {
     "id": "sff-center-2023-r09",
@@ -13757,8 +13826,8 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "partial_protocol_transcribed",
-    "local_detail_status": "partial_transcription",
+    "protocol_completeness": "full_protocol_transcribed",
+    "local_detail_status": "full_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154977/",
     "events": [
       {
@@ -13816,7 +13885,70 @@
       }
     ],
     "referee": "Акулинин Дмитрий",
-    "attendance": 5500
+    "attendance": 5500,
+    "lineup": [
+      "Никита_Е. Котов",
+      "Евгений Мерцалов",
+      "Дмитрий Копылов",
+      "Сергей Полосин",
+      "Константин Шмаков",
+      "Егор Ручкин",
+      "Иван Щербаков",
+      "Никита Красов",
+      "Мухтар Мухамад",
+      "Артем Лукша",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "Максим Сафонов",
+      "Роман Друшляков",
+      "Илья Успенский",
+      "Евгений Симаков",
+      "Иван Ставцев",
+      "Дмитрий Волгин",
+      "Дмитрий Меркулов",
+      "Максим Николаев",
+      "Тимофей Климов",
+      "Иван Ченцов"
+    ],
+    "subs": [
+      {
+        "minute": "84",
+        "player_in": "Иван Ставцев",
+        "player_out": "Дмитрий Копылов"
+      },
+      {
+        "minute": "57",
+        "player_in": "Евгений Симаков",
+        "player_out": "Сергей Полосин"
+      },
+      {
+        "minute": "81",
+        "player_in": "Тимофей Климов",
+        "player_out": "Константин Шмаков"
+      },
+      {
+        "minute": "62",
+        "player_in": "Дмитрий Меркулов",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "76",
+        "player_in": "Роман Друшляков",
+        "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "76",
+        "player_in": "Максим Николаев",
+        "player_out": "Никита Красов"
+      },
+      {
+        "minute": "79",
+        "player_in": "Дмитрий Волгин",
+        "player_out": "Мухтар Мухамад"
+      }
+    ],
+    "notes": "Полная транскрипция официального протокола СФФ: составы, запасные, замены, голы, предупреждения, арбитр и посещаемость."
   },
   {
     "id": "sff-center-2023-r12",
@@ -13842,10 +13974,10 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Труд",
     "competition_type": "league",
-    "protocol_completeness": "partial_protocol_transcribed",
-    "local_detail_status": "partial_transcription",
+    "protocol_completeness": "full_protocol_transcribed",
+    "local_detail_status": "full_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154989/",
-    "notes": "Протокол полностью перенесён по событиям: гол Мухтара Мухамада (18'), пенальти Дениса Лутая (41'), гол Василия Шаталова (90+'), предупреждения Сергею Баркалову, Артему Лукше, Алексею Войченко, Максиму Анпилову, Георгию Борисову и Андрею Гриманову. Стартовый состав, запасные и замены «Орла» ещё требуют переноса. Протокол СФФ указывает 550 зрителей.",
+    "notes": "Полная транскрипция официального протокола СФФ: составы, запасные, замены, голы, предупреждения, арбитр и посещаемость.",
     "events": [
       {
         "minute": "18",
@@ -13913,7 +14045,51 @@
         "url": "https://footballprogram.narod.ru/s2023.html"
       }
     ],
-    "referee": "Стрелков Андрей"
+    "referee": "Стрелков Андрей",
+    "lineup": [
+      "Никита_Е. Котов",
+      "Сергей Полосин",
+      "Евгений Мерцалов",
+      "Дмитрий Копылов",
+      "Константин Шмаков",
+      "Егор Ручкин",
+      "Иван Щербаков",
+      "Никита Красов",
+      "Мухтар Мухамад",
+      "Артем Лукша",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "Никита_И. Котов",
+      "Георгий Борисов",
+      "Максим Николаев",
+      "Дмитрий Волгин",
+      "Роман Друшляков",
+      "Евгений Симаков",
+      "Дмитрий Меркулов"
+    ],
+    "subs": [
+      {
+        "minute": "86",
+        "player_in": "Дмитрий Меркулов",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "71",
+        "player_in": "Георгий Борисов",
+        "player_out": "Никита Красов"
+      },
+      {
+        "minute": "71",
+        "player_in": "Евгений Симаков",
+        "player_out": "Мухтар Мухамад"
+      },
+      {
+        "minute": "90+",
+        "player_in": "Максим Николаев",
+        "player_out": "Артем Лукша"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r13",
