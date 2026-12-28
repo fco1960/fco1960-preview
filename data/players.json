@@ -455,5 +455,43 @@
     ],
     "transfermarkt": "https://www.transfermarkt.world/timofey-klimov/profil/spieler/825427",
     "transfermarkt_label": "Transfermarkt"
+  },
+  {
+    "id": "mironenko_dmitriy_archive",
+    "name": "Дмитрий Мироненко",
+    "first_name": "Дмитрий",
+    "last_name": "Мироненко",
+    "number": 74,
+    "birthdate": "1999-02-16",
+    "position": "Центральный защитник",
+    "position_group": "Защитники",
+    "active": false,
+    "status": "Архивный игрок",
+    "joined": "2023-08-25",
+    "left": "2026-04-05",
+    "aliases": [
+      "Дмитрий Мироненко"
+    ],
+    "transfermarkt": "https://www.transfermarkt.world/dmitriy-mironenko/profil/spieler/602224",
+    "transfermarkt_label": "Transfermarkt"
+  },
+  {
+    "id": "luzin_sergey_archive",
+    "name": "Сергей Лузин",
+    "first_name": "Сергей",
+    "last_name": "Лузин",
+    "number": 6,
+    "birthdate": "2004-11-04",
+    "position": "Левый защитник",
+    "position_group": "Защитники",
+    "active": false,
+    "status": "Архивный игрок",
+    "joined": "2023-07-24",
+    "left": "2026-07-08",
+    "aliases": [
+      "Сергей Лузин"
+    ],
+    "transfermarkt": "https://www.transfermarkt.world/sergey-luzin/profil/spieler/1118147",
+    "transfermarkt_label": "Transfermarkt"
   }
 ]
