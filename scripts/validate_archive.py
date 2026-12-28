@@ -30,6 +30,18 @@ assert all(m.get("venue_type") == "neutral" for m in neutral_amateur_cup), "Amat
 assert all(m.get("stadium") and m.get("venue_note") for m in neutral_amateur_cup), "Neutral venue metadata missing"
 final_sff_cup = next(m for m in matches if m.get("id") == "sff-center-cup-2023-2023-10-18")
 assert final_sff_cup.get("home") is True and final_sff_cup.get("venue_type") == "home", "2023 SFF Cup final must be classified as Orel home fixture"
+disciplinary = final_sff_cup.get("disciplinary_case", {})
+assert "automatic_one_match_transfer_supported" in disciplinary.get("status", ""), "Polyakov automatic suspension finding missing from match footnote"
+assert len(disciplinary.get("regulations", [])) >= 5, "Polyakov footnote must link the relevant competition and disciplinary regulations"
+regulation_labels = " ".join(x.get("label", "") for x in disciplinary.get("regulations", []))
+for article in ("5.1", "16.7", "27.4–27.5", "16.3", "17.3", "95.1"):
+    assert article in regulation_labels, f"Polyakov footnote missing regulation article {article}"
+assert all(x.get("url", "").startswith("https://www.rfs.ru/subject/1/documents/preview?documentId=") for x in disciplinary.get("regulations", [])), "Polyakov regulation links must point to official RFU documents"
+assert "не обнаружены" in disciplinary.get("caveat", ""), "Polyakov footnote must disclose that the KDK decision/report has not been found"
+match_template_js = (ROOT / "assets/js/match-template.js").read_text(encoding="utf-8")
+portal_css = (ROOT / "assets/css/portal.css").read_text(encoding="utf-8")
+assert "disciplinaryNote(m)" in match_template_js and 'class="profile-mf disciplinary-marker"' in match_template_js, "Expandable Polyakov footnote must render using the existing MF tooltip pattern"
+assert ".disciplinary-tip" in portal_css, "Expandable Polyakov footnote styles are missing"
 sff_manifest = json.loads((ROOT / "data/sff-center-2023-import-manifest.json").read_text(encoding="utf-8"))
 sff_final_manifest = next(m for m in sff_manifest["cup_matches"] if m.get("id") == "sff-center-cup-2023-2023-10-18")
 assert sff_final_manifest.get("venue_type") == "home" and sff_final_manifest.get("venue_note"), "SFF Cup import manifest must preserve the final's home venue classification"
