@@ -35,7 +35,7 @@
           "kickoff_time": "15:00",
           "stadium": "Олимп",
           "protocol_url": null,
-          "protocol_status": "url_not_yet_identified",
+          "protocol_status": "not_yet_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
         },
         {
@@ -62,8 +62,8 @@
           "orel_goals": 2,
           "kickoff_time": "15:00",
           "stadium": "Динамо",
-          "protocol_url": null,
-          "protocol_status": "url_not_yet_identified",
+          "protocol_url": "https://uffc.ru/tournaments/games/154914/",
+          "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
         },
         {
@@ -90,8 +90,8 @@
           "orel_goals": 4,
           "kickoff_time": "17:00",
           "stadium": "Труд",
-          "protocol_url": null,
-          "protocol_status": "url_not_yet_identified",
+          "protocol_url": "https://uffc.ru/tournaments/games/154933/",
+          "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
         },
         {
@@ -104,8 +104,8 @@
           "orel_goals": 6,
           "kickoff_time": "15:00",
           "stadium": "Локомотив",
-          "protocol_url": null,
-          "protocol_status": "url_not_yet_identified",
+          "protocol_url": "https://uffc.ru/tournaments/games/154954/",
+          "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
         },
         {
@@ -119,7 +119,7 @@
           "kickoff_time": "18:30",
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": null,
-          "protocol_status": "url_not_yet_identified",
+          "protocol_status": "not_yet_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
         },
         {
@@ -132,8 +132,8 @@
           "orel_goals": 3,
           "kickoff_time": "16:00",
           "stadium": "Сокол",
-          "protocol_url": null,
-          "protocol_status": "url_not_yet_identified",
+          "protocol_url": "https://uffc.ru/tournaments/games/154972/",
+          "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
         },
         {
@@ -217,7 +217,7 @@
           "kickoff_time": "16:00",
           "stadium": "Урожай",
           "protocol_url": null,
-          "protocol_status": "url_not_yet_identified",
+          "protocol_status": "not_yet_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
         },
         {
@@ -273,7 +273,7 @@
           "kickoff_time": "17:00",
           "stadium": "Труд",
           "protocol_url": null,
-          "protocol_status": "url_not_yet_identified",
+          "protocol_status": "not_yet_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
         },
         {
@@ -343,7 +343,7 @@
           "kickoff_time": "14:00",
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": null,
-          "protocol_status": "url_not_yet_identified",
+          "protocol_status": "not_yet_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
         },
         {
@@ -380,14 +380,20 @@
           "stage": "1/8 финала",
           "opponent": "Камея-СГУС",
           "score": "4:2",
-          "protocol_status": "needs_protocol_capture"
+          "protocol_status": "needs_protocol_capture",
+          "review_urls": [
+            "https://www.uffc.ru/news/pyatyerka-liderov-pervenstva-sff-tsentr-v-1-4-finala-kubka/"
+          ]
         },
         {
           "date": "2023-08-09",
           "stage": "1/4 финала",
           "opponent": "Аэрозоль",
           "score": "5:0",
-          "protocol_status": "needs_protocol_capture"
+          "protocol_status": "needs_protocol_capture",
+          "review_urls": [
+            "https://www.uffc.ru/news/naznacheniya-sudey-i-inspektorov/"
+          ]
         },
         {
           "date": "2023-08-30",
@@ -411,7 +417,8 @@
           "kickoff_time": "18:30",
           "protocol_url": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
           "review_urls": [
-            "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/"
+            "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
+            "https://www.rfs.ru/news/219202"
           ],
           "protocol_status": "official_post_match_protocol_linked"
         }
@@ -450,7 +457,7 @@
     ]
   },
   "source_audit": {
-    "protocol_capture": "24-match official SFF fixture list identified; 17 match protocol URLs identified so far; all 24 individual protocol pages still require capture and transcription. Cup SFF has five match records reconstructed from official SFF/RFS and press sources; full official match protocol links/transcriptions still pending.",
+    "protocol_capture": "24 official fixtures identified; 19 direct protocol URLs identified (some still need verification); all individual protocol pages must be captured and fully transcribed before match import.",
     "kickoff_times": "Official SFF team schedule provides match date, local kickoff time, and venue; values above copied from that schedule. Must cross-check against each protocol where available.",
     "weekday": "Derive from ISO date, do not store manually.",
     "review_media": "SFF articles provide embedded or linked video for selected Cup fixtures; match-by-match coverage still pending."
