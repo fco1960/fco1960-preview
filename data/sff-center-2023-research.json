@@ -214,7 +214,7 @@
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
           "kickoff_time_source": "official_sff_team_calendar",
-          "notes": "Отчёт «Орловской правды» от 21.06.2023: более 6 000 зрителей; голы «Атома» — Сергей Колпаков (13', 20', 90') и Максим Беляев (82'). Евгений Рагулькин сравнял счёт до перерыва, точная минута в статье не указана. Прямая ссылка на протокол СФФ не найдена; стартовый состав и замены не перенесены.",
+          "notes": "Отчёт «Орловской правды» от 21.06.2023: более 6 000 зрителей; голы «Атома» — Сергей Колпаков (13', 20', 90') и Максим Беляев (82'). Евгений Рагулькин сравнял счёт до перерыва, точная минута в статье не указана. Прямая ссылка на протокол СФФ не найдена; стартовый состав и замены не перенесены. Назначение главного арбитра Рафаэля Шафеева опубликовано СФФ «Центр»: https://uffc.ru/news/naznachenie-arbitrov/.",
           "id": "sff-center-2023-r09",
           "protocol_completeness": "partial_protocol_transcribed",
           "reports": [
@@ -225,7 +225,8 @@
             }
           ],
           "has_events": true,
-          "has_lineup": false
+          "has_lineup": false,
+          "referee": "Рафаэль Шафеев"
         },
         {
           "round": 10,
@@ -1110,7 +1111,7 @@
     "stadium_records": 34,
     "amateur_final_stage_referee_records": 5,
     "amateur_final_stage_protocol_coach_records": 5,
-    "league_referee_records": 20,
+    "league_referee_records": 21,
     "sff_cup_referee_records": 0
   }
 }
