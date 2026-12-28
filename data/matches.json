@@ -13005,8 +13005,8 @@
     "stage": "1/8 финала",
     "opponent": "Камея-СГУС",
     "home": false,
-    "gf": 2,
-    "ga": 4,
+    "gf": 4,
+    "ga": 2,
     "status": "played",
     "level": "amateur",
     "source": "https://uffc.ru/documentation/?y=2023",
@@ -13067,8 +13067,8 @@
     "stage": "1/2 финала, первый матч",
     "opponent": "Кристалл-МЭЗ",
     "home": false,
-    "gf": 2,
-    "ga": 1,
+    "gf": 1,
+    "ga": 2,
     "status": "played",
     "level": "amateur",
     "source": "https://uffc.ru/documentation/?y=2023",
@@ -13080,13 +13080,7 @@
     "protocol_completeness": "metadata_only",
     "local_detail_status": "awaiting_protocol_transcription",
     "notes": "Карточка матча импортирована по подтверждённому результату из материалов СФФ «Центр». Составы, запасные, замены и события требуют сверки с послематчевым протоколом.",
-    "reports": [
-      {
-        "type": "article",
-        "label": "Обзор",
-        "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
-      }
-    ]
+    "reports": []
   },
   {
     "id": "sff-center-cup-2023-2023-09-20",
@@ -13115,7 +13109,7 @@
     "reports": [
       {
         "type": "article",
-        "label": "Обзор",
+        "label": "Отчёт о выходе в финал",
         "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
       }
     ]
