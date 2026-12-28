@@ -492,8 +492,8 @@
           "reports": [
             {
               "type": "article",
-              "label": "Обзор",
-              "url": "https://www.uffc.ru/news/naznacheniya-sudey-i-inspektorov/"
+              "label": "Отчёт СФФ «Центр»",
+              "url": "https://uffc.ru/news/kristall-mez-probilsya-v-polufinal-kubka-sff-tsentr/"
             }
           ]
         },
@@ -565,7 +565,7 @@
     "dates": "2023-11-03/2023-11-11",
     "venue": "Сочи",
     "rfs_tournament_url": "https://www.rfs.ru/amcup2023",
-    "rfs_regulation_url": "https://www.rfs.ru/subject/1/documents?cat_id=75",
+    "rfs_regulation_url": "https://www.rfs.ru/subject/1/documents/preview?documentId=1180",
     "legal_context_url": "https://sudact.ru/law/polozhenie-o-mezhregionalnykh-i-vserossiiskikh-ofitsialnykh-sportivnykh_967/polozhenie/vii/2_3/",
     "findings": [
       "Кубок СФФ «Центр» 2023 — межрегиональный этап в зоне «Центр» всероссийского соревнования РФС «Кубок среди любительских команд», а не самостоятельный турнир, не связанный с федеральным кубком.",
@@ -574,9 +574,13 @@
       "Публикация InfoOrel от 27.10.2023 прямо сообщает: ФК «Орёл» как обладатель Кубка СФФ «Центр» стал одним из участников турнира «Кубок среди любительских команд» в Сочи. Это подтверждает переход победителя зонального этапа в федеральный финал.",
       "Всероссийский финальный этап Кубка среди любительских команд 2023 года прошёл в Сочи 03–11.11.2023; «Орёл» занял второе место.",
       "Отдельный эффект победы в Кубке СФФ: 18.10.2023 РФС/СФФ сообщили, что победа также дала клубу право перейти в профессиональный статус и сыграть во Второй лиге в следующем сезоне. Это не то же самое, что квалификация в финал любительского Кубка.",
-      "Окончательно подтвердить все детали квалификации и регламентные последствия можно после получения полного текста регламента федерального Кубка 2023 года и регионального регламента Кубка СФФ «Центр» 2023 года. Оба документа найдены в официальных архивах документов, но PDF Кубка СФФ объёмом 12 МБ ещё не извлечён."
+      "Окончательно подтвердить все детали квалификации и регламентные последствия можно после получения полного текста регламента федерального Кубка 2023 года и регионального регламента Кубка СФФ «Центр» 2023 года. Оба документа найдены в официальных архивах документов, но PDF Кубка СФФ объёмом 12 МБ ещё не извлечён.",
+      "Полный Регламент всероссийского Кубка среди любительских команд сезона 2023 года найден в официальном архиве РФС: приказ от 13.02.2023 №24, PDF из 52 страниц. Статьи 13.1 и 16.7: дисциплинарные проступки на зональном этапе рассматривает КДК соответствующего МРО по Дисциплинарному регламенту МРО либо РФС.",
+      "Статьи 16.8–16.10 обязывают учитывать дисквалификации и предусматривают автоматический пропуск следующего матча для игрока после двух предупреждений в разных матчах или удаления; эти два автоматических правила сформулированы для футболистов, поэтому сами по себе не являются прямым основанием для санкции тренеру.",
+      "Пункт 16.11 предусматривает перенос на следующий сезон дисквалификации, наложенной дисциплинарным органом МРО и не реализованной в текущем сезоне, кроме автоматической дисквалификации, указанной в части 4 статьи 15 Дисциплинарного регламента РФС.",
+      "Статьи 17.5 и 17.7 подтверждают статус обладателя зонального этапа и обязанность победителей зональных этапов участвовать в финальном этапе. В связке с Положением Минспорта 2023 о двухстадийной структуре Кубка это подтверждает, что зональный и всероссийский финальный этапы относятся к одному соревнованию."
     ],
-    "status": "relationship_confirmed_by_2023_official_reports;_2023_regulations_download_and_article_by_article_review_pending",
+    "status": "2023_federal_regulation_reviewed;_sff_cup_regulation_found_but_not_yet_extracted",
     "sources": [
       "https://www.rfs.ru/subject/1/documents?cat_id=29&id=1",
       "https://www.uffc.ru/documentation/?y=2023",
@@ -589,7 +593,7 @@
   },
   "discipline": {
     "question": "Переносится ли дисквалификация главного тренера после удаления в Кубке СФФ в Первенство СФФ и/или Кубок среди любительских команд РФС?",
-    "status": "legal_basis_supports_transfer_within_two_stage_cup;_match_day_presence_and_kdk_record_still_need_confirmation",
+    "status": "federal_2023_regulation_reviewed;_sff_2023_cup_regulation_and_kdk_document_pending",
     "note": "Не выводить наличие/отсутствие дисквалификации без редакций регламентов 2023 года и решения КДК.",
     "findings": [
       "Дисциплинарный регламент РФС, редакция от 03.08.2023, определяет тренера, заявленного для участия и имеющего право находиться в технической зоне, как Официальное лицо клуба (термин 13).",
@@ -602,7 +606,10 @@
       "В финале Кубка СФФ 18.10.2023 Евгений Поляков действительно получил красную карточку за нецензурные выражения в адрес судейской бригады — это прямо описывает публикация InfoOrel от 19.10.2023.",
       "В протоколе РФС матча «Красные звёзды» — «Орёл» 03.11.2023 указан Пётр Немов, что согласуется с гипотезой об исполнении обязанностей на конкретный матч вместо дисквалифицированного Полякова.",
       "Но есть встречное свидетельство: официальный материал РФС после игры 03.11.2023 называет Полякова главным тренером «Орла» и приводит его комментарий. Это не доказывает его присутствие в технической зоне, однако создаёт расхождение, которое нельзя игнорировать.",
-      "Для окончательного вывода нужны протокол финала 18.10.2023 с записью об удалении тренера, официальный протокол/видео матча 03.11.2023 (присутствие в технической зоне), а также решение КДК или подтверждение автоматической дисквалификации. Пока причина появления Немова в протоколе остаётся вероятной, но не доказанной."
+      "Для окончательного вывода нужны протокол финала 18.10.2023 с записью об удалении тренера, официальный протокол/видео матча 03.11.2023 (присутствие в технической зоне), а также решение КДК или подтверждение автоматической дисквалификации. Пока причина появления Немова в протоколе остаётся вероятной, но не доказанной.",
+      "Регламент Кубка среди любительских команд РФС 2023 года (приказ №24 от 13.02.2023) просмотрен по страницам PDF: статьи 13.1, 16.7–16.11, 17.5–17.7. Статья 16.7 прямо включает официальных лиц клубов в дисциплинарную ответственность на зональном этапе; применяется Дисциплинарный регламент МРО или РФС.",
+      "Дисциплинарный регламент РФС от 03.08.2023 (ст. 16.3, 17.3, 17.7–17.8) предусматривает автоматическую дисквалификацию официального лица клуба на следующий матч соревнования после удаления, запрет быть внесённым в протокол/выполнять функции до отбытия санкции и ограничивает матчевую дисквалификацию соревнованием, в котором совершено нарушение.",
+      "Поскольку федеральный регламент определяет зональный и всероссийский финальный этапы как стадии одного Кубка, существует сильное нормативное основание считать матч 03.11.2023 следующим матчем того же соревнования после финала 18.10.2023. Однако необходимо сверить это с конкретным Регламентом Кубка СФФ «Центр» 2023 и возможным решением КДК; окончательный персональный вывод по Полякову пока не делать."
     ],
     "sources": [
       "https://www.rfs.ru/subject/1/documents/preview?documentId=1304",
@@ -616,8 +623,10 @@
     "protocol_capture": "24 official league fixtures identified; 21 direct protocol URLs identified, with match events and several non-score protocol notes now extracted from indexed official protocol text. Three protocol URLs (rounds 2, 9 and 25) still need resolution. Full lineup/bench/substitution transcription remains in progress.",
     "kickoff_times": "24 league match kickoff times copied from official SFF team calendar, in Europe/Moscow venue-local time. Sofascore shows 13:00 for the 19.08 match while SFF gives 16:00; this is consistent with a UTC display offset, not a confirmed rescheduling discrepancy. Day of week should be computed from local date, not stored.",
     "weekday": "Derive from ISO date, do not store manually.",
-    "review_media": "Confirmed match-specific post-match articles/videos found for 06.05.2023 vs Урожай, 19.08.2023 vs Урожай, 05.07.2023 Cup 1/8 final, 20.09.2023 Cup semifinal return leg, and 18.10.2023 Cup final. Exact direct review link for the 09.08.2023 Cup quarterfinal is still unresolved; do not use a guessed URL.",
-    "fixture_crosscheck": "24 official matches; 19 wins, 0 draws, 5 losses, 96:26 goal difference, 57 points. Match count and W/D/L/points cross-checked against official SFF standings; score totals recomputed from the 24 fixture results. Third place."
+    "review_media": "Confirmed official post-match articles for 05.07.2023 Round of 16 and 09.08.2023 quarterfinal (SFF). Previously found reviews for 06.05 league, 19.08 league, 30.08 semifinal first leg, 20.09 semifinal return, 18.10 final. Need add actual links to match records after direct protocol/link audit.",
+    "fixture_crosscheck": "24 official matches; 19 wins, 0 draws, 5 losses, 96:26 goal difference, 57 points. Match count and W/D/L/points cross-checked against official SFF standings; score totals recomputed from the 24 fixture results. Third place.",
+    "sff_cup_regulation": "Official SFF 2023 documentation page opened; exact 12 MB PDF link identified (Reglament-Kubka-3-diviziona-TSentr.pdf), but PDF endpoint is currently inaccessible to extraction. Need retrieve/read full text and cite exact clauses; do not substitute championship regulation.",
+    "federal_cup_regulation": "Official RFU 2023 Cup regulation, order No.24 dated 13.02.2023, 52-page PDF reviewed visually on pages covering Articles 13, 16 and 17. Direct URL: https://www.rfs.ru/subject/1/documents/preview?documentId=1180"
   },
   "coach_role_research": {
     "findings": [
