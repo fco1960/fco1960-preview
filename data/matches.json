@@ -250,7 +250,8 @@
     "match_page_url": "https://www.rfs.ru/cup/tournament/match/57074",
     "import_source": "rfs_cup_2026_2027",
     "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol"
+    "local_detail_status": "transcribed_from_official_protocol",
+    "venue_type": "away"
   },
   {
     "id": "metallurg-2026-10-24",
@@ -11008,7 +11009,13 @@
     "coach": "Евгений Поляков",
     "formation": "4–4–2",
     "notes": "Составы, запасные, замены, голы и доступные дисциплинарные события перенесены из официального протокола РФС.",
-    "protocol_transcription_source": "https://www.rfs.ru/match/54203"
+    "protocol_transcription_source": "https://www.rfs.ru/match/54203",
+    "attendance": 5759,
+    "stadium": "Центральный стадион им. В.И. Ленина",
+    "attendance_source": "https://www.rfs.ru/match/54203",
+    "venue_type": "home",
+    "nominal_home_team": "Авангард",
+    "venue_note": "Номинальный хозяин по протоколу — «Авангард» (Курск); фактически матч перенесён в Орёл и сыгран на стадионе имени В. И. Ленина, домашней арене «Орла»."
   },
   {
     "id": "rfs-cup-2024-54225",
@@ -11192,7 +11199,11 @@
     "coach": "Евгений Поляков",
     "formation": "4–4–2",
     "notes": "Составы, запасные, замены, голы и дисциплинарные события перенесены из официального протокола РФС.",
-    "protocol_transcription_source": "https://www.rfs.ru/cup/tournament/match/54225"
+    "protocol_transcription_source": "https://www.rfs.ru/cup/tournament/match/54225",
+    "attendance": 4137,
+    "stadium": "Центральный стадион им. В.И. Ленина",
+    "attendance_source": "https://www.rfs.ru/match/54225",
+    "venue_type": "home"
   },
   {
     "id": "rfs-cup-2024-54247",
@@ -11327,7 +11338,11 @@
     "coach": "Евгений Поляков",
     "formation": "4–4–2",
     "notes": "Составы, запасные, замены, голы и доступные дисциплинарные события перенесены из официального протокола РФС.",
-    "protocol_transcription_source": "https://www.rfs.ru/match/54247"
+    "protocol_transcription_source": "https://www.rfs.ru/match/54247",
+    "attendance": 7861,
+    "stadium": "Центральный стадион им. В.И. Ленина",
+    "attendance_source": "https://www.rfs.ru/match/54247",
+    "venue_type": "home"
   },
   {
     "id": "rfs-cup-2025-55791",
@@ -11509,7 +11524,11 @@
     "coach": "Евгений Поляков",
     "formation": "4–4–2",
     "notes": "Составы, запасные, замены, голы и дисциплинарные события перенесены из официального протокола РФС.",
-    "protocol_transcription_source": "https://www.rfs.ru/cup/tournament/match/55791"
+    "protocol_transcription_source": "https://www.rfs.ru/cup/tournament/match/55791",
+    "attendance": 1750,
+    "stadium": "Центральный стадион им. В.И. Ленина",
+    "attendance_source": "https://www.rfs.ru/match/55791",
+    "venue_type": "away"
   },
   {
     "id": "rfs-amcup-2023-53253",
@@ -11670,7 +11689,9 @@
         "label": "Отчёт РФС",
         "url": "https://www.rfs.ru/news/219307"
       }
-    ]
+    ],
+    "venue_type": "neutral",
+    "venue_note": "Финальный этап проходил в Сочи на футбольных полях центра «Мацеста». Порядок команд в протоколе сохранён, но не определяет домашний/гостевой статус."
   },
   {
     "id": "rfs-amcup-2023-53261",
@@ -11825,7 +11846,9 @@
         "label": "Отчёт РФС",
         "url": "https://www.rfs.ru/news/219329"
       }
-    ]
+    ],
+    "venue_type": "neutral",
+    "venue_note": "Финальный этап проходил в Сочи на футбольных полях центра «Мацеста». Порядок команд в протоколе сохранён, но не определяет домашний/гостевой статус."
   },
   {
     "id": "rfs-amcup-2023-53259",
@@ -12026,7 +12049,9 @@
         "label": "Отчёт РФС",
         "url": "https://www.rfs.ru/news/219336"
       }
-    ]
+    ],
+    "venue_type": "neutral",
+    "venue_note": "Финальный этап проходил в Сочи на футбольных полях центра «Мацеста». Порядок команд в протоколе сохранён, но не определяет домашний/гостевой статус."
   },
   {
     "id": "rfs-amcup-2023-53256",
@@ -12195,7 +12220,9 @@
         "label": "Отчёт РФС",
         "url": "https://www.rfs.ru/news/219356"
       }
-    ]
+    ],
+    "venue_type": "neutral",
+    "venue_note": "Финальный этап проходил в Сочи на футбольных полях центра «Мацеста». Порядок команд в протоколе сохранён, но не определяет домашний/гостевой статус."
   },
   {
     "id": "rfs-amcup-2023-53251",
@@ -12329,7 +12356,9 @@
         "label": "Отчёт РФС",
         "url": "https://www.rfs.ru/news/219375"
       }
-    ]
+    ],
+    "venue_type": "neutral",
+    "venue_note": "Финальный этап проходил в Сочи на футбольных полях центра «Мацеста». Порядок команд в протоколе сохранён, но не определяет домашний/гостевой статус."
   },
   {
     "id": "sff-center-2023-r01",
