@@ -13446,8 +13446,15 @@
     "protocol_completeness": "partial_protocol_transcribed",
     "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154972/",
-    "notes": "На 21-й минуте удалён начальник команды «Металлург-М» Ю.Г. Маркин за нецензурную брань в адрес первого ассистента; на 44-й минуте игрок «Металлурга-М» С. Горбатенко не реализовал пенальти.",
+    "notes": "Протокол СФФ: голы, дисциплинарные события, замены, главный арбитр и посещаемость транскрибированы с официальной страницы. Стартовый состав и запасные пока не перенесены в локальную карточку.",
     "events": [
+      {
+        "minute": "8",
+        "type": "red",
+        "player": "Николай Смирных",
+        "team": "opponent",
+        "detail": "Лишение явной возможности забить гол"
+      },
       {
         "minute": "19",
         "type": "goal",
@@ -13456,10 +13463,18 @@
         "score": "0:1"
       },
       {
-        "minute": "21",
-        "type": "red",
-        "player": "Ю.Г. Маркин (начальник команды)",
-        "team": "opponent"
+        "minute": "22",
+        "type": "yellow",
+        "player": "Евгений Мерцалов",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "36",
+        "type": "second_yellow",
+        "player": "Евгений Мерцалов",
+        "team": "orel",
+        "detail": "Вторая жёлтая карточка · неспортивное поведение"
       },
       {
         "minute": "60",
@@ -13467,6 +13482,27 @@
         "player": "Данил Кузьмин",
         "team": "orel",
         "score": "0:2"
+      },
+      {
+        "minute": "44",
+        "type": "yellow",
+        "player": "Дмитрий Мироненко",
+        "team": "orel",
+        "detail": "Лишение явной возможности забить гол при попытке сыграть в мяч"
+      },
+      {
+        "minute": "45",
+        "type": "yellow",
+        "player": "Александр Страхов",
+        "team": "opponent",
+        "detail": "Неспортивное поведение"
+      },
+      {
+        "minute": "48",
+        "type": "yellow",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "detail": "Неспортивное поведение"
       },
       {
         "minute": "71",
@@ -13481,6 +13517,75 @@
         "type": "article",
         "label": "Отчёт InfoOrel",
         "url": "https://www.infoorel.ru/news/fk-oryol-podnyalsya-na-vtoruyu-strochku-pervenstva-sff-centr-.html"
+      }
+    ],
+    "attendance": 150,
+    "referee": "Илья Золотарёв",
+    "subs": [
+      {
+        "minute": "39",
+        "player_in": "Максим Широков",
+        "player_out": "Сергей Лузин"
+      },
+      {
+        "minute": "60",
+        "player_in": "Виктор Долматов",
+        "player_out": "Максим Григорьев",
+        "team": "opponent"
+      },
+      {
+        "minute": "63",
+        "player_in": "Никита Красов",
+        "player_out": "Георгий Борисов"
+      },
+      {
+        "minute": "70",
+        "player_in": "Никита Лыткин",
+        "player_out": "Гамзат Хизриев",
+        "team": "opponent"
+      },
+      {
+        "minute": "72",
+        "player_in": "Владимир Мещеряков",
+        "player_out": "Сергей Горбатенко",
+        "team": "opponent"
+      },
+      {
+        "minute": "77",
+        "player_in": "Дмитрий Меркулов",
+        "player_out": "Дмитрий Копылов"
+      },
+      {
+        "minute": "77",
+        "player_in": "Егор Ручкин",
+        "player_out": "Данил Кузьмин"
+      },
+      {
+        "minute": "77",
+        "player_in": "Мухтар Мухамад",
+        "player_out": "Евгений Рагулькин"
+      },
+      {
+        "minute": "80",
+        "player_in": "Евгений Симаков",
+        "player_out": "Сергей Полосин"
+      },
+      {
+        "minute": "80",
+        "player_in": "Максим Николаев",
+        "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "84",
+        "player_in": "Дмитрий Пахомов",
+        "player_out": "Максим Кондратов",
+        "team": "opponent"
+      },
+      {
+        "minute": "84",
+        "player_in": "Антон Глебов",
+        "player_out": "Иван Сазонов",
+        "team": "opponent"
       }
     ]
   },
