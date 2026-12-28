@@ -16482,7 +16482,7 @@
     "competition_type": "cup",
     "protocol_completeness": "partial_protocol_transcribed",
     "local_detail_status": "partial_transcription",
-    "notes": "Ответный полуфинал завершился 2:0. Евгений Рагулькин реализовал пенальти на 61-й минуте. Автор гола на 2-й минуте не установлен: InfoOrel указывает Георгия Борисова, footballprogram и Sofascore — Дмитрия Мироненко. Имя игрока и ассист не внесены до проверки первичного протокола; в событии сохранены только минута и счёт.",
+    "notes": "Ответный полуфинал завершился 2:0. Евгений Рагулькин реализовал пенальти на 61-й минуте. Автор гола на 2-й минуте остаётся спорным: InfoOrel и «Орловская правда» описывают эпизод как удар/подачу Георгия Борисова, тогда как footballprogram и Sofascore указывают Дмитрия Мироненко. Имя игрока и ассист не внесены до проверки первичного протокола. «Орловская правда» оценивает посещаемость примерно в 4 000 зрителей.",
     "kickoff_time": "18:30",
     "kickoff_timezone": "Europe/Moscow",
     "reports": [
@@ -16500,6 +16500,11 @@
         "type": "article",
         "label": "Хронология и автор гола Sofascore (вторичный источник)",
         "url": "https://www.sofascore.com/football/match/kristall-mezt-borisoglebsk-fc-orel/DOvsdEdd"
+      },
+      {
+        "type": "article",
+        "label": "Репортаж «Орловской правды» (оценка посещаемости и описание гола на 2-й минуте)",
+        "url": "https://regionorel.ru/upload/iblock/ff8/i7i1al25rnkwb72psc4gy4q9pg53ptmy.pdf#page=8"
       }
     ],
     "events": [
@@ -16517,7 +16522,9 @@
         "score": "2:0"
       }
     ],
-    "stadium": "Центральный стадион им. В. И. Ленина, Орёл"
+    "stadium": "Центральный стадион им. В. И. Ленина, Орёл",
+    "attendance": 4000,
+    "attendance_label": "Около 4 000 зрителей"
   },
   {
     "id": "sff-center-cup-2023-2023-10-18",
