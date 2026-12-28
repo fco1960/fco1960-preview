@@ -14831,10 +14831,10 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Анненки",
     "competition_type": "league",
-    "protocol_completeness": "partial_protocol_transcribed",
-    "local_detail_status": "partial_transcription",
+    "protocol_completeness": "full_protocol_transcribed",
+    "local_detail_status": "full_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/184427/",
-    "notes": "На 37-й минуте Евгений Рагулькин не реализовал пенальти (удар отразил вратарь).",
+    "notes": "Официальный протокол СФФ «Центр» полностью транскрибирован: стартовый состав «Орла», запасные, все 7 замен «Орла» и 5 замен «Калуги-М», голы, предупреждения и примечание о нереализованном Евгением Рагулькиным пенальти на 37-й минуте. Посещаемость: зрителей не было.",
     "events": [
       {
         "minute": "13",
@@ -14891,10 +14891,113 @@
         "player": "Максим Широков",
         "team": "orel",
         "score": "0:8"
+      },
+      {
+        "minute": "36",
+        "type": "yellow",
+        "player": "Алексей Харченко",
+        "team": "opponent",
+        "detail": "Лишение явной возможности забить гол при попытке сыграть в мяч в штрафной площади"
+      },
+      {
+        "minute": "40",
+        "type": "yellow",
+        "player": "Федор Брендак",
+        "team": "opponent",
+        "detail": "Грубая игра"
       }
     ],
     "referee": "Кандаков Кирилл",
-    "attendance": 0
+    "attendance": 0,
+    "lineup": [
+      "Никита_Е. Котов",
+      "Сергей Полосин",
+      "Кирилл Лукьянчиков",
+      "Евгений Мерцалов",
+      "Данил Свиридов",
+      "Иван Щербаков",
+      "Данил Кузьмин",
+      "Никита Красов",
+      "Мухтар Мухамад",
+      "Артем Лукша",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "Михаил Моисеев",
+      "Сергей Лузин",
+      "Максим Широков",
+      "Дмитрий Мироненко",
+      "Георгий Борисов",
+      "Егор Ручкин",
+      "Дмитрий Копылов"
+    ],
+    "subs": [
+      {
+        "minute": "54",
+        "player_in": "Дмитрий Мироненко",
+        "player_out": "Евгений Мерцалов"
+      },
+      {
+        "minute": "54",
+        "player_in": "Максим Широков",
+        "player_out": "Никита Красов"
+      },
+      {
+        "minute": "46",
+        "player_in": "Георгий Борисов",
+        "player_out": "Мухтар Мухамад"
+      },
+      {
+        "minute": "64",
+        "player_in": "Егор Ручкин",
+        "player_out": "Артем Лукша"
+      },
+      {
+        "minute": "67",
+        "player_in": "Дмитрий Копылов",
+        "player_out": "Кирилл Лукьянчиков"
+      },
+      {
+        "minute": "67",
+        "player_in": "Сергей Лузин",
+        "player_out": "Данил Свиридов"
+      },
+      {
+        "minute": "75",
+        "player_in": "Михаил Моисеев",
+        "player_out": "Никита_Е. Котов"
+      },
+      {
+        "minute": "18",
+        "player_in": "Максим Демочкин",
+        "player_out": "Андрей Проскура",
+        "team": "opponent"
+      },
+      {
+        "minute": "41",
+        "player_in": "Егор Новиков",
+        "player_out": "Федор Брендак",
+        "team": "opponent"
+      },
+      {
+        "minute": "71",
+        "player_in": "Александр Пафнучев",
+        "player_out": "Семен Катюта",
+        "team": "opponent"
+      },
+      {
+        "minute": "77",
+        "player_in": "Павел Николаев",
+        "player_out": "Алексей Андреев",
+        "team": "opponent"
+      },
+      {
+        "minute": "90+3",
+        "player_in": "Евгений Маврин",
+        "player_out": "Владислав Павлоградский",
+        "team": "opponent"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r19",
