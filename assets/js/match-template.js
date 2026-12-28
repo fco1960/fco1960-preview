@@ -140,8 +140,9 @@ function disciplinaryNote(m){
 var d=m.disciplinary_case;if(!d)return "";
 var regs=(d.regulations||[]).map(function(x){return '<li><a href="'+escapeHtml(x.url)+'" target="_blank" rel="noopener">'+escapeHtml(x.label)+' ↗</a><p>'+escapeHtml(x.detail)+'</p></li>';}).join("");
 var evidence=(d.evidence||[]).map(function(x){return '<li><a href="'+escapeHtml(x.url)+'" target="_blank" rel="noopener">'+escapeHtml(x.label)+' ↗</a></li>';}).join("");
-return '<details class="disciplinary-note"><summary>Правовая справка: удаление Е. Полякова и дисквалификация</summary><div class="disciplinary-note-body"><p>'+escapeHtml(d.summary)+'</p><h3>Положения регламентов</h3><ol>'+regs+'</ol><h3>Материалы по матчу</h3><ul>'+evidence+'</ul><p class="disciplinary-caveat">'+escapeHtml(d.caveat)+'</p></div></details>';
+return '<span class="profile-mf disciplinary-marker" tabindex="0" aria-label="Дисциплинарная правовая справка">ДИСКВ.<span class="profile-mark-tip disciplinary-tip"><b>'+escapeHtml(d.title)+'</b><p>'+escapeHtml(d.summary)+'</p><b>Положения регламентов</b><ol>'+regs+'</ol><b>Материалы по матчу</b><ul>'+evidence+'</ul><p class="disciplinary-caveat">'+escapeHtml(d.caveat)+'</p></span></span>';
 }
+
 function render(m,votes){
 var opponent=escapeHtml(m.opponent||"Соперник"),homeName=m.home_team||"Орёл",homeLabel=escapeHtml(homeName).toUpperCase(),left=m.home?homeLabel:opponent.toUpperCase(),right=m.home?opponent.toUpperCase():homeLabel;
 var opponentLogo=(/^Родина(?:$|[-\s])/i.test(String(m.opponent||""))&&String(m.date||"")<"2026-06-01")?"./assets/logos/opponents/rodina-2015.png":(m.opponent_logo||"");var opponentCrest=opponentLogo?'<img class="opponent-crest" src="'+escapeHtml(opponentLogo)+'" alt="Эмблема соперника">':'<div class="opponent-mark">'+escapeHtml((m.opponent||"?").slice(0,1))+'</div>';
