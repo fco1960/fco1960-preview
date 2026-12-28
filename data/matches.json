@@ -15307,8 +15307,19 @@
     "competition_type": "cup",
     "protocol_completeness": "metadata_only",
     "local_detail_status": "awaiting_protocol_transcription",
-    "notes": "Карточка матча импортирована по подтверждённому результату из материалов СФФ «Центр». Составы, запасные, замены и события требуют сверки с послематчевым протоколом.",
-    "reports": []
+    "notes": "Полуфинал Кубка СФФ «Центр» 2023, первый матч. Результат 1:2 подтверждён официальным календарём СФФ; публикация InfoOrel от 21.09.2023 и репортаж «Орловской правды» о полуфинальной серии подтверждают, что первый матч в Борисоглебске завершился победой «Кристалла-МЭЗ» 2:1. Составы, замены и события по минутам пока не транскрибированы из индивидуального протокола.",
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт InfoOrel о полуфинальной серии",
+        "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
+      },
+      {
+        "type": "article",
+        "label": "Репортаж «Орловской правды» о полуфинале",
+        "url": "https://regionorel.ru/upload/iblock/ff8/i7i1al25rnkwb72psc4gy4q9pg53ptmy.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "sff-center-cup-2023-2023-09-20",
