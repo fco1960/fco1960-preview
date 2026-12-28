@@ -14937,11 +14937,16 @@
     "competition_type": "cup",
     "protocol_completeness": "metadata_only",
     "local_detail_status": "awaiting_protocol_transcription",
-    "notes": "Карточка матча импортирована по подтверждённому результату из материалов СФФ «Центр». Составы, запасные, замены и события требуют сверки с послематчевым протоколом.",
+    "notes": "Подтверждённый постматчевый отчёт: «Орёл» победил «Камею-СГУС» 4:2. В публикации СФФ есть ссылки на послематчевые протоколы и видеообзоры всех матчей 1/8 финала, но прямой URL индивидуального протокола «Камея-СГУС» — «Орёл» пока не извлечён.",
     "reports": [
       {
         "type": "article",
-        "label": "Обзор",
+        "label": "Отчёт СФФ «Центр»",
+        "url": "https://www.uffc.ru/news/pyatyerka-liderov-pervenstva-sff-tsentr-v-1-4-finala-kubka/"
+      },
+      {
+        "type": "article",
+        "label": "Отчёт InfoOrel",
         "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-chetvertfinal-kubka-sff-centr.html"
       }
     ]
@@ -14967,7 +14972,7 @@
     "competition_type": "cup",
     "protocol_completeness": "metadata_only",
     "local_detail_status": "awaiting_protocol_transcription",
-    "notes": "Карточка матча импортирована по подтверждённому результату из материалов СФФ «Центр». Составы, запасные, замены и события требуют сверки с послематчевым протоколом.",
+    "notes": "Подтверждённый отчёт СФФ по четвертьфиналу: «Орёл» — «Аэрозоль» 5:0. Публикация содержит ссылки на послематчевые протоколы и видеообзоры всех четырёх матчей, но прямой URL индивидуального протокола пока не извлечён.",
     "kickoff_time": "19:30",
     "kickoff_timezone": "Europe/Moscow",
     "reports": [
@@ -15023,13 +15028,13 @@
     "competition_type": "cup",
     "protocol_completeness": "metadata_only",
     "local_detail_status": "awaiting_protocol_transcription",
-    "notes": "Карточка матча импортирована по подтверждённому результату из материалов СФФ «Центр». Составы, запасные, замены и события требуют сверки с послематчевым протоколом.",
+    "notes": "Постматчевый отчёт InfoOrel: ответный полуфинал завершился 2:0, голы Георгия Борисова (2') и Евгения Рагулькина (с пенальти); по сумме двух матчей «Орёл» вышел в финал.",
     "kickoff_time": "18:30",
     "kickoff_timezone": "Europe/Moscow",
     "reports": [
       {
         "type": "article",
-        "label": "Отчёт о выходе в финал",
+        "label": "Отчёт InfoOrel",
         "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
       }
     ]
@@ -15055,24 +15060,29 @@
     "competition_type": "cup",
     "protocol_completeness": "metadata_only",
     "local_detail_status": "awaiting_protocol_transcription",
-    "notes": "Карточка матча импортирована по подтверждённому результату из материалов СФФ «Центр». Составы, запасные, замены и события требуют сверки с послематчевым протоколом.",
+    "notes": "«Орёл» победил «Локомотив» 4:1 при 9 150 зрителях; все четыре мяча забил Евгений Рагулькин. По сообщению InfoOrel, тренер Евгений Поляков был удалён за нецензурные выражения в адрес судейской бригады. Прямой URL послематчевого протокола на странице СФФ пока не извлечён.",
     "kickoff_time": "18:30",
     "kickoff_timezone": "Europe/Moscow",
     "protocol_url": null,
     "reports": [
       {
         "type": "article",
-        "label": "Обзор",
+        "label": "Отчёт СФФ «Центр»",
         "url": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/"
       },
       {
         "type": "article",
-        "label": "Обзор",
+        "label": "Отчёт РФС",
         "url": "https://www.rfs.ru/news/219202"
       },
       {
+        "type": "article",
+        "label": "Отчёт InfoOrel",
+        "url": "https://www.infoorel.ru/news/fk-oryol-obladatel-kubka-sff-centr.html"
+      },
+      {
         "type": "video",
-        "label": "Видеосюжет",
+        "label": "Видеозапись финала",
         "url": "https://www.youtube.com/watch?v=70GdeT43pjE"
       }
     ]
