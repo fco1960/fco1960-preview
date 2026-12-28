@@ -17,7 +17,12 @@
     "gf": 2,
     "ga": 0,
     "level": "pro",
-    "url": "https://www.rfs.ru/match/54203"
+    "url": "https://www.rfs.ru/match/54203",
+    "attendance": 5759,
+    "venue_type": "home",
+    "nominal_home_team": "Авангард",
+    "venue": "Центральный стадион им. В. И. Ленина, Орёл",
+    "venue_note": "Номинальный хозяин — «Авангард»; фактическая площадка — домашний стадион «Орла» в Орле."
   },
   {
     "id": "rfs-cup-2024-54225",
@@ -37,7 +42,9 @@
     "gf": 4,
     "ga": 2,
     "level": "pro",
-    "url": "https://www.rfs.ru/cup/tournament/match/54225"
+    "url": "https://www.rfs.ru/cup/tournament/match/54225",
+    "attendance": 4137,
+    "venue_type": "home"
   },
   {
     "id": "rfs-cup-2024-54247",
@@ -57,7 +64,9 @@
     "gf": 2,
     "ga": 3,
     "level": "pro",
-    "url": "https://www.rfs.ru/match/54247"
+    "url": "https://www.rfs.ru/match/54247",
+    "attendance": 7861,
+    "venue_type": "home"
   },
   {
     "id": "rfs-cup-2025-55791",
@@ -77,7 +86,9 @@
     "gf": 2,
     "ga": 3,
     "level": "pro",
-    "url": "https://www.rfs.ru/cup/tournament/match/55791"
+    "url": "https://www.rfs.ru/cup/tournament/match/55791",
+    "attendance": 1750,
+    "venue_type": "away"
   },
   {
     "id": "2drots-2026-07-28",
@@ -97,7 +108,8 @@
     "gf": 0,
     "ga": 2,
     "level": "pro",
-    "url": "https://www.rfs.ru/cup/tournament/match/57074"
+    "url": "https://www.rfs.ru/cup/tournament/match/57074",
+    "venue_type": "away"
   },
   {
     "id": "rfs-amcup-2023-53253",
@@ -120,14 +132,15 @@
     "url": "https://www.rfs.ru/match/53253",
     "kickoff_time": "14:00",
     "kickoff_timezone": "Europe/Moscow",
-    "venue": "Национальный футбольный центр, Сочи",
+    "venue": "Национальный футбольный центр «Мацеста», Сочи",
     "reports": [
       {
         "type": "article",
         "label": "Отчёт РФС",
         "url": "https://www.rfs.ru/news/219307"
       }
-    ]
+    ],
+    "venue_type": "neutral"
   },
   {
     "id": "rfs-amcup-2023-53261",
@@ -150,14 +163,15 @@
     "url": "https://www.rfs.ru/match/53261",
     "kickoff_time": "14:00",
     "kickoff_timezone": "Europe/Moscow",
-    "venue": "Национальный футбольный центр, Сочи",
+    "venue": "Национальный футбольный центр «Мацеста», Сочи",
     "reports": [
       {
         "type": "article",
         "label": "Отчёт РФС",
         "url": "https://www.rfs.ru/news/219329"
       }
-    ]
+    ],
+    "venue_type": "neutral"
   },
   {
     "id": "rfs-amcup-2023-53259",
@@ -180,14 +194,15 @@
     "url": "https://www.rfs.ru/match/53259",
     "kickoff_time": "11:00",
     "kickoff_timezone": "Europe/Moscow",
-    "venue": "Национальный футбольный центр, Сочи",
+    "venue": "Национальный футбольный центр «Мацеста», Сочи",
     "reports": [
       {
         "type": "article",
         "label": "Отчёт РФС",
         "url": "https://www.rfs.ru/news/219336"
       }
-    ]
+    ],
+    "venue_type": "neutral"
   },
   {
     "id": "rfs-amcup-2023-53256",
@@ -210,14 +225,15 @@
     "url": "https://www.rfs.ru/match/53256",
     "kickoff_time": "11:00",
     "kickoff_timezone": "Europe/Moscow",
-    "venue": "Национальный футбольный центр, Сочи",
+    "venue": "Национальный футбольный центр «Мацеста», Сочи",
     "reports": [
       {
         "type": "article",
         "label": "Отчёт РФС",
         "url": "https://www.rfs.ru/news/219356"
       }
-    ]
+    ],
+    "venue_type": "neutral"
   },
   {
     "id": "rfs-amcup-2023-53251",
@@ -240,13 +256,14 @@
     "url": "https://www.rfs.ru/match/53251",
     "kickoff_time": "14:00",
     "kickoff_timezone": "Europe/Moscow",
-    "venue": "Национальный футбольный центр, Сочи",
+    "venue": "Национальный футбольный центр «Мацеста», Сочи",
     "reports": [
       {
         "type": "article",
         "label": "Отчёт РФС",
         "url": "https://www.rfs.ru/news/219375"
       }
-    ]
+    ],
+    "venue_type": "neutral"
   }
 ]
