@@ -1914,3 +1914,10 @@
 
 /* Индивидуальный масштаб эмблем соперников: учитываем прозрачные поля исходных PNG. */
 .match-crest[src*="rodina3.png"],.opponent-crest[src*="rodina3.png"]{transform:scale(1.28);transform-origin:center}
+
+/* Match resources: official protocol and editorial/video reviews */
+.match-resources{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin-top:9px}
+.match-resources a{display:inline-flex;align-items:center;gap:5px;padding:6px 9px;border:1px solid #ffffff38;border-radius:999px;color:#d7f1de;text-decoration:none;font-size:.62rem;font-weight:900;letter-spacing:.08em;background:#062b1a66}
+.match-resources a:hover{background:#ffffff18;border-color:#b9efc9}
+.score-date-extra{margin-top:5px;color:#c5dfcc;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:capitalize}
+.match-card-date small{display:block;margin-top:4px;color:#b9efc9;font-size:.67rem;font-weight:800;text-transform:capitalize}
