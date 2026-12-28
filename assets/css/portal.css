@@ -1952,3 +1952,76 @@
  #player-root .player-profile-name .profile-academy-logo{height:39px!important;min-height:39px!important;flex-basis:39px!important;width:36px!important}
  #player-root .player-profile-name .profile-academy-logo img{width:34px!important;height:34px!important}
 }
+
+
+/* Final override: number spans the real name block, on desktop and mobile. */
+#player-root.player-profile .player-profile-hero{
+ display:grid!important;
+ grid-template-columns:clamp(54px,7vw,78px) minmax(0,1fr)!important;
+ grid-template-rows:auto!important;
+ align-items:stretch!important;
+ column-gap:clamp(12px,2vw,22px)!important;
+}
+#player-root.player-profile .player-profile-hero>.player-number{
+ grid-column:1!important;grid-row:1!important;
+ align-self:stretch!important;justify-self:stretch!important;
+ width:auto!important;min-width:0!important;height:auto!important;min-height:0!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ padding:0!important;margin:0!important;
+ color:#176b3a!important;
+}
+#player-root.player-profile .player-profile-name{
+ display:block!important;grid-column:2!important;grid-row:1!important;
+ align-self:stretch!important;min-width:0!important;
+}
+#player-root.player-profile .player-profile-name .player-name-line{
+ display:grid!important;grid-template-columns:minmax(0,max-content) 48px!important;
+ grid-template-rows:auto!important;align-items:stretch!important;
+ width:max-content!important;max-width:100%!important;
+ min-height:0!important;height:auto!important;gap:clamp(10px,1.8vw,20px)!important;
+}
+#player-root.player-profile .player-name-stack{
+ display:flex!important;flex-direction:column!important;
+ justify-content:center!important;align-self:stretch!important;
+ min-height:0!important;height:auto!important;gap:2px!important;
+}
+#player-root.player-profile .player-name-stack>span,
+#player-root.player-profile .player-name-stack h1{
+ display:block!important;line-height:1.04!important;margin:0!important;
+}
+#player-root.player-profile .player-badges{
+ display:flex!important;flex-direction:column!important;
+ justify-content:space-between!important;align-items:center!important;
+ align-self:stretch!important;min-height:0!important;height:auto!important;
+ flex:none!important;gap:5px!important;
+}
+#player-root.player-profile .profile-mf{flex:0 0 30px!important;height:30px!important}
+#player-root.player-profile .profile-academy-logo{flex:0 0 39px!important;width:39px!important;height:39px!important}
+#player-root.player-profile .player-profile-hero>img{
+ position:absolute!important;right:5%!important;bottom:0!important;
+ height:95%!important;max-width:42%!important;object-fit:contain!important;object-position:bottom!important;
+}
+@media(max-width:760px){
+ #player-root.player-profile .player-profile-hero{
+  grid-template-columns:42px minmax(0,1fr)!important;
+  grid-template-rows:auto!important;align-items:stretch!important;
+  gap:8px!important;padding:14px 10px!important;
+ }
+ #player-root.player-profile .player-profile-hero>.player-number{
+  grid-column:1!important;grid-row:1!important;align-self:stretch!important;
+  min-height:0!important;height:auto!important;width:auto!important;font-size:2.4rem!important;
+ }
+ #player-root.player-profile .player-profile-name{
+  grid-column:2!important;grid-row:1!important;align-self:stretch!important;
+ }
+ #player-root.player-profile .player-profile-name .player-name-line{
+  grid-template-columns:minmax(0,max-content) 34px!important;
+  align-items:stretch!important;gap:7px!important;width:max-content!important;max-width:100%!important;
+ }
+ #player-root.player-profile .player-name-stack{min-height:0!important;height:auto!important}
+ #player-root.player-profile .player-name-stack>span{font-size:.78rem!important}
+ #player-root.player-profile .player-name-stack h1{font-size:clamp(1.35rem,6vw,2rem)!important;white-space:normal!important}
+ #player-root.player-profile .player-badges{align-self:stretch!important;min-height:0!important}
+ #player-root.player-profile .profile-mf{flex-basis:28px!important;height:28px!important}
+ #player-root.player-profile .profile-academy-logo{flex-basis:34px!important;width:34px!important;height:34px!important}
+}
