@@ -1,7 +1,7 @@
 {
   "season": 2023,
   "team": "Орёл",
-  "research_status": "source_inventory_in_progress",
+  "research_status": "partially_verified_primary_documents_pending",
   "competitions": [
     {
       "id": "sff-center-championship-2023",
@@ -690,5 +690,47 @@
       }
     ],
     "status": "strong_cross-year_evidence_but_2023_regulation_text_still_required"
-  }
+  },
+  "official_document_sources": [
+    {
+      "document": "Регламент Кубка СФФ «Центр» 2023",
+      "publisher": "СФФ «Центр»",
+      "official_listing_url": "https://www.uffc.ru/documentation/?y=2023",
+      "listing_title": "Регламент Кубка СФФ «Центр» 2023",
+      "listed_file_size": "12.00 MB",
+      "direct_pdf_url": null,
+      "status": "Наличие документа подтверждено официальным архивом; прямой URL вложения и полный текст регламента пока не извлечены. Не подменять регламентом Первенства СФФ «Центр»."
+    },
+    {
+      "document": "Отчёт о финале Кубка СФФ «Центр» 2023",
+      "publisher": "СФФ «Центр»",
+      "url": "https://www.uffc.ru/news/final-kubka-sff-tsentr/",
+      "date": "2023-09-28",
+      "finding": "Совет СФФ «Центр» определил место проведения финала в Орле, на Центральном стадионе им. В.И. Ленина."
+    },
+    {
+      "document": "Отчёт о финале Кубка СФФ «Центр» 2023",
+      "publisher": "Российский футбольный союз",
+      "url": "https://www.rfs.ru/news/219202",
+      "date": "2023-10-19",
+      "finding": "РФС указывает, что матч прошёл в Орле и завершился победой хозяев; это подтверждает классификацию матча как домашнего для «Орла»."
+    }
+  ],
+  "disciplinary_case": {
+    "match_date": "2023-10-18",
+    "match": "Орёл — Локомотив (Лиски), финал Кубка СФФ «Центр»",
+    "official": "Евгений Поляков",
+    "confirmed_facts": [
+      "Главный тренер «Орла» был удалён в концовке первого тайма после спора с судейской бригадой.",
+      "InfoOrel сообщает о нецензурных выражениях в адрес судей; точная минута в доступном отчёте не указана."
+    ],
+    "sources": [
+      "https://www.infoorel.ru/news/fk-oryol-obladatel-kubka-sff-centr.html",
+      "https://regionorel.ru/news/futbolnyj-klub-orel-vyigral-kubok-sff-centr/"
+    ],
+    "kdk_decision_or_referee_report_url": null,
+    "kdk_decision_status": "Не найдено в открытом доступе на дату последней проверки; срок и основание возможной дополнительной дисквалификации не подтверждены.",
+    "cross_competition_suspension": "Не считать перенос санкции в Кубок среди любительских команд РФС доказанным без решения КДК и подтверждения, что финал Кубка СФФ был зональным этапом именно этого федерального соревнования."
+  },
+  "caveat": "undefined Official SFF documentation archive confirms that a 12 MB 2023 SFF Cup regulation PDF exists, but the direct attachment URL and full text have not been retrieved; the SFF Cup regulation must not be conflated with the separate 2023 SFF championship regulation. No referee report or KDK decision on Yevgeny Polyakov's 18 October 2023 dismissal has been located; any carry-over suspension to the Sochi amateur cup remains unproven."
 }
