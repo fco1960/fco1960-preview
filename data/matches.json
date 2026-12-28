@@ -12882,7 +12882,7 @@
         "minute": "81",
         "type": "own_goal",
         "player": "Иван Щербаков",
-        "team": "orel",
+        "team": "opponent",
         "score": "2:4"
       }
     ],
@@ -13007,7 +13007,7 @@
         "minute": "53",
         "type": "own_goal",
         "player": "Вячеслав Пузиков",
-        "team": "opponent",
+        "team": "orel",
         "score": "0:3"
       },
       {
@@ -13691,7 +13691,7 @@
         "minute": "20",
         "type": "own_goal",
         "player": "Дмитрий Родионов",
-        "team": "opponent",
+        "team": "orel",
         "score": "1:1"
       },
       {
@@ -14054,7 +14054,7 @@
         "minute": "6",
         "type": "own_goal",
         "player": "Владимир Федотов",
-        "team": "opponent",
+        "team": "orel",
         "score": "1:0"
       },
       {
@@ -14082,7 +14082,7 @@
         "minute": "42",
         "type": "own_goal",
         "player": "Александр_С. Ролдугин",
-        "team": "opponent",
+        "team": "orel",
         "score": "4:1"
       },
       {
