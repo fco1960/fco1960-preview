@@ -1037,5 +1037,110 @@
     "archive_seasons": [
       "2024"
     ]
+  },
+  {
+    "id": "sergey_polosin_archive",
+    "name": "Сергей Полосин",
+    "first_name": "Сергей",
+    "last_name": "Полосин",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Сергей Полосин",
+      "Полосин Сергей Юрьевич"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "evgeny_ragulkin_archive",
+    "name": "Евгений Рагулькин",
+    "first_name": "Евгений",
+    "last_name": "Рагулькин",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Евгений Рагулькин",
+      "Рагулькин Евгений Сергеевич"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "maksim_dmitriev_archive",
+    "name": "Максим Дмитриев",
+    "first_name": "Максим",
+    "last_name": "Дмитриев",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Максим Дмитриев",
+      "Дмитриев Максим Андреевич"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "egor_bocharov_archive",
+    "name": "Егор Бочаров",
+    "first_name": "Егор",
+    "last_name": "Бочаров",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Егор Бочаров",
+      "Бочаров Егор Романович"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "nikita_frasy_nyuk_archive",
+    "name": "Никита Фрасинюк",
+    "first_name": "Никита",
+    "last_name": "Фрасинюк",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Никита Фрасинюк",
+      "Фрасинюк Никита Александрович"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "vadim_roldugin_archive",
+    "name": "Вадим Ролдугин",
+    "first_name": "Вадим",
+    "last_name": "Ролдугин",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Вадим Ролдугин",
+      "Ролдугин Вадим Васильевич"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "maksim_stavtsev_archive",
+    "name": "Максим Ставцев",
+    "first_name": "Максим",
+    "last_name": "Ставцев",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Максим Ставцев",
+      "Ставцев Максим Павлович"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
   }
 ]
