@@ -14948,6 +14948,11 @@
         "type": "article",
         "label": "Отчёт InfoOrel",
         "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-chetvertfinal-kubka-sff-centr.html"
+      },
+      {
+        "type": "article",
+        "label": "Подробный отчёт Championat48",
+        "url": "https://championat48.ru/2023/07/08/novomoskovsk-i-voronezhskaya-oblast-shagayut-dalshe-v-polnom-sostave-video/"
       }
     ],
     "stadium": "Стадион СГУС (Смоленск)",
@@ -15169,6 +15174,11 @@
         "type": "video",
         "label": "Видеозапись финала",
         "url": "https://www.youtube.com/watch?v=70GdeT43pjE"
+      },
+      {
+        "type": "article",
+        "label": "Репортаж «Орловской правды»",
+        "url": "https://regionorel.ru/upload/iblock/caf/ixt24118fbn2v1krnipmpztafqcczsmm.pdf#page=4"
       }
     ],
     "events": [
