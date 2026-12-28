@@ -641,7 +641,7 @@
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
           "kickoff_time_source": "official_sff_team_calendar",
-          "notes": "Из официального протокола перенесены стартовый состав, скамейка, замены, голы и предупреждения. Артем Лукша не реализовал пенальти на 90+ минуте (удар отразил вратарь). Посещаемость — 500 зрителей.",
+          "notes": "Из официального протокола перенесены стартовый состав, скамейка, замены, голы и предупреждения. Артем Лукша не реализовал пенальти на 90+ минуте (удар отразил вратарь). Посещаемость — 500 зрителей. Главный арбитр — Никита Сулимов (Смоленск), официальный протокол: https://uffc.ru/tournaments/games/184477/.",
           "id": "sff-center-2023-r26",
           "protocol_completeness": "partial_protocol_transcribed",
           "reports": [
@@ -652,7 +652,8 @@
             }
           ],
           "has_events": true,
-          "has_lineup": true
+          "has_lineup": true,
+          "referee": "Сулимов Никита"
         }
       ],
       "official_table_crosscheck": {
@@ -1109,7 +1110,7 @@
     "stadium_records": 34,
     "amateur_final_stage_referee_records": 5,
     "amateur_final_stage_protocol_coach_records": 5,
-    "league_referee_records": 19,
+    "league_referee_records": 20,
     "sff_cup_referee_records": 0
   }
 }
