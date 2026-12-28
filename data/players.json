@@ -432,7 +432,8 @@
     "left": "2026-01-02",
     "aliases": [
       "Артем Лукша",
-      "Артём Лукша"
+      "Артём Лукша",
+      "Лукша Артем Андреевич"
     ],
     "transfermarkt": "https://www.transfermarkt.world/artem-luksha/profil/spieler/528231",
     "transfermarkt_label": "Transfermarkt"
@@ -451,7 +452,8 @@
     "joined": "2023-03-01",
     "left": "2026-01-01",
     "aliases": [
-      "Тимофей Климов"
+      "Тимофей Климов",
+      "Климов Тимофей Валерьевич"
     ],
     "transfermarkt": "https://www.transfermarkt.world/timofey-klimov/profil/spieler/825427",
     "transfermarkt_label": "Transfermarkt"
@@ -489,9 +491,250 @@
     "joined": "2023-07-24",
     "left": "2026-07-08",
     "aliases": [
-      "Сергей Лузин"
+      "Сергей Лузин",
+      "Лузин Сергей Сергеевич"
     ],
     "transfermarkt": "https://www.transfermarkt.world/sergey-luzin/profil/spieler/1118147",
     "transfermarkt_label": "Transfermarkt"
+  },
+  {
+    "id": "cherepanov_semen_archive",
+    "name": "Семён Черепанов",
+    "first_name": "Семён",
+    "last_name": "Черепанов",
+    "number": 69,
+    "birthdate": "2002-07-05",
+    "position": "Защитник",
+    "position_group": "Защитники",
+    "aliases": [
+      "Семен Черепанов",
+      "Черепанов Семен Евгеньевич",
+      "Семён Черепанов"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%20%D0%A7%D0%B5%D1%80%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2",
+    "transfermarkt_label": "Найти игрока"
+  },
+  {
+    "id": "stavtsev_ivan_archive",
+    "name": "Иван Ставцев",
+    "first_name": "Иван",
+    "last_name": "Ставцев",
+    "number": 22,
+    "birthdate": "2003-01-08",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
+    "aliases": [
+      "Ставцев Иван Алексеевич",
+      "Иван Ставцев"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%98%D0%B2%D0%B0%D0%BD%20%D0%A1%D1%82%D0%B0%D0%B2%D1%86%D0%B5%D0%B2",
+    "transfermarkt_label": "Найти игрока"
+  },
+  {
+    "id": "peterson_sergey_archive",
+    "name": "Сергей Петерсон",
+    "first_name": "Сергей",
+    "last_name": "Петерсон",
+    "number": 28,
+    "birthdate": "2001-01-10",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
+    "aliases": [
+      "Петерсон Сергей Владиславович",
+      "Сергей Петерсон"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9%20%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D1%81%D0%BE%D0%BD",
+    "transfermarkt_label": "Найти игрока"
+  },
+  {
+    "id": "tarasov_maksim_archive",
+    "name": "Максим Тарасов",
+    "first_name": "Максим",
+    "last_name": "Тарасов",
+    "number": 7,
+    "birthdate": "2001-05-24",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
+    "aliases": [
+      "Тарасов Максим Романович",
+      "Максим Тарасов"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%20%D0%A2%D0%B0%D1%80%D0%B0%D1%81%D0%BE%D0%B2",
+    "transfermarkt_label": "Найти игрока",
+    "left": "2025-12-31"
+  },
+  {
+    "id": "gogrichiani_gocha_archive",
+    "name": "Гоча Гогричиани",
+    "first_name": "Гоча",
+    "last_name": "Гогричиани",
+    "number": 9,
+    "birthdate": "2000-05-05",
+    "position": "Нападающий",
+    "position_group": "Нападающие",
+    "aliases": [
+      "Гогричиани Гоча Гочаевич",
+      "Гоча Гогричиани"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%93%D0%BE%D1%87%D0%B0%20%D0%93%D0%BE%D0%B3%D1%80%D0%B8%D1%87%D0%B8%D0%B0%D0%BD%D0%B8",
+    "transfermarkt_label": "Найти игрока"
+  },
+  {
+    "id": "kuzmin_danil_archive",
+    "name": "Данил Кузьмин",
+    "first_name": "Данил",
+    "last_name": "Кузьмин",
+    "number": 99,
+    "birthdate": "2002-11-04",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
+    "aliases": [
+      "Кузьмин Данил Андреевич",
+      "Данил Кузьмин"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%20%D0%9A%D1%83%D0%B7%D1%8C%D0%BC%D0%B8%D0%BD",
+    "transfermarkt_label": "Найти игрока",
+    "left": "2025-12-31"
+  },
+  {
+    "id": "maltsev_lev_archive",
+    "name": "Лев Мальцев",
+    "first_name": "Лев",
+    "last_name": "Мальцев",
+    "number": 18,
+    "birthdate": "2005-07-01",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
+    "aliases": [
+      "Мальцев Лев Витальевич",
+      "Лев Мальцев"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%9B%D0%B5%D0%B2%20%D0%9C%D0%B0%D0%BB%D1%8C%D1%86%D0%B5%D0%B2",
+    "transfermarkt_label": "Найти игрока"
+  },
+  {
+    "id": "bobryshov_ilya_archive",
+    "name": "Илья Бобрышов",
+    "first_name": "Илья",
+    "last_name": "Бобрышов",
+    "number": 5,
+    "birthdate": "1997-07-22",
+    "position": "Защитник",
+    "position_group": "Защитники",
+    "aliases": [
+      "Бобрышов Илья Михайлович",
+      "Илья Бобрышов"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%98%D0%BB%D1%8C%D1%8F%20%D0%91%D0%BE%D0%B1%D1%80%D1%8B%D1%88%D0%BE%D0%B2",
+    "transfermarkt_label": "Найти игрока",
+    "left": "2025-12-31"
+  },
+  {
+    "id": "merzalcov_evgeny_archive",
+    "name": "Евгений Мерцалов",
+    "first_name": "Евгений",
+    "last_name": "Мерцалов",
+    "number": 4,
+    "birthdate": "2002-12-13",
+    "position": "Защитник",
+    "position_group": "Защитники",
+    "aliases": [
+      "Мерцалов Евгений Александрович",
+      "Евгений Мерцалов"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9%20%D0%9C%D0%B5%D1%80%D1%86%D0%B0%D0%BB%D0%BE%D0%B2",
+    "transfermarkt_label": "Найти игрока",
+    "left": "2025-12-31"
+  },
+  {
+    "id": "korolev_nikita_archive",
+    "name": "Никита Королёв",
+    "first_name": "Никита",
+    "last_name": "Королёв",
+    "number": 27,
+    "birthdate": "2005-03-09",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
+    "aliases": [
+      "Королев Никита Сергеевич",
+      "Никита Королёв"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B0%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%91%D0%B2",
+    "transfermarkt_label": "Найти игрока"
+  },
+  {
+    "id": "krasov_nikita_archive",
+    "name": "Никита Красов",
+    "first_name": "Никита",
+    "last_name": "Красов",
+    "number": 13,
+    "birthdate": "2000-07-23",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
+    "aliases": [
+      "Красов Никита Борисович",
+      "Никита Красов"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B0%20%D0%9A%D1%80%D0%B0%D1%81%D0%BE%D0%B2",
+    "transfermarkt_label": "Найти игрока",
+    "left": "2025-12-31"
+  },
+  {
+    "id": "shcherbakov_ivan_archive",
+    "name": "Иван Щербаков",
+    "first_name": "Иван",
+    "last_name": "Щербаков",
+    "number": 77,
+    "birthdate": "1999-07-02",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
+    "aliases": [
+      "Щербаков Иван Сергеевич",
+      "Иван Щербаков"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%98%D0%B2%D0%B0%D0%BD%20%D0%A9%D0%B5%D1%80%D0%B1%D0%B0%D0%BA%D0%BE%D0%B2",
+    "transfermarkt_label": "Найти игрока"
+  },
+  {
+    "id": "simakov_evgeny_archive",
+    "name": "Евгений Симаков",
+    "first_name": "Евгений",
+    "last_name": "Симаков",
+    "birthdate": "1999-02-03",
+    "position": "Защитник",
+    "position_group": "Защитники",
+    "aliases": [
+      "Симаков Евгений Алексеевич",
+      "Евгений Симаков"
+    ],
+    "active": false,
+    "status": "Архивный игрок",
+    "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9%20%D0%A1%D0%B8%D0%BC%D0%B0%D0%BA%D0%BE%D0%B2",
+    "transfermarkt_label": "Найти игрока",
+    "left": "2025-12-31"
   }
 ]
