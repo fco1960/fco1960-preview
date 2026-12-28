@@ -15,7 +15,7 @@
   function team(name,m,all){return '<div class="match-card-team">'+logo(name,m,all)+'<b>'+safe(name)+'</b></div>';}
   function card(m,all,featured){
     var homeName=m.home_team||"Орёл",t=m.home?[homeName,m.opponent]:[m.opponent,homeName];
-    return '<a class="match-card'+(featured?' match-card-featured':'')+'" href="'+safe(m.detail||m.url||"#")+'"><div class="match-card-top"><div class="match-card-meta">'+safe(tournament(m.tournament))+' · '+safe(m.stage||"")+'</div><time class="match-card-date">'+fmtDate(m.date)+'<small>'+weekday(m.date)+'</small></time></div><div class="match-card-score">'+team(t[0],m,all)+'<strong>'+score(m)+'</strong>'+team(t[1],m,all)+'</div></a>';
+    return '<a class="match-card'+(featured?' match-card-featured':'')+'" href="'+safe(m.detail||m.url||"#")+'"><div class="match-card-top"><div class="match-card-meta">'+safe(tournament(m.tournament))+' · '+safe(m.stage||"")+'</div><time class="match-card-date">'+fmtDate(m.date)+'<small>'+weekday(m.date)+(m.kickoff_time?' · '+safe(m.kickoff_time):'')+'</small></time></div><div class="match-card-score">'+team(t[0],m,all)+'<strong>'+score(m)+'</strong>'+team(t[1],m,all)+'</div></a>';
   }
   function quickProtocol(m){
     var events=(m.events||[]).filter(function(e){return ["goal","penalty_goal","own_goal","red"].indexOf(e.type)>=0;}).sort(function(a,b){return parseInt(a.minute,10)-parseInt(b.minute,10);});
