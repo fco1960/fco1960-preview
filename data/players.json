@@ -910,7 +910,13 @@
     ],
     "archive_seasons": [
       "2024"
-    ]
+    ],
+    "birthdate": "2002-12-16",
+    "height": 172,
+    "weight": 69,
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
+    "profile_source": "https://www.sport-express.ru/football/n/player/65233/"
   },
   {
     "id": "archive24_kanishchev_aleksandr",
@@ -1111,7 +1117,13 @@
     ],
     "archive_seasons": [
       "2024"
-    ]
+    ],
+    "birthdate": "2001-12-08",
+    "height": 185,
+    "weight": 83,
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
+    "profile_source": "https://matchtv.ru/athlete/nikita-frasiniuk"
   },
   {
     "id": "vadim_roldugin_archive",
@@ -1141,6 +1153,10 @@
     ],
     "archive_seasons": [
       "2024"
-    ]
+    ],
+    "birthdate": "2004-01-29",
+    "position": "Центральный нападающий",
+    "position_group": "Нападающие",
+    "profile_source": "https://www.fc-orel.ru/press-center/news/maksim-stavtsev-oryel-moy-rodnoy-gorod-ochen-khochu-pomoch-komande/"
   }
 ]
