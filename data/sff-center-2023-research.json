@@ -714,6 +714,35 @@
       "url": "https://www.rfs.ru/news/219202",
       "date": "2023-10-19",
       "finding": "РФС указывает, что матч прошёл в Орле и завершился победой хозяев; это подтверждает классификацию матча как домашнего для «Орла»."
+    },
+    {
+      "document": "Регламент всероссийских соревнований среди мужчин «Кубок среди любительских команд». Сезон 2023 года",
+      "publisher": "Российский футбольный союз",
+      "date": "2023-02-27",
+      "url": "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
+      "verified_pdf_pages": [
+        {
+          "page": 8,
+          "article": "5.1",
+          "finding": "Соревнование проводится в два этапа — зональный и финальный; зональный этап проводится в 11 зонах, включая зону №9 «Центр»."
+        },
+        {
+          "page": 20,
+          "article": "16.7",
+          "finding": "Дисциплинарные проступки руководителей клубов и официальных лиц клубов на зональном этапе рассматривает КДК МРО."
+        },
+        {
+          "page": 31,
+          "article": "27.4",
+          "finding": "Дисциплинарные вопросы в отношении руководителей и официальных лиц клубов на финальном этапе решает ГСК."
+        },
+        {
+          "page": 31,
+          "article": "27.5",
+          "finding": "Все дисквалификации, полученные футболистами и официальными лицами клубов на зональном этапе, переносятся на финальный этап, кроме автоматических дисквалификаций за накопление жёлтых карточек."
+        }
+      ],
+      "status": "official_pdf_opened_and_relevant_articles_visually_verified"
     }
   ],
   "disciplinary_case": {
@@ -726,11 +755,15 @@
     ],
     "sources": [
       "https://www.infoorel.ru/news/fk-oryol-obladatel-kubka-sff-centr.html",
-      "https://regionorel.ru/news/futbolnyj-klub-orel-vyigral-kubok-sff-centr/"
+      "https://regionorel.ru/news/futbolnyj-klub-orel-vyigral-kubok-sff-centr/",
+      "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
+      "https://www.uffc.ru/news/uchastie-v-pervenstve-i-rozygryshe-kubka-sff-tsentr/"
     ],
     "kdk_decision_or_referee_report_url": null,
-    "kdk_decision_status": "Не найдено в открытом доступе на дату последней проверки; срок и основание возможной дополнительной дисквалификации не подтверждены.",
-    "cross_competition_suspension": "Не считать перенос санкции в Кубок среди любительских команд РФС доказанным без решения КДК и подтверждения, что финал Кубка СФФ был зональным этапом именно этого федерального соревнования."
+    "kdk_decision_status": "Само решение КДК/рапорт в открытом доступе не найдено. Это не отменяет автоматическую одноматчевую дисквалификацию за удаление; без решения КДК нельзя установить, увеличивал ли КДК её срок.",
+    "cross_competition_suspension": "Перенос подтверждён как межэтапный перенос в рамках одного федерального соревнования, а не как перенос санкции между разными соревнованиями.",
+    "interpretation": "Регламент РФС Кубка среди любительских команд 2023 (ст. 5.1) устанавливает единое соревнование из зонального и финального этапов; зона №9 — «Центр». РФС называет матч 18.10.2023 финалом Кубка среди любительских команд Союза федераций футбола «Центр», а СФФ в 2025 году официально называет свой региональный турнир «Кубок среди любительских команд ... СФФ «Центр»». В совокупности это подтверждает, что финал 18.10.2023 был зональным этапом федерального Кубка, а турнир в Сочи 03–11.11.2023 — финальным этапом того же соревнования. По ст. 27.5 Регламента РФС 2023 дисквалификации официальных лиц, полученные на зональном этапе, переносятся на финальный этап; исключение касается только автоматических дисквалификаций за накопление жёлтых карточек. Следовательно, удаление Евгения Полякова в финале 18.10.2023 должно было повлечь пропуск первого матча финального этапа в Сочи 03.11.2023. Появление Петра Немова в протоколе первого матча согласуется с этим. Отдельное решение КДК не требуется для автоматической одноматчевой санкции, но оно необходимо для установления возможного увеличенного срока.",
+    "status": "automatic_one_match_transfer_strongly_supported_by_2023_RFS_regulation; KDK_extension_decision_not_found"
   },
-  "caveat": "undefined Official SFF documentation archive confirms that a 12 MB 2023 SFF Cup regulation PDF exists, but the direct attachment URL and full text have not been retrieved; the SFF Cup regulation must not be conflated with the separate 2023 SFF championship regulation. No referee report or KDK decision on Yevgeny Polyakov's 18 October 2023 dismissal has been located; any carry-over suspension to the Sochi amateur cup remains unproven."
+  "caveat": "undefined Official SFF documentation archive confirms that a 12 MB 2023 SFF Cup regulation PDF exists, but the direct attachment URL and full text have not been retrieved; the SFF Cup regulation must not be conflated with the separate 2023 SFF championship regulation. No referee report or KDK decision on Yevgeny Polyakov's 18 October 2023 dismissal has been located; any carry-over suspension to the Sochi amateur cup remains unproven. The official 2023 RFU amateur-cup regulation (documentId=1179) was opened and visually checked: article 5.1 defines one competition with zonal and final stages and lists zone No. 9 as Centre; article 16.7 assigns zonal-stage discipline for club officials to the MRO KDK; articles 27.4–27.5 govern official persons on the final stage and transfer all zonal-stage suspensions of club officials to the final stage, except automatic bans for accumulated yellow cards. Together with RFU's description of the 18 October final as the SFF Centre amateur-cup final and SFF's own 2025 competition naming, this strongly confirms that Polяkov's red-card suspension should have carried into the Sochi final stage. The KDK report remains unlocated; it is only needed to establish whether the automatic one-match ban was extended."
 }
