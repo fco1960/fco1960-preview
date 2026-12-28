@@ -471,6 +471,6 @@
     "kickoff_times": "Official SFF team schedule provides match date, local kickoff time, and venue; values above copied from that schedule. Must cross-check against each protocol where available.",
     "weekday": "Derive from ISO date, do not store manually.",
     "review_media": "SFF articles provide embedded or linked video for selected Cup fixtures; match-by-match coverage still pending.",
-    "fixture_crosscheck": "24 official matches; 19 wins, 0 draws, 5 losses, 97:27 goal difference, 57 points. Matches and time checked against official SFF team schedule and standings. Third place."
+    "fixture_crosscheck": "24 official matches; 19 wins, 0 draws, 5 losses, 96:26 goal difference, 57 points. Match count and W/D/L/points cross-checked against official SFF standings; score totals recomputed from the 24 fixture results. Third place."
   }
 }
