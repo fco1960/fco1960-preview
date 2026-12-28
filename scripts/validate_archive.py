@@ -19,16 +19,12 @@ neutral_amateur_cup = [m for m in matches if m.get("tournament") == "Кубок 
 assert len(neutral_amateur_cup) == 5
 assert all(m.get("venue_type") == "neutral" for m in neutral_amateur_cup), "Amateur Cup final-stage matches in Sochi must be neutral"
 assert all(m.get("stadium") and m.get("venue_note") for m in neutral_amateur_cup), "Neutral venue metadata missing"
-attendance_expected = {"rfs-cup-2024-54203": 5759, "rfs-cup-2024-54225": 4137, "rfs-cup-2024-54247": 7861, "rfs-cup-2025-55791": 1750}
-for match_id, attendance in attendance_expected.items():
-    match = next(m for m in matches if m.get("id") == match_id)
-    assert match.get("attendance") == attendance, f"{match_id}: attendance mismatch"
-avangard = next(m for m in matches if m.get("id") == "rfs-cup-2024-54203")
-assert avangard.get("home") is False and avangard.get("venue_type") == "home" and avangard.get("nominal_home_team") == "Авангард", "Avangard match must distinguish nominal home side from Orel home venue"
-neutral_amateur_cup = [m for m in matches if m.get("tournament") == "Кубок среди любительских команд 2023"]
-assert len(neutral_amateur_cup) == 5
-assert all(m.get("venue_type") == "neutral" for m in neutral_amateur_cup), "Amateur Cup final-stage matches in Sochi must be neutral"
-assert all(m.get("stadium") and m.get("venue_note") for m in neutral_amateur_cup), "Neutral venue metadata missing"
+final_sff_cup = next(m for m in matches if m.get("id") == "sff-center-cup-2023-2023-10-18")
+assert final_sff_cup.get("home") is True and final_sff_cup.get("venue_type") == "home", "2023 SFF Cup final must be classified as Orel home fixture"
+assert "Совет СФФ" in final_sff_cup.get("venue_note", "") and "Орле" in final_sff_cup.get("venue_note", ""), "Official venue decision note missing"
+season_2023 = [m for m in matches if str(m.get("season")) == "2023" and m.get("status") == "played"]
+venue_counts = {kind: sum(1 for m in season_2023 if m.get("venue_type", "home" if m.get("home") else "away") == kind) for kind in ("home", "away", "neutral")}
+assert len(season_2023) == 34 and venue_counts == {"home": 16, "away": 13, "neutral": 5}, f"2023 venue totals mismatch: {len(season_2023)} matches, {venue_counts}"
 attendance_expected = {"rfs-cup-2024-54203": 5759, "rfs-cup-2024-54225": 4137, "rfs-cup-2024-54247": 7861, "rfs-cup-2025-55791": 1750}
 for match_id, attendance in attendance_expected.items():
     match = next(m for m in matches if m.get("id") == match_id)
