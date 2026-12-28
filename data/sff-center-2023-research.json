@@ -25,7 +25,8 @@
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Официальный протокол также фиксирует удаление Максима Николаева на 87-й минуте за серьёзное нарушение правил игры и удаление Артура Ефременко на 90+ минуте после второй жёлтой карточки."
         },
         {
           "round": 2,
@@ -42,7 +43,8 @@
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Матчевый отчёт Ok-Gazeta/«Чемпионат48» подтверждает голы, предупреждения и удаление Константина Шмакова (87', вторая жёлтая). Стартовый состав, запасные и замены из официального протокола пока не восстановлены; прямая ссылка на протокол не найдена."
         },
         {
           "round": 3,
@@ -156,7 +158,8 @@
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Отчёт «Орловской правды» от 21.06.2023: более 6 000 зрителей; голы «Атома» — Сергей Колпаков (13', 20', 90') и Максим Беляев (82'). Евгений Рагулькин сравнял счёт до перерыва, точная минута в статье не указана. Прямая ссылка на протокол СФФ не найдена; стартовый состав и замены не перенесены."
         },
         {
           "round": 10,
@@ -174,7 +177,8 @@
           "protocol_notes": "Протокол: на 21-й минуте удалён начальник команды «Металлург-М» Ю.Г. Маркин за нецензурную брань в адрес первого ассистента; на 44-й минуте «Металлург-М» не реализовал пенальти.",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "На 21-й минуте удалён начальник команды «Металлург-М» Ю.Г. Маркин за нецензурную брань в адрес первого ассистента; на 44-й минуте игрок «Металлурга-М» С. Горбатенко не реализовал пенальти."
         },
         {
           "round": 11,
@@ -208,7 +212,8 @@
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Протокол полностью перенесён по событиям: гол Мухтара Мухамада (18'), пенальти Дениса Лутая (41'), гол Василия Шаталова (90+'), предупреждения Сергею Баркалову, Артему Лукше, Алексею Войченко, Максиму Анпилову, Георгию Борисову и Андрею Гриманову. Стартовый состав, запасные и замены «Орла» ещё требуют переноса."
         },
         {
           "round": 13,
@@ -283,7 +288,8 @@
               "label": "Обзор",
               "url": "https://vestiorel.ru/novosti/109463.html"
             }
-          ]
+          ],
+          "notes": "По отчёту «Вести-Орёл» от 21.08.2023, в победе 2:0 голами отметились Артем Лукша и Евгений Рагулькин. Минуты голов и карточки в публикации не указаны; состав, запасные и замены ещё не транскрибированы."
         },
         {
           "round": 17,
@@ -301,7 +307,8 @@
           "protocol_notes": "Протокол: на 57-й минуте игрок «Динамо-М» Илья Белоус не реализовал пенальти.",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Протокол: на 57-й минуте игрок «Динамо-М» Илья Белоус не реализовал пенальти."
         },
         {
           "round": 18,
@@ -319,7 +326,8 @@
           "protocol_notes": "Протокол: на 37-й минуте Евгений Рагулькин не реализовал пенальти.",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "На 37-й минуте Евгений Рагулькин не реализовал пенальти (удар отразил вратарь)."
         },
         {
           "round": 19,
@@ -337,7 +345,8 @@
           "protocol_notes": "Протокол: игрок «Ельца» №14 не реализовал пенальти на 45+ минуте.",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "На 45+ минуте игрок «Ельца» №14 не реализовал пенальти."
         },
         {
           "round": 21,
@@ -371,7 +380,8 @@
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "События, стартовый состав, запасные и замены «Орла» перенесены из официального протокола. Голы: Артем Лукша (13'), Дмитрий Мироненко (28'), Никита Красов (68'), Евгений Симаков (78'), Александр Акулов (88'). На 27-й минуте удалён Сергей Немченко («Атом»). Посещаемость — 200. «Орловская правда» опубликовала подробный репортаж."
         },
         {
           "round": 23,
@@ -406,7 +416,8 @@
           "protocol_notes": "Протокол содержит медицинскую запись: Никита Красов получил травму правой ключицы на 47-й минуте; предварительный диагноз — перелом без смещения.",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Игрок «Орла» Никита Красов получил повреждение правой ключицы на 47-й минуте; протокол указывает предварительный диагноз — перелом без смещения."
         },
         {
           "round": 25,
@@ -423,7 +434,8 @@
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Отчёт InfoOrel: единственный гол забит со штрафного на 23-й минуте; Евгений Рагулькин удалён на 30-й минуте после второй жёлтой карточки. Со скамейки также удалён начальник «Металлурга-Оскол» за нецензурную брань, точная минута не указана. Состав и замены не восстановлены, прямой протокол СФФ не найден."
         },
         {
           "round": 26,
@@ -440,7 +452,8 @@
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "notes": "Из официального протокола перенесены стартовый состав, скамейка, замены, голы и предупреждения. Артем Лукша не реализовал пенальти на 90+ минуте (удар отразил вратарь). Посещаемость — 500 зрителей."
         }
       ],
       "official_table_crosscheck": {
@@ -478,7 +491,8 @@
               "label": "Обзор",
               "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-chetvertfinal-kubka-sff-centr.html"
             }
-          ]
+          ],
+          "notes": "Матчевый отчёт Championat48: голы Даниила Коновалова (3', 16'), Никиты Красова (7', 21'), Мухтара Мухамада (17') и Дмитрия Меркулова (78'); предупреждения: Артем Лукша (11'), Сергей Полосин (13'), Евгений Рагулькин (35'), М. Ковалёв (57'), А. Корнилов (71'). Стадион СГУС, 300 зрителей. Стартовый состав, скамейка и замены пока не подтверждены."
         },
         {
           "date": "2023-08-09",
@@ -495,7 +509,8 @@
               "label": "Отчёт СФФ «Центр»",
               "url": "https://uffc.ru/news/kristall-mez-probilsya-v-polufinal-kubka-sff-tsentr/"
             }
-          ]
+          ],
+          "notes": "Подтверждённый отчёт СФФ по четвертьфиналу: «Орёл» — «Аэрозоль» 5:0. Публикация содержит ссылки на послематчевые протоколы и видеообзоры всех четырёх матчей, но прямой URL индивидуального протокола пока не извлечён."
         },
         {
           "date": "2023-08-30",
@@ -517,7 +532,7 @@
           ],
           "has_events": false,
           "has_lineup": false,
-          "notes": "Публикация InfoOrel от 21.09.2023 и репортаж «Орловской правды» о полуфинальной серии подтверждают первую победу «Кристалла-МЭЗ» над «Орлом» 2:1 в Борисоглебске; индивидуальный протокол и составы пока не извлечены."
+          "notes": "Полуфинал Кубка СФФ «Центр» 2023, первый матч. Результат 1:2 подтверждён официальным календарём СФФ; публикация InfoOrel от 21.09.2023 и репортаж «Орловской правды» о полуфинальной серии подтверждают, что первый матч в Борисоглебске завершился победой «Кристалла-МЭЗ» 2:1. Составы, замены и события по минутам пока не транскрибированы из индивидуального протокола."
         },
         {
           "date": "2023-09-20",
@@ -534,7 +549,8 @@
               "label": "Обзор",
               "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
             }
-          ]
+          ],
+          "notes": "Постматчевый отчёт InfoOrel: ответный полуфинал завершился 2:0, голы Георгия Борисова (2') и Евгения Рагулькина (с пенальти); по сумме двух матчей «Орёл» вышел в финал. Евгений Рагулькин реализовал пенальти во втором тайме; точная минута в доступном отчёте не указана, поэтому событие не привязано к минуте."
         },
         {
           "date": "2023-10-18",
@@ -562,7 +578,8 @@
               "label": "Видеосюжет",
               "url": "https://www.youtube.com/watch?v=70GdeT43pjE"
             }
-          ]
+          ],
+          "notes": "В финале Евгений Рагулькин забил 4 гола (19', 54' с пенальти, 84' с пенальти, 90+'). На 49-й минуте Илья Корольков сравнял счёт. В конце первого тайма главный тренер Евгений Поляков был удалён за споры с арбитром; у «Локомотива» также удалён игрок за фол последней надежды. Точная минута обоих удалений в найденных отчётах не указана. Посещаемость — 9 150."
         }
       ]
     }
