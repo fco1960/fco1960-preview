@@ -50,7 +50,11 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": "https://uffc.ru/tournaments/games/154910/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "review_urls": [
+            "https://newsorel.ru/fn_1324209.html",
+            "https://regionorel.ru/news/fk-orel-so-scetom-32-obygral-urozaj-iz-elani/"
+          ]
         },
         {
           "round": 4,
@@ -219,7 +223,10 @@
           "stadium": "Урожай",
           "protocol_url": "https://uffc.ru/tournaments/games/184414/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "review_urls": [
+            "https://vestiorel.ru/novosti/109463.html"
+          ]
         },
         {
           "round": 17,
@@ -382,7 +389,7 @@
           "score": "4:2",
           "protocol_status": "needs_protocol_capture",
           "review_urls": [
-            "https://www.uffc.ru/news/pyatyerka-liderov-pervenstva-sff-tsentr-v-1-4-finala-kubka/"
+            "https://www.infoorel.ru/news/fk-oryol-vyshel-v-chetvertfinal-kubka-sff-centr.html"
           ]
         },
         {
@@ -400,14 +407,20 @@
           "stage": "1/2 финала, первый матч",
           "opponent": "Кристалл-МЭЗ",
           "score": "1:2",
-          "protocol_status": "needs_protocol_capture"
+          "protocol_status": "needs_protocol_capture",
+          "review_urls": [
+            "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
+          ]
         },
         {
           "date": "2023-09-20",
           "stage": "1/2 финала, ответный матч",
           "opponent": "Кристалл-МЭЗ",
           "score": "2:0",
-          "protocol_status": "needs_protocol_capture"
+          "protocol_status": "needs_protocol_capture",
+          "review_urls": [
+            "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
+          ]
         },
         {
           "date": "2023-10-18",
@@ -418,7 +431,8 @@
           "protocol_url": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
           "review_urls": [
             "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
-            "https://www.rfs.ru/news/219202"
+            "https://www.rfs.ru/news/219202",
+            "https://www.youtube.com/watch?v=70GdeT43pjE"
           ],
           "protocol_status": "official_post_match_protocol_linked"
         }
@@ -481,7 +495,7 @@
     "protocol_capture": "24 official league fixtures identified; 21 direct protocol URLs identified, with match events and several non-score protocol notes now extracted from indexed official protocol text. Three protocol URLs (rounds 2, 9 and 25) still need resolution. Full lineup/bench/substitution transcription remains in progress.",
     "kickoff_times": "Official SFF team schedule provides match date, local kickoff time, and venue; values above copied from that schedule. Must cross-check against each protocol where available.",
     "weekday": "Derive from ISO date, do not store manually.",
-    "review_media": "Confirmed match-specific editorial/video resources are being collected. SFF preview for 19.08.2023 explicitly promised a YouTube broadcast; Vesti-Orel post-match report confirms result and scorers. The exact archived video URL is still not located.",
+    "review_media": "Confirmed match-specific post-match articles/videos found for 06.05.2023 vs Урожай, 19.08.2023 vs Урожай, 05.07.2023 Cup 1/8 final, 20.09.2023 Cup semifinal return leg, and 18.10.2023 Cup final. Exact direct review link for the 09.08.2023 Cup quarterfinal is still unresolved; do not use a guessed URL.",
     "fixture_crosscheck": "24 official matches; 19 wins, 0 draws, 5 losses, 96:26 goal difference, 57 points. Match count and W/D/L/points cross-checked against official SFF standings; score totals recomputed from the 24 fixture results. Third place."
   }
 }
