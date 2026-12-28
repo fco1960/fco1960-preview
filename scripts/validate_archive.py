@@ -30,6 +30,12 @@ assert all(m.get("venue_type") == "neutral" for m in neutral_amateur_cup), "Amat
 assert all(m.get("stadium") and m.get("venue_note") for m in neutral_amateur_cup), "Neutral venue metadata missing"
 final_sff_cup = next(m for m in matches if m.get("id") == "sff-center-cup-2023-2023-10-18")
 assert final_sff_cup.get("home") is True and final_sff_cup.get("venue_type") == "home", "2023 SFF Cup final must be classified as Orel home fixture"
+sff_manifest = json.loads((ROOT / "data/sff-center-2023-import-manifest.json").read_text(encoding="utf-8"))
+sff_final_manifest = next(m for m in sff_manifest["cup_matches"] if m.get("id") == "sff-center-cup-2023-2023-10-18")
+assert sff_final_manifest.get("venue_type") == "home" and sff_final_manifest.get("venue_note"), "SFF Cup import manifest must preserve the final's home venue classification"
+sff_research = json.loads((ROOT / "data/sff-center-2023-research.json").read_text(encoding="utf-8"))
+assert sff_research.get("competition_relationship", {}).get("model") == "same_federal_competition_two_stages", "SFF Cup zonal/final stage relationship must be documented"
+assert "automatic_one_match_transfer" in sff_research.get("disciplinary_case", {}).get("status", ""), "Polyakov's 2023 regulation-based suspension finding is missing"
 assert "Совет СФФ" in final_sff_cup.get("venue_note", "") and "Орле" in final_sff_cup.get("venue_note", ""), "Official venue decision note missing"
 season_2023 = [m for m in matches if str(m.get("season")) == "2023" and m.get("status") == "played"]
 venue_counts = {kind: sum(1 for m in season_2023 if m.get("venue_type", "home" if m.get("home") else "away") == kind) for kind in ("home", "away", "neutral")}
