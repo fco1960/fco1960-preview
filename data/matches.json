@@ -12435,7 +12435,7 @@
       },
       {
         "minute": "90+",
-        "type": "red",
+        "type": "second_yellow",
         "player": "Артур Ефременко",
         "team": "opponent"
       }
