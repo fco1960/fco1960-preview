@@ -608,7 +608,7 @@
   },
   "discipline": {
     "question": "Переносится ли дисквалификация главного тренера после удаления в Кубке СФФ в Первенство СФФ и/или Кубок среди любительских команд РФС?",
-    "status": "automatic_red_card_suspension_transfer_supported_by_2023_RFS_regulation; KDK_extension_unknown",
+    "status": "automatic_red_card_suspension_transfer_supported_by_2023_RFS_regulation; possible_KDK_extension_2_to_4_matches_unknown",
     "note": "Не смешивать автоматическую дисквалификацию на следующий матч после удаления с возможным дополнительным сроком, назначенным КДК.",
     "findings": [
       "Регламент РФС Кубка среди любительских команд 2023, ст.5.1: единое соревнование включает зональный и финальный этапы; зона №9 — «Центр».",
@@ -619,14 +619,17 @@
       "Финал Кубка СФФ «Центр» 18.10.2023 относится к зональному этапу Кубка среди любительских команд; матч «Орёл» — «Красные звёзды» 03.11.2023 — первый матч финального этапа в Сочи.",
       "Следовательно, автоматическая одноматчевая дисквалификация Евгения Полякова за удаление 18.10.2023 должна была перейти на первый матч финального этапа 03.11.2023. Исключение в ст.27.5 касается только накопления жёлтых карточек и к красной карточке не относится.",
       "В протоколе РФС матча 03.11.2023 указан Пётр Немов; это согласуется с пропуском Поляковым матча из-за дисквалификации. Однако причина указания Немова в протоколе документально не подтверждена отдельным решением/рапортом.",
-      "Решение КДК или рапорт арбитра не найден; без них нельзя установить, увеличивал ли КДК срок сверх автоматического пропуска одного матча."
+      "Решение КДК или рапорт арбитра не найден; без них нельзя установить, увеличивал ли КДК срок сверх автоматического пропуска одного матча.",
+      "Дисциплинарный регламент РФС в редакции на 03.08.2023, ст.16.3: удаление влечёт автоматическую дисквалификацию на следующий матч; юрисдикционный орган может увеличить срок. Ст.17.3 запрещает дисквалифицированному официальному лицу исполнять обязанности и находиться в технической зоне в матче отбытия санкции.",
+      "Статья 95.1 ДР РФС 2023 предусматривает дисквалификацию официального лица клуба на 2–4 матча за оскорбительное поведение в отношении официальных лиц матча, включая ненормативную лексику. Поскольку InfoOrel описывает нецензурные выражения Полякова в адрес судейской бригады, возможная квалификация по этой статье требует проверки решения КДК; нельзя ограничиваться утверждением об одном матче."
     ],
     "sources": [
       "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
       "https://storage.minsport.gov.ru/cms-uploads/cms/migration/2023/doc/18012023/Футбол%202023.pdf#page=103",
       "https://www.infoorel.ru/news/fk-oryol-obladatel-kubka-sff-centr.html",
       "https://www.rfs.ru/match/53253",
-      "https://www.rfs.ru/news/219307"
+      "https://www.rfs.ru/news/219307",
+      "https://www.rfs.ru/subject/1/documents/preview?documentId=1304"
     ],
     "previous_interpretation_correction": [
       "Ранее рабочая гипотеза о том, что зональный этап Кубка среди любительских команд 2023 года в СФФ «Центр» проходил в рамках первенства СФФ, была неверной и отозвана.",
@@ -659,7 +662,7 @@
     "sff_championship_regulation": "Official 2023 championship regulation indexed by SFF search: https://uffc.ru/upload/iblock/453/g72k3p908vrbfm952avwebqsjlluq4sj/Reglament-CHempionata-3-diviziona-TSentr.pdf. Article 3.1 identifies the men's championship of Central and Southern federal districts as the zonal stage of all-Russian III Division 2023.",
     "rfs_amateur_cup_2023": "Exact 2023 RFS regulation located and its key provisions read from the official PDF at https://www.rfs.ru/subject/1/documents/preview?documentId=1179. Article 5.1: one competition in two stages (zonal/final), with zone 9 Center. Article 16.7: MRO KDK handles club leaders and club officials at zonal stage under MRO/RFS disciplinary regulations. Article 27.4: final-stage GSK handles club officials under DR RFS. Article 27.5: ALL suspensions obtained by footballers AND club officials at zonal stage carry over to final stage, except automatic suspensions for yellow-card accumulation. This is the decisive 2023 rule.",
     "rfs_amateur_cup_2022": "Full official PDF opened and read: https://www.rfs.ru/subject/1/documents/preview?documentId=916. Key provisions: 5.1 (one competition, zonal + final stages; Center zone), 5.3 (MRO stage regulation title), 16.7 (officials/club leaders under disciplinary jurisdiction at zonal stage), 25.4 (officials and leaders disciplined under DR RFU at final stage), 25.5–25.6 (unserved player suspensions transfer to final stage except yellow accumulation). This is a historical precedent, not a substitute for the 2023 edition.",
-    "disqualification_transfer_assessment": "Strongly supported by the official 2023 regulation: the SFF Centre amateur Cup is zone No.9 in the federal Cup among amateur teams; article 27.5 transfers all unserved bans of club officials from zonal to final stage, except automatic bans for accumulated yellow cards. Under RFU Disciplinary Regulations 2023 article 16.3, a red card for an official triggers an automatic ban for the next match. Thus Polyakov's 18.10.2023 dismissal should have meant he could not perform official match duties in the first Sochi final-stage match on 03.11.2023. The KDK decision/referee report is still needed only to know whether the automatic one-match ban was extended.",
+    "disqualification_transfer_assessment": "The automatic one-match suspension for a red card by a club official is supported by Article 16.3 of the RFU Disciplinary Regulations (03.08.2023 edition); Article 17.3 bars the suspended official from match duties/technical area during the served match. Article 27.5 of the RFU Amateur Cup 2023 regulation transfers zonal-stage suspensions of club officials to the final stage, except automatic bans for accumulated yellow cards. However, Article 95.1 of the Disciplinary Regulations provides a 2–4 match ban for insulting match officials, including obscene language. Because InfoOrel describes Polyakov's words as directed at the referee crew, a longer KDK sanction may have been considered. The KDK decision/referee report is needed to establish whether Article 95.1 was applied and the exact duration.",
     "sff_cup_capture": "Five SFF Cup 2023 fixtures/results confirmed. Event-level recaps added for 05.07.2023 (goals/cards), 20.09.2023 (first goal and penalty described in notes), and 18.10.2023 final (all five goals with minutes; coach dismissal in notes). Confirmed post-match/report sources now cover all five matches: 05.07, 09.08, 30.08 (semi-final series retrospective in InfoOrel and Orlovskaya Pravda), 20.09 and 18.10. No direct individual SFF Cup protocol URL has yet been extracted; official SFF news pages expose links labelled 'Послематчевый протокол', but the individual endpoints remain inaccessible through the current retrieval route."
   },
   "coach_role_research": {
@@ -762,6 +765,30 @@
         }
       ],
       "status": "official_pdf_opened_and_relevant_articles_visually_verified"
+    },
+    {
+      "document": "Дисциплинарный регламент РФС (редакция на 03.08.2023)",
+      "publisher": "Российский футбольный союз",
+      "url": "https://www.rfs.ru/subject/1/documents/preview?documentId=1304",
+      "verified_articles": [
+        {
+          "article": "16.3",
+          "finding": "Удаление влечёт автоматическую дисквалификацию на следующий матч; юрисдикционный орган может увеличить срок."
+        },
+        {
+          "article": "17.3",
+          "finding": "Дисквалифицированное лицо не включается в протокол и не вправе исполнять обязанности или находиться в технической зоне в матче, в котором реализуется санкция."
+        },
+        {
+          "article": "17.7–17.8",
+          "finding": "Матчевая дисквалификация действует в том соревновании, где применена; временная дисквалификация действует шире."
+        },
+        {
+          "article": "95.1",
+          "finding": "Оскорбительное поведение игрока или официального лица клуба в отношении официальных лиц матча (ненормативная лексика, оскорбительные слова/жесты) влечёт дисквалификацию от 2 до 4 матчей."
+        }
+      ],
+      "status": "official_pdf_opened_and_text_verified"
     }
   ],
   "disciplinary_case": {
@@ -778,15 +805,18 @@
       "https://regionorel.ru/news/futbolnyj-klub-orel-vyigral-kubok-sff-centr/",
       "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
       "https://www.uffc.ru/news/uchastie-v-pervenstve-i-rozygryshe-kubka-sff-tsentr/",
-      "https://www.rfs.ru/news/219307"
+      "https://www.rfs.ru/news/219307",
+      "https://www.rfs.ru/subject/1/documents/preview?documentId=1304"
     ],
     "kdk_decision_or_referee_report_url": null,
-    "kdk_decision_status": "Само решение КДК/рапорт в открытом доступе не найдено. Это не отменяет автоматическую одноматчевую дисквалификацию за удаление; без решения КДК нельзя установить, увеличивал ли КДК её срок.",
+    "kdk_decision_status": "Решение КДК/рапорт в открытом доступе не найден. Автоматический пропуск следующего матча подтверждается связкой ст.16.3 ДР РФС и п.27.5 Регламента Кубка РФС 2023; возможная дополнительная санкция 2–4 матча по ст.95.1 не подтверждена без решения КДК.",
     "cross_competition_suspension": "Перенос подтверждён как межэтапный перенос в рамках одного федерального соревнования, а не как перенос санкции между разными соревнованиями.",
-    "interpretation": "Регламент РФС Кубка среди любительских команд 2023 (ст. 5.1) устанавливает единое соревнование из зонального и финального этапов; зона №9 — «Центр». РФС называет матч 18.10.2023 финалом Кубка среди любительских команд Союза федераций футбола «Центр», а СФФ в 2025 году официально называет свой региональный турнир «Кубок среди любительских команд ... СФФ «Центр»». В совокупности это подтверждает, что финал 18.10.2023 был зональным этапом федерального Кубка, а турнир в Сочи 03–11.11.2023 — финальным этапом того же соревнования. По ст. 27.5 Регламента РФС 2023 дисквалификации официальных лиц, полученные на зональном этапе, переносятся на финальный этап; исключение касается только автоматических дисквалификаций за накопление жёлтых карточек. Следовательно, удаление Евгения Полякова в финале 18.10.2023 должно было повлечь пропуск первого матча финального этапа в Сочи 03.11.2023. Появление Петра Немова в протоколе первого матча согласуется с этим. Отдельное решение КДК не требуется для автоматической одноматчевой санкции, но оно необходимо для установления возможного увеличенного срока. Отчёт РФС после игры 03.11.2023 приводит комментарий Полякова как главного тренера, поэтому корректнее говорить не об отсутствии Полякова в Сочи, а о том, что он не указан в протоколе как лицо, исполнявшее тренерские обязанности на этом матче; это согласуется с ограничением на исполнение обязанностей/нахождение в технической зоне во время дисквалификации.",
-    "status": "automatic_one_match_transfer_strongly_supported_by_2023_RFS_regulation; KDK_extension_decision_not_found"
+    "interpretation": "Регламент РФС Кубка среди любительских команд 2023 (ст. 5.1) устанавливает единое соревнование из зонального и финального этапов; зона №9 — «Центр». РФС называет матч 18.10.2023 финалом Кубка среди любительских команд Союза федераций футбола «Центр», а СФФ в 2025 году официально называет свой региональный турнир «Кубок среди любительских команд ... СФФ «Центр»». В совокупности это подтверждает, что финал 18.10.2023 был зональным этапом федерального Кубка, а турнир в Сочи 03–11.11.2023 — финальным этапом того же соревнования. По ст. 27.5 Регламента РФС 2023 дисквалификации официальных лиц, полученные на зональном этапе, переносятся на финальный этап; исключение касается только автоматических дисквалификаций за накопление жёлтых карточек. Следовательно, удаление Евгения Полякова в финале 18.10.2023 должно было повлечь пропуск первого матча финального этапа в Сочи 03.11.2023. Появление Петра Немова в протоколе первого матча согласуется с этим. Отдельное решение КДК не требуется для автоматической одноматчевой санкции, но оно необходимо для установления возможного увеличенного срока. Отчёт РФС после игры 03.11.2023 приводит комментарий Полякова как главного тренера, поэтому корректнее говорить не об отсутствии Полякова в Сочи, а о том, что он не указан в протоколе как лицо, исполнявшее тренерские обязанности на этом матче; это согласуется с ограничением на исполнение обязанностей/нахождение в технической зоне во время дисквалификации. Отдельно: если КДК квалифицировал нецензурные выражения в адрес судейской бригады как оскорбительное поведение по ст.95.1 ДР РФС 2023, могла быть назначена дисквалификация на 2–4 матча. Это уже не автоматическая санкция; её срок должен подтверждаться решением КДК. Позднейшие публикации РФС цитируют Полякова как главного тренера, но не устанавливают, находился ли он в технической зоне и исполнял ли обязанности в этих матчах.",
+    "status": "automatic_one_match_transfer_supported; possible_2_to_4_match_kdk_sanction_unverified",
+    "additional_sanction_rule": "ДР РФС 2023, ст.95.1: если поведение Полякова будет квалифицировано КДК как оскорбительное поведение в отношении официальных лиц матча (что соответствует описанию InfoOrel о нецензурных выражениях в адрес судейской бригады), санкция составляет 2–4 матча. Без решения КДК нельзя установить, была ли эта норма применена, и почему Поляков указан в протоколах/отчётах последующих матчей.",
+    "automatic_sanction_rule": "ДР РФС 2023, ст.16.3: удаление официального лица автоматически влечёт пропуск следующего матча; ст.17.3 запрещает исполнять обязанности и находиться в технической зоне в матче отбытия санкции. В сочетании с п.27.5 Регламента Кубка РФС 2023 эта автоматическая санкция переносится с зонального на финальный этап."
   },
-  "caveat": "The 2023 archive contains 24 league matches, five SFF Cup zonal-stage matches and five Sochi final-stage matches. Twenty-one of 24 league protocol links are identified; the direct links for rounds 2, 9 and 25 remain unresolved. The separate 12 MB SFF Cup 2023 regulation PDF has an exact official URL but cannot be downloaded/read through the current retrieval route. The official RFU 2023 Cup among amateur teams regulation (documentId=1179) has been opened and visually checked: article 5.1 establishes one competition with zonal and final stages and identifies zone No.9 as Centre; article 16.7 assigns zonal-stage discipline for club officials to the MRO KDK; articles 27.4–27.5 govern official persons on the final stage and transfer their suspensions from zonal to final stage, except automatic bans for accumulated yellow cards. Together with the official RFU/SFF tournament naming, this strongly supports the conclusion that Polyakov's red-card suspension on 18.10.2023 carried into the Sochi final stage on 03.11.2023. The KDK decision/referee report remains unlocated and is needed to determine any additional sanction beyond the automatic next-match ban.",
+  "caveat": "The 2023 archive contains 24 league matches, five SFF Cup zonal-stage matches and five Sochi final-stage matches. Twenty-one of 24 league protocol links are identified; the direct links for rounds 2, 9 and 25 remain unresolved. The separate 12 MB SFF Cup 2023 regulation PDF has an exact official URL but cannot be downloaded/read through the current retrieval route. The official RFU 2023 Cup among amateur teams regulation (documentId=1179) has been opened and visually checked: article 5.1 establishes one competition with zonal and final stages and identifies zone No.9 as Centre; article 16.7 assigns zonal-stage discipline for club officials to the MRO KDK; articles 27.4–27.5 govern official persons on the final stage and transfer their suspensions from zonal to final stage, except automatic bans for accumulated yellow cards. Together with the official RFU/SFF tournament naming, this strongly supports the conclusion that Polyakov's red-card suspension on 18.10.2023 carried into the Sochi final stage on 03.11.2023. The KDK decision/referee report remains unlocated and is needed to determine any additional sanction beyond the automatic next-match ban. The RFU Disciplinary Regulations, edition dated 03.08.2023 (documentId=1304), have also been opened and text-verified: Article 16.3 provides an automatic one-match ban for a sending-off; Article 17.3 prohibits the suspended official from match duties and the technical area while serving it; Article 95.1 provides a 2–4 match ban for insulting match officials, including obscene language. Since the report describes Polyakov's language as directed at the referee crew, a longer KDK sanction is possible, but the KDK decision/referee report has not been found.",
   "final_conclusion": {
     "status": "strongly_supported",
     "rfs_2023_regulation": "https://www.rfs.ru/subject/1/documents/preview?documentId=1179",
@@ -797,6 +827,6 @@
       "27.5": "Все дисквалификации официальных лиц, полученные на зональном этапе, переносятся на финальный этап; исключение — автоматические санкции за накопление жёлтых карточек."
     },
     "interpretation": "Финал Кубка СФФ «Центр» 18.10.2023 — зональный этап федерального Кубка среди любительских команд; Сочи 03–11.11.2023 — его финальный этап. Удаление официального лица Евгения Полякова в финале влечёт автоматическую дисквалификацию на следующий матч, которая переносится по ст.27.5. Поэтому Поляков должен был пропустить матч 03.11.2023. Присутствие Петра Немова в протоколе согласуется с этим объяснением. Отчёт РФС после матча 03.11.2023 содержит комментарий Полякова как главного тренера; это не опровергает отстранение от исполнения обязанностей в матче, но не позволяет утверждать, что он физически отсутствовал в Сочи.",
-    "caveat": "Не найдено отдельное решение КДК/рапорт. Автоматический пропуск следующего матча подтверждается регламентной связкой; дополнительный срок дисквалификации, если он назначался, остаётся неизвестным. Прямой текст отдельного Регламента Кубка СФФ 2023 (12 MB) ещё не получен."
+    "caveat": "Автоматический пропуск следующего матча после удаления подтверждается ст.16.3 ДР РФС и переносится по п.27.5 Регламента Кубка РФС 2023. Но возможная дополнительная дисквалификация на 2–4 матча по ст.95.1 ДР РФС зависит от квалификации эпизода КДК. Само решение КДК/рапорт не найдено; поэтому точный срок санкции неизвестен."
   }
 }
