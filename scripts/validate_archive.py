@@ -154,3 +154,10 @@ for group_key, group_matches in audit_groups.items():
         assert group_audit["coverage"][field] == actual, f"2023 {group_key} {field} coverage count mismatch"
         assert sorted(group_audit["missing"][field]) == missing, f"2023 {group_key} {field} missing-ID list mismatch"
 assert control_audit.get("status") == "open_primary_source_gaps", "Do not mark 2023 complete while primary-source gaps remain"
+# Match-report corrections backed by dated local press coverage.
+r02 = next(m for m in season_2023 if m.get("id") == "sff-center-2023-r02")
+assert r02.get("attendance") == 0 and r02.get("referee") == "Заикин (Тула)", "30.04.2023 attendance/referee must match the match report"
+r25 = next(m for m in season_2023 if m.get("id") == "sff-center-2023-r25")
+r25_events = [(e.get("minute"), e.get("type"), e.get("player")) for e in r25.get("events", [])]
+assert ("27", "yellow", "Евгений Рагулькин") in r25_events and ("30", "red", "Евгений Рагулькин") in r25_events, "22.10.2023 must preserve the yellow-then-direct-red sequence"
+assert not any(e.get("type") == "second_yellow" and e.get("player") == "Евгений Рагулькин" for e in r25.get("events", [])), "22.10.2023 dismissal was a direct red, not a second yellow"
