@@ -18,7 +18,7 @@ return '<details class="opponent-card"><summary><span><span class="opponent-name
 Promise.all([fetch("./data/matches.json").then(r=>r.json()),fetch("./data/opponents.json").then(r=>r.ok?r.json():{opponents:[]})]).then(([matches,registry])=>{
 const defs=registry.opponents||[],groups={};
 matches.filter(m=>m.status==="played").forEach(m=>{
-const key=m.opponent_id||("name:"+String(m.opponent||"").toLocaleLowerCase("ru-RU").replace(/ё/g,"е").replace(/[^а-яa-z0-9]+/g,""));
+const normalized=String(m.opponent||"").toLocaleLowerCase("ru-RU").replace(/ё/g,"е").replace(/[^а-яa-z0-9]+/g,"");const key=(m.opponent_id==="rotor-second-team"||normalized==="роторм"||normalized==="ротор2")?"rotor-second-team":(m.opponent_id||("name:"+normalized));
 if(!groups[key])groups[key]={key,name:m.opponent||"Неизвестный соперник",games:[],w:0,d:0,l:0,gf:0,ga:0,latest:m.date};
 const g=groups[key];g.games.push(m);g.gf+=Number(m.gf||0);g.ga+=Number(m.ga||0);
 if(m.gf>m.ga)g.w++;else if(m.gf===m.ga)g.d++;else g.l++;
