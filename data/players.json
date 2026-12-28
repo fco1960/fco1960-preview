@@ -416,5 +416,25 @@
     "status": "В аренде с лета 2026",
     "transfermarkt": "https://fnl.pro/team/zenit-2?tab=roster",
     "transfermarkt_label": "Профиль ФНЛ"
+  },
+  {
+    "id": "luksha_artem_archive",
+    "name": "Артем Лукша",
+    "first_name": "Артем",
+    "last_name": "Лукша",
+    "number": 20,
+    "birthdate": "1999-11-25",
+    "position": "Нападающий",
+    "position_group": "Нападающие",
+    "active": false,
+    "status": "Архивный игрок",
+    "joined": "2023-02-09",
+    "left": "2026-01-02",
+    "aliases": [
+      "Артем Лукша",
+      "Артём Лукша"
+    ],
+    "transfermarkt": "https://www.transfermarkt.world/artem-luksha/profil/spieler/528231",
+    "transfermarkt_label": "Transfermarkt"
   }
 ]
