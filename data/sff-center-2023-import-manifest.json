@@ -1,0 +1,369 @@
+{
+  "season": 2023,
+  "team": "Орёл",
+  "status": "metadata_imported_protocol_transcription_pending",
+  "source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+  "league_matches": [
+    {
+      "id": "sff-center-2023-r01",
+      "date": "2023-04-21",
+      "round": "1-й тур",
+      "opponent": "БГУОР-Спартак",
+      "score": "5:2",
+      "home": false,
+      "kickoff_time": "18:30",
+      "protocol_url": "https://uffc.ru/tournaments/games/154877/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r02",
+      "date": "2023-04-30",
+      "round": "2-й тур",
+      "opponent": "Авангард-М",
+      "score": "4:1",
+      "home": false,
+      "kickoff_time": "15:00",
+      "protocol_url": null,
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r03",
+      "date": "2023-05-06",
+      "round": "3-й тур",
+      "opponent": "Урожай",
+      "score": "3:2",
+      "home": true,
+      "kickoff_time": "13:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/154910/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r04",
+      "date": "2023-05-13",
+      "round": "4-й тур",
+      "opponent": "Динамо-Брянск-М",
+      "score": "2:0",
+      "home": false,
+      "kickoff_time": "15:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/154914/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r05",
+      "date": "2023-05-20",
+      "round": "5-й тур",
+      "opponent": "Калуга-М",
+      "score": "2:0",
+      "home": true,
+      "kickoff_time": "18:30",
+      "protocol_url": "https://uffc.ru/tournaments/games/154928/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r06",
+      "date": "2023-05-27",
+      "round": "6-й тур",
+      "opponent": "Елец",
+      "score": "4:2",
+      "home": false,
+      "kickoff_time": "17:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/154933/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r08",
+      "date": "2023-06-11",
+      "round": "8-й тур",
+      "opponent": "Академия футбола",
+      "score": "6:0",
+      "home": false,
+      "kickoff_time": "15:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/154954/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r09",
+      "date": "2023-06-17",
+      "round": "9-й тур",
+      "opponent": "Атом",
+      "score": "2:4",
+      "home": true,
+      "kickoff_time": "18:30",
+      "protocol_url": null,
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r10",
+      "date": "2023-09-27",
+      "round": "10-й тур",
+      "opponent": "Металлург-М",
+      "score": "3:0",
+      "home": false,
+      "kickoff_time": "16:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/154972/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r11",
+      "date": "2023-07-02",
+      "round": "11-й тур",
+      "opponent": "Ротор-М",
+      "score": "5:0",
+      "home": true,
+      "kickoff_time": "18:30",
+      "protocol_url": "https://uffc.ru/tournaments/games/154977/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r12",
+      "date": "2023-07-08",
+      "round": "12-й тур",
+      "opponent": "Металлург-Оскол",
+      "score": "1:2",
+      "home": false,
+      "kickoff_time": "16:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/154989/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r13",
+      "date": "2023-07-15",
+      "round": "13-й тур",
+      "opponent": "Локомотив",
+      "score": "0:3",
+      "home": true,
+      "kickoff_time": "18:30",
+      "protocol_url": "https://uffc.ru/tournaments/games/154992/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r14",
+      "date": "2023-08-05",
+      "round": "14-й тур",
+      "opponent": "БГУОР-Спартак",
+      "score": "8:1",
+      "home": true,
+      "kickoff_time": "17:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/184403/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r15",
+      "date": "2023-08-13",
+      "round": "15-й тур",
+      "opponent": "Авангард-М",
+      "score": "8:2",
+      "home": true,
+      "kickoff_time": "18:30",
+      "protocol_url": "https://uffc.ru/tournaments/games/184412/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r16",
+      "date": "2023-08-19",
+      "round": "16-й тур",
+      "opponent": "Урожай",
+      "score": "2:0",
+      "home": false,
+      "kickoff_time": "16:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/184414/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r17",
+      "date": "2023-08-26",
+      "round": "17-й тур",
+      "opponent": "Динамо-Брянск-М",
+      "score": "6:0",
+      "home": true,
+      "kickoff_time": "17:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/184421/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r18",
+      "date": "2023-09-02",
+      "round": "18-й тур",
+      "opponent": "Калуга-М",
+      "score": "8:0",
+      "home": false,
+      "kickoff_time": "12:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/184427/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r19",
+      "date": "2023-09-09",
+      "round": "19-й тур",
+      "opponent": "Елец",
+      "score": "9:1",
+      "home": true,
+      "kickoff_time": "18:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/184432/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r21",
+      "date": "2023-09-23",
+      "round": "21-й тур",
+      "opponent": "Академия футбола",
+      "score": "4:0",
+      "home": true,
+      "kickoff_time": "18:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/184444/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r22",
+      "date": "2023-09-30",
+      "round": "22-й тур",
+      "opponent": "Атом",
+      "score": "4:1",
+      "home": false,
+      "kickoff_time": "15:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/184451/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r23",
+      "date": "2023-10-10",
+      "round": "23-й тур",
+      "opponent": "Металлург-М",
+      "score": "6:1",
+      "home": true,
+      "kickoff_time": "18:30",
+      "protocol_url": "https://uffc.ru/tournaments/games/184460/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r24",
+      "date": "2023-10-14",
+      "round": "24-й тур",
+      "opponent": "Ротор-М",
+      "score": "4:1",
+      "home": false,
+      "kickoff_time": "15:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/184464/",
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r25",
+      "date": "2023-10-22",
+      "round": "25-й тур",
+      "opponent": "Металлург-Оскол",
+      "score": "0:1",
+      "home": true,
+      "kickoff_time": "14:00",
+      "protocol_url": null,
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-2023-r26",
+      "date": "2023-10-28",
+      "round": "26-й тур",
+      "opponent": "Локомотив",
+      "score": "0:2",
+      "home": false,
+      "kickoff_time": "15:00",
+      "protocol_url": "https://uffc.ru/tournaments/games/184477/",
+      "protocol_completeness": "metadata_only"
+    }
+  ],
+  "cup_matches": [
+    {
+      "id": "sff-center-cup-2023-2023-07-05",
+      "date": "2023-07-05",
+      "stage": "1/8 финала",
+      "opponent": "Камея-СГУС",
+      "score": "4:2",
+      "home": false,
+      "reports": [
+        {
+          "type": "article",
+          "label": "Обзор",
+          "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-chetvertfinal-kubka-sff-centr.html"
+        }
+      ],
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-cup-2023-2023-08-09",
+      "date": "2023-08-09",
+      "stage": "1/4 финала",
+      "opponent": "Аэрозоль",
+      "score": "5:0",
+      "home": true,
+      "kickoff_time": "19:30",
+      "reports": [
+        {
+          "type": "article",
+          "label": "Отчёт СФФ «Центр»",
+          "url": "https://uffc.ru/news/kristall-mez-probilsya-v-polufinal-kubka-sff-tsentr/"
+        }
+      ],
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-cup-2023-2023-08-30",
+      "date": "2023-08-30",
+      "stage": "1/2 финала, первый матч",
+      "opponent": "Кристалл-МЭЗ",
+      "score": "1:2",
+      "home": false,
+      "reports": [],
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-cup-2023-2023-09-20",
+      "date": "2023-09-20",
+      "stage": "1/2 финала, ответный матч",
+      "opponent": "Кристалл-МЭЗ",
+      "score": "2:0",
+      "home": true,
+      "kickoff_time": "18:30",
+      "reports": [
+        {
+          "type": "article",
+          "label": "Отчёт о выходе в финал",
+          "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
+        }
+      ],
+      "protocol_completeness": "metadata_only"
+    },
+    {
+      "id": "sff-center-cup-2023-2023-10-18",
+      "date": "2023-10-18",
+      "stage": "Финал",
+      "opponent": "Локомотив (Лиски)",
+      "score": "4:1",
+      "home": true,
+      "kickoff_time": "18:30",
+      "protocol_url": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
+      "reports": [
+        {
+          "type": "article",
+          "label": "Обзор",
+          "url": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/"
+        },
+        {
+          "type": "article",
+          "label": "Обзор",
+          "url": "https://www.rfs.ru/news/219202"
+        },
+        {
+          "type": "video",
+          "label": "Видеосюжет",
+          "url": "https://www.youtube.com/watch?v=70GdeT43pjE"
+        }
+      ],
+      "protocol_completeness": "metadata_only"
+    }
+  ],
+  "totals": {
+    "league": 24,
+    "sff_cup": 5,
+    "amateur_final_stage": 5,
+    "total_calendar_2023": 34
+  },
+  "caveat": "All 24 league and 5 SFF Cup records are present in data/matches.json with verified dates, results, and kickoff times where sourced. Lineups, benches, substitutions and events for these 29 records remain untranscribed; three league protocol URLs remain unresolved. Player statistics intentionally use only the five fully transcribed RFU amateur-cup protocols."
+}
