@@ -52,6 +52,17 @@ assert "Совет СФФ" in final_sff_cup.get("venue_note", "") and "Орле"
 season_2023 = [m for m in matches if str(m.get("season")) == "2023" and m.get("status") == "played"]
 venue_counts = {kind: sum(1 for m in season_2023 if m.get("venue_type", "home" if m.get("home") else "away") == kind) for kind in ("home", "away", "neutral")}
 assert len(season_2023) == 34 and venue_counts == {"home": 15, "away": 14, "neutral": 5}, f"2023 venue totals mismatch: {len(season_2023)} matches, {venue_counts}"
+sff_research_totals = json.loads((ROOT / "data/sff-center-2023-research.json").read_text(encoding="utf-8"))["totals"]
+sff_import_manifest = json.loads((ROOT / "data/sff-center-2023-import-manifest.json").read_text(encoding="utf-8"))
+assert sff_research_totals == sff_import_manifest["totals"], "2023 research and import manifest totals are out of sync"
+assert sff_import_manifest["totals"].get("kickoff_times") == 34, "2023 kickoff times must be recorded for all 34 matches"
+assert sff_import_manifest["totals"].get("league_attendance_records") == 8, "2023 league attendance coverage count mismatch"
+assert sff_import_manifest["totals"].get("sff_cup_attendance_records") == 3, "2023 SFF Cup attendance coverage count mismatch"
+assert sff_import_manifest["totals"].get("amateur_final_stage_attendance_records") == 0, "2023 amateur final-stage attendance count mismatch"
+atom_attendance = next(m for m in season_2023 if m.get("id") == "sff-center-2023-r09")
+assert atom_attendance.get("attendance") == 6000 and atom_attendance.get("attendance_label") == "более 6 000", "17.06.2023 attendance must be displayed as a lower-bound figure"
+assert "m.attendance_label" in (ROOT / "assets/js/match-template.js").read_text(encoding="utf-8"), "Approximate attendance label must render in match detail"
+assert "m.attendance_label" in (ROOT / "assets/js/matches.js").read_text(encoding="utf-8"), "Approximate attendance label must render in match list cards"
 attendance_expected = {"rfs-cup-2024-54203": 5759, "rfs-cup-2024-54225": 4137, "rfs-cup-2024-54247": 7861, "rfs-cup-2025-55791": 1750, "2drots-2026-07-28": 1400}
 for match_id, attendance in attendance_expected.items():
     match = next(m for m in matches if m.get("id") == match_id)
