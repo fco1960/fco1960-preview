@@ -133,11 +133,11 @@
       "missing": {
         "protocol_url": [],
         "attendance": [
+          "rfs-amcup-2023-53251",
           "rfs-amcup-2023-53253",
-          "rfs-amcup-2023-53261",
-          "rfs-amcup-2023-53259",
           "rfs-amcup-2023-53256",
-          "rfs-amcup-2023-53251"
+          "rfs-amcup-2023-53259",
+          "rfs-amcup-2023-53261"
         ],
         "starting_xi": [],
         "bench": [],
