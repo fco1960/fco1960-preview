@@ -56,6 +56,7 @@ sff_research_totals = json.loads((ROOT / "data/sff-center-2023-research.json").r
 sff_import_manifest = json.loads((ROOT / "data/sff-center-2023-import-manifest.json").read_text(encoding="utf-8"))
 assert sff_research_totals == sff_import_manifest["totals"], "2023 research and import manifest totals are out of sync"
 assert sff_import_manifest["totals"].get("kickoff_times") == 34, "2023 kickoff times must be recorded for all 34 matches"
+assert sff_import_manifest["totals"].get("stadium_records") == 34 and all(m.get("stadium") for m in season_2023), "2023 stadium names must be recorded for all 34 matches"
 assert sff_import_manifest["totals"].get("league_attendance_records") == 8, "2023 league attendance coverage count mismatch"
 assert sff_import_manifest["totals"].get("sff_cup_attendance_records") == 3, "2023 SFF Cup attendance coverage count mismatch"
 assert sff_import_manifest["totals"].get("amateur_final_stage_attendance_records") == 0, "2023 amateur final-stage attendance count mismatch"
