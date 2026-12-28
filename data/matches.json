@@ -12863,8 +12863,8 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Динамо",
     "competition_type": "league",
-    "protocol_completeness": "partial_protocol_transcribed",
-    "local_detail_status": "partial_transcription",
+    "protocol_completeness": "full_protocol_transcribed",
+    "local_detail_status": "full_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154914/",
     "events": [
       {
@@ -12928,10 +12928,124 @@
         "type": "yellow",
         "player": "Матвей Зимонин",
         "team": "opponent"
+      },
+      {
+        "minute": "45+",
+        "type": "red",
+        "player": "Антон Даниленко",
+        "team": "opponent",
+        "detail": "Вторая жёлтая карточка"
+      },
+      {
+        "minute": "90+",
+        "type": "red",
+        "player": "Матвей Зимонин",
+        "team": "opponent",
+        "detail": "Вторая жёлтая карточка"
+      },
+      {
+        "minute": "90+",
+        "type": "red",
+        "player": "Дмитрий Меркулов",
+        "team": "orel",
+        "detail": "Серьёзное нарушение правил"
       }
     ],
     "referee": "Ульев Дмитрий",
-    "attendance": 250
+    "attendance": 250,
+    "lineup": [
+      "Никита_И. Котов",
+      "Евгений Симаков",
+      "Евгений Мерцалов",
+      "Дмитрий Копылов",
+      "Константин Шмаков",
+      "Иван Щербаков",
+      "Егор Ручкин",
+      "Даниил Умрихин",
+      "Георгий Борисов",
+      "Артем Лукша",
+      "Максим Николаев"
+    ],
+    "bench": [
+      "Максим Сафонов",
+      "Дмитрий Меркулов",
+      "Мухтар Мухамад",
+      "Никита Красов",
+      "Роман Друшляков",
+      "Илья Успенский",
+      "Дмитрий Волгин",
+      "Тимофей Климов",
+      "Сергей Полосин"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "Вадим Гербик",
+        "player_out": "Данила Чувасов",
+        "team": "opponent"
+      },
+      {
+        "minute": "67",
+        "player_in": "Антон Кисленков",
+        "player_out": "Кирилл Кузьменко",
+        "team": "opponent"
+      },
+      {
+        "minute": "24",
+        "player_in": "Богдан Зятенков",
+        "player_out": "Иван Гнеушев",
+        "team": "opponent"
+      },
+      {
+        "minute": "46",
+        "player_in": "Ян Митт",
+        "player_out": "Иван Сергеев",
+        "team": "opponent"
+      },
+      {
+        "minute": "67",
+        "player_in": "Павел Лайков",
+        "player_out": "Никита Черняков",
+        "team": "opponent"
+      },
+      {
+        "minute": "70",
+        "player_in": "Иван Новиков",
+        "player_out": "Андрей Ефимчук",
+        "team": "opponent"
+      },
+      {
+        "minute": "73",
+        "player_in": "Сергей Полосин",
+        "player_out": "Константин Шмаков"
+      },
+      {
+        "minute": "90+",
+        "player_in": "Роман Друшляков",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "89",
+        "player_in": "Никита Красов",
+        "player_out": "Даниил Умрихин"
+      },
+      {
+        "minute": "80",
+        "player_in": "Мухтар Мухамад",
+        "player_out": "Георгий Борисов"
+      },
+      {
+        "minute": "90+",
+        "player_in": "Дмитрий Волгин",
+        "player_out": "Артем Лукша"
+      },
+      {
+        "minute": "79",
+        "player_in": "Дмитрий Меркулов",
+        "player_out": "Максим Николаев"
+      }
+    ],
+    "notes": "Полная транскрипция протокола СФФ: стартовые составы, запасные, замены, голы, предупреждения и удаления."
   },
   {
     "id": "sff-center-2023-r05",
@@ -14958,8 +15072,8 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "partial_protocol_transcribed",
-    "local_detail_status": "partial_transcription",
+    "protocol_completeness": "full_protocol_transcribed",
+    "local_detail_status": "full_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/184460/",
     "events": [
       {
@@ -15024,7 +15138,71 @@
         "label": "Отчёт InfoOrel",
         "url": "https://www.infoorel.ru/news/fk-oryol-razgromil-molodyozhnuyu-komandu-lipeckogo-metallurga-.html"
       }
-    ]
+    ],
+    "attendance": 1500,
+    "referee": "Степченков Андрей",
+    "lineup": [
+      "Никита_Е. Котов",
+      "Дмитрий Мироненко",
+      "Кирилл Лукьянчиков",
+      "Сергей Полосин",
+      "Сергей Лузин",
+      "Данил Кузьмин",
+      "Иван Щербаков",
+      "Никита Красов",
+      "Георгий Борисов",
+      "Артем Лукша",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "Павел Земсков",
+      "Егор Ручкин",
+      "Максим Широков",
+      "Евгений Симаков",
+      "Дмитрий Меркулов",
+      "Данил Свиридов",
+      "Даниил Умрихин",
+      "Тимофей Климов",
+      "Мухтар Мухамад"
+    ],
+    "subs": [
+      {
+        "minute": "65",
+        "player_in": "Данил Свиридов",
+        "player_out": "Сергей Лузин"
+      },
+      {
+        "minute": "72",
+        "player_in": "Егор Ручкин",
+        "player_out": "Данил Кузьмин"
+      },
+      {
+        "minute": "79",
+        "player_in": "Дмитрий Меркулов",
+        "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "65",
+        "player_in": "Мухтар Мухамад",
+        "player_out": "Никита Красов"
+      },
+      {
+        "minute": "68",
+        "player_in": "Даниил Умрихин",
+        "player_out": "Георгий Борисов"
+      },
+      {
+        "minute": "79",
+        "player_in": "Тимофей Климов",
+        "player_out": "Артем Лукша"
+      },
+      {
+        "minute": "84",
+        "player_in": "Максим Широков",
+        "player_out": "Евгений Рагулькин"
+      }
+    ],
+    "notes": "Полная транскрипция протокола СФФ: составы, запасные, замены, голы, предупреждение, арбитр и посещаемость."
   },
   {
     "id": "sff-center-2023-r24",
