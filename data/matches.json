@@ -14741,6 +14741,12 @@
     "attendance": 1050,
     "events": [
       {
+        "minute": "4",
+        "type": "yellow",
+        "player": "Иван Лузин",
+        "team": "orel"
+      },
+      {
         "minute": "14",
         "type": "goal",
         "player": "Артем Лукша",
@@ -14784,13 +14790,6 @@
         "type": "substitution",
         "player": "Дмитрий Свиридов",
         "player_out": "Сергей Полосин",
-        "team": "orel"
-      },
-      {
-        "minute": "61",
-        "type": "yellow",
-        "player": "Даниил Умрихин",
-        "player_out": null,
         "team": "orel"
       },
       {
