@@ -10,11 +10,11 @@
       "total": 24,
       "coverage": {
         "protocol_url": 21,
-        "attendance": 22,
+        "attendance": 23,
         "starting_xi": 20,
         "bench": 20,
         "substitutions": 20,
-        "referee": 21,
+        "referee": 22,
         "events": 24,
         "kickoff_time": 24,
         "stadium": 24
@@ -26,7 +26,6 @@
           "sff-center-2023-r25"
         ],
         "attendance": [
-          "sff-center-2023-r02",
           "sff-center-2023-r25"
         ],
         "starting_xi": [
@@ -48,7 +47,6 @@
           "sff-center-2023-r25"
         ],
         "referee": [
-          "sff-center-2023-r02",
           "sff-center-2023-r16",
           "sff-center-2023-r25"
         ],
