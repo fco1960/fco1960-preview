@@ -141,7 +141,10 @@
     "academy": false,
     "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9%20%D0%9A%D0%BE%D0%BF%D1%8B%D0%BB%D0%BE%D0%B2",
     "transfermarkt_label": "Найти игрока",
-    "position_group": "Защитники"
+    "position_group": "Защитники",
+    "aliases": [
+      "Дмитрий Копылов"
+    ]
   },
   {
     "id": "grezev",
@@ -205,7 +208,10 @@
     "academy": false,
     "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%AD%D0%BC%D1%80%D0%B0%D1%85%20%D0%9D%D0%B0%D0%B1%D0%B0%D1%82%D0%BE%D0%B2",
     "transfermarkt_label": "Найти игрока",
-    "position_group": "Полузащитники"
+    "position_group": "Полузащитники",
+    "aliases": [
+      "Эмрах Набатов"
+    ]
   },
   {
     "id": "kiselev_aleksey",
@@ -472,7 +478,8 @@
     "joined": "2023-08-25",
     "left": "2026-04-05",
     "aliases": [
-      "Дмитрий Мироненко"
+      "Дмитрий Мироненко",
+      "Мироненко Дмитрий Александрович"
     ],
     "transfermarkt": "https://www.transfermarkt.world/dmitriy-mironenko/profil/spieler/602224",
     "transfermarkt_label": "Transfermarkt"
@@ -736,5 +743,299 @@
     "transfermarkt": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9%20%D0%A1%D0%B8%D0%BC%D0%B0%D0%BA%D0%BE%D0%B2",
     "transfermarkt_label": "Найти игрока",
     "left": "2025-12-31"
+  },
+  {
+    "id": "archive24_ignatenko_vladislav",
+    "name": "Владислав Игнатенко",
+    "first_name": "Владислав",
+    "last_name": "Игнатенко",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Владислав Игнатенко"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_pavlov_daniil",
+    "name": "Даниил Павлов",
+    "first_name": "Даниил",
+    "last_name": "Павлов",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Даниил Павлов"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_savin_dmitriy",
+    "name": "Дмитрий Савин",
+    "first_name": "Дмитрий",
+    "last_name": "Савин",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Дмитрий Савин"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_knyazev_danila",
+    "name": "Данила Князев",
+    "first_name": "Данила",
+    "last_name": "Князев",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Данила Князев"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_malykhin_dmitriy",
+    "name": "Дмитрий Малыхин",
+    "first_name": "Дмитрий",
+    "last_name": "Малыхин",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Дмитрий Малыхин"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_izotov_roman",
+    "name": "Роман Изотов",
+    "first_name": "Роман",
+    "last_name": "Изотов",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Роман Изотов"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_matyushenko_ivan",
+    "name": "Иван Матюшенко",
+    "first_name": "Иван",
+    "last_name": "Матюшенко",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Иван Матюшенко"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_yamlikhanov_radiy",
+    "name": "Радий Ямлиханов",
+    "first_name": "Радий",
+    "last_name": "Ямлиханов",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Радий Ямлиханов"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_chibisov_sergey",
+    "name": "Сергей Чибисов",
+    "first_name": "Сергей",
+    "last_name": "Чибисов",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Сергей Чибисов"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_shilov_dmitriy",
+    "name": "Дмитрий Шилов",
+    "first_name": "Дмитрий",
+    "last_name": "Шилов",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Дмитрий Шилов"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_gordeev_kirill",
+    "name": "Кирилл Гордеев",
+    "first_name": "Кирилл",
+    "last_name": "Гордеев",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Кирилл Гордеев"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_matvevnin_danila",
+    "name": "Данила Матвевнин",
+    "first_name": "Данила",
+    "last_name": "Матвевнин",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Данила Матвевнин"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_kanishchev_aleksandr",
+    "name": "Александр Канищев",
+    "first_name": "Александр",
+    "last_name": "Канищев",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Александр Канищев"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_kuzmenko_bogdan",
+    "name": "Богдан Кузьменко",
+    "first_name": "Богдан",
+    "last_name": "Кузьменко",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Богдан Кузьменко"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_viznovich_ilya",
+    "name": "Илья Визнович",
+    "first_name": "Илья",
+    "last_name": "Визнович",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Илья Визнович"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_kostenko_timofey",
+    "name": "Тимофей Костенко",
+    "first_name": "Тимофей",
+    "last_name": "Костенко",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Тимофей Костенко"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_vinnikov_ilya",
+    "name": "Илья Винников",
+    "first_name": "Илья",
+    "last_name": "Винников",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Илья Винников"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_belobaev_denis",
+    "name": "Денис Белобаев",
+    "first_name": "Денис",
+    "last_name": "Белобаев",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Денис Белобаев"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_mokshin_ivan",
+    "name": "Иван Мокшин",
+    "first_name": "Иван",
+    "last_name": "Мокшин",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Иван Мокшин"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_kaplenko_nikita",
+    "name": "Никита Капленко",
+    "first_name": "Никита",
+    "last_name": "Капленко",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Никита Капленко"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
+  },
+  {
+    "id": "archive24_chobanov_ruslan",
+    "name": "Руслан Чобанов",
+    "first_name": "Руслан",
+    "last_name": "Чобанов",
+    "active": false,
+    "status": "Архивный игрок",
+    "aliases": [
+      "Руслан Чобанов"
+    ],
+    "archive_seasons": [
+      "2024"
+    ]
   }
 ]
