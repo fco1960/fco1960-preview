@@ -503,13 +503,7 @@
           "opponent": "Кристалл-МЭЗ",
           "score": "1:2",
           "protocol_status": "needs_protocol_capture",
-          "reports": [
-            {
-              "type": "article",
-              "label": "Обзор",
-              "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
-            }
-          ]
+          "reports": []
         },
         {
           "date": "2023-09-20",
