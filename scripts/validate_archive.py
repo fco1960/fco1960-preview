@@ -67,7 +67,7 @@ assert sff_import_manifest["totals"].get("league_lineup_transcriptions") == 20, 
 assert sff_import_manifest["totals"].get("sff_cup_attendance_records") == 3, "2023 SFF Cup attendance coverage count mismatch"
 assert sff_import_manifest["totals"].get("amateur_final_stage_attendance_records") == 0, "2023 amateur final-stage attendance count mismatch"
 atom_attendance = next(m for m in season_2023 if m.get("id") == "sff-center-2023-r09")
-assert atom_attendance.get("attendance") == 6000 and atom_attendance.get("attendance_label") == "более 6 000", "17.06.2023 attendance must be displayed as a lower-bound figure"
+assert atom_attendance.get("attendance") == 6500 and atom_attendance.get("attendance_label") == "6 500 зрителей", "17.06.2023 attendance must match the detailed Championat48 match report"
 assert "m.attendance_label" in (ROOT / "assets/js/match-template.js").read_text(encoding="utf-8"), "Approximate attendance label must render in match detail"
 assert "m.attendance_label" in (ROOT / "assets/js/matches.js").read_text(encoding="utf-8"), "Approximate attendance label must render in match list cards"
 attendance_expected = {"rfs-cup-2024-54203": 5759, "rfs-cup-2024-54225": 4137, "rfs-cup-2024-54247": 7861, "rfs-cup-2025-55791": 1750, "2drots-2026-07-28": 1400}
