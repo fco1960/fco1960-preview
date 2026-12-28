@@ -7328,41 +7328,41 @@
     "import_source": "fnl_2025",
     "lineup": [
       "zemskov",
-      "Черепанов Семен Евгеньевич",
-      "Ставцев Иван Алексеевич",
+      "cherepanov_semen_archive",
+      "stavtsev_ivan_archive",
       "pyatin",
-      "Лузин Сергей Сергеевич",
-      "Петерсон Сергей Владиславович",
-      "Щербаков Иван Сергеевич",
-      "Тарасов Максим Романович",
+      "luzin_sergey_archive",
+      "peterson_sergey_archive",
+      "shcherbakov_ivan_archive",
+      "tarasov_maksim_archive",
       "borisov_georgiy",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
       "khmelevskoy",
       "leonov",
-      "Красов Никита Борисович",
-      "Кузьмин Данил Андреевич",
-      "Мальцев Лев Витальевич",
-      "Симаков Евгений Алексеевич"
+      "krasov_nikita_archive",
+      "kuzmin_danil_archive",
+      "maltsev_lev_archive",
+      "simakov_evgeny_archive"
     ],
     "subs": [
       {
         "minute": "64",
         "player_in": "khmelevskoy",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "84",
-        "player_in": "Симаков Евгений Алексеевич",
+        "player_in": "simakov_evgeny_archive",
         "player_out": "pyatin"
       },
       {
         "minute": "84",
         "player_in": "leonov",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       }
     ],
     "stadium": "Рязань Арена, Рязань",
@@ -7373,7 +7373,7 @@
       {
         "minute": "26",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "0:1"
       },
@@ -7408,7 +7408,7 @@
       {
         "minute": "59",
         "type": "goal",
-        "player": "Ставцев Иван Алексеевич",
+        "player": "stavtsev_ivan_archive",
         "team": "orel",
         "score": "1:2"
       },
@@ -7429,14 +7429,14 @@
       {
         "minute": "75",
         "type": "second_yellow",
-        "player": "Петерсон Сергей Владиславович",
+        "player": "peterson_sergey_archive",
         "team": "orel",
         "detail": "агрессивное поведение (удар соперника ногой в момент остановки игры) Подпись судьи: электронная подпись верна / Матвеев Дмитрий / Замечания по проведению игры нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): нет Подпись судьи: электронная подпись верна / Матвеев Дмитрий / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2025 года Приложение к протоколу Дата: «29» Мар 2025 г. Команда «Рязань» г. Рязань Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: белые Цвет гетр: белые Номер игрока Фамилия, имя (псевдоним)"
       },
       {
         "minute": "86",
         "type": "yellow",
-        "player": "Симаков Евгений Алексеевич",
+        "player": "simakov_evgeny_archive",
         "team": "orel",
         "detail": "неспортивное поведение"
       },
@@ -7472,51 +7472,51 @@
     "import_source": "fnl_2025",
     "lineup": [
       "zemskov",
-      "Черепанов Семен Евгеньевич",
-      "Ставцев Иван Алексеевич",
+      "cherepanov_semen_archive",
+      "stavtsev_ivan_archive",
       "pyatin",
-      "Лузин Сергей Сергеевич",
-      "Кузьмин Данил Андреевич",
-      "Щербаков Иван Сергеевич",
+      "luzin_sergey_archive",
+      "kuzmin_danil_archive",
+      "shcherbakov_ivan_archive",
       "borisov_georgiy",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Мальцев Лев Витальевич",
+      "maltsev_lev_archive",
       "kopylov",
       "merkulov",
       "leonov",
-      "Красов Никита Борисович",
+      "krasov_nikita_archive",
       "khmelevskoy"
     ],
     "subs": [
       {
         "minute": "35",
         "player_in": "leonov",
-        "player_out": "Щербаков Иван Сергеевич"
+        "player_out": "shcherbakov_ivan_archive"
       },
       {
         "minute": "71",
-        "player_in": "Мальцев Лев Витальевич",
+        "player_in": "maltsev_lev_archive",
         "player_out": "borisov_georgiy"
       },
       {
         "minute": "71",
         "player_in": "khmelevskoy",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "78",
         "player_in": "merkulov",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "78",
-        "player_in": "Красов Никита Борисович",
-        "player_out": "Тарасов Максим Романович"
+        "player_in": "krasov_nikita_archive",
+        "player_out": "tarasov_maksim_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -7594,24 +7594,24 @@
     "lineup": [
       "zemskov",
       "khmelevskoy",
-      "Черепанов Семен Евгеньевич",
-      "Ставцев Иван Алексеевич",
-      "Лузин Сергей Сергеевич",
+      "cherepanov_semen_archive",
+      "stavtsev_ivan_archive",
+      "luzin_sergey_archive",
       "leonov",
-      "Кузьмин Данил Андреевич",
-      "Тарасов Максим Романович",
+      "kuzmin_danil_archive",
+      "tarasov_maksim_archive",
       "borisov_georgiy",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Мальцев Лев Витальевич",
+      "maltsev_lev_archive",
       "yakushin",
       "kopylov",
       "merkulov",
       "pyatin",
-      "Красов Никита Борисович"
+      "krasov_nikita_archive"
     ],
     "subs": [
       {
@@ -7626,8 +7626,8 @@
       },
       {
         "minute": "55",
-        "player_in": "Мальцев Лев Витальевич",
-        "player_out": "Кузьмин Данил Андреевич"
+        "player_in": "maltsev_lev_archive",
+        "player_out": "kuzmin_danil_archive"
       },
       {
         "minute": "55",
@@ -7637,7 +7637,7 @@
       {
         "minute": "74",
         "player_in": "merkulov",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       }
     ],
     "stadium": "Манеж «Тамбов, Тамбов",
@@ -7655,7 +7655,7 @@
       {
         "minute": "16",
         "type": "yellow",
-        "player": "Лузин Сергей Сергеевич",
+        "player": "luzin_sergey_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
@@ -7747,26 +7747,26 @@
     "import_source": "fnl_2025",
     "lineup": [
       "kotov2002",
-      "Лузин Сергей Сергеевич",
-      "Черепанов Семен Евгеньевич",
-      "Ставцев Иван Алексеевич",
-      "Бобрышов Илья Михайлович",
-      "Кузьмин Данил Андреевич",
-      "Петерсон Сергей Владиславович",
+      "luzin_sergey_archive",
+      "cherepanov_semen_archive",
+      "stavtsev_ivan_archive",
+      "bobryshov_ilya_archive",
+      "kuzmin_danil_archive",
+      "peterson_sergey_archive",
       "borisov_georgiy",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "zemskov",
-      "Мальцев Лев Витальевич",
+      "maltsev_lev_archive",
       "kopylov",
-      "Симаков Евгений Алексеевич",
+      "simakov_evgeny_archive",
       "pyatin",
       "leonov",
-      "Красов Никита Борисович",
-      "Мерцалов Евгений Александрович",
+      "krasov_nikita_archive",
+      "merzalcov_evgeny_archive",
       "merkulov",
       "yakushin"
     ],
@@ -7774,22 +7774,22 @@
       {
         "minute": "55",
         "player_in": "yakushin",
-        "player_out": "Петерсон Сергей Владиславович"
+        "player_out": "peterson_sergey_archive"
       },
       {
         "minute": "75",
-        "player_in": "Мальцев Лев Витальевич",
+        "player_in": "maltsev_lev_archive",
         "player_out": "borisov_georgiy"
       },
       {
         "minute": "75",
         "player_in": "kopylov",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "84",
         "player_in": "leonov",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -7807,42 +7807,42 @@
       {
         "minute": "35",
         "type": "goal",
-        "player": "Лукша Артем Андреевич",
+        "player": "luksha_artem_archive",
         "team": "orel",
         "score": "1:0"
       },
       {
         "minute": "38",
         "type": "goal",
-        "player": "Бобрышов Илья Михайлович",
+        "player": "bobryshov_ilya_archive",
         "team": "orel",
         "score": "2:0"
       },
       {
         "minute": "45",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "3:0"
       },
       {
         "minute": "48",
         "type": "yellow",
-        "player": "Петерсон Сергей Владиславович",
+        "player": "peterson_sergey_archive",
         "team": "orel",
         "detail": "грубая игра"
       },
       {
         "minute": "54",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "4:0"
       },
       {
         "minute": "55",
         "type": "yellow",
-        "player": "Черепанов Семен Евгеньевич",
+        "player": "cherepanov_semen_archive",
         "team": "orel",
         "detail": "срыв перспективной атаки"
       },
@@ -7886,23 +7886,23 @@
     "import_source": "fnl_2025",
     "lineup": [
       "kotov2002",
-      "Лузин Сергей Сергеевич",
-      "Черепанов Семен Евгеньевич",
-      "Ставцев Иван Алексеевич",
-      "Бобрышов Илья Михайлович",
-      "Кузьмин Данил Андреевич",
-      "Петерсон Сергей Владиславович",
+      "luzin_sergey_archive",
+      "cherepanov_semen_archive",
+      "stavtsev_ivan_archive",
+      "bobryshov_ilya_archive",
+      "kuzmin_danil_archive",
+      "peterson_sergey_archive",
       "borisov_georgiy",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "zemskov",
       "yakushin",
-      "Мальцев Лев Витальевич",
+      "maltsev_lev_archive",
       "kopylov",
-      "Красов Никита Борисович",
+      "krasov_nikita_archive",
       "pyatin",
       "leonov"
     ],
@@ -7910,22 +7910,22 @@
       {
         "minute": "76",
         "player_in": "yakushin",
-        "player_out": "Кузьмин Данил Андреевич"
+        "player_out": "kuzmin_danil_archive"
       },
       {
         "minute": "85",
-        "player_in": "Красов Никита Борисович",
-        "player_out": "Тарасов Максим Романович"
+        "player_in": "krasov_nikita_archive",
+        "player_out": "tarasov_maksim_archive"
       },
       {
         "minute": "85",
-        "player_in": "Мальцев Лев Витальевич",
-        "player_out": "Лукша Артем Андреевич"
+        "player_in": "maltsev_lev_archive",
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "88",
         "player_in": "leonov",
-        "player_out": "Петерсон Сергей Владиславович"
+        "player_out": "peterson_sergey_archive"
       }
     ],
     "stadium": "Знамя Труда, Орехово-Зуево",
@@ -7957,14 +7957,14 @@
       {
         "minute": "51",
         "type": "yellow",
-        "player": "Ставцев Иван Алексеевич",
+        "player": "stavtsev_ivan_archive",
         "team": "orel",
         "detail": "грубая игра"
       },
       {
         "minute": "62",
         "type": "own_goal",
-        "player": "Черепанов Семен Евгеньевич",
+        "player": "cherepanov_semen_archive",
         "team": "orel",
         "score": "3:0"
       },
@@ -7978,7 +7978,7 @@
       {
         "minute": "68",
         "type": "yellow",
-        "player": "Лузин Сергей Сергеевич",
+        "player": "luzin_sergey_archive",
         "team": "orel",
         "detail": "грубая игра"
       },
@@ -7999,7 +7999,7 @@
       {
         "minute": "83",
         "type": "yellow",
-        "player": "Петерсон Сергей Владиславович",
+        "player": "peterson_sergey_archive",
         "team": "orel",
         "detail": "грубая игра"
       },
@@ -8036,26 +8036,26 @@
     "lineup": [
       "zemskov",
       "kopylov",
-      "Бобрышов Илья Михайлович",
-      "Лузин Сергей Сергеевич",
-      "Ставцев Иван Алексеевич",
+      "bobryshov_ilya_archive",
+      "luzin_sergey_archive",
+      "stavtsev_ivan_archive",
       "yakushin",
-      "Петерсон Сергей Владиславович",
+      "peterson_sergey_archive",
       "borisov_georgiy",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Черепанов Семен Евгеньевич",
-      "Кузьмин Данил Андреевич",
-      "Мальцев Лев Витальевич",
-      "Красов Никита Борисович",
+      "cherepanov_semen_archive",
+      "kuzmin_danil_archive",
+      "maltsev_lev_archive",
+      "krasov_nikita_archive",
       "pyatin",
-      "Мерцалов Евгений Александрович",
+      "merzalcov_evgeny_archive",
       "leonov",
-      "Щербаков Иван Сергеевич",
+      "shcherbakov_ivan_archive",
       "khmelevskoy"
     ],
     "subs": [
@@ -8066,23 +8066,23 @@
       },
       {
         "minute": "78",
-        "player_in": "Мальцев Лев Витальевич",
-        "player_out": "Лукша Артем Андреевич"
+        "player_in": "maltsev_lev_archive",
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "78",
-        "player_in": "Красов Никита Борисович",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_in": "krasov_nikita_archive",
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "87",
-        "player_in": "Черепанов Семен Евгеньевич",
-        "player_out": "Ставцев Иван Алексеевич"
+        "player_in": "cherepanov_semen_archive",
+        "player_out": "stavtsev_ivan_archive"
       },
       {
         "minute": "87",
-        "player_in": "Щербаков Иван Сергеевич",
-        "player_out": "Петерсон Сергей Владиславович"
+        "player_in": "shcherbakov_ivan_archive",
+        "player_out": "peterson_sergey_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -8121,7 +8121,7 @@
       {
         "minute": "82",
         "type": "yellow",
-        "player": "Петерсон Сергей Владиславович",
+        "player": "peterson_sergey_archive",
         "team": "orel",
         "detail": "Срыв перспективной атаки"
       }
@@ -8151,45 +8151,45 @@
     "import_source": "fnl_2025",
     "lineup": [
       "zemskov",
-      "Бобрышов Илья Михайлович",
-      "Ставцев Иван Алексеевич",
+      "bobryshov_ilya_archive",
+      "stavtsev_ivan_archive",
       "kopylov",
       "khmelevskoy",
       "yakushin",
-      "Петерсон Сергей Владиславович",
-      "Лузин Сергей Сергеевич",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "peterson_sergey_archive",
+      "luzin_sergey_archive",
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Кузьмин Данил Андреевич",
-      "Красов Никита Борисович",
-      "Мальцев Лев Витальевич",
+      "kuzmin_danil_archive",
+      "krasov_nikita_archive",
+      "maltsev_lev_archive",
       "borisov_georgiy",
       "pyatin",
-      "Симаков Евгений Алексеевич"
+      "simakov_evgeny_archive"
     ],
     "subs": [
       {
         "minute": "23",
-        "player_in": "Симаков Евгений Алексеевич",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_in": "simakov_evgeny_archive",
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "46",
         "player_in": "borisov_georgiy",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "46",
-        "player_in": "Мальцев Лев Витальевич",
-        "player_out": "Симаков Евгений Алексеевич"
+        "player_in": "maltsev_lev_archive",
+        "player_out": "simakov_evgeny_archive"
       },
       {
         "minute": "69",
-        "player_in": "Кузьмин Данил Андреевич",
+        "player_in": "kuzmin_danil_archive",
         "player_out": "yakushin"
       },
       {
@@ -8234,14 +8234,14 @@
       {
         "minute": "52",
         "type": "yellow",
-        "player": "Петерсон Сергей Владиславович",
+        "player": "peterson_sergey_archive",
         "team": "orel",
         "detail": "Неспортивное поведение"
       },
       {
         "minute": "56",
         "type": "goal",
-        "player": "Мальцев Лев Витальевич",
+        "player": "maltsev_lev_archive",
         "team": "orel",
         "score": "2:1"
       },
@@ -8284,47 +8284,47 @@
     "import_source": "fnl_2025",
     "lineup": [
       "zemskov",
-      "Бобрышов Илья Михайлович",
+      "bobryshov_ilya_archive",
       "kopylov",
-      "Лузин Сергей Сергеевич",
-      "Ставцев Иван Алексеевич",
+      "luzin_sergey_archive",
+      "stavtsev_ivan_archive",
       "khmelevskoy",
       "yakushin",
-      "Тарасов Максим Романович",
-      "Мальцев Лев Витальевич",
-      "Гогричиани Гоча Гочаевич",
+      "tarasov_maksim_archive",
+      "maltsev_lev_archive",
+      "gogrichiani_gocha_archive",
       "pyatin"
     ],
     "bench": [
       "kotov2002",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "leonov",
-      "Кузьмин Данил Андреевич",
-      "Лукша Артем Андреевич",
-      "Красов Никита Борисович",
+      "kuzmin_danil_archive",
+      "luksha_artem_archive",
+      "krasov_nikita_archive",
       "merkulov",
       "borisov_georgiy"
     ],
     "subs": [
       {
         "minute": "32",
-        "player_in": "Черепанов Семен Евгеньевич",
-        "player_out": "Бобрышов Илья Михайлович"
+        "player_in": "cherepanov_semen_archive",
+        "player_out": "bobryshov_ilya_archive"
       },
       {
         "minute": "68",
-        "player_in": "Лукша Артем Андреевич",
-        "player_out": "Мальцев Лев Витальевич"
+        "player_in": "luksha_artem_archive",
+        "player_out": "maltsev_lev_archive"
       },
       {
         "minute": "68",
         "player_in": "borisov_georgiy",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "82",
-        "player_in": "Кузьмин Данил Андреевич",
-        "player_out": "Гогричиани Гоча Гочаевич"
+        "player_in": "kuzmin_danil_archive",
+        "player_out": "gogrichiani_gocha_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -8349,7 +8349,7 @@
       {
         "minute": "70",
         "type": "goal",
-        "player": "Лукша Артем Андреевич",
+        "player": "luksha_artem_archive",
         "team": "orel",
         "score": "1:0"
       },
@@ -8396,37 +8396,37 @@
       "khmelevskoy",
       "pyatin",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
-      "Лузин Сергей Сергеевич",
+      "cherepanov_semen_archive",
+      "luzin_sergey_archive",
       "yakushin",
-      "Ставцев Иван Алексеевич",
-      "Тарасов Максим Романович",
-      "Мальцев Лев Витальевич",
-      "Гогричиани Гоча Гочаевич"
+      "stavtsev_ivan_archive",
+      "tarasov_maksim_archive",
+      "maltsev_lev_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Красов Никита Борисович",
-      "Кузьмин Данил Андреевич",
+      "krasov_nikita_archive",
+      "kuzmin_danil_archive",
       "merkulov",
-      "Лукша Артем Андреевич",
+      "luksha_artem_archive",
       "borisov_georgiy",
-      "Петерсон Сергей Владиславович"
+      "peterson_sergey_archive"
     ],
     "subs": [
       {
         "minute": "46",
         "player_in": "borisov_georgiy",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "46",
-        "player_in": "Лукша Артем Андреевич",
-        "player_out": "Мальцев Лев Витальевич"
+        "player_in": "luksha_artem_archive",
+        "player_out": "maltsev_lev_archive"
       },
       {
         "minute": "66",
-        "player_in": "Петерсон Сергей Владиславович",
+        "player_in": "peterson_sergey_archive",
         "player_out": "yakushin"
       },
       {
@@ -8436,8 +8436,8 @@
       },
       {
         "minute": "85",
-        "player_in": "Красов Никита Борисович",
-        "player_out": "Тарасов Максим Романович"
+        "player_in": "krasov_nikita_archive",
+        "player_out": "tarasov_maksim_archive"
       }
     ],
     "stadium": "Металлург, Липецк",
@@ -8476,7 +8476,7 @@
       {
         "minute": "62",
         "type": "yellow",
-        "player": "Тарасов Максим Романович",
+        "player": "tarasov_maksim_archive",
         "team": "orel",
         "detail": "Неспортивное поведение"
       },
@@ -8490,7 +8490,7 @@
       {
         "minute": "81",
         "type": "yellow",
-        "player": "Ставцев Иван Алексеевич",
+        "player": "stavtsev_ivan_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
@@ -8527,35 +8527,35 @@
     "lineup": [
       "zemskov",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "pyatin",
       "khmelevskoy",
-      "Ставцев Иван Алексеевич",
+      "stavtsev_ivan_archive",
       "yakushin",
-      "Тарасов Максим Романович",
+      "tarasov_maksim_archive",
       "borisov_georgiy",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Бобрышов Илья Михайлович",
-      "Лузин Сергей Сергеевич",
-      "Кузьмин Данил Андреевич",
-      "Петерсон Сергей Владиславович",
+      "bobryshov_ilya_archive",
+      "luzin_sergey_archive",
+      "kuzmin_danil_archive",
+      "peterson_sergey_archive",
       "merkulov",
-      "Щербаков Иван Сергеевич",
-      "Королев Никита Сергеевич"
+      "shcherbakov_ivan_archive",
+      "korolev_nikita_archive"
     ],
     "subs": [
       {
         "minute": "72",
-        "player_in": "Бобрышов Илья Михайлович",
+        "player_in": "bobryshov_ilya_archive",
         "player_out": "kopylov"
       },
       {
         "minute": "83",
-        "player_in": "Щербаков Иван Сергеевич",
+        "player_in": "shcherbakov_ivan_archive",
         "player_out": "yakushin"
       },
       {
@@ -8565,13 +8565,13 @@
       },
       {
         "minute": "83",
-        "player_in": "Лузин Сергей Сергеевич",
+        "player_in": "luzin_sergey_archive",
         "player_out": "khmelevskoy"
       },
       {
         "minute": "90+",
-        "player_in": "Петерсон Сергей Владиславович",
-        "player_out": "Бобрышов Илья Михайлович"
+        "player_in": "peterson_sergey_archive",
+        "player_out": "bobryshov_ilya_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -8617,7 +8617,7 @@
       {
         "minute": "90+",
         "type": "goal",
-        "player": "Щербаков Иван Сергеевич",
+        "player": "shcherbakov_ivan_archive",
         "team": "orel",
         "score": "1:1"
       },
@@ -8655,45 +8655,45 @@
     "lineup": [
       "zemskov",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "pyatin",
       "khmelevskoy",
-      "Ставцев Иван Алексеевич",
-      "Петерсон Сергей Владиславович",
+      "stavtsev_ivan_archive",
+      "peterson_sergey_archive",
       "borisov_georgiy",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Лузин Сергей Сергеевич",
+      "luzin_sergey_archive",
       "merkulov",
-      "Кузьмин Данил Андреевич",
-      "Красов Никита Борисович",
-      "Щербаков Иван Сергеевич",
-      "Мерцалов Евгений Александрович",
-      "Климов Тимофей Валерьевич"
+      "kuzmin_danil_archive",
+      "krasov_nikita_archive",
+      "shcherbakov_ivan_archive",
+      "merzalcov_evgeny_archive",
+      "klimov_timofey_archive"
     ],
     "subs": [
       {
         "minute": "50",
-        "player_in": "Лузин Сергей Сергеевич",
-        "player_out": "Тарасов Максим Романович"
+        "player_in": "luzin_sergey_archive",
+        "player_out": "tarasov_maksim_archive"
       },
       {
         "minute": "66",
-        "player_in": "Щербаков Иван Сергеевич",
-        "player_out": "Петерсон Сергей Владиславович"
+        "player_in": "shcherbakov_ivan_archive",
+        "player_out": "peterson_sergey_archive"
       },
       {
         "minute": "80",
         "player_in": "merkulov",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "80",
-        "player_in": "Красов Никита Борисович",
+        "player_in": "krasov_nikita_archive",
         "player_out": "borisov_georgiy"
       }
     ],
@@ -8705,7 +8705,7 @@
       {
         "minute": "17",
         "type": "yellow",
-        "player": "Ставцев Иван Алексеевич",
+        "player": "stavtsev_ivan_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
@@ -8763,45 +8763,45 @@
     "lineup": [
       "zemskov",
       "pyatin",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "kopylov",
       "khmelevskoy",
-      "Ставцев Иван Алексеевич",
-      "Петерсон Сергей Владиславович",
-      "Щербаков Иван Сергеевич",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "stavtsev_ivan_archive",
+      "peterson_sergey_archive",
+      "shcherbakov_ivan_archive",
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Лузин Сергей Сергеевич",
+      "luzin_sergey_archive",
       "merkulov",
-      "Кузьмин Данил Андреевич",
-      "Климов Тимофей Валерьевич",
-      "Красов Никита Борисович",
-      "Мерцалов Евгений Александрович"
+      "kuzmin_danil_archive",
+      "klimov_timofey_archive",
+      "krasov_nikita_archive",
+      "merzalcov_evgeny_archive"
     ],
     "subs": [
       {
         "minute": "55",
         "player_in": "merkulov",
-        "player_out": "Гогричиани Гоча Гочаевич"
+        "player_out": "gogrichiani_gocha_archive"
       },
       {
         "minute": "81",
-        "player_in": "Лузин Сергей Сергеевич",
-        "player_out": "Лукша Артем Андреевич"
+        "player_in": "luzin_sergey_archive",
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "86",
-        "player_in": "Мерцалов Евгений Александрович",
+        "player_in": "merzalcov_evgeny_archive",
         "player_out": "kopylov"
       },
       {
         "minute": "86",
-        "player_in": "Кузьмин Данил Андреевич",
-        "player_out": "Щербаков Иван Сергеевич"
+        "player_in": "kuzmin_danil_archive",
+        "player_out": "shcherbakov_ivan_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -8812,7 +8812,7 @@
       {
         "minute": "6",
         "type": "yellow",
-        "player": "Щербаков Иван Сергеевич",
+        "player": "shcherbakov_ivan_archive",
         "team": "orel",
         "detail": "грубая игра"
       },
@@ -8826,7 +8826,7 @@
       {
         "minute": "65",
         "type": "yellow",
-        "player": "Лукша Артем Андреевич",
+        "player": "luksha_artem_archive",
         "team": "orel",
         "detail": "грубая игра"
       },
@@ -8871,39 +8871,39 @@
     "lineup": [
       "zemskov",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "pyatin",
       "khmelevskoy",
-      "Ставцев Иван Алексеевич",
-      "Петерсон Сергей Владиславович",
-      "Тарасов Максим Романович",
-      "Щербаков Иван Сергеевич",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "stavtsev_ivan_archive",
+      "peterson_sergey_archive",
+      "tarasov_maksim_archive",
+      "shcherbakov_ivan_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Кузьмин Данил Андреевич",
-      "Красов Никита Борисович",
+      "kuzmin_danil_archive",
+      "krasov_nikita_archive",
       "merkulov",
-      "Мерцалов Евгений Александрович",
-      "Лузин Сергей Сергеевич",
+      "merzalcov_evgeny_archive",
+      "luzin_sergey_archive",
       "borisov_georgiy"
     ],
     "subs": [
       {
         "minute": "18",
         "player_in": "borisov_georgiy",
-        "player_out": "Тарасов Максим Романович"
+        "player_out": "tarasov_maksim_archive"
       },
       {
         "minute": "66",
         "player_in": "merkulov",
-        "player_out": "Петерсон Сергей Владиславович"
+        "player_out": "peterson_sergey_archive"
       },
       {
         "minute": "74",
-        "player_in": "Лузин Сергей Сергеевич",
+        "player_in": "luzin_sergey_archive",
         "player_out": "khmelevskoy"
       }
     ],
@@ -8915,7 +8915,7 @@
       {
         "minute": "11",
         "type": "yellow",
-        "player": "Щербаков Иван Сергеевич",
+        "player": "shcherbakov_ivan_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
@@ -8950,7 +8950,7 @@
       {
         "minute": "66",
         "type": "yellow",
-        "player": "Лукша Артем Андреевич",
+        "player": "luksha_artem_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
@@ -9007,46 +9007,46 @@
     "import_source": "fnl_2025",
     "lineup": [
       "zemskov",
-      "Мерцалов Евгений Александрович",
-      "Черепанов Семен Евгеньевич",
+      "merzalcov_evgeny_archive",
+      "cherepanov_semen_archive",
       "pyatin",
       "khmelevskoy",
-      "Ставцев Иван Алексеевич",
-      "Щербаков Иван Сергеевич",
-      "Петерсон Сергей Владиславович",
+      "stavtsev_ivan_archive",
+      "shcherbakov_ivan_archive",
+      "peterson_sergey_archive",
       "borisov_georgiy",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Лузин Сергей Сергеевич",
+      "luzin_sergey_archive",
       "yakushin",
-      "Королев Никита Сергеевич",
-      "Красов Никита Борисович",
-      "Кузьмин Данил Андреевич",
+      "korolev_nikita_archive",
+      "krasov_nikita_archive",
+      "kuzmin_danil_archive",
       "merkulov"
     ],
     "subs": [
       {
         "minute": "70",
         "player_in": "yakushin",
-        "player_out": "Петерсон Сергей Владиславович"
+        "player_out": "peterson_sergey_archive"
       },
       {
         "minute": "79",
         "player_in": "merkulov",
-        "player_out": "Щербаков Иван Сергеевич"
+        "player_out": "shcherbakov_ivan_archive"
       },
       {
         "minute": "79",
-        "player_in": "Лузин Сергей Сергеевич",
+        "player_in": "luzin_sergey_archive",
         "player_out": "borisov_georgiy"
       },
       {
         "minute": "84",
-        "player_in": "Королев Никита Сергеевич",
-        "player_out": "Гогричиани Гоча Гочаевич"
+        "player_in": "korolev_nikita_archive",
+        "player_out": "gogrichiani_gocha_archive"
       }
     ],
     "stadium": "Янтарь, Москва",
@@ -9057,7 +9057,7 @@
       {
         "minute": "3",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "0:1"
       },
@@ -9071,7 +9071,7 @@
       {
         "minute": "27",
         "type": "yellow",
-        "player": "Лукша Артем Андреевич",
+        "player": "luksha_artem_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
@@ -9085,7 +9085,7 @@
       {
         "minute": "38",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "1:2"
       },
@@ -9113,7 +9113,7 @@
       {
         "minute": "78",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "2:4"
       },
@@ -9171,34 +9171,34 @@
     "lineup": [
       "zemskov",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "sokol",
       "khmelevskoy",
-      "Ставцев Иван Алексеевич",
+      "stavtsev_ivan_archive",
       "yakushin",
       "izotov_pavel",
       "borisov_georgiy",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Красов Никита Борисович",
-      "Кузьмин Данил Андреевич",
-      "Лузин Сергей Сергеевич",
-      "Мальцев Лев Витальевич",
+      "krasov_nikita_archive",
+      "kuzmin_danil_archive",
+      "luzin_sergey_archive",
+      "maltsev_lev_archive",
       "merkulov",
-      "Петерсон Сергей Владиславович"
+      "peterson_sergey_archive"
     ],
     "subs": [
       {
         "minute": "70",
-        "player_in": "Лузин Сергей Сергеевич",
-        "player_out": "Лукша Артем Андреевич"
+        "player_in": "luzin_sergey_archive",
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "72",
-        "player_in": "Петерсон Сергей Владиславович",
+        "player_in": "peterson_sergey_archive",
         "player_out": "yakushin"
       },
       {
@@ -9208,7 +9208,7 @@
       },
       {
         "minute": "77",
-        "player_in": "Красов Никита Борисович",
+        "player_in": "krasov_nikita_archive",
         "player_out": "khmelevskoy"
       }
     ],
@@ -9241,7 +9241,7 @@
       {
         "minute": "38",
         "type": "goal",
-        "player": "Лукша Артем Андреевич",
+        "player": "luksha_artem_archive",
         "team": "orel",
         "score": "1:1"
       },
@@ -9255,7 +9255,7 @@
       {
         "minute": "75",
         "type": "yellow",
-        "player": "Петерсон Сергей Владиславович",
+        "player": "peterson_sergey_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
@@ -9300,30 +9300,30 @@
     "lineup": [
       "zemskov",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "sokol",
       "khmelevskoy",
       "yakushin",
-      "Ставцев Иван Алексеевич",
+      "stavtsev_ivan_archive",
       "izotov_pavel",
       "borisov_georgiy",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
       "gordienko",
       "merkulov",
-      "Тарасов Максим Романович",
-      "Петерсон Сергей Владиславович",
-      "Лузин Сергей Сергеевич",
-      "Кузьмин Данил Андреевич",
-      "Мальцев Лев Витальевич"
+      "tarasov_maksim_archive",
+      "peterson_sergey_archive",
+      "luzin_sergey_archive",
+      "kuzmin_danil_archive",
+      "maltsev_lev_archive"
     ],
     "subs": [
       {
         "minute": "57",
-        "player_in": "Тарасов Максим Романович",
+        "player_in": "tarasov_maksim_archive",
         "player_out": "izotov_pavel"
       },
       {
@@ -9333,18 +9333,18 @@
       },
       {
         "minute": "66",
-        "player_in": "Петерсон Сергей Владиславович",
+        "player_in": "peterson_sergey_archive",
         "player_out": "yakushin"
       },
       {
         "minute": "66",
-        "player_in": "Лузин Сергей Сергеевич",
+        "player_in": "luzin_sergey_archive",
         "player_out": "khmelevskoy"
       },
       {
         "minute": "66",
         "player_in": "merkulov",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -9390,14 +9390,14 @@
       {
         "minute": "89",
         "type": "yellow",
-        "player": "Лузин Сергей Сергеевич",
+        "player": "luzin_sergey_archive",
         "team": "orel",
         "detail": "Неспортивное поведение"
       },
       {
         "minute": "90+",
         "type": "yellow",
-        "player": "Черепанов Семен Евгеньевич",
+        "player": "cherepanov_semen_archive",
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
@@ -9428,50 +9428,50 @@
     "lineup": [
       "zemskov",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "sokol",
       "gordienko",
-      "Лузин Сергей Сергеевич",
-      "Ставцев Иван Алексеевич",
+      "luzin_sergey_archive",
+      "stavtsev_ivan_archive",
       "yakushin",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
       "borisov_georgiy",
       "izotov_pavel",
-      "Красов Никита Борисович",
-      "Кузьмин Данил Андреевич",
+      "krasov_nikita_archive",
+      "kuzmin_danil_archive",
       "merkulov",
-      "Петерсон Сергей Владиславович",
+      "peterson_sergey_archive",
       "khmelevskoy"
     ],
     "subs": [
       {
         "minute": "71",
         "player_in": "borisov_georgiy",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "71",
-        "player_in": "Кузьмин Данил Андреевич",
-        "player_out": "Ставцев Иван Алексеевич"
+        "player_in": "kuzmin_danil_archive",
+        "player_out": "stavtsev_ivan_archive"
       },
       {
         "minute": "71",
         "player_in": "izotov_pavel",
-        "player_out": "Гогричиани Гоча Гочаевич"
+        "player_out": "gogrichiani_gocha_archive"
       },
       {
         "minute": "82",
-        "player_in": "Петерсон Сергей Владиславович",
-        "player_out": "Тарасов Максим Романович"
+        "player_in": "peterson_sergey_archive",
+        "player_out": "tarasov_maksim_archive"
       },
       {
         "minute": "90+",
-        "player_in": "Красов Никита Борисович",
+        "player_in": "krasov_nikita_archive",
         "player_out": "izotov_pavel"
       }
     ],
@@ -9483,28 +9483,28 @@
       {
         "minute": "21",
         "type": "goal",
-        "player": "Черепанов Семен Евгеньевич",
+        "player": "cherepanov_semen_archive",
         "team": "orel",
         "score": "0:1"
       },
       {
         "minute": "23",
         "type": "goal",
-        "player": "Лукша Артем Андреевич",
+        "player": "luksha_artem_archive",
         "team": "orel",
         "score": "0:2"
       },
       {
         "minute": "30",
         "type": "yellow",
-        "player": "Черепанов Семен Евгеньевич",
+        "player": "cherepanov_semen_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
       {
         "minute": "46",
         "type": "yellow",
-        "player": "Ставцев Иван Алексеевич",
+        "player": "stavtsev_ivan_archive",
         "team": "orel",
         "detail": "Неспортивное поведение"
       },
@@ -9547,52 +9547,52 @@
     "import_source": "fnl_2025",
     "lineup": [
       "zemskov",
-      "Гогричиани Гоча Гочаевич",
+      "gogrichiani_gocha_archive",
       "gordienko",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "sokol",
       "kopylov",
-      "Лузин Сергей Сергеевич",
-      "Петерсон Сергей Владиславович",
+      "luzin_sergey_archive",
+      "peterson_sergey_archive",
       "yakushin",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич"
+      "tarasov_maksim_archive",
+      "luksha_artem_archive"
     ],
     "bench": [
       "kotov2002",
-      "Кузьмин Данил Андреевич",
+      "kuzmin_danil_archive",
       "khmelevskoy",
       "borisov_georgiy",
       "merkulov",
-      "Мерцалов Евгений Александрович",
+      "merzalcov_evgeny_archive",
       "izotov_pavel",
-      "Щербаков Иван Сергеевич"
+      "shcherbakov_ivan_archive"
     ],
     "subs": [
       {
         "minute": "65",
         "player_in": "khmelevskoy",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "65",
-        "player_in": "Щербаков Иван Сергеевич",
-        "player_out": "Петерсон Сергей Владиславович"
+        "player_in": "shcherbakov_ivan_archive",
+        "player_out": "peterson_sergey_archive"
       },
       {
         "minute": "65",
         "player_in": "borisov_georgiy",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "69",
-        "player_in": "Мерцалов Евгений Александрович",
-        "player_out": "Черепанов Семен Евгеньевич"
+        "player_in": "merzalcov_evgeny_archive",
+        "player_out": "cherepanov_semen_archive"
       },
       {
         "minute": "84",
         "player_in": "merkulov",
-        "player_out": "Тарасов Максим Романович"
+        "player_out": "tarasov_maksim_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -9617,7 +9617,7 @@
       {
         "minute": "45+",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "1:1"
       },
@@ -9684,20 +9684,20 @@
       "zemskov",
       "gordienko",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "sokol",
-      "Лузин Сергей Сергеевич",
-      "Ставцев Иван Алексеевич",
+      "luzin_sergey_archive",
+      "stavtsev_ivan_archive",
       "yakushin",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
-      "Петерсон Сергей Владиславович",
+      "peterson_sergey_archive",
       "borisov_georgiy",
-      "Щербаков Иван Сергеевич",
+      "shcherbakov_ivan_archive",
       "izotov_pavel",
       "khmelevskoy",
       "bugaenko"
@@ -9706,27 +9706,27 @@
       {
         "minute": "70",
         "player_in": "khmelevskoy",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "77",
         "player_in": "borisov_georgiy",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "81",
         "player_in": "bugaenko",
-        "player_out": "Гогричиани Гоча Гочаевич"
+        "player_out": "gogrichiani_gocha_archive"
       },
       {
         "minute": "81",
-        "player_in": "Щербаков Иван Сергеевич",
+        "player_in": "shcherbakov_ivan_archive",
         "player_out": "yakushin"
       },
       {
         "minute": "81",
         "player_in": "izotov_pavel",
-        "player_out": "Тарасов Максим Романович"
+        "player_out": "tarasov_maksim_archive"
       }
     ],
     "stadium": "Спартак, Старый Оскол",
@@ -9768,51 +9768,51 @@
       "zemskov",
       "gordienko",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "sokol",
-      "Лузин Сергей Сергеевич",
-      "Ставцев Иван Алексеевич",
-      "Щербаков Иван Сергеевич",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luzin_sergey_archive",
+      "stavtsev_ivan_archive",
+      "shcherbakov_ivan_archive",
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
       "izotov_pavel",
       "khmelevskoy",
       "merkulov",
-      "Мерцалов Евгений Александрович",
-      "Петерсон Сергей Владиславович",
-      "Кузьмин Данил Андреевич",
+      "merzalcov_evgeny_archive",
+      "peterson_sergey_archive",
+      "kuzmin_danil_archive",
       "bugaenko",
       "borisov_georgiy"
     ],
     "subs": [
       {
         "minute": "70",
-        "player_in": "Петерсон Сергей Владиславович",
-        "player_out": "Щербаков Иван Сергеевич"
+        "player_in": "peterson_sergey_archive",
+        "player_out": "shcherbakov_ivan_archive"
       },
       {
         "minute": "70",
         "player_in": "borisov_georgiy",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "70",
         "player_in": "khmelevskoy",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "74",
         "player_in": "bugaenko",
-        "player_out": "Гогричиани Гоча Гочаевич"
+        "player_out": "gogrichiani_gocha_archive"
       },
       {
         "minute": "80",
         "player_in": "izotov_pavel",
-        "player_out": "Тарасов Максим Романович"
+        "player_out": "tarasov_maksim_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -9822,7 +9822,7 @@
       {
         "minute": "45",
         "type": "goal",
-        "player": "Щербаков Иван Сергеевич",
+        "player": "shcherbakov_ivan_archive",
         "team": "orel",
         "score": "1:0"
       },
@@ -9868,21 +9868,21 @@
       "zemskov",
       "gordienko",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "sokol",
-      "Лузин Сергей Сергеевич",
-      "Ставцев Иван Алексеевич",
-      "Щербаков Иван Сергеевич",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luzin_sergey_archive",
+      "stavtsev_ivan_archive",
+      "shcherbakov_ivan_archive",
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
       "merkulov",
       "borisov_georgiy",
       "izotov_pavel",
-      "Петерсон Сергей Владиславович",
+      "peterson_sergey_archive",
       "bugaenko",
       "khmelevskoy"
     ],
@@ -9890,27 +9890,27 @@
       {
         "minute": "65",
         "player_in": "khmelevskoy",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "72",
         "player_in": "borisov_georgiy",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "72",
         "player_in": "bugaenko",
-        "player_out": "Гогричиани Гоча Гочаевич"
+        "player_out": "gogrichiani_gocha_archive"
       },
       {
         "minute": "86",
-        "player_in": "Петерсон Сергей Владиславович",
-        "player_out": "Щербаков Иван Сергеевич"
+        "player_in": "peterson_sergey_archive",
+        "player_out": "shcherbakov_ivan_archive"
       },
       {
         "minute": "86",
         "player_in": "merkulov",
-        "player_out": "Тарасов Максим Романович"
+        "player_out": "tarasov_maksim_archive"
       }
     ],
     "stadium": "Зенит, Волгоград",
@@ -9921,14 +9921,14 @@
       {
         "minute": "25",
         "type": "goal",
-        "player": "Тарасов Максим Романович",
+        "player": "tarasov_maksim_archive",
         "team": "orel",
         "score": "0:1"
       },
       {
         "minute": "41",
         "type": "yellow",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "detail": "Неспортивное поведение"
       },
@@ -9980,21 +9980,21 @@
       "zemskov",
       "gordienko",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "sokol",
-      "Лузин Сергей Сергеевич",
-      "Ставцев Иван Алексеевич",
-      "Щербаков Иван Сергеевич",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luzin_sergey_archive",
+      "stavtsev_ivan_archive",
+      "shcherbakov_ivan_archive",
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
       "izotov_pavel",
       "khmelevskoy",
       "merkulov",
-      "Петерсон Сергей Владиславович",
+      "peterson_sergey_archive",
       "bugaenko",
       "borisov_georgiy",
       "leonov"
@@ -10003,22 +10003,22 @@
       {
         "minute": "61",
         "player_in": "bugaenko",
-        "player_out": "Гогричиани Гоча Гочаевич"
+        "player_out": "gogrichiani_gocha_archive"
       },
       {
         "minute": "75",
         "player_in": "borisov_georgiy",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "75",
         "player_in": "izotov_pavel",
-        "player_out": "Тарасов Максим Романович"
+        "player_out": "tarasov_maksim_archive"
       },
       {
         "minute": "75",
         "player_in": "khmelevskoy",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -10036,14 +10036,14 @@
       {
         "minute": "24",
         "type": "yellow",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "detail": "грубая игра"
       },
       {
         "minute": "89",
         "type": "yellow",
-        "player": "Щербаков Иван Сергеевич",
+        "player": "shcherbakov_ivan_archive",
         "team": "orel",
         "detail": "неспортивное поведение"
       }
@@ -10075,21 +10075,21 @@
       "zemskov",
       "gordienko",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "sokol",
-      "Лузин Сергей Сергеевич",
-      "Ставцев Иван Алексеевич",
-      "Щербаков Иван Сергеевич",
+      "luzin_sergey_archive",
+      "stavtsev_ivan_archive",
+      "shcherbakov_ivan_archive",
       "borisov_georgiy",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
       "merkulov",
       "leonov",
       "izotov_pavel",
-      "Петерсон Сергей Владиславович",
+      "peterson_sergey_archive",
       "khmelevskoy",
       "bugaenko"
     ],
@@ -10097,22 +10097,22 @@
       {
         "minute": "79",
         "player_in": "bugaenko",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "79",
-        "player_in": "Петерсон Сергей Владиславович",
+        "player_in": "peterson_sergey_archive",
         "player_out": "borisov_georgiy"
       },
       {
         "minute": "84",
         "player_in": "khmelevskoy",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "90+",
         "player_in": "merkulov",
-        "player_out": "Гогричиани Гоча Гочаевич"
+        "player_out": "gogrichiani_gocha_archive"
       }
     ],
     "stadium": "Nova Arena, Санкт-Петербург",
@@ -10151,7 +10151,7 @@
       {
         "minute": "60",
         "type": "yellow",
-        "player": "Лукша Артем Андреевич",
+        "player": "luksha_artem_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
@@ -10165,21 +10165,21 @@
       {
         "minute": "72",
         "type": "yellow",
-        "player": "Щербаков Иван Сергеевич",
+        "player": "shcherbakov_ivan_archive",
         "team": "orel",
         "detail": "Срыв перспективной атаки"
       },
       {
         "minute": "77",
         "type": "yellow",
-        "player": "Ставцев Иван Алексеевич",
+        "player": "stavtsev_ivan_archive",
         "team": "orel",
         "detail": "Срыв перспективной атаки"
       },
       {
         "minute": "79",
         "type": "yellow",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "detail": "Грубая игра"
       }
@@ -10210,24 +10210,24 @@
       "zemskov",
       "gordienko",
       "kopylov",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "sokol",
-      "Лузин Сергей Сергеевич",
-      "Ставцев Иван Алексеевич",
-      "Петерсон Сергей Владиславович",
-      "Тарасов Максим Романович",
+      "luzin_sergey_archive",
+      "stavtsev_ivan_archive",
+      "peterson_sergey_archive",
+      "tarasov_maksim_archive",
       "borisov_georgiy",
-      "Гогричиани Гоча Гочаевич"
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
       "merkulov",
-      "Кузьмин Данил Андреевич",
+      "kuzmin_danil_archive",
       "leonov",
       "izotov_pavel",
       "bugaenko",
       "khmelevskoy",
-      "Мерцалов Евгений Александрович"
+      "merzalcov_evgeny_archive"
     ],
     "subs": [
       {
@@ -10238,17 +10238,17 @@
       {
         "minute": "56",
         "player_in": "izotov_pavel",
-        "player_out": "Тарасов Максим Романович"
+        "player_out": "tarasov_maksim_archive"
       },
       {
         "minute": "56",
         "player_in": "merkulov",
-        "player_out": "Петерсон Сергей Владиславович"
+        "player_out": "peterson_sergey_archive"
       },
       {
         "minute": "88",
         "player_in": "leonov",
-        "player_out": "Ставцев Иван Алексеевич"
+        "player_out": "stavtsev_ivan_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -10259,7 +10259,7 @@
       {
         "minute": "9",
         "type": "yellow",
-        "player": "Петерсон Сергей Владиславович",
+        "player": "peterson_sergey_archive",
         "team": "orel",
         "detail": "грубая игра"
       },
@@ -10287,14 +10287,14 @@
       {
         "minute": "54",
         "type": "yellow",
-        "player": "Черепанов Семен Евгеньевич",
+        "player": "cherepanov_semen_archive",
         "team": "orel",
         "detail": "срыв перспективной атаки"
       },
       {
         "minute": "58",
         "type": "yellow",
-        "player": "Лузин Сергей Сергеевич",
+        "player": "luzin_sergey_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
@@ -10308,14 +10308,14 @@
       {
         "minute": "83",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "1:2"
       },
       {
         "minute": "89",
         "type": "yellow",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "detail": "неспортивное поведение"
       }
@@ -10347,23 +10347,23 @@
       "zemskov",
       "gordienko",
       "kopylov",
-      "Ставцев Иван Алексеевич",
+      "stavtsev_ivan_archive",
       "sokol",
       "khmelevskoy",
-      "Петерсон Сергей Владиславович",
-      "Щербаков Иван Сергеевич",
+      "peterson_sergey_archive",
+      "shcherbakov_ivan_archive",
       "borisov_georgiy",
-      "Тарасов Максим Романович",
-      "Лукша Артем Андреевич"
+      "tarasov_maksim_archive",
+      "luksha_artem_archive"
     ],
     "bench": [
       "kotov2002",
       "izotov_pavel",
-      "Кузьмин Данил Андреевич",
+      "kuzmin_danil_archive",
       "leonov",
-      "Красов Никита Борисович",
+      "krasov_nikita_archive",
       "merkulov",
-      "Мерцалов Евгений Александрович"
+      "merzalcov_evgeny_archive"
     ],
     "subs": [
       {
@@ -10373,7 +10373,7 @@
       },
       {
         "minute": "56",
-        "player_in": "Мерцалов Евгений Александрович",
+        "player_in": "merzalcov_evgeny_archive",
         "player_out": "kopylov"
       },
       {
@@ -10383,8 +10383,8 @@
       },
       {
         "minute": "89",
-        "player_in": "Красов Никита Борисович",
-        "player_out": "Тарасов Максим Романович"
+        "player_in": "krasov_nikita_archive",
+        "player_out": "tarasov_maksim_archive"
       }
     ],
     "stadium": "Динамо, Брянск",
@@ -10423,7 +10423,7 @@
       {
         "minute": "45",
         "type": "yellow",
-        "player": "Петерсон Сергей Владиславович",
+        "player": "peterson_sergey_archive",
         "team": "orel",
         "detail": "срыв перспективной атаки"
       },
@@ -10474,47 +10474,47 @@
     "lineup": [
       "zemskov",
       "gordienko",
-      "Черепанов Семен Евгеньевич",
+      "cherepanov_semen_archive",
       "sokol",
-      "Ставцев Иван Алексеевич",
-      "Лузин Сергей Сергеевич",
-      "Щербаков Иван Сергеевич",
-      "Петерсон Сергей Владиславович",
+      "stavtsev_ivan_archive",
+      "luzin_sergey_archive",
+      "shcherbakov_ivan_archive",
+      "peterson_sergey_archive",
       "bugaenko",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
       "izotov_pavel",
       "borisov_georgiy",
       "merkulov",
-      "Кузьмин Данил Андреевич",
+      "kuzmin_danil_archive",
       "khmelevskoy",
       "pyatin",
-      "Красов Никита Борисович",
-      "Тарасов Максим Романович"
+      "krasov_nikita_archive",
+      "tarasov_maksim_archive"
     ],
     "subs": [
       {
         "minute": "63",
-        "player_in": "Тарасов Максим Романович",
+        "player_in": "tarasov_maksim_archive",
         "player_out": "bugaenko"
       },
       {
         "minute": "63",
         "player_in": "borisov_georgiy",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "67",
         "player_in": "khmelevskoy",
-        "player_out": "Щербаков Иван Сергеевич"
+        "player_out": "shcherbakov_ivan_archive"
       },
       {
         "minute": "76",
         "player_in": "merkulov",
-        "player_out": "Гогричиани Гоча Гочаевич"
+        "player_out": "gogrichiani_gocha_archive"
       },
       {
         "minute": "76",
@@ -10530,21 +10530,21 @@
       {
         "minute": "18",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "1:0"
       },
       {
         "minute": "25",
         "type": "yellow",
-        "player": "Щербаков Иван Сергеевич",
+        "player": "shcherbakov_ivan_archive",
         "team": "orel",
         "detail": "неспортивное поведение"
       },
       {
         "minute": "33",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "2:0"
       },
@@ -10558,7 +10558,7 @@
       {
         "minute": "75",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "4:0"
       },
@@ -10572,7 +10572,7 @@
       {
         "minute": "87",
         "type": "goal",
-        "player": "Тарасов Максим Романович",
+        "player": "tarasov_maksim_archive",
         "team": "orel",
         "score": "5:0"
       }
@@ -10603,21 +10603,21 @@
     "lineup": [
       "zemskov",
       "gordienko",
-      "Ставцев Иван Алексеевич",
-      "Черепанов Семен Евгеньевич",
+      "stavtsev_ivan_archive",
+      "cherepanov_semen_archive",
       "sokol",
-      "Лузин Сергей Сергеевич",
-      "Щербаков Иван Сергеевич",
-      "Петерсон Сергей Владиславович",
+      "luzin_sergey_archive",
+      "shcherbakov_ivan_archive",
+      "peterson_sergey_archive",
       "bugaenko",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
       "merkulov",
-      "Тарасов Максим Романович",
-      "Кузьмин Данил Андреевич",
+      "tarasov_maksim_archive",
+      "kuzmin_danil_archive",
       "izotov_pavel",
       "khmelevskoy",
       "borisov_georgiy",
@@ -10627,18 +10627,18 @@
     "subs": [
       {
         "minute": "63",
-        "player_in": "Тарасов Максим Романович",
+        "player_in": "tarasov_maksim_archive",
         "player_out": "bugaenko"
       },
       {
         "minute": "63",
         "player_in": "borisov_georgiy",
-        "player_out": "Лукша Артем Андреевич"
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "68",
         "player_in": "kopylov",
-        "player_out": "Щербаков Иван Сергеевич"
+        "player_out": "shcherbakov_ivan_archive"
       },
       {
         "minute": "77",
@@ -10648,7 +10648,7 @@
       {
         "minute": "77",
         "player_in": "merkulov",
-        "player_out": "Гогричиани Гоча Гочаевич"
+        "player_out": "gogrichiani_gocha_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -10659,21 +10659,21 @@
       {
         "minute": "12",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "1:0"
       },
       {
         "minute": "19",
         "type": "goal",
-        "player": "Лукша Артем Андреевич",
+        "player": "luksha_artem_archive",
         "team": "orel",
         "score": "2:0"
       },
       {
         "minute": "32",
         "type": "goal",
-        "player": "Ставцев Иван Алексеевич",
+        "player": "stavtsev_ivan_archive",
         "team": "orel",
         "score": "3:0"
       },
@@ -10687,14 +10687,14 @@
       {
         "minute": "48",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "4:0"
       },
       {
         "minute": "55",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "5:0"
       }
@@ -10725,24 +10725,24 @@
     "lineup": [
       "zemskov",
       "gordienko",
-      "Ставцев Иван Алексеевич",
-      "Черепанов Семен Евгеньевич",
+      "stavtsev_ivan_archive",
+      "cherepanov_semen_archive",
       "sokol",
-      "Лузин Сергей Сергеевич",
-      "Петерсон Сергей Владиславович",
-      "Щербаков Иван Сергеевич",
+      "luzin_sergey_archive",
+      "peterson_sergey_archive",
+      "shcherbakov_ivan_archive",
       "bugaenko",
-      "Лукша Артем Андреевич",
-      "Гогричиани Гоча Гочаевич"
+      "luksha_artem_archive",
+      "gogrichiani_gocha_archive"
     ],
     "bench": [
       "kotov2002",
       "izotov_pavel",
       "kopylov",
       "merkulov",
-      "Тарасов Максим Романович",
+      "tarasov_maksim_archive",
       "borisov_georgiy",
-      "Кузьмин Данил Андреевич",
+      "kuzmin_danil_archive",
       "yakushin",
       "khmelevskoy"
     ],
@@ -10750,17 +10750,17 @@
       {
         "minute": "67",
         "player_in": "kopylov",
-        "player_out": "Петерсон Сергей Владиславович"
+        "player_out": "peterson_sergey_archive"
       },
       {
         "minute": "67",
-        "player_in": "Тарасов Максим Романович",
-        "player_out": "Лукша Артем Андреевич"
+        "player_in": "tarasov_maksim_archive",
+        "player_out": "luksha_artem_archive"
       },
       {
         "minute": "74",
         "player_in": "borisov_georgiy",
-        "player_out": "Лузин Сергей Сергеевич"
+        "player_out": "luzin_sergey_archive"
       },
       {
         "minute": "83",
@@ -10770,7 +10770,7 @@
       {
         "minute": "83",
         "player_in": "yakushin",
-        "player_out": "Щербаков Иван Сергеевич"
+        "player_out": "shcherbakov_ivan_archive"
       }
     ],
     "stadium": "Имени В.И. Ленина, Орел",
@@ -10781,7 +10781,7 @@
       {
         "minute": "9",
         "type": "yellow",
-        "player": "Лукша Артем Андреевич",
+        "player": "luksha_artem_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
@@ -10795,7 +10795,7 @@
       {
         "minute": "52",
         "type": "goal",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "score": "1:1"
       },
@@ -10816,7 +10816,7 @@
       {
         "minute": "66",
         "type": "goal",
-        "player": "Черепанов Семен Евгеньевич",
+        "player": "cherepanov_semen_archive",
         "team": "orel",
         "score": "2:2"
       },
@@ -10851,14 +10851,14 @@
       {
         "minute": "90+",
         "type": "yellow",
-        "player": "Тарасов Максим Романович",
+        "player": "tarasov_maksim_archive",
         "team": "orel",
         "detail": "Неспортивное поведение"
       },
       {
         "minute": "90+",
         "type": "yellow",
-        "player": "Гогричиани Гоча Гочаевич",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
@@ -11373,37 +11373,37 @@
       "kopylov",
       "sokol",
       "khmelevskoy",
-      "Семен Черепанов",
+      "cherepanov_semen_archive",
       "yakushin",
       "gordienko",
-      "Иван Ставцев",
+      "stavtsev_ivan_archive",
       "borisov_georgiy",
-      "Гоча Гогричиани",
+      "gogrichiani_gocha_archive",
       "izotov_pavel"
     ],
     "bench": [
       "kotov2002",
-      "Сергей Лузин",
-      "Сергей Петерсон",
-      "Данил Кузьмин",
-      "Максим Тарасов",
-      "Артем Лукша",
+      "luzin_sergey_archive",
+      "peterson_sergey_archive",
+      "kuzmin_danil_archive",
+      "tarasov_maksim_archive",
+      "luksha_artem_archive",
       "merkulov"
     ],
     "subs": [
       {
         "minute": "31",
-        "player_in": "Сергей Лузин",
+        "player_in": "luzin_sergey_archive",
         "player_out": "khmelevskoy"
       },
       {
         "minute": "46",
-        "player_in": "Артем Лукша",
+        "player_in": "luksha_artem_archive",
         "player_out": "gordienko"
       },
       {
         "minute": "46",
-        "player_in": "Максим Тарасов",
+        "player_in": "tarasov_maksim_archive",
         "player_out": "borisov_georgiy"
       },
       {
@@ -11431,13 +11431,13 @@
       },
       {
         "minute": "77",
-        "player_in": "Сергей Петерсон",
+        "player_in": "peterson_sergey_archive",
         "player_out": "borisov_georgiy"
       },
       {
         "minute": "77",
         "player_in": "merkulov",
-        "player_out": "Иван Ставцев"
+        "player_out": "stavtsev_ivan_archive"
       },
       {
         "minute": "84",
@@ -11458,17 +11458,17 @@
       {
         "minute": "55",
         "type": "goal",
-        "player": "Артем Лукша",
+        "player": "luksha_artem_archive",
         "team": "orel",
-        "assist": "Максим Тарасов",
+        "assist": "tarasov_maksim_archive",
         "score": "1:1"
       },
       {
         "minute": "70",
         "type": "goal",
-        "player": "Гоча Гогричиани",
+        "player": "gogrichiani_gocha_archive",
         "team": "orel",
-        "assist": "Артем Лукша",
+        "assist": "luksha_artem_archive",
         "score": "1:2"
       },
       {
@@ -11503,21 +11503,21 @@
       {
         "minute": "77",
         "type": "yellow",
-        "player": "Артем Лукша",
+        "player": "luksha_artem_archive",
         "team": "orel",
         "detail": "Грубая игра"
       },
       {
         "minute": "82",
         "type": "yellow",
-        "player": "Сергей Лузин",
+        "player": "luzin_sergey_archive",
         "team": "orel",
         "detail": "Второе предупреждение в матче"
       },
       {
         "minute": "90+4",
         "type": "second_yellow",
-        "player": "Артем Лукша",
+        "player": "luksha_artem_archive",
         "team": "orel"
       }
     ],
