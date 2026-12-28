@@ -101,14 +101,21 @@ for(var name in groups)if(groups[name].indexOf(id)>=0)return name;
 return "Полузащитники";
 }
 function coachCard(m){
-var name=String(m.coach||"").trim();if(!name)return "";
+var clubName=String(m.club_head_coach||m.coach||"").trim();
+var name=String(m.match_coach||m.protocol_coach||clubName).trim();
+if(!name&&!clubName)return "";
 var normalized=name.toLocaleLowerCase("ru-RU").replace(/ё/g,"е");
 var profile=/поляков/.test(normalized)?"evgeny-polyakov":/немов/.test(normalized)?"petr-nemov":"";
 var parts=name.split(/\s+/),first=parts.shift()||"",last=parts.join(" ");
 var initials=(first.charAt(0)+last.charAt(0)).toUpperCase();
+var acting=clubName&&clubName.toLocaleLowerCase("ru-RU").replace(/ё/g,"е")!==normalized;
 var content='<span class="shield-top"><b>'+escapeHtml(first)+'<strong>'+escapeHtml(last)+'</strong></b></span><i class="shirt-number">ГТ</i><span class="coach-photo">'+escapeHtml(initials)+'</span>';
 var card=profile?'<a class="bench-shield player-shield coach-shield-card" href="./staff-profile.html?id='+profile+'">'+content+'</a>':'<div class="bench-shield player-shield coach-shield-card">'+content+'</div>';
-return '<div class="bench-position coach-position"><h3>ГЛАВНЫЙ ТРЕНЕР</h3><div class="bench-card-grid">'+card+'</div></div>';
+var clubProfile=/поляков/.test(clubName.toLocaleLowerCase("ru-RU").replace(/ё/g,"е'))?"evgeny-polyakov":/немов/.test(clubName.toLocaleLowerCase("ru-RU").replace(/ё/g,"е'))?"petr-nemov":"";
+var clubLabel=acting?'<p class="coach-role-note">Главный тренер клуба: '+(clubProfile?'<a href="./staff-profile.html?id='+clubProfile+'">'+escapeHtml(clubName)+'</a>':escapeHtml(clubName))+'</p>':"";
+var explanation=acting&&m.coach_role_note?'<p class="coach-role-note">'+escapeHtml(m.coach_role_note)+'</p>':"";
+var protocolNote=m.protocol_coach&&m.protocol_coach.toLocaleLowerCase("ru-RU").replace(/ё/g,"е')!==normalized?'<p class="coach-role-note">В протоколе указан: '+escapeHtml(m.protocol_coach)+'</p>':"";
+return '<div class="bench-position coach-position"><h3>'+(acting?"ИСПОЛНЯЮЩИЙ ОБЯЗАННОСТИ":"ГЛАВНЫЙ ТРЕНЕР")+'</h3><div class="bench-card-grid">'+card+'</div>'+clubLabel+protocolNote+explanation+'</div>';
 }
 function lineup(m){
 if(!m.lineup||m.lineup.length!==11){var official=m.protocol_completeness==="official_full_protocol_linked"&&m.source;return '<div class="tab-heading"><div><span>02 / LINE-UPS</span><h2>Составы</h2></div></div><div class="data-empty"><h3>'+(official?"Полный протокол доступен на сайте РФС":"Стартовый состав пока не оцифрован")+'</h3><p>'+(official?"Составы, запасные и события опубликованы в официальном протоколе. Их локальная транскрипция в архив пока не выполнена.":"В историческом архиве сохранён результат матча; карточки игроков появятся после переноса состава из первичного протокола.")+'</p>'+(official?'<a class="text-link" href="'+escapeHtml(m.source)+'" target="_blank" rel="noopener">Открыть официальный протокол РФС ↗</a>':"")+'</div>';}
