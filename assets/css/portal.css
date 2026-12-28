@@ -882,6 +882,7 @@
  }
  .match-page .player-shield .change-arrow .event-icon{width:17px!important;height:17px!important}
 }
+.match-page .venue-status{display:block;color:#a6c8b0;font-size:.68rem;font-weight:800;letter-spacing:.08em;margin-top:5px;text-transform:uppercase;line-height:1.5}
 .match-page .attendance-count{color:#87918a;font-weight:500;opacity:.82;font-size:.92em;margin-left:3px}
 .match-page .match-official .official-item:first-child b{
  font-weight:800;text-transform:uppercase;letter-spacing:.025em
