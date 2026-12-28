@@ -1876,15 +1876,21 @@
  border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;mix-blend-mode:normal!important;
  clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%)!important;
 }
+/* Shirt number and captain mark stay on the horizontal centreline, at opposite sides. */
 .match-page .squad-card-v2 .shirt-number{
- position:absolute!important;left:8px!important;bottom:20px!important;z-index:4!important;
- display:block!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;
+ position:absolute!important;left:8px!important;right:auto!important;top:50%!important;bottom:auto!important;
+ transform:translateY(-50%)!important;z-index:5!important;
+ display:block!important;width:auto!important;height:auto!important;min-width:0!important;margin:0!important;padding:0!important;
  border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
- color:#176b3a!important;font:900 15px/1 'Russo One',sans-serif!important;
+ color:#172d20!important;font:900 15px/1 'Russo One',sans-serif!important;font-style:normal!important;
 }
+
 .match-page .squad-card-v2 .captain-mark{
- position:absolute!important;right:8px!important;bottom:20px!important;z-index:4!important;
- color:#172d20!important;font:900 12px/1 Manrope,sans-serif!important;
+ position:absolute!important;right:8px!important;left:auto!important;top:50%!important;bottom:auto!important;
+ transform:translateY(-50%)!important;z-index:5!important;
+ display:block!important;width:auto!important;height:auto!important;min-width:0!important;margin:0!important;padding:0!important;
+ border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
+ color:#172d20!important;font:900 15px/1 'Russo One',sans-serif!important;font-style:normal!important;
 }
 .match-page .squad-card-v2 .shield-events{
  position:absolute!important;left:50%!important;bottom:-13px!important;z-index:8!important;transform:translateX(-50%)!important;
@@ -1923,5 +1929,5 @@
  .match-page .squad-card-v2 .shield-top>b{font-size:7px!important}
  .match-page .squad-card-v2 .shield-top strong{font-size:8px!important}
  .match-page .squad-card-v2>img,.match-page .squad-card-v2 .bench-photo{height:78px!important;bottom:17px!important}
- .match-page .squad-card-v2 .shirt-number{font-size:12px!important;bottom:17px!important}
+ .match-page .squad-card-v2 .shirt-number,.match-page .squad-card-v2 .captain-mark{font-size:12px!important;top:50%!important;bottom:auto!important}
 }
