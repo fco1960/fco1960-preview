@@ -25,6 +25,16 @@ for match_id, attendance in attendance_expected.items():
     assert match.get("attendance") == attendance, f"{match_id}: attendance mismatch"
 avangard = next(m for m in matches if m.get("id") == "rfs-cup-2024-54203")
 assert avangard.get("home") is False and avangard.get("venue_type") == "home" and avangard.get("nominal_home_team") == "Авангард", "Avangard match must distinguish nominal home side from Orel home venue"
+neutral_amateur_cup = [m for m in matches if m.get("tournament") == "Кубок среди любительских команд 2023"]
+assert len(neutral_amateur_cup) == 5
+assert all(m.get("venue_type") == "neutral" for m in neutral_amateur_cup), "Amateur Cup final-stage matches in Sochi must be neutral"
+assert all(m.get("stadium") and m.get("venue_note") for m in neutral_amateur_cup), "Neutral venue metadata missing"
+attendance_expected = {"rfs-cup-2024-54203": 5759, "rfs-cup-2024-54225": 4137, "rfs-cup-2024-54247": 7861, "rfs-cup-2025-55791": 1750}
+for match_id, attendance in attendance_expected.items():
+    match = next(m for m in matches if m.get("id") == match_id)
+    assert match.get("attendance") == attendance, f"{match_id}: attendance mismatch"
+avangard = next(m for m in matches if m.get("id") == "rfs-cup-2024-54203")
+assert avangard.get("home") is False and avangard.get("venue_type") == "home" and avangard.get("nominal_home_team") == "Авангард", "Avangard match must distinguish nominal home side from Orel home venue"
 for match in cups:
     for key in ("date", "opponent", "gf", "ga", "source", "detail", "stage"):
         assert match.get(key) not in (None, ""), f"{match.get('id')} missing {key}"
