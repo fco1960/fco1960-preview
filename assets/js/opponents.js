@@ -3,6 +3,7 @@
 const root=document.getElementById("opponents-list"),search=document.getElementById("opponents-search");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const date=s=>{const p=String(s||"").split("-");return p.length===3?p[2]+"."+p[1]+"."+p[0]:s||"—";};
+const norm=s=>String(s||"").toLocaleLowerCase("ru-RU").replace(/ё/g,"е").replace(/[^а-яa-z0-9]+/g,"");
 const plural=n=>{const a=n%10,b=n%100;return b>=11&&b<=14?"матчей":a===1?"матч":a>=2&&a<=4?"матча":"матчей";};
 function render(rows){
 if(!rows.length){root.innerHTML='<p class="records-empty">Соперники не найдены.</p>';return;}
@@ -18,7 +19,7 @@ return '<details class="opponent-card"><summary><span><span class="opponent-name
 Promise.all([fetch("./data/matches.json").then(r=>r.json()),fetch("./data/opponents.json").then(r=>r.ok?r.json():{opponents:[]})]).then(([matches,registry])=>{
 const defs=registry.opponents||[],groups={};
 matches.filter(m=>m.status==="played").forEach(m=>{
-const key=m.opponent_id||("name:"+String(m.opponent||"").toLocaleLowerCase("ru-RU").replace(/ё/g,"е").replace(/[^а-яa-z0-9]+/g,""));
+const d=String(m.date||""),name=norm(m.opponent);const aliasDef=defs.find(x=>(x.aliases||[]).some(a=>norm(a.name)===name&&(!a.valid_from||d>=a.valid_from)&&(!a.valid_to||d<=a.valid_to)));const key=aliasDef?aliasDef.id:(m.opponent_id||("name:"+name));
 if(!groups[key])groups[key]={key,name:m.opponent||"Неизвестный соперник",games:[],w:0,d:0,l:0,gf:0,ga:0,latest:m.date};
 const g=groups[key];g.games.push(m);g.gf+=Number(m.gf||0);g.ga+=Number(m.ga||0);
 if(m.gf>m.ga)g.w++;else if(m.gf===m.ga)g.d++;else g.l++;
