@@ -1,13 +1,42 @@
 {
   "season": 2023,
   "team": "Орёл",
-  "source": "Автоматический расчёт по матчам, составам, заявкам, заменам и событиям, внесённым в архив ОНТВФ.",
+  "source": "Автоматический расчёт только по полностью транскрибированным протоколам; неполные карточки сезона не участвуют в индивидуальных показателях.",
   "matches_in_archive": [
+    "rfs-amcup-2023-53251",
     "rfs-amcup-2023-53253",
-    "rfs-amcup-2023-53261",
-    "rfs-amcup-2023-53259",
     "rfs-amcup-2023-53256",
-    "rfs-amcup-2023-53251"
+    "rfs-amcup-2023-53259",
+    "rfs-amcup-2023-53261",
+    "sff-center-2023-r01",
+    "sff-center-2023-r02",
+    "sff-center-2023-r03",
+    "sff-center-2023-r04",
+    "sff-center-2023-r05",
+    "sff-center-2023-r06",
+    "sff-center-2023-r08",
+    "sff-center-2023-r09",
+    "sff-center-2023-r10",
+    "sff-center-2023-r11",
+    "sff-center-2023-r12",
+    "sff-center-2023-r13",
+    "sff-center-2023-r14",
+    "sff-center-2023-r15",
+    "sff-center-2023-r16",
+    "sff-center-2023-r17",
+    "sff-center-2023-r18",
+    "sff-center-2023-r19",
+    "sff-center-2023-r21",
+    "sff-center-2023-r22",
+    "sff-center-2023-r23",
+    "sff-center-2023-r24",
+    "sff-center-2023-r25",
+    "sff-center-2023-r26",
+    "sff-center-cup-2023-2023-07-05",
+    "sff-center-cup-2023-2023-08-09",
+    "sff-center-cup-2023-2023-08-30",
+    "sff-center-cup-2023-2023-09-20",
+    "sff-center-cup-2023-2023-10-18"
   ],
   "players": {
     "averkiev": {
@@ -842,5 +871,14 @@
         "penaltiesWon": 1
       }
     }
-  }
+  },
+  "matches_used_for_player_stats": [
+    "rfs-amcup-2023-53251",
+    "rfs-amcup-2023-53253",
+    "rfs-amcup-2023-53256",
+    "rfs-amcup-2023-53259",
+    "rfs-amcup-2023-53261"
+  ],
+  "player_stats_completeness": "partial_protocol_coverage",
+  "player_stats_note": "Индивидуальные показатели рассчитаны только по матчам с полностью транскрибированными официальными протоколами. Остальные матчи сезона включены в календарный архив, но не учитываются в индивидуальной статистике до переноса составов и событий."
 }
