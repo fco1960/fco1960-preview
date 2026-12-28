@@ -710,7 +710,7 @@
           "stage": "1/8 финала",
           "opponent": "Камея-СГУС",
           "score": "4:2",
-          "protocol_status": "not_yet_identified",
+          "protocol_status": "official_post_match_protocol_linked",
           "reports": [
             {
               "type": "article",
@@ -728,9 +728,9 @@
               "url": "https://championat48.ru/2023/07/08/novomoskovsk-i-voronezhskaya-oblast-shagayut-dalshe-v-polnom-sostave-video/"
             }
           ],
-          "notes": "Матчевый отчёт Championat48: голы Даниила Коновалова (3', 16'), Никиты Красова (7', 21'), Мухтара Мухамада (17') и Дмитрия Меркулова (78'); предупреждения: Артем Лукша (11'), Сергей Полосин (13'), Евгений Рагулькин (35'), М. Ковалёв (57'), А. Корнилов (71'). Стадион СГУС, 300 зрителей. Стартовый состав, скамейка и замены пока не подтверждены.",
+          "notes": "Матчевый отчёт Championat48: голы Даниила Коновалова (3', 16'), Никиты Красова (7', 21'), Мухтара Мухамада (17') и Дмитрия Меркулова (78'); предупреждения: Артем Лукша (11'), Сергей Полосин (13'), Евгений Рагулькин (35'), М. Ковалёв (57'), А. Корнилов (71'). Стадион СГУС, 300 зрителей. Стартовый состав, скамейка и замены пока не подтверждены. Прямая ссылка на официальный послематчевый протокол найдена в публикации СФФ от 05.07.2023: https://uffc.ru/tournaments/games/175815/. Требуется полная транскрипция составов, скамейки и замен.",
           "id": "sff-center-cup-2023-2023-07-05",
-          "protocol_url": null,
+          "protocol_url": "https://uffc.ru/tournaments/games/175815/",
           "protocol_completeness": "partial_protocol_transcribed",
           "has_events": true,
           "has_lineup": false
@@ -878,7 +878,8 @@
           "venue_type": "home",
           "venue_note": "Совет СФФ «Центр» определил место проведения финала в Орле; матч состоялся на домашнем стадионе ФК «Орёл» — Центральном стадионе им. В.И. Ленина."
         }
-      ]
+      ],
+      "protocol_links": 1
     }
   ],
   "rfs_amateur_cup_relation": {
@@ -1131,7 +1132,7 @@
     "league_event_transcriptions": 24,
     "league_lineup_transcriptions": 20,
     "league_report_links": 21,
-    "sff_cup_protocol_links": 0,
+    "sff_cup_protocol_links": 1,
     "sff_cup_event_transcriptions": 5,
     "sff_cup_lineup_transcriptions": 0,
     "sff_cup_report_links": 18,
