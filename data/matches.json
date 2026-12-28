@@ -14686,7 +14686,7 @@
     "protocol_completeness": "partial_protocol_transcribed",
     "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/184414/",
-    "notes": "Исторический архив матчевых программ указывает авторов и минуты голов: Артем Лукша (14'), Евгений Рагулькин (34'). Посещаемость — 1 050 зрителей. Стартовый состав, запасные и замены ещё не транскрибированы.",
+    "notes": "Голы: Артём Лукша (14'), Евгений Рагулькин (34'); посещаемость — 1 050. По хронологии Sofascore подтверждены шесть замен «Орла»: Мерцалов вместо Копылова и Свиридов вместо Полосина (46'), Умрихин вместо Красова (61'), Ручкин вместо Борисова (62'), Мухамад вместо Лукши (78'), Николаев вместо Рагулькина (83'). Стартовый состав, скамейка и главный арбитр из первичного протокола пока не транскрибированы.",
     "reports": [
       {
         "type": "article",
@@ -14697,6 +14697,11 @@
         "type": "article",
         "label": "Исторический статистический архив сезона 2023",
         "url": "https://footballprogram.narod.ru/s2023.html"
+      },
+      {
+        "type": "article",
+        "label": "Хронология замен Sofascore (вторичный источник)",
+        "url": "https://www.sofascore.com/ru/football/match/urozhay-elan-fc-orel/DOvsvXLd"
       }
     ],
     "attendance": 1050,
@@ -14714,8 +14719,83 @@
         "player": "Евгений Рагулькин",
         "team": "orel",
         "score": "0:2"
+      },
+      {
+        "minute": "46",
+        "type": "substitution",
+        "player": "Евгений Мерцалов",
+        "player_out": "Дмитрий Копылов",
+        "team": "orel"
+      },
+      {
+        "minute": "46",
+        "type": "substitution",
+        "player": "Дмитрий Свиридов",
+        "player_out": "Сергей Полосин",
+        "team": "orel"
+      },
+      {
+        "minute": "61",
+        "type": "substitution",
+        "player": "Даниил Умрихин",
+        "player_out": "Никита Красов",
+        "team": "orel"
+      },
+      {
+        "minute": "62",
+        "type": "substitution",
+        "player": "Егор Ручкин",
+        "player_out": "Георгий Борисов",
+        "team": "orel"
+      },
+      {
+        "minute": "78",
+        "type": "substitution",
+        "player": "Мухтар Мухамад",
+        "player_out": "Артём Лукша",
+        "team": "orel"
+      },
+      {
+        "minute": "83",
+        "type": "substitution",
+        "player": "Максим Николаев",
+        "player_out": "Евгений Рагулькин",
+        "team": "orel"
       }
-    ]
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "Евгений Мерцалов",
+        "player_out": "Дмитрий Копылов"
+      },
+      {
+        "minute": "46",
+        "player_in": "Дмитрий Свиридов",
+        "player_out": "Сергей Полосин"
+      },
+      {
+        "minute": "61",
+        "player_in": "Даниил Умрихин",
+        "player_out": "Никита Красов"
+      },
+      {
+        "minute": "62",
+        "player_in": "Егор Ручкин",
+        "player_out": "Георгий Борисов"
+      },
+      {
+        "minute": "78",
+        "player_in": "Мухтар Мухамад",
+        "player_out": "Артём Лукша"
+      },
+      {
+        "minute": "83",
+        "player_in": "Максим Николаев",
+        "player_out": "Евгений Рагулькин"
+      }
+    ],
+    "substitution_source": "https://www.sofascore.com/ru/football/match/urozhay-elan-fc-orel/DOvsvXLd"
   },
   {
     "id": "sff-center-2023-r17",
@@ -16351,7 +16431,7 @@
     "competition_type": "cup",
     "protocol_completeness": "partial_protocol_transcribed",
     "local_detail_status": "partial_transcription",
-    "notes": "Ответный полуфинал завершился 2:0. Автор первого гола на 2-й минуте расходится в источниках: InfoOrel указывает Георгия Борисова, исторический архив footballprogram — Дмитрия Мироненко. В архиве сохранён вариант InfoOrel, но авторство требует сверки с видеозаписью или индивидуальным протоколом. Евгений Рагулькин реализовал пенальти на 61-й минуте. Индивидуальный протокол СФФ не извлечён.",
+    "notes": "Ответный полуфинал завершился 2:0. Автор гола на 2-й минуте уточнён по хронологии Sofascore: Дмитрий Мироненко (передача Георгия Борисова); это снимает расхождение с кратким отчётом InfoOrel. Евгений Рагулькин реализовал пенальти на 61-й минуте. Индивидуальный протокол СФФ, составы и замены не извлечены.",
     "kickoff_time": "18:30",
     "kickoff_timezone": "Europe/Moscow",
     "reports": [
@@ -16364,15 +16444,21 @@
         "type": "article",
         "label": "Исторический статистический архив footballprogram (вторичный источник)",
         "url": "https://footballprogram.narod.ru/s2023.html"
+      },
+      {
+        "type": "article",
+        "label": "Хронология и автор гола Sofascore (вторичный источник)",
+        "url": "https://www.sofascore.com/football/match/kristall-mezt-borisoglebsk-fc-orel/DOvsdEdd"
       }
     ],
     "events": [
       {
         "minute": "2",
         "type": "goal",
-        "player": "Георгий Борисов",
+        "player": "Дмитрий Мироненко",
         "team": "orel",
-        "score": "1:0"
+        "score": "1:0",
+        "assist": "Георгий Борисов"
       },
       {
         "minute": "61",

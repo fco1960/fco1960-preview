@@ -13,7 +13,7 @@
         "attendance": 23,
         "starting_xi": 20,
         "bench": 20,
-        "substitutions": 20,
+        "substitutions": 21,
         "referee": 22,
         "events": 24,
         "kickoff_time": 24,
@@ -43,7 +43,6 @@
         "substitutions": [
           "sff-center-2023-r02",
           "sff-center-2023-r09",
-          "sff-center-2023-r16",
           "sff-center-2023-r25"
         ],
         "referee": [
@@ -148,6 +147,8 @@
   "notes": [
     "This is a transparent coverage audit, not a claim that the season archive is complete.",
     "A missing official protocol link does not mean that no protocol exists; it means no verified direct link is currently stored.",
-    "Do not infer lineups, substitutions, attendance or referees where primary evidence is unavailable."
+    "Do not infer lineups, substitutions, attendance or referees where primary evidence is unavailable.",
+    "Для матча «Урожай» — «Орёл» 19.08.2023 добавлены шесть замен «Орла» по хронологии Sofascore; стартовый XI и скамейка остаются неподтверждёнными.",
+    "Автор первого гола ответного полуфинала Кубка СФФ 20.09.2023 уточнён по хронологии Sofascore: Дмитрий Мироненко, ассист Георгий Борисов; расхождение с кратким текстом InfoOrel зафиксировано."
   ]
 }
