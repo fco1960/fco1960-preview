@@ -11660,6 +11660,16 @@
       "https://storage.minsport.gov.ru/cms-uploads/cms/migration/2023/doc/18012023/Футбол%202023.pdf#page=103",
       "https://www.rfs.ru/subject/1/documents/preview?documentId=1304",
       "https://www.rfs.ru/match/53253"
+    ],
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "official_rfs_matchday_report",
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт РФС",
+        "url": "https://www.rfs.ru/news/219307"
+      }
     ]
   },
   {
@@ -11805,7 +11815,17 @@
     "club_head_coach": "Евгений Поляков",
     "match_coach": "Евгений Поляков",
     "protocol_coach": "Евгений Поляков",
-    "coach_role_source": "https://www.rfs.ru/match/53261"
+    "coach_role_source": "https://www.rfs.ru/match/53261",
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "official_rfs_matchday_report",
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт РФС",
+        "url": "https://www.rfs.ru/news/219329"
+      }
+    ]
   },
   {
     "id": "rfs-amcup-2023-53259",
@@ -11996,7 +12016,17 @@
     "club_head_coach": "Евгений Поляков",
     "match_coach": "Евгений Поляков",
     "protocol_coach": "Евгений Поляков",
-    "coach_role_source": "https://www.rfs.ru/match/53259"
+    "coach_role_source": "https://www.rfs.ru/match/53259",
+    "kickoff_time": "11:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "official_rfs_matchday_report",
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт РФС",
+        "url": "https://www.rfs.ru/news/219336"
+      }
+    ]
   },
   {
     "id": "rfs-amcup-2023-53256",
@@ -12155,7 +12185,17 @@
     "club_head_coach": "Евгений Поляков",
     "match_coach": "Евгений Поляков",
     "protocol_coach": "Евгений Поляков",
-    "coach_role_source": "https://www.rfs.ru/match/53256"
+    "coach_role_source": "https://www.rfs.ru/match/53256",
+    "kickoff_time": "11:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "official_rfs_matchday_report",
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт РФС",
+        "url": "https://www.rfs.ru/news/219356"
+      }
+    ]
   },
   {
     "id": "rfs-amcup-2023-53251",
@@ -12279,7 +12319,17 @@
     "club_head_coach": "Евгений Поляков",
     "match_coach": "Евгений Поляков",
     "protocol_coach": "Евгений Поляков",
-    "coach_role_source": "https://www.rfs.ru/match/53251"
+    "coach_role_source": "https://www.rfs.ru/match/53251",
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "official_rfs_matchday_report",
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт РФС",
+        "url": "https://www.rfs.ru/news/219375"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r01",
