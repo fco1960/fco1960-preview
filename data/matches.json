@@ -13288,6 +13288,13 @@
         "team": "orel",
         "score": "0:3"
       }
+    ],
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт InfoOrel",
+        "url": "https://www.infoorel.ru/news/fk-oryol-podnyalsya-na-vtoruyu-strochku-pervenstva-sff-centr-.html"
+      }
     ]
   },
   {
@@ -13771,6 +13778,13 @@
         "player": "Иван Щербаков",
         "team": "orel"
       }
+    ],
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт InfoOrel",
+        "url": "https://www.infoorel.ru/news/fk-oryol-poradoval-zemlyakov-v-den-goroda.html"
+      }
     ]
   },
   {
@@ -14115,6 +14129,13 @@
         "player": "Матвей Зимонин",
         "team": "opponent"
       }
+    ],
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт InfoOrel",
+        "url": "https://www.infoorel.ru/news/orlovskie-futbolisty-ne-sbavlyayut-hod-v-iii-divizione.html"
+      }
     ]
   },
   {
@@ -14392,6 +14413,13 @@
         "player": "Александр Малин",
         "team": "opponent"
       }
+    ],
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт InfoOrel",
+        "url": "https://www.infoorel.ru/news/fk-oryol-raspravilsya-s-akademiey-futbola.html"
+      }
     ]
   },
   {
@@ -14633,6 +14661,13 @@
         "player": "Мухтар Мухамад",
         "team": "orel",
         "score": "6:1"
+      }
+    ],
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт InfoOrel",
+        "url": "https://www.infoorel.ru/news/fk-oryol-razgromil-molodyozhnuyu-komandu-lipeckogo-metallurga-.html"
       }
     ]
   },
@@ -14913,6 +14948,13 @@
         "type": "yellow",
         "player": "Артем Лукша",
         "team": "orel"
+      }
+    ],
+    "reports": [
+      {
+        "type": "article",
+        "label": "Отчёт InfoOrel",
+        "url": "https://www.infoorel.ru/news/fk-orl-zavoeval-bronzovye-medali-pervenstva-sff-centr.html"
       }
     ]
   },
