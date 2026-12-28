@@ -13308,10 +13308,55 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": null,
-    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола."
+    "notes": "Отчёт «Орловской правды» от 21.06.2023: более 6 000 зрителей; голы «Атома» — Сергей Колпаков (13', 20', 90') и Максим Беляев (82'). Евгений Рагулькин сравнял счёт до перерыва, точная минута в статье не указана. Прямая ссылка на протокол СФФ не найдена; стартовый состав и замены не перенесены.",
+    "events": [
+      {
+        "minute": "4",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "13",
+        "type": "goal",
+        "player": "Сергей Колпаков",
+        "team": "opponent",
+        "score": "1:1"
+      },
+      {
+        "minute": "20",
+        "type": "goal",
+        "player": "Сергей Колпаков",
+        "team": "opponent",
+        "score": "1:2"
+      },
+      {
+        "minute": "82",
+        "type": "goal",
+        "player": "Максим Беляев",
+        "team": "opponent",
+        "score": "2:3"
+      },
+      {
+        "minute": "90",
+        "type": "goal",
+        "player": "Сергей Колпаков",
+        "team": "opponent",
+        "score": "2:4"
+      }
+    ],
+    "reports": [
+      {
+        "type": "article",
+        "label": "Репортаж «Орловской правды»",
+        "url": "https://regionorel.ru/upload/iblock/db8/26glxik3a4c226v5jck5msn928sark1x.pdf#page=9"
+      }
+    ],
+    "attendance": 6000
   },
   {
     "id": "sff-center-2023-r10",
