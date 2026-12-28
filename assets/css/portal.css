@@ -1882,7 +1882,7 @@
  transform:translateY(-50%)!important;z-index:5!important;
  display:block!important;width:auto!important;height:auto!important;min-width:0!important;margin:0!important;padding:0!important;
  border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
- color:#172d20!important;font:900 15px/1 'Russo One',sans-serif!important;font-style:normal!important;
+ color:#176b3a!important;font:900 15px/1 'Russo One',sans-serif!important;font-style:normal!important;
 }
 
 .match-page .squad-card-v2 .captain-mark{
@@ -1930,4 +1930,25 @@
  .match-page .squad-card-v2 .shield-top strong{font-size:8px!important}
  .match-page .squad-card-v2>img,.match-page .squad-card-v2 .bench-photo{height:78px!important;bottom:17px!important}
  .match-page .squad-card-v2 .shirt-number,.match-page .squad-card-v2 .captain-mark{font-size:12px!important;top:50%!important;bottom:auto!important}
+}
+
+
+/* Player profile header: align the shirt number to the complete name + academy marks block. */
+#player-root .player-profile-hero{align-items:center!important}
+#player-root .player-profile-name .player-name-line{align-items:stretch!important;min-height:74px!important}
+#player-root .player-name-stack{display:flex!important;flex-direction:column!important;justify-content:center!important;gap:1px!important;min-height:74px!important}
+#player-root .player-profile-name .player-badges{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:space-between!important;gap:5px!important;flex:0 0 48px!important;min-height:74px!important}
+#player-root .player-profile-hero>.player-number{align-self:stretch!important;height:auto!important;min-height:74px!important;display:flex!important;align-items:center!important;justify-content:center!important;color:#0b6a37!important}
+#player-root .player-profile-name .profile-mf{height:30px!important;min-height:30px!important;min-width:34px!important;padding:0 5px!important;flex:0 0 30px!important}
+#player-root .player-profile-name .profile-academy-logo{height:39px!important;min-height:39px!important;width:48px!important;flex:0 0 39px!important}
+#player-root .player-profile-name .profile-academy-logo img{width:38px!important;height:38px!important;object-fit:contain!important}
+#player-root .player-profile-name .profile-academy-logo{font-size:12px!important;font-weight:900!important;color:#176b3a!important}
+@media(max-width:760px){
+ #player-root .player-profile-name .player-name-line{min-height:74px!important;align-items:stretch!important}
+ #player-root .player-name-stack{min-height:74px!important}
+ #player-root .player-profile-hero>.player-number{height:auto!important;min-height:74px!important;align-self:stretch!important}
+ #player-root .player-profile-name .player-badges{min-height:74px!important;flex-basis:36px!important}
+ #player-root .player-profile-name .profile-mf{height:28px!important;min-height:28px!important;flex-basis:28px!important;font-size:13px!important}
+ #player-root .player-profile-name .profile-academy-logo{height:39px!important;min-height:39px!important;flex-basis:39px!important;width:36px!important}
+ #player-root .player-profile-name .profile-academy-logo img{width:34px!important;height:34px!important}
 }
