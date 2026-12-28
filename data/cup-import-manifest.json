@@ -44,7 +44,8 @@
     "level": "pro",
     "url": "https://www.rfs.ru/cup/tournament/match/54225",
     "attendance": 4137,
-    "venue_type": "home"
+    "venue_type": "home",
+    "venue": "Центральный стадион им. В. И. Ленина, Орёл"
   },
   {
     "id": "rfs-cup-2024-54247",
@@ -66,7 +67,8 @@
     "level": "pro",
     "url": "https://www.rfs.ru/match/54247",
     "attendance": 7861,
-    "venue_type": "home"
+    "venue_type": "home",
+    "venue": "Центральный стадион им. В. И. Ленина, Орёл"
   },
   {
     "id": "rfs-cup-2025-55791",
@@ -88,7 +90,8 @@
     "level": "pro",
     "url": "https://www.rfs.ru/cup/tournament/match/55791",
     "attendance": 1750,
-    "venue_type": "away"
+    "venue_type": "away",
+    "venue": "Стадион «Знамя труда», Орехово-Зуево"
   },
   {
     "id": "2drots-2026-07-28",
