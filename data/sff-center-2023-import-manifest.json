@@ -481,10 +481,21 @@
       "kickoff_time": null,
       "protocol_url": null,
       "protocol_completeness": "metadata_only",
-      "reports": [],
+      "reports": [
+        {
+          "type": "article",
+          "label": "Отчёт InfoOrel о полуфинальной серии",
+          "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
+        },
+        {
+          "type": "article",
+          "label": "Репортаж «Орловской правды» о полуфинале",
+          "url": "https://regionorel.ru/upload/iblock/ff8/i7i1al25rnkwb72psc4gy4q9pg53ptmy.pdf#page=8"
+        }
+      ],
       "has_events": false,
       "has_lineup": false,
-      "notes": "Карточка матча импортирована по подтверждённому результату из материалов СФФ «Центр». Составы, запасные, замены и события требуют сверки с послематчевым протоколом."
+      "notes": "Результат 1:2 подтверждён официальным календарём; отчёт InfoOrel и репортаж «Орловской правды» описывают полуфинальную серию, включая первую победу «Кристалла-МЭЗ» 2:1. Индивидуальный протокол и составы пока не извлечены."
     },
     {
       "id": "sff-center-cup-2023-2023-09-20",
