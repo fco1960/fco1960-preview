@@ -15285,7 +15285,7 @@
     "competition_type": "cup",
     "protocol_completeness": "metadata_only",
     "local_detail_status": "awaiting_protocol_transcription",
-    "notes": "Подтверждённый отчёт СФФ по четвертьфиналу: «Орёл» — «Аэрозоль» 5:0. Публикация содержит ссылки на послематчевые протоколы и видеообзоры всех четырёх матчей, но прямой URL индивидуального протокола пока не извлечён.",
+    "notes": "Результат 5:0 подтверждён официальным отчётом СФФ. Минуты и авторы голов добавлены по карточке матча Sofascore; индивидуальный послематчевый протокол СФФ перечислен в официальной публикации, но его прямой URL пока не извлечён. Составы и замены из протокола не перенесены.",
     "kickoff_time": "19:30",
     "kickoff_timezone": "Europe/Moscow",
     "reports": [
@@ -15293,6 +15293,48 @@
         "type": "article",
         "label": "Отчёт СФФ «Центр»",
         "url": "https://uffc.ru/news/kristall-mez-probilsya-v-polufinal-kubka-sff-tsentr/"
+      },
+      {
+        "type": "article",
+        "label": "Хронология матча Sofascore (вторичный источник)",
+        "url": "https://www.sofascore.com/ru/football/match/aerozol-novomoskovsk-fc-orel/DOvsKBtd"
+      }
+    ],
+    "events": [
+      {
+        "minute": "10",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "45+2",
+        "type": "penalty_goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "75",
+        "type": "goal",
+        "player": "Артём Лукша",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "90",
+        "type": "goal",
+        "player": "Егор Ручкин",
+        "team": "orel",
+        "score": "4:0"
+      },
+      {
+        "minute": "90+6",
+        "type": "penalty_goal",
+        "player": "Даниил Умрихин",
+        "team": "orel",
+        "score": "5:0"
       }
     ]
   },
@@ -15317,7 +15359,7 @@
     "competition_type": "cup",
     "protocol_completeness": "metadata_only",
     "local_detail_status": "awaiting_protocol_transcription",
-    "notes": "Полуфинал Кубка СФФ «Центр» 2023, первый матч. Результат 1:2 подтверждён официальным календарём СФФ; публикация InfoOrel от 21.09.2023 и репортаж «Орловской правды» о полуфинальной серии подтверждают, что первый матч в Борисоглебске завершился победой «Кристалла-МЭЗ» 2:1. Составы, замены и события по минутам пока не транскрибированы из индивидуального протокола.",
+    "notes": "Первый полуфинал в Борисоглебске завершился победой «Кристалла-МЭЗ» 2:1. Авторы и минуты голов внесены по историческому статистическому архиву footballprogram.narod.ru; индивидуальный протокол СФФ не извлечён. Составы и замены не транскрибированы.",
     "reports": [
       {
         "type": "article",
@@ -15328,6 +15370,34 @@
         "type": "article",
         "label": "Репортаж «Орловской правды» о полуфинале",
         "url": "https://regionorel.ru/upload/iblock/ff8/i7i1al25rnkwb72psc4gy4q9pg53ptmy.pdf#page=8"
+      },
+      {
+        "type": "article",
+        "label": "Исторический статистический архив footballprogram (вторичный источник)",
+        "url": "https://footballprogram.narod.ru/s2023.html"
+      }
+    ],
+    "events": [
+      {
+        "minute": "36",
+        "type": "goal",
+        "player": "Александр Степанов",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "45+",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "68",
+        "type": "goal",
+        "player": "Алексей Просветов",
+        "team": "opponent",
+        "score": "2:1"
       }
     ]
   },
@@ -15352,7 +15422,7 @@
     "competition_type": "cup",
     "protocol_completeness": "partial_protocol_transcribed",
     "local_detail_status": "partial_transcription",
-    "notes": "Отчёт InfoOrel: ответный полуфинал завершился 2:0, голы Георгия Борисова (2') и Евгения Рагулькина с пенальти во втором тайме; точная минута пенальти в доступном отчёте не указана. По сумме двух матчей «Орёл» вышел в финал.",
+    "notes": "Ответный полуфинал завершился 2:0. Георгий Борисов забил на 2-й минуте по отчёту InfoOrel; в архиве footballprogram для этого же гола указан Дмитрий Мироненко — автор требует сверки с видеозаписью или протоколом. Евгений Рагулькин реализовал пенальти на 61-й минуте (footballprogram). Индивидуальный протокол СФФ не извлечён.",
     "kickoff_time": "18:30",
     "kickoff_timezone": "Europe/Moscow",
     "reports": [
@@ -15360,6 +15430,11 @@
         "type": "article",
         "label": "Отчёт InfoOrel",
         "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
+      },
+      {
+        "type": "article",
+        "label": "Исторический статистический архив footballprogram (вторичный источник)",
+        "url": "https://footballprogram.narod.ru/s2023.html"
       }
     ],
     "events": [
@@ -15371,7 +15446,7 @@
         "score": "1:0"
       },
       {
-        "minute": "2-й тайм",
+        "minute": "61",
         "type": "penalty_goal",
         "player": "Евгений Рагулькин",
         "team": "orel",
