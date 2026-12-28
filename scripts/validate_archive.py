@@ -57,7 +57,7 @@ sff_import_manifest = json.loads((ROOT / "data/sff-center-2023-import-manifest.j
 assert sff_research_totals == sff_import_manifest["totals"], "2023 research and import manifest totals are out of sync"
 assert sff_import_manifest["totals"].get("kickoff_times") == 34, "2023 kickoff times must be recorded for all 34 matches"
 assert sff_import_manifest["totals"].get("stadium_records") == 34 and all(m.get("stadium") for m in season_2023), "2023 stadium names must be recorded for all 34 matches"
-assert sff_import_manifest["totals"].get("league_referee_records") == 19, "League referee coverage count mismatch"
+assert sff_import_manifest["totals"].get("league_referee_records") == 20, "League referee coverage count mismatch"
 assert sff_import_manifest["totals"].get("sff_cup_referee_records") == 0, "SFF Cup referee coverage count mismatch"
 assert sff_import_manifest["totals"].get("amateur_final_stage_referee_records") == 5, "Referees must be recorded for all five official RFU final-stage protocols"
 assert sff_import_manifest["totals"].get("amateur_final_stage_protocol_coach_records") == 5, "Protocol coaches must be recorded for all five official RFU final-stage protocols"
