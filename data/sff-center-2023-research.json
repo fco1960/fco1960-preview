@@ -918,7 +918,7 @@
     "rfs_amateur_cup_2022": "Full official PDF opened and read: https://www.rfs.ru/subject/1/documents/preview?documentId=916. Key provisions: 5.1 (one competition, zonal + final stages; Center zone), 5.3 (MRO stage regulation title), 16.7 (officials/club leaders under disciplinary jurisdiction at zonal stage), 25.4 (officials and leaders disciplined under DR RFU at final stage), 25.5–25.6 (unserved player suspensions transfer to final stage except yellow accumulation). This is a historical precedent, not a substitute for the 2023 edition.",
     "disqualification_transfer_assessment": "Автоматическая одноматчевая дисквалификация после удаления официального лица следует из ст.16.3 ДР РФС и переносится с зонального на финальный этап по ст.27.5 Регламента Кубка РФС 2023. Пётр Немов указан в протоколе 03.11.2023, а Поляков вновь указан главным тренером уже в протоколе 05.11.2023. Это подтверждает наиболее вероятную последовательность: автоматический пропуск первой игры, затем возвращение; дополнительных 2–4 матчей, вероятнее всего, не было. Решение КДК/рапорт не найдены.",
     "sff_cup_capture": "Five SFF Cup 2023 fixtures/results confirmed. Event-level data now exists for all five: 05.07 (goals/cards from match report), 09.08 (five goals and minutes from Sofascore; official SFF report confirms 5:0), 30.08 (three goals/minutes from historical footballprogram archive), 20.09 (Borisov goal per InfoOrel, with conflicting player attribution in footballprogram; penalty at 61'), and 18.10 final (five goals and dismissals in 45+). These are partial event transcriptions, not full official protocol transcriptions. No direct individual SFF Cup protocol URL has yet been extracted; official SFF news pages expose links labelled 'Послематчевый протокол', but individual endpoints remain inaccessible through the current retrieval route.",
-    "historical_attendance_and_time": "Проверен исторический архив сезона 2023: https://footballprogram.narod.ru/s2023.html. В карточки добавлены вторичные сведения о посещаемости: 05.08 — 6 800; 09.08 (Кубок СФФ) — 5 100; 13.08 — 4 400; 19.08 — 1 050; 26.08 — 4 800. Посещаемость 08.07 — 550 взята из официального протокола СФФ. Для 17.06 источник сообщает «более 6 000» — сохранено числовое значение 6 000 как нижняя граница, но в интерфейсе показывается «более 6 000». Время начала Кубка СФФ: 05.07 — 18:30, 30.08 — 18:00 (исторический архив). Автор первого гола 20.09 остаётся спорным: InfoOrel — Георгий Борисов, footballprogram — Дмитрий Мироненко."
+    "historical_attendance_and_time": "Проверен исторический архив сезона 2023: https://footballprogram.narod.ru/s2023.html. В карточки добавлены вторичные сведения о посещаемости: 05.08 — 6 800; 09.08 (Кубок СФФ) — 5 100; 13.08 — 4 400; 19.08 — 1 050; 26.08 — 4 800. Посещаемость 08.07 — 550 взята из официального протокола СФФ. Для 17.06 источник сообщает «более 6 000» — сохранено числовое значение 6 000 как нижняя граница, но в интерфейсе показывается «более 6 000». Время начала Кубка СФФ: 05.07 — 18:30, 30.08 — 18:00 (исторический архив). Автор первого гола 20.09 остаётся спорным: InfoOrel — Георгий Борисов, footballprogram — Дмитрий Мироненко. В том же источнике проверены места проведения матчей Кубка СФФ 09.08, 30.08 и 20.09; эти три карточки дополнены стадионами."
   },
   "coach_role_research": {
     "findings": [
@@ -1104,6 +1104,7 @@
     "league_attendance_records": 8,
     "sff_cup_attendance_records": 3,
     "amateur_final_stage_attendance_records": 0,
-    "kickoff_times": 34
+    "kickoff_times": 34,
+    "stadium_records": 34
   }
 }
