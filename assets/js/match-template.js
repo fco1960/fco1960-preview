@@ -111,10 +111,10 @@ var initials=(first.charAt(0)+last.charAt(0)).toUpperCase();
 var acting=clubName&&clubName.toLocaleLowerCase("ru-RU").replace(/ё/g,"е")!==normalized;
 var content='<span class="shield-top"><b>'+escapeHtml(first)+'<strong>'+escapeHtml(last)+'</strong></b></span><i class="shirt-number">ГТ</i><span class="coach-photo">'+escapeHtml(initials)+'</span>';
 var card=profile?'<a class="bench-shield player-shield coach-shield-card" href="./staff-profile.html?id='+profile+'">'+content+'</a>':'<div class="bench-shield player-shield coach-shield-card">'+content+'</div>';
-var clubProfile=/поляков/.test(clubName.toLocaleLowerCase("ru-RU").replace(/ё/g,"е'))?"evgeny-polyakov":/немов/.test(clubName.toLocaleLowerCase("ru-RU").replace(/ё/g,"е'))?"petr-nemov":"";
+var clubProfile=/поляков/.test(clubName.toLocaleLowerCase("ru-RU").replace(/ё/g,"е"))?"evgeny-polyakov":/немов/.test(clubName.toLocaleLowerCase("ru-RU").replace(/ё/g,"е"))?"petr-nemov":"";
 var clubLabel=acting?'<p class="coach-role-note">Главный тренер клуба: '+(clubProfile?'<a href="./staff-profile.html?id='+clubProfile+'">'+escapeHtml(clubName)+'</a>':escapeHtml(clubName))+'</p>':"";
 var explanation=acting&&m.coach_role_note?'<p class="coach-role-note">'+escapeHtml(m.coach_role_note)+'</p>':"";
-var protocolNote=m.protocol_coach&&m.protocol_coach.toLocaleLowerCase("ru-RU").replace(/ё/g,"е')!==normalized?'<p class="coach-role-note">В протоколе указан: '+escapeHtml(m.protocol_coach)+'</p>':"";
+var protocolNote=m.protocol_coach&&m.protocol_coach.toLocaleLowerCase("ru-RU").replace(/ё/g,"е")!==normalized?'<p class="coach-role-note">В протоколе указан: '+escapeHtml(m.protocol_coach)+'</p>':"";
 return '<div class="bench-position coach-position"><h3>'+(acting?"ИСПОЛНЯЮЩИЙ ОБЯЗАННОСТИ":"ГЛАВНЫЙ ТРЕНЕР")+'</h3><div class="bench-card-grid">'+card+'</div>'+clubLabel+protocolNote+explanation+'</div>';
 }
 function lineup(m){
