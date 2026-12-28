@@ -64,6 +64,7 @@ assert sff_import_manifest["totals"].get("amateur_final_stage_protocol_coach_rec
 assert all(m.get("referee") and m.get("protocol_coach") for m in neutral_amateur_cup), "RFU Sochi protocol referee/coach metadata missing"
 assert sff_import_manifest["totals"].get("league_attendance_records") == 23, "2023 league attendance coverage count mismatch"
 assert sff_import_manifest["totals"].get("league_lineup_transcriptions") == 20, "2023 league lineup transcription coverage count mismatch"
+assert sff_import_manifest["totals"].get("league_substitution_transcriptions") == 21, "2023 league substitution transcription coverage count mismatch"
 assert sff_import_manifest["totals"].get("sff_cup_attendance_records") == 4, "2023 SFF Cup attendance coverage count mismatch"
 assert sff_import_manifest["totals"].get("amateur_final_stage_attendance_records") == 0, "2023 amateur final-stage attendance count mismatch"
 atom_attendance = next(m for m in season_2023 if m.get("id") == "sff-center-2023-r09")
