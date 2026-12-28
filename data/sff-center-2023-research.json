@@ -22,7 +22,10 @@
           "stadium": "Десна",
           "protocol_url": "https://uffc.ru/tournaments/games/154877/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 2,
@@ -36,7 +39,10 @@
           "stadium": "Олимп",
           "protocol_url": null,
           "protocol_status": "not_yet_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 3,
@@ -54,7 +60,10 @@
           "review_urls": [
             "https://newsorel.ru/fn_1324209.html",
             "https://regionorel.ru/news/fk-orel-so-scetom-32-obygral-urozaj-iz-elani/"
-          ]
+          ],
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 4,
@@ -68,7 +77,10 @@
           "stadium": "Динамо",
           "protocol_url": "https://uffc.ru/tournaments/games/154914/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 5,
@@ -82,7 +94,10 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": "https://uffc.ru/tournaments/games/154928/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 6,
@@ -96,7 +111,10 @@
           "stadium": "Труд",
           "protocol_url": "https://uffc.ru/tournaments/games/154933/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 8,
@@ -110,7 +128,10 @@
           "stadium": "Локомотив",
           "protocol_url": "https://uffc.ru/tournaments/games/154954/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 9,
@@ -124,7 +145,10 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": null,
           "protocol_status": "not_yet_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 10,
@@ -139,7 +163,10 @@
           "protocol_url": "https://uffc.ru/tournaments/games/154972/",
           "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
-          "protocol_notes": "Протокол: на 21-й минуте удалён начальник команды «Металлург-М» Ю.Г. Маркин за нецензурную брань в адрес первого ассистента; на 44-й минуте «Металлург-М» не реализовал пенальти."
+          "protocol_notes": "Протокол: на 21-й минуте удалён начальник команды «Металлург-М» Ю.Г. Маркин за нецензурную брань в адрес первого ассистента; на 44-й минуте «Металлург-М» не реализовал пенальти.",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 11,
@@ -153,7 +180,10 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": "https://uffc.ru/tournaments/games/154977/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 12,
@@ -167,7 +197,10 @@
           "stadium": "Труд",
           "protocol_url": "https://uffc.ru/tournaments/games/154989/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 13,
@@ -181,7 +214,10 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": "https://uffc.ru/tournaments/games/154992/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 14,
@@ -195,7 +231,10 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": "https://uffc.ru/tournaments/games/184403/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 15,
@@ -209,7 +248,10 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": "https://uffc.ru/tournaments/games/184412/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 16,
@@ -226,7 +268,10 @@
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
           "review_urls": [
             "https://vestiorel.ru/novosti/109463.html"
-          ]
+          ],
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 17,
@@ -241,7 +286,10 @@
           "protocol_url": "https://uffc.ru/tournaments/games/184421/",
           "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
-          "protocol_notes": "Протокол: на 57-й минуте игрок «Динамо-М» Илья Белоус не реализовал пенальти."
+          "protocol_notes": "Протокол: на 57-й минуте игрок «Динамо-М» Илья Белоус не реализовал пенальти.",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 18,
@@ -256,7 +304,10 @@
           "protocol_url": "https://uffc.ru/tournaments/games/184427/",
           "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
-          "protocol_notes": "Протокол: на 37-й минуте Евгений Рагулькин не реализовал пенальти."
+          "protocol_notes": "Протокол: на 37-й минуте Евгений Рагулькин не реализовал пенальти.",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 19,
@@ -271,7 +322,10 @@
           "protocol_url": "https://uffc.ru/tournaments/games/184432/",
           "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
-          "protocol_notes": "Протокол: игрок «Ельца» №14 не реализовал пенальти на 45+ минуте."
+          "protocol_notes": "Протокол: игрок «Ельца» №14 не реализовал пенальти на 45+ минуте.",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 21,
@@ -285,7 +339,10 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": "https://uffc.ru/tournaments/games/184444/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 22,
@@ -299,7 +356,10 @@
           "stadium": "Старт",
           "protocol_url": "https://uffc.ru/tournaments/games/184451/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 23,
@@ -313,7 +373,10 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": "https://uffc.ru/tournaments/games/184460/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 24,
@@ -328,7 +391,10 @@
           "protocol_url": "https://uffc.ru/tournaments/games/184464/",
           "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
-          "protocol_notes": "Протокол содержит медицинскую запись: Никита Красов получил травму правой ключицы на 47-й минуте; предварительный диагноз — перелом без смещения."
+          "protocol_notes": "Протокол содержит медицинскую запись: Никита Красов получил травму правой ключицы на 47-й минуте; предварительный диагноз — перелом без смещения.",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 25,
@@ -342,7 +408,10 @@
           "stadium": "Центральный им. В. И. Ленина",
           "protocol_url": null,
           "protocol_status": "not_yet_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         },
         {
           "round": 26,
@@ -356,7 +425,10 @@
           "stadium": "Локомотив",
           "protocol_url": "https://uffc.ru/tournaments/games/184477/",
           "protocol_status": "url_identified",
-          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+          "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_basis": "local_time_at_venue",
+          "kickoff_time_source": "official_sff_team_calendar"
         }
       ],
       "official_table_crosscheck": {
@@ -400,7 +472,10 @@
           "protocol_status": "needs_protocol_capture",
           "review_urls": [
             "https://www.uffc.ru/news/naznacheniya-sudey-i-inspektorov/"
-          ]
+          ],
+          "kickoff_time": "19:30",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_source": "https://vestiorel.ru/novosti/109024.html"
         },
         {
           "date": "2023-08-30",
@@ -420,7 +495,10 @@
           "protocol_status": "needs_protocol_capture",
           "review_urls": [
             "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
-          ]
+          ],
+          "kickoff_time": "18:30",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_source": "https://www.infoorel.ru/news/20-sentyabrya-futbolnyy-klub-oryol-poboretsya-za-vyhod-v-final-kubka-sff-centr.html"
         },
         {
           "date": "2023-10-18",
@@ -434,7 +512,9 @@
             "https://www.rfs.ru/news/219202",
             "https://www.youtube.com/watch?v=70GdeT43pjE"
           ],
-          "protocol_status": "official_post_match_protocol_linked"
+          "protocol_status": "official_post_match_protocol_linked",
+          "kickoff_timezone": "Europe/Moscow",
+          "kickoff_time_source": "https://www.uffc.ru/news/final-kubka-sff-tsentr/"
         }
       ]
     }
@@ -493,7 +573,7 @@
   },
   "source_audit": {
     "protocol_capture": "24 official league fixtures identified; 21 direct protocol URLs identified, with match events and several non-score protocol notes now extracted from indexed official protocol text. Three protocol URLs (rounds 2, 9 and 25) still need resolution. Full lineup/bench/substitution transcription remains in progress.",
-    "kickoff_times": "Official SFF team schedule provides match date, local kickoff time, and venue; values above copied from that schedule. Must cross-check against each protocol where available.",
+    "kickoff_times": "24 league match kickoff times copied from official SFF team calendar, in Europe/Moscow venue-local time. Sofascore shows 13:00 for the 19.08 match while SFF gives 16:00; this is consistent with a UTC display offset, not a confirmed rescheduling discrepancy. Day of week should be computed from local date, not stored.",
     "weekday": "Derive from ISO date, do not store manually.",
     "review_media": "Confirmed match-specific post-match articles/videos found for 06.05.2023 vs Урожай, 19.08.2023 vs Урожай, 05.07.2023 Cup 1/8 final, 20.09.2023 Cup semifinal return leg, and 18.10.2023 Cup final. Exact direct review link for the 09.08.2023 Cup quarterfinal is still unresolved; do not use a guessed URL.",
     "fixture_crosscheck": "24 official matches; 19 wins, 0 draws, 5 losses, 96:26 goal difference, 57 points. Match count and W/D/L/points cross-checked against official SFF standings; score totals recomputed from the 24 fixture results. Third place."
