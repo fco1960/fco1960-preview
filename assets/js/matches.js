@@ -24,9 +24,36 @@
     return '<div class="match-card-quick">'+events.map(function(e){var red=e.type==="red";return '<span class="'+(red?"quick-red":"")+'"><time>'+safe(e.minute)+'′</time>'+(red?'<img class="event-icon" src="./assets/icons1/yellow-red-card.svg" alt="">':'<img class="event-icon" src="./assets/icons1/goal.png" alt="">')+' '+safe(names[e.player]||e.player)+(red?" · удаление":" · гол")+'</span>';}).join("")+'</div>';
   }
   fetch("./data/matches.json").then(function(r){if(!r.ok)throw Error("matches.json");return r.json();}).then(function(data){
-    var sorted=data.slice().sort(function(a,b){return b.date.localeCompare(a.date);});
+    var sorted=data.slice().sort(function(a,b){var d=b.date.localeCompare(a.date);if(d)return d;return String(b.kickoff_time||"").localeCompare(String(a.kickoff_time||""));});
     var root=document.querySelector("[data-match-list]");
-    if(root)root.innerHTML=sorted.map(function(m,i){return card(m,data,i===0);}).join("");
+    if(root){
+      var weekdayFilter=document.querySelector("[data-match-weekday]"),timeFilter=document.querySelector("[data-match-time]"),resetFilter=document.querySelector("[data-match-reset]"),countLabel=document.querySelector("[data-match-count]");
+      function filteredRows(){
+        var day=weekdayFilter?weekdayFilter.value:"all",time=timeFilter?timeFilter.value:"all";
+        return sorted.filter(function(m){
+          var n=new Date(m.date+"T12:00:00").getDay();
+          if(day==="weekdays"&&(n===0||n===6))return false;
+          if(day==="weekend"&&n!==0&&n!==6)return false;
+          if(day!=="all"&&day!=="weekdays"&&day!=="weekend"&&String(n)!==day)return false;
+          var has=!!m.kickoff_time,mins=has?Number(m.kickoff_time.split(":")[0])*60+Number(m.kickoff_time.split(":")[1]||0):null;
+          if(time==="unknown"&&has)return false;
+          if(time!=="all"&&time!=="unknown"&&!has)return false;
+          if(time==="morning"&&mins>=720)return false;
+          if(time==="day"&&(mins<720||mins>=1080))return false;
+          if(time==="evening"&&mins<1080)return false;
+          return true;
+        });
+      }
+      function renderList(){
+        var rows=filteredRows();
+        root.innerHTML=rows.map(function(m,i){return card(m,data,i===0);}).join("")||'<p class="data-empty">По выбранным условиям матчей не найдено.</p>';
+        if(countLabel)countLabel.textContent="Показано "+rows.length+" из "+sorted.length;
+      }
+      if(weekdayFilter)weekdayFilter.addEventListener("change",renderList);
+      if(timeFilter)timeFilter.addEventListener("change",renderList);
+      if(resetFilter)resetFilter.addEventListener("click",function(){if(weekdayFilter)weekdayFilter.value="all";if(timeFilter)timeFilter.value="all";renderList();});
+      renderList();
+    }
     var seasonRoot=document.querySelector("[data-season-matches]");
     if(seasonRoot){var year=seasonRoot.getAttribute("data-season")||"2026",rows=sorted.filter(function(m){return String(m.season)===year&&m.status==="played";}),league=rows.filter(function(m){return m.competition_type!=="cup";}),cups=rows.filter(function(m){return m.competition_type==="cup";});function record(items){var w=0,d=0,l=0,gf=0,ga=0;items.forEach(function(m){gf+=Number(m.gf||0);ga+=Number(m.ga||0);if(m.gf>m.ga)w++;else if(m.gf===m.ga)d++;else l++;});return {played:items.length,w:w,d:d,l:l,gf:gf,ga:ga};}function chips(r){return [[r.played,"Матчей"],[r.w,"Побед"],[r.d,"Ничьих"],[r.l,"Поражений"],[r.gf,"Забито"],[r.ga,"Пропущено"]].map(function(x){return '<div class="stat-chip"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>';}).join("");}var total=record(rows),sum=seasonRoot.querySelector("[data-season-summary]");if(sum)sum.innerHTML='<h2>Общий итог сезона</h2><div class="stats-strip">'+chips(total)+'</div>';var leagueRoot=seasonRoot.querySelector('[data-season-competition="championship"]'),cupRoot=seasonRoot.querySelector('[data-season-competition="cup"]');if(leagueRoot)leagueRoot.innerHTML=league.map(function(m){return card(m,data,false);}).join("")||"<p>Матчи чемпионата пока не внесены.</p>";if(cupRoot)cupRoot.innerHTML=cups.map(function(m){return card(m,data,false);}).join("")||"<p>Кубковые матчи сезона пока не внесены.</p>";var count=document.getElementById("season-match-count");if(count)count.textContent="В сезоне: "+total.played+" матчей · чемпионат: "+league.length+" · кубки: "+cups.length+". Победы — "+total.w+", ничьи — "+total.d+", поражения — "+total.l+", мячи — "+total.gf+":"+total.ga+".";}
     var last=document.querySelector("[data-last-match]");
