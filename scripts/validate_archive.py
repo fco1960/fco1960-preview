@@ -16,19 +16,23 @@ assert len([m for m in cups if m.get("competition_season") == "2023"]) == 10
 assert len([m for m in cups if m.get("tournament") == "Кубок среди любительских команд 2023"]) == 5
 assert len([m for m in cups if m.get("tournament") == "Кубок СФФ «Центр» 2023"]) == 5
 for match in cups:
-    for key in ("date", "opponent", "gf", "ga", "source", "protocol_url", "detail", "stage"):
+    for key in ("date", "opponent", "gf", "ga", "source", "detail", "stage"):
         assert match.get(key) not in (None, ""), f"{match.get('id')} missing {key}"
     assert match.get("status") == "played"
     if match.get("tournament") != "Кубок СФФ «Центр» 2023":
         assert match.get("protocol_url", "").startswith("https://www.rfs.ru/")
+    else:
+        assert match.get("protocol_completeness") == "metadata_only"
+        assert match.get("local_detail_status") == "awaiting_protocol_transcription"
 audit = json.loads((ROOT / "data/cup-protocol-audit.json").read_text(encoding="utf-8"))
 audit_ids = {x["id"] for x in audit["matches"]}
-assert audit_ids == {m["id"] for m in cups}, "Protocol audit does not cover all cup matches"
+rfs_cups = [m for m in cups if m.get("tournament") != "Кубок СФФ «Центр» 2023"]
+assert audit_ids == {m["id"] for m in rfs_cups}, "RFU protocol audit does not cover all RFU cup matches"
 for item in audit["matches"]:
     assert item["official_protocol_available"]
     assert all(item["official_fields_available"].values()), f"Missing official protocol fields: {item['id']}"
     assert item["local_status"] in ("full_local_lineup_and_event_data", "transcribed_from_official_protocol", "official_protocol_link_only")
-for match in cups:
+for match in rfs_cups:
     if match["id"] != "2drots-2026-07-28":
         assert len(match.get("lineup", [])) == 11, f"{match['id']} missing starting XI"
         assert match.get("bench") is not None, f"{match['id']} missing bench"
