@@ -57,13 +57,21 @@
           "protocol_url": "https://uffc.ru/tournaments/games/154910/",
           "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
-          "review_urls": [
-            "https://newsorel.ru/fn_1324209.html",
-            "https://regionorel.ru/news/fk-orel-so-scetom-32-obygral-urozaj-iz-elani/"
-          ],
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://newsorel.ru/fn_1324209.html"
+            },
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://regionorel.ru/news/fk-orel-so-scetom-32-obygral-urozaj-iz-elani/"
+            }
+          ]
         },
         {
           "round": 4,
@@ -266,12 +274,16 @@
           "protocol_url": "https://uffc.ru/tournaments/games/184414/",
           "protocol_status": "url_identified",
           "fixture_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
-          "review_urls": [
-            "https://vestiorel.ru/novosti/109463.html"
-          ],
           "kickoff_timezone": "Europe/Moscow",
           "kickoff_time_basis": "local_time_at_venue",
-          "kickoff_time_source": "official_sff_team_calendar"
+          "kickoff_time_source": "official_sff_team_calendar",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://vestiorel.ru/novosti/109463.html"
+            }
+          ]
         },
         {
           "round": 17,
@@ -460,8 +472,12 @@
           "opponent": "Камея-СГУС",
           "score": "4:2",
           "protocol_status": "needs_protocol_capture",
-          "review_urls": [
-            "https://www.infoorel.ru/news/fk-oryol-vyshel-v-chetvertfinal-kubka-sff-centr.html"
+          "reports": [
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-chetvertfinal-kubka-sff-centr.html"
+            }
           ]
         },
         {
@@ -470,12 +486,16 @@
           "opponent": "Аэрозоль",
           "score": "5:0",
           "protocol_status": "needs_protocol_capture",
-          "review_urls": [
-            "https://www.uffc.ru/news/naznacheniya-sudey-i-inspektorov/"
-          ],
           "kickoff_time": "19:30",
           "kickoff_timezone": "Europe/Moscow",
-          "kickoff_time_source": "https://vestiorel.ru/novosti/109024.html"
+          "kickoff_time_source": "https://vestiorel.ru/novosti/109024.html",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://www.uffc.ru/news/naznacheniya-sudey-i-inspektorov/"
+            }
+          ]
         },
         {
           "date": "2023-08-30",
@@ -483,8 +503,12 @@
           "opponent": "Кристалл-МЭЗ",
           "score": "1:2",
           "protocol_status": "needs_protocol_capture",
-          "review_urls": [
-            "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
+          "reports": [
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
+            }
           ]
         },
         {
@@ -493,12 +517,16 @@
           "opponent": "Кристалл-МЭЗ",
           "score": "2:0",
           "protocol_status": "needs_protocol_capture",
-          "review_urls": [
-            "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
-          ],
           "kickoff_time": "18:30",
           "kickoff_timezone": "Europe/Moscow",
-          "kickoff_time_source": "https://www.infoorel.ru/news/20-sentyabrya-futbolnyy-klub-oryol-poboretsya-za-vyhod-v-final-kubka-sff-centr.html"
+          "kickoff_time_source": "https://www.infoorel.ru/news/20-sentyabrya-futbolnyy-klub-oryol-poboretsya-za-vyhod-v-final-kubka-sff-centr.html",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://www.infoorel.ru/news/fk-oryol-vyshel-v-final-kubka-sff-centr.html"
+            }
+          ]
         },
         {
           "date": "2023-10-18",
@@ -507,14 +535,26 @@
           "score": "4:1",
           "kickoff_time": "18:30",
           "protocol_url": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
-          "review_urls": [
-            "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
-            "https://www.rfs.ru/news/219202",
-            "https://www.youtube.com/watch?v=70GdeT43pjE"
-          ],
           "protocol_status": "official_post_match_protocol_linked",
           "kickoff_timezone": "Europe/Moscow",
-          "kickoff_time_source": "https://www.uffc.ru/news/final-kubka-sff-tsentr/"
+          "kickoff_time_source": "https://www.uffc.ru/news/final-kubka-sff-tsentr/",
+          "reports": [
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/"
+            },
+            {
+              "type": "article",
+              "label": "Обзор",
+              "url": "https://www.rfs.ru/news/219202"
+            },
+            {
+              "type": "video",
+              "label": "Видеосюжет",
+              "url": "https://www.youtube.com/watch?v=70GdeT43pjE"
+            }
+          ]
         }
       ]
     }
