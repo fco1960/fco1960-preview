@@ -467,7 +467,7 @@
     ]
   },
   "source_audit": {
-    "protocol_capture": "24 official league fixtures identified. 20 direct protocol URLs identified; four match URLs still require resolution. All individual protocols must be captured and transcribed before archive import.",
+    "protocol_capture": "24 official league fixtures identified. 21 direct protocol URLs identified; three match URLs (rounds 2, 9 and 25) still require resolution. The identified pages and all remaining source data must be captured and fully transcribed before archive import.",
     "kickoff_times": "Official SFF team schedule provides match date, local kickoff time, and venue; values above copied from that schedule. Must cross-check against each protocol where available.",
     "weekday": "Derive from ISO date, do not store manually.",
     "review_media": "SFF articles provide embedded or linked video for selected Cup fixtures; match-by-match coverage still pending.",
