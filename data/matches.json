@@ -12355,10 +12355,79 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Десна",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154877/",
-    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола."
+    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола.",
+    "events": [
+      {
+        "minute": "8",
+        "type": "goal",
+        "player": "Сергей Малахов",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "11",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "23",
+        "type": "yellow",
+        "player": "Даниил Умрихин",
+        "team": "orel"
+      },
+      {
+        "minute": "34",
+        "type": "goal",
+        "player": "Даниил Умрихин",
+        "team": "orel",
+        "score": "1:2"
+      },
+      {
+        "minute": "50",
+        "type": "goal",
+        "player": "Александр Хлистунов",
+        "team": "opponent",
+        "score": "2:2"
+      },
+      {
+        "minute": "53",
+        "type": "penalty_goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "2:3"
+      },
+      {
+        "minute": "59",
+        "type": "goal",
+        "player": "Егор Ручкин",
+        "team": "orel",
+        "score": "2:4"
+      },
+      {
+        "minute": "64",
+        "type": "yellow",
+        "player": "Артем Лукша",
+        "team": "orel"
+      },
+      {
+        "minute": "73",
+        "type": "penalty_goal",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "score": "2:5"
+      },
+      {
+        "minute": "82",
+        "type": "yellow",
+        "player": "Артур Ефременко",
+        "team": "opponent"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r02",
@@ -12589,10 +12658,74 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Динамо",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154914/",
-    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола."
+    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола.",
+    "events": [
+      {
+        "minute": "17",
+        "type": "yellow",
+        "player": "Никита Черняков",
+        "team": "opponent"
+      },
+      {
+        "minute": "32",
+        "type": "yellow",
+        "player": "Константин Шмаков",
+        "team": "orel"
+      },
+      {
+        "minute": "34",
+        "type": "yellow",
+        "player": "Антон Даниленко",
+        "team": "opponent"
+      },
+      {
+        "minute": "53",
+        "type": "goal",
+        "player": "Евгений Мерцалов",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "57",
+        "type": "yellow",
+        "player": "Андрей Ефимчук",
+        "team": "opponent"
+      },
+      {
+        "minute": "65",
+        "type": "yellow",
+        "player": "Вадим Гербик",
+        "team": "opponent"
+      },
+      {
+        "minute": "72",
+        "type": "yellow",
+        "player": "Артем Лукша",
+        "team": "orel"
+      },
+      {
+        "minute": "82",
+        "type": "yellow",
+        "player": "Дмитрий Меркулов",
+        "team": "orel"
+      },
+      {
+        "minute": "88",
+        "type": "goal",
+        "player": "Мухтар Мухамад",
+        "team": "orel",
+        "score": "0:2"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Матвей Зимонин",
+        "team": "opponent"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r05",
@@ -12618,10 +12751,38 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154928/",
-    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола."
+    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола.",
+    "events": [
+      {
+        "minute": "14",
+        "type": "yellow",
+        "player": "Дмитрий Копылов",
+        "team": "orel"
+      },
+      {
+        "minute": "21",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "45",
+        "type": "goal",
+        "player": "Георгий Борисов",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Роман Друшляков",
+        "team": "orel"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r06",
@@ -12647,10 +12808,145 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Труд",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154933/",
-    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола."
+    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола.",
+    "events": [
+      {
+        "minute": "15",
+        "type": "yellow",
+        "player": "Александр_А. Ролдугин",
+        "team": "opponent"
+      },
+      {
+        "minute": "15",
+        "type": "yellow",
+        "player": "Егор Ручкин",
+        "team": "orel"
+      },
+      {
+        "minute": "22",
+        "type": "goal",
+        "player": "Александр Молодцов",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "36",
+        "type": "goal",
+        "player": "Иван Щербаков",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "36",
+        "type": "goal",
+        "player": "Егор Ручкин",
+        "team": "orel",
+        "score": "1:2"
+      },
+      {
+        "minute": "40",
+        "type": "goal",
+        "player": "Егор Ручкин",
+        "team": "orel",
+        "score": "1:3"
+      },
+      {
+        "minute": "43",
+        "type": "yellow",
+        "player": "Дмитрий Копылов",
+        "team": "orel"
+      },
+      {
+        "minute": "62",
+        "type": "yellow",
+        "player": "Александр Кутьин",
+        "team": "opponent"
+      },
+      {
+        "minute": "68",
+        "type": "goal",
+        "player": "Георгий Борисов",
+        "team": "orel",
+        "score": "1:4"
+      },
+      {
+        "minute": "78",
+        "type": "yellow",
+        "player": "Дмитрий Меркулов",
+        "team": "orel"
+      },
+      {
+        "minute": "81",
+        "type": "own_goal",
+        "player": "Иван Щербаков",
+        "team": "orel",
+        "score": "2:4"
+      }
+    ],
+    "lineup": [
+      "Никита_И. Котов",
+      "Евгений Симаков",
+      "Константин Шмаков",
+      "Дмитрий Копылов",
+      "Евгений Мерцалов",
+      "Егор Ручкин",
+      "Иван Щербаков",
+      "Даниил Умрихин",
+      "Георгий Борисов",
+      "Артем Лукша",
+      "Евгений Рагулькин"
+    ],
+    "bench": [
+      "Никита_Е. Котов",
+      "Никита Красов",
+      "Сергей Полосин",
+      "Максим Николаев",
+      "Тимофей Климов",
+      "Илья Успенский",
+      "Роман Друшляков",
+      "Мухтар Мухамад",
+      "Дмитрий Меркулов"
+    ],
+    "subs": [
+      {
+        "minute": "90+",
+        "player_in": "Илья Успенский",
+        "player_out": "Евгений Симаков"
+      },
+      {
+        "minute": "79",
+        "player_in": "Сергей Полосин",
+        "player_out": "Константин Шмаков"
+      },
+      {
+        "minute": "65",
+        "player_in": "Дмитрий Меркулов",
+        "player_out": "Дмитрий Копылов"
+      },
+      {
+        "minute": "88",
+        "player_in": "Роман Друшляков",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "81",
+        "player_in": "Мухтар Мухамад",
+        "player_out": "Даниил Умрихин"
+      },
+      {
+        "minute": "78",
+        "player_in": "Никита Красов",
+        "player_out": "Георгий Борисов"
+      },
+      {
+        "minute": "75",
+        "player_in": "Максим Николаев",
+        "player_out": "Евгений Рагулькин"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r08",
@@ -12676,10 +12972,102 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Локомотив",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154954/",
-    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола."
+    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола.",
+    "events": [
+      {
+        "minute": "15",
+        "type": "yellow",
+        "player": "Данила Иванов",
+        "team": "opponent"
+      },
+      {
+        "minute": "16",
+        "type": "yellow",
+        "player": "Артем Лукша",
+        "team": "orel"
+      },
+      {
+        "minute": "34",
+        "type": "goal",
+        "player": "Георгий Борисов",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "45",
+        "type": "goal",
+        "player": "Георгий Борисов",
+        "team": "orel",
+        "score": "0:2"
+      },
+      {
+        "minute": "53",
+        "type": "own_goal",
+        "player": "Вячеслав Пузиков",
+        "team": "opponent",
+        "score": "0:3"
+      },
+      {
+        "minute": "57",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "0:4"
+      },
+      {
+        "minute": "64",
+        "type": "yellow",
+        "player": "Дмитрий Кольтюков",
+        "team": "opponent"
+      },
+      {
+        "minute": "64",
+        "type": "yellow",
+        "player": "Даниил Умрихин",
+        "team": "orel"
+      },
+      {
+        "minute": "68",
+        "type": "yellow",
+        "player": "Евгений Рагулькин",
+        "team": "orel"
+      },
+      {
+        "minute": "76",
+        "type": "goal",
+        "player": "Максим Николаев",
+        "team": "orel",
+        "score": "0:5"
+      },
+      {
+        "minute": "83",
+        "type": "yellow",
+        "player": "Иван Ставцев",
+        "team": "orel"
+      },
+      {
+        "minute": "86",
+        "type": "goal",
+        "player": "Никита Красов",
+        "team": "orel",
+        "score": "0:6"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Даниил Подковырин",
+        "team": "opponent"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Мухтар Мухамад",
+        "team": "orel"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r09",
@@ -12734,10 +13122,39 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Сокол",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154972/",
-    "notes": "Протокол: на 21-й минуте удалён начальник команды «Металлург-М» Ю.Г. Маркин за нецензурную брань в адрес первого ассистента; на 44-й минуте «Металлург-М» не реализовал пенальти."
+    "notes": "Протокол: на 21-й минуте удалён начальник команды «Металлург-М» Ю.Г. Маркин за нецензурную брань в адрес первого ассистента; на 44-й минуте «Металлург-М» не реализовал пенальти. На 44-й минуте игрок «Металлурга-М» С. Горбатенко не реализовал пенальти.",
+    "events": [
+      {
+        "minute": "19",
+        "type": "goal",
+        "player": "Дмитрий Копылов",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "21",
+        "type": "red",
+        "player": "Ю.Г. Маркин (начальник команды)",
+        "team": "opponent"
+      },
+      {
+        "minute": "60",
+        "type": "goal",
+        "player": "Данил Кузьмин",
+        "team": "orel",
+        "score": "0:2"
+      },
+      {
+        "minute": "71",
+        "type": "goal",
+        "player": "Никита Красов",
+        "team": "orel",
+        "score": "0:3"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r11",
@@ -12763,10 +13180,65 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154977/",
-    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола."
+    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола.",
+    "events": [
+      {
+        "minute": "4",
+        "type": "goal",
+        "player": "Дмитрий Копылов",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "28",
+        "type": "goal",
+        "player": "Никита Красов",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "31",
+        "type": "yellow",
+        "player": "Иван Щербаков",
+        "team": "orel"
+      },
+      {
+        "minute": "40",
+        "type": "yellow",
+        "player": "Егор Ручкин",
+        "team": "orel"
+      },
+      {
+        "minute": "41",
+        "type": "goal",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "41",
+        "type": "yellow",
+        "player": "Константин Колесников",
+        "team": "opponent"
+      },
+      {
+        "minute": "43",
+        "type": "goal",
+        "player": "Иван Щербаков",
+        "team": "orel",
+        "score": "4:0"
+      },
+      {
+        "minute": "53",
+        "type": "goal",
+        "player": "Никита Красов",
+        "team": "orel",
+        "score": "5:0"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r12",
@@ -12792,10 +13264,69 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Труд",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154989/",
-    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола."
+    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола.",
+    "events": [
+      {
+        "minute": "18",
+        "type": "goal",
+        "player": "Мухтар Мухамад",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "36",
+        "type": "yellow",
+        "player": "Сергей Баркалов",
+        "team": "opponent"
+      },
+      {
+        "minute": "41",
+        "type": "penalty_goal",
+        "player": "Денис Лутай",
+        "team": "opponent",
+        "score": "1:1"
+      },
+      {
+        "minute": "41",
+        "type": "yellow",
+        "player": "Артем Лукша",
+        "team": "orel"
+      },
+      {
+        "minute": "54",
+        "type": "yellow",
+        "player": "Алексей Войченко",
+        "team": "opponent"
+      },
+      {
+        "minute": "68",
+        "type": "yellow",
+        "player": "Максим Анпилов",
+        "team": "opponent"
+      },
+      {
+        "minute": "84",
+        "type": "yellow",
+        "player": "Георгий Борисов",
+        "team": "orel"
+      },
+      {
+        "minute": "90+",
+        "type": "goal",
+        "player": "Василий Шаталов",
+        "team": "opponent",
+        "score": "2:1"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Андрей Гриманов",
+        "team": "opponent"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r13",
@@ -12821,10 +13352,63 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/154992/",
-    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола."
+    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола.",
+    "events": [
+      {
+        "minute": "5",
+        "type": "yellow",
+        "player": "Сергей Васильев",
+        "team": "opponent"
+      },
+      {
+        "minute": "29",
+        "type": "goal",
+        "player": "Леонид Фурцев",
+        "team": "opponent",
+        "score": "0:1"
+      },
+      {
+        "minute": "45",
+        "type": "yellow",
+        "player": "Кирилл Колесников",
+        "team": "opponent"
+      },
+      {
+        "minute": "54",
+        "type": "yellow",
+        "player": "Константин Шмаков",
+        "team": "orel"
+      },
+      {
+        "minute": "62",
+        "type": "yellow",
+        "player": "Евгений Рагулькин",
+        "team": "orel"
+      },
+      {
+        "minute": "68",
+        "type": "yellow",
+        "player": "Артем Лукша",
+        "team": "orel"
+      },
+      {
+        "minute": "89",
+        "type": "goal",
+        "player": "Дмитрий_Э. Котов",
+        "team": "opponent",
+        "score": "0:2"
+      },
+      {
+        "minute": "90+",
+        "type": "goal",
+        "player": "Дмитрий_Э. Котов",
+        "team": "opponent",
+        "score": "0:3"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r14",
@@ -13374,10 +13958,68 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Анненки",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/184427/",
-    "notes": "Протокол: на 37-й минуте Евгений Рагулькин не реализовал пенальти."
+    "notes": "Протокол: на 37-й минуте Евгений Рагулькин не реализовал пенальти. На 37-й минуте Евгений Рагулькин не реализовал пенальти (отбил вратарь).",
+    "events": [
+      {
+        "minute": "13",
+        "type": "goal",
+        "player": "Евгений Мерцалов",
+        "team": "orel",
+        "score": "0:1"
+      },
+      {
+        "minute": "22",
+        "type": "goal",
+        "player": "Иван Щербаков",
+        "team": "orel",
+        "score": "0:2"
+      },
+      {
+        "minute": "54",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "0:3"
+      },
+      {
+        "minute": "57",
+        "type": "goal",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "score": "0:4"
+      },
+      {
+        "minute": "59",
+        "type": "goal",
+        "player": "Георгий Борисов",
+        "team": "orel",
+        "score": "0:5"
+      },
+      {
+        "minute": "63",
+        "type": "goal",
+        "player": "Егор Ручкин",
+        "team": "orel",
+        "score": "0:6"
+      },
+      {
+        "minute": "71",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "0:7"
+      },
+      {
+        "minute": "83",
+        "type": "goal",
+        "player": "Максим Широков",
+        "team": "orel",
+        "score": "0:8"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r19",
@@ -13403,10 +14045,82 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/184432/",
-    "notes": "Протокол: игрок «Ельца» №14 не реализовал пенальти на 45+ минуте."
+    "notes": "Протокол: игрок «Ельца» №14 не реализовал пенальти на 45+ минуте. На 45+ минуте игрок «Ельца» №14 не реализовал пенальти.",
+    "events": [
+      {
+        "minute": "6",
+        "type": "own_goal",
+        "player": "Владимир Федотов",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "10",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "12",
+        "type": "goal",
+        "player": "Иван Щербаков",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "38",
+        "type": "goal",
+        "player": "Владимир Сотников",
+        "team": "opponent",
+        "score": "3:1"
+      },
+      {
+        "minute": "42",
+        "type": "own_goal",
+        "player": "Александр_С. Ролдугин",
+        "team": "opponent",
+        "score": "4:1"
+      },
+      {
+        "minute": "51",
+        "type": "goal",
+        "player": "Никита Красов",
+        "team": "orel",
+        "score": "5:1"
+      },
+      {
+        "minute": "55",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "6:1"
+      },
+      {
+        "minute": "63",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "7:1"
+      },
+      {
+        "minute": "71",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "8:1"
+      },
+      {
+        "minute": "90",
+        "type": "goal",
+        "player": "Максим Николаев",
+        "team": "orel",
+        "score": "9:1"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r21",
@@ -13432,10 +14146,70 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/184444/",
-    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола."
+    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола.",
+    "events": [
+      {
+        "minute": "32",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "37",
+        "type": "goal",
+        "player": "Дмитрий Мироненко",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "38",
+        "type": "yellow",
+        "player": "Георгий Борисов",
+        "team": "orel"
+      },
+      {
+        "minute": "45+",
+        "type": "yellow",
+        "player": "Данил Кузьмин",
+        "team": "orel"
+      },
+      {
+        "minute": "57",
+        "type": "yellow",
+        "player": "Дмитрий Кольтюков",
+        "team": "opponent"
+      },
+      {
+        "minute": "71",
+        "type": "penalty_goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "88",
+        "type": "goal",
+        "player": "Дмитрий Меркулов",
+        "team": "orel",
+        "score": "4:0"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Денис Черемисин",
+        "team": "opponent"
+      },
+      {
+        "minute": "90+",
+        "type": "yellow",
+        "player": "Александр Малин",
+        "team": "opponent"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r22",
@@ -13617,10 +14391,67 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/184460/",
-    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола."
+    "notes": "Карточка матча импортирована из официального календаря СФФ «Центр». Состав, запасные, замены и события ещё не транскрибированы из протокола.",
+    "events": [
+      {
+        "minute": "6",
+        "type": "goal",
+        "player": "Иван Щербаков",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "17",
+        "type": "goal",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "36",
+        "type": "goal",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "36",
+        "type": "yellow",
+        "player": "Иван Сазонов",
+        "team": "opponent"
+      },
+      {
+        "minute": "38",
+        "type": "goal",
+        "player": "Гамзат Хизриев",
+        "team": "opponent",
+        "score": "3:1"
+      },
+      {
+        "minute": "47",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "4:1"
+      },
+      {
+        "minute": "69",
+        "type": "goal",
+        "player": "Иван Щербаков",
+        "team": "orel",
+        "score": "5:1"
+      },
+      {
+        "minute": "86",
+        "type": "goal",
+        "player": "Мухтар Мухамад",
+        "team": "orel",
+        "score": "6:1"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r24",
@@ -13646,10 +14477,59 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Нефтяник",
     "competition_type": "league",
-    "protocol_completeness": "metadata_only",
-    "local_detail_status": "awaiting_protocol_transcription",
+    "protocol_completeness": "partial_protocol_transcribed",
+    "local_detail_status": "partial_transcription",
     "protocol_url": "https://uffc.ru/tournaments/games/184464/",
-    "notes": "Протокол содержит медицинскую запись: Никита Красов получил травму правой ключицы на 47-й минуте; предварительный диагноз — перелом без смещения."
+    "notes": "Протокол содержит медицинскую запись: Никита Красов получил травму правой ключицы на 47-й минуте; предварительный диагноз — перелом без смещения. На 47-й минуте Никита Красов повредил правую ключицу; в протоколе указан предварительный диагноз: перелом без смещения.",
+    "events": [
+      {
+        "minute": "42",
+        "type": "goal",
+        "player": "Егор Тарин",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "51",
+        "type": "yellow",
+        "player": "Евгений Рагулькин",
+        "team": "orel"
+      },
+      {
+        "minute": "55",
+        "type": "yellow",
+        "player": "Семён Куценко",
+        "team": "opponent"
+      },
+      {
+        "minute": "70",
+        "type": "goal",
+        "player": "Иван Щербаков",
+        "team": "orel",
+        "score": "1:1"
+      },
+      {
+        "minute": "76",
+        "type": "goal",
+        "player": "Артем Лукша",
+        "team": "orel",
+        "score": "1:2"
+      },
+      {
+        "minute": "82",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "1:3"
+      },
+      {
+        "minute": "89",
+        "type": "goal",
+        "player": "Евгений Рагулькин",
+        "team": "orel",
+        "score": "1:4"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r25",
