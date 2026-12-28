@@ -12533,7 +12533,9 @@
         "player_in": "Дмитрий Меркулов",
         "player_out": "Мухтар Мухамад"
       }
-    ]
+    ],
+    "referee": "Акулинин Дмитрий",
+    "attendance": 100
   },
   {
     "id": "sff-center-2023-r02",
@@ -12833,7 +12835,9 @@
         "player": "Кирилл Курдин",
         "team": "opponent"
       }
-    ]
+    ],
+    "referee": "Золотарёв Илья",
+    "attendance": 3800
   },
   {
     "id": "sff-center-2023-r04",
@@ -12925,7 +12929,9 @@
         "player": "Матвей Зимонин",
         "team": "opponent"
       }
-    ]
+    ],
+    "referee": "Ульев Дмитрий",
+    "attendance": 250
   },
   {
     "id": "sff-center-2023-r05",
@@ -13043,7 +13049,8 @@
         "player_in": "Максим Николаев",
         "player_out": "Евгений Рагулькин"
       }
-    ]
+    ],
+    "referee": "Заикин Дмитрий"
   },
   {
     "id": "sff-center-2023-r06",
@@ -13206,7 +13213,9 @@
         "player_in": "Максим Николаев",
         "player_out": "Евгений Рагулькин"
       }
-    ]
+    ],
+    "referee": "Шилин Пётр",
+    "attendance": 800
   },
   {
     "id": "sff-center-2023-r08",
@@ -13326,7 +13335,9 @@
         "player": "Мухтар Мухамад",
         "team": "orel"
       }
-    ]
+    ],
+    "referee": "Клюев Артём",
+    "attendance": 100
   },
   {
     "id": "sff-center-2023-r09",
@@ -13554,7 +13565,9 @@
         "team": "orel",
         "score": "5:0"
       }
-    ]
+    ],
+    "referee": "Акулинин Дмитрий",
+    "attendance": 5500
   },
   {
     "id": "sff-center-2023-r12",
@@ -13650,7 +13663,8 @@
         "label": "Исторический статистический архив сезона 2023",
         "url": "https://footballprogram.narod.ru/s2023.html"
       }
-    ]
+    ],
+    "referee": "Стрелков Андрей"
   },
   {
     "id": "sff-center-2023-r13",
@@ -14149,7 +14163,8 @@
         "url": "https://footballprogram.narod.ru/s2023.html"
       }
     ],
-    "notes": "Исторический архив сезона указывает посещаемость 4 400 зрителей."
+    "notes": "Исторический архив сезона указывает посещаемость 4 400 зрителей.",
+    "referee": "Ялунин Олег"
   },
   {
     "id": "sff-center-2023-r16",
@@ -14431,7 +14446,9 @@
         "team": "orel",
         "score": "0:8"
       }
-    ]
+    ],
+    "referee": "Кандаков Кирилл",
+    "attendance": 0
   },
   {
     "id": "sff-center-2023-r19",
@@ -14627,7 +14644,9 @@
         "label": "Отчёт InfoOrel",
         "url": "https://www.infoorel.ru/news/fk-oryol-raspravilsya-s-akademiey-futbola.html"
       }
-    ]
+    ],
+    "referee": "Саутин Андрей",
+    "attendance": 4000
   },
   {
     "id": "sff-center-2023-r22",
@@ -14791,7 +14810,8 @@
         "url": "https://regionorel.ru/upload/iblock/6ce/q1x0kfz1uttddaji243i5p2woq3kuhxj.pdf#page=14"
       }
     ],
-    "attendance": 200
+    "attendance": 200,
+    "referee": "Головко Богдан"
   },
   {
     "id": "sff-center-2023-r23",
@@ -15015,7 +15035,9 @@
         "player_in": "Дмитрий Меркулов",
         "player_out": "Артем Лукша"
       }
-    ]
+    ],
+    "referee": "Тарасевич Андрей",
+    "attendance": 200
   },
   {
     "id": "sff-center-2023-r25",
