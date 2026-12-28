@@ -25,7 +25,7 @@ assert "Совет СФФ" in final_sff_cup.get("venue_note", "") and "Орле"
 season_2023 = [m for m in matches if str(m.get("season")) == "2023" and m.get("status") == "played"]
 venue_counts = {kind: sum(1 for m in season_2023 if m.get("venue_type", "home" if m.get("home") else "away") == kind) for kind in ("home", "away", "neutral")}
 assert len(season_2023) == 34 and venue_counts == {"home": 15, "away": 14, "neutral": 5}, f"2023 venue totals mismatch: {len(season_2023)} matches, {venue_counts}"
-attendance_expected = {"rfs-cup-2024-54203": 5759, "rfs-cup-2024-54225": 4137, "rfs-cup-2024-54247": 7861, "rfs-cup-2025-55791": 1750}
+attendance_expected = {"rfs-cup-2024-54203": 5759, "rfs-cup-2024-54225": 4137, "rfs-cup-2024-54247": 7861, "rfs-cup-2025-55791": 1750, "2drots-2026-07-28": 1400}
 for match_id, attendance in attendance_expected.items():
     match = next(m for m in matches if m.get("id") == match_id)
     assert match.get("attendance") == attendance, f"{match_id}: attendance mismatch"
