@@ -15,6 +15,15 @@ assert len([m for m in cups if m.get("competition_season") == "2026/2027"]) == 1
 assert len([m for m in cups if m.get("competition_season") == "2023"]) == 10
 assert len([m for m in cups if m.get("tournament") == "Кубок среди любительских команд 2023"]) == 5
 assert len([m for m in cups if m.get("tournament") == "Кубок СФФ «Центр» 2023"]) == 5
+manifest = json.loads((ROOT / "data/cup-import-manifest.json").read_text(encoding="utf-8"))
+manifest_by_id = {m["id"]: m for m in manifest}
+assert len(manifest_by_id) == 10, f"Expected 10 RFU cup manifest entries, got {len(manifest_by_id)}"
+assert set(manifest_by_id) == {m["id"] for m in cups if m.get("tournament") != "Кубок СФФ «Центр» 2023"}, "Cup manifest IDs do not match RFU cup archive"
+for match_id, item in manifest_by_id.items():
+    archived = next(m for m in cups if m.get("id") == match_id)
+    if "attendance" in item:
+        assert archived.get("attendance") == item["attendance"], f"{match_id}: manifest/archive attendance mismatch"
+assert manifest_by_id["2drots-2026-07-28"].get("attendance") == 1400, "2Drots official attendance missing from import manifest"
 neutral_amateur_cup = [m for m in matches if m.get("tournament") == "Кубок среди любительских команд 2023"]
 assert len(neutral_amateur_cup) == 5
 assert all(m.get("venue_type") == "neutral" for m in neutral_amateur_cup), "Amateur Cup final-stage matches in Sochi must be neutral"
