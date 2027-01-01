@@ -14,6 +14,7 @@ on:
       - 'data/opponents.json'
       - 'data/cup-protocol-audit.json'
       - 'scripts/import_cups.py'
+      - 'scripts/probe_uffc_2023.py'
       - 'scripts/validate_archive.py'
       - 'scripts/validate_season_stats.py'
       - 'scripts/import_fnl_2026.py'
@@ -70,13 +71,15 @@ jobs:
           python-version: "3.12"
       - name: Install importer dependencies
         run: pip install -r scripts/requirements-fnl.txt
+      - name: Discover official SFF Center 2023 protocol links
+        run: python scripts/probe_uffc_2023.py
       - name: Verify official RFU match pages
         run: python scripts/import_cups.py
       - name: Validate archive integrity
         run: python scripts/validate_archive.py
       - name: Check Python and JavaScript syntax
         run: |
-          python -m py_compile scripts/import_cups.py scripts/import_fnl_2026.py scripts/validate_archive.py scripts/validate_season_stats.py scripts/test_opponent_aliases.py scripts/validate_staff_profiles.py
+          python -m py_compile scripts/probe_uffc_2023.py scripts/import_cups.py scripts/import_fnl_2026.py scripts/validate_archive.py scripts/validate_season_stats.py scripts/test_opponent_aliases.py scripts/validate_staff_profiles.py
           node --check assets/js/records.js
           node --check assets/js/opponents.js
           node --check assets/js/matches.js
@@ -109,6 +112,20 @@ jobs:
             exit 0
           fi
           git commit -m "Apply verified RFU cup match import"
+          git fetch origin "${GITHUB_REF_NAME}"
+          git rebase "origin/${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Publish SFF protocol discovery report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/uffc-2023-link-probe.json
+          if git diff --cached --quiet; then
+            echo "No discovery report to publish."
+            exit 0
+          fi
+          git commit -m "Publish SFF Center 2023 protocol link discovery"
           git fetch origin "${GITHUB_REF_NAME}"
           git rebase "origin/${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
