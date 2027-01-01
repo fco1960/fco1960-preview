@@ -44,6 +44,22 @@ def inspect(url):
 
 with ThreadPoolExecutor(max_workers=4) as pool:
  results=list(pool.map(inspect,URLS))
+protocol_urls=sorted({x["url"].replace("http://","https://") for page in results for x in page["links"]})
+def inspect_protocol(url):
+ item={"url":url,"status":"failed"}
+ try:
+  with requests.Session() as s:
+   s.headers.update({"User-Agent":"Mozilla/5.0 (compatible; ONTVF-Archive-Audit/1.0)"})
+   r=s.get(url,timeout=12,verify=False); r.raise_for_status()
+  soup=BeautifulSoup(r.text,"html.parser")
+  item["status"]="ok"
+  item["title"]=soup.title.get_text(" ",strip=True) if soup.title else ""
+  item["text"]=re.sub(r"\\s+"," ",soup.get_text(" ",strip=True))[:12000]
+ except Exception as e:
+  item["error"]=str(e)
+ return item
+with ThreadPoolExecutor(max_workers=8) as pool:
+ protocols=list(pool.map(inspect_protocol,protocol_urls))
 OUT.parent.mkdir(parents=True,exist_ok=True)
-OUT.write_text(json.dumps({"purpose":"read-only discovery; links require match-by-match verification","pages":results},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-print(json.dumps({"pages":len(results),"ok":sum(x["status"]=="ok" for x in results),"protocol_links":sum(len(x["links"]) for x in results),"output":str(OUT)},ensure_ascii=False))
+OUT.write_text(json.dumps({"purpose":"read-only discovery; protocol text from official SFF Center pages","pages":results,"protocols":protocols},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+print(json.dumps({"pages":len(results),"ok":sum(x["status"]=="ok" for x in results),"protocol_links":len(protocol_urls),"protocol_pages_read":sum(x["status"]=="ok" for x in protocols),"output":str(OUT)},ensure_ascii=False))
