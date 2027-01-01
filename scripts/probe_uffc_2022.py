@@ -21,10 +21,10 @@ def fetch(url):
     if "://uffc.ru/" in url:
         candidates.append(url.replace("://uffc.ru/", "://www.uffc.ru/"))
     last_error = None
-    for attempt in range(5):
+    for attempt in range(3):
         for candidate in candidates:
             try:
-                response = requests.get(candidate, headers=HEADERS, timeout=(20, 120), verify=False)
+                response = requests.get(candidate, headers=HEADERS, timeout=(15, 60), verify=False)
                 response.raise_for_status()
                 return response
             except requests.RequestException as error:
@@ -63,7 +63,7 @@ def inspect_protocol(url):
     return item
 
 def main():
-    with ThreadPoolExecutor(max_workers=2) as pool:
+    with ThreadPoolExecutor(max_workers=4) as pool:
         listings = list(pool.map(inspect_listing, LISTINGS))
     urls = sorted({g["url"] for p in listings for g in p.get("games", [])})
     with ThreadPoolExecutor(max_workers=2) as pool:
