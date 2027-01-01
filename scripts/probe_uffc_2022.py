@@ -44,7 +44,7 @@ def inspect_listing(url):
             if "/tournaments/games/" in href:
                 item["games"].append({"url": href.replace("http://", "https://"), "label": a.get_text(" ", strip=True)})
         # Preserve all visible fixture rows, even if a protocol anchor is missing.
-        item["text"] = re.sub(r"\\s+", " ", soup.get_text(" ", strip=True))[:30000]
+        item["text"] = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:30000]
     except Exception as error:
         item["error"] = str(error)
     return item
@@ -56,7 +56,7 @@ def inspect_protocol(url):
         soup = BeautifulSoup(response.text, "html.parser")
         item["status"] = "ok"
         item["title"] = soup.title.get_text(" ", strip=True) if soup.title else ""
-        item["text"] = re.sub(r"\\s+", " ", soup.get_text(" ", strip=True))[:20000]
+        item["text"] = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:20000]
         item["html"] = response.text
     except Exception as error:
         item["error"] = str(error)
@@ -77,7 +77,7 @@ def main():
         "protocols": protocols,
         "protocol_candidates": len(urls),
         "protocol_pages_ok": sum(p["status"] == "ok" for p in protocols),
-    }, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({
         "listing_pages_ok": sum(p["status"] == "ok" for p in listings),
         "protocol_candidates": len(urls),
