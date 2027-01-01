@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: probe-sff-2022-${{ github.ref }}
+  group: probe-sff-2022-latest-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
