@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Read-only discovery of official SFF Center 2023 match protocol links."""
-import json, re, time
+import json, re
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urljoin
 import requests
