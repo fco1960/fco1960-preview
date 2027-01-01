@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/uffc-2023-link-probe.json"
 MATCHES = ROOT / "data/matches.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ONTVF-Archive-Audit/1.0)"}
-ARCHIVES = [f"https://uffc.ru/news/?PAGEN_1={n}" for n in (81, 82)]
+ARCHIVES = [f"https://uffc.ru/news/?PAGEN_1={n}" for n in (80, 81, 82)]
 
 def get(url):
     response = requests.get(url, headers=HEADERS, timeout=(6, 12), verify=False)
