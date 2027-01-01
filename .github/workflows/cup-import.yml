@@ -48,7 +48,7 @@ on:
         options: ["false", "true"]
 
 concurrency:
-  group: cup-import-${{ github.ref }}
+  group: cup-import-${{ github.ref }}-${{ github.sha }}
   cancel-in-progress: false
 
 permissions:
