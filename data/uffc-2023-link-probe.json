@@ -1,14 +1,14 @@
 {
-  "pages": [
+  "archives": [
     {
-      "page": "https://uffc.ru/news/605--lr?PAGEN_1=82",
+      "page": "https://uffc.ru/news/?PAGEN_1=81",
       "status": "ok",
       "links": [],
       "news_links": [],
       "title": "Новости МОА по футболу Черноземье"
     },
     {
-      "page": "https://www.uffc.ru/news/605--lr?PAGEN_1=82",
+      "page": "https://uffc.ru/news/?PAGEN_1=82",
       "status": "ok",
       "links": [],
       "news_links": [],
@@ -16,5 +16,142 @@
     }
   ],
   "articles": [],
-  "protocols": []
+  "protocols": [
+    {
+      "url": "https://uffc.ru/tournaments/games/154877/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/154888/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/154910/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/154914/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/154928/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/154933/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/154954/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/154963/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/154972/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/154977/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/154989/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/154992/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/175815/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/183957/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184403/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184412/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184414/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184421/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184427/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184432/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184444/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184451/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184460/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184464/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184472/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/184477/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/games/206216/",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "known_protocol_count": 27
 }
