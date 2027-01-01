@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Discover and download official SFF Center 2023 match protocols."""
+"""Discover SFF 2023 match protocols from the official team and tournament calendars."""
 import json, re
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -12,41 +12,44 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/uffc-2023-link-probe.json"
 MATCHES = ROOT / "data/matches.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ONTVF-Archive-Audit/1.0)"}
-ARCHIVES = [f"https://uffc.ru/news/?PAGEN_1={n}" for n in (80, 81, 82)]
+TEAM = "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+CALENDAR = "https://uffc.ru/tournaments/calendar/?tournament=154876"
 
-def get(url):
+def fetch(url):
     response = requests.get(url, headers=HEADERS, timeout=(6, 12), verify=False)
     response.raise_for_status()
     return response
 
-def parse_page(url):
-    item = {"page": url, "status": "failed", "links": [], "news_links": []}
+def inspect_listing(url):
+    item = {"url": url, "status": "failed", "games": [], "selects": [], "links": []}
     try:
-        response = get(url)
+        response = fetch(url)
         soup = BeautifulSoup(response.text, "html.parser")
         item["status"] = "ok"
         item["title"] = soup.title.get_text(" ", strip=True) if soup.title else ""
-        seen = set()
-        for anchor in soup.find_all("a", href=True):
-            href = urljoin(response.url, anchor["href"]).split("#")[0]
-            label = anchor.get_text(" ", strip=True)
-            if "/tournaments/games/" in href and href not in seen:
-                seen.add(href)
-                item["links"].append({"url": href, "anchor": label})
-            elif "/news/" in href and re.search(r"куб|полуфин|сенсац|финал", label, re.I):
-                item["news_links"].append({"url": href, "anchor": label})
+        for select in soup.find_all("select"):
+            item["selects"].append({
+                "name": select.get("name"),
+                "options": [{"value": o.get("value"), "text": o.get_text(" ", strip=True)} for o in select.find_all("option")]
+            })
+        for a in soup.find_all("a", href=True):
+            href = urljoin(response.url, a["href"]).split("#")[0]
+            if "/tournaments/games/" in href:
+                item["games"].append({"url": href, "label": a.get_text(" ", strip=True)})
+            elif "/tournaments/" in href:
+                item["links"].append({"url": href, "label": a.get_text(" ", strip=True)})
     except Exception as error:
         item["error"] = str(error)
     return item
 
-def parse_protocol(url):
+def inspect_protocol(url):
     item = {"url": url, "status": "failed"}
     try:
-        response = get(url)
+        response = fetch(url)
         soup = BeautifulSoup(response.text, "html.parser")
         item["status"] = "ok"
         item["title"] = soup.title.get_text(" ", strip=True) if soup.title else ""
-        item["text"] = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:12000]
+        item["text"] = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:14000]
     except Exception as error:
         item["error"] = str(error)
     return item
@@ -54,29 +57,31 @@ def parse_protocol(url):
 def main():
     matches = json.loads(MATCHES.read_text(encoding="utf-8"))
     known = {
-        match.get("protocol_url")
-        for match in matches
-        if str(match.get("season")) == "2023" and match.get("protocol_url", "").startswith("https://uffc.ru/tournaments/games/")
+        m.get("protocol_url") for m in matches
+        if str(m.get("season")) == "2023" and m.get("protocol_url", "").startswith("https://uffc.ru/tournaments/games/")
     }
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        pages = list(pool.map(parse_page, ARCHIVES))
-    news_urls = sorted({entry["url"] for page in pages for entry in page["news_links"]})
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        articles = list(pool.map(parse_page, news_urls))
-    candidate_urls = {f"https://uffc.ru/tournaments/games/{game_id}/" for game_id in range(184415, 184444)}\n    protocol_urls = known | candidate_urls | {
-        entry["url"].replace("http://", "https://")
-        for page in pages + articles for entry in page["links"]
-    }
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        protocols = list(pool.map(parse_protocol, sorted(protocol_urls)))
+    listings = [TEAM, CALENDAR]
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        pages = list(pool.map(inspect_listing, listings))
+    candidate_ids = (
+        list(range(154870, 155010)) + list(range(175800, 175840)) +
+        list(range(183950, 183975)) + list(range(184390, 184500)) +
+        list(range(206200, 206230))
+    )
+    candidates = {f"https://uffc.ru/tournaments/games/{i}/" for i in candidate_ids}
+    candidates.update(known)
+    candidates.update(g["url"] for p in pages for g in p["games"])
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        protocols = list(pool.map(inspect_protocol, sorted(candidates)))
     OUT.write_text(json.dumps({
-        "archives": pages, "articles": articles, "protocols": protocols,
+        "team_and_calendar_pages": pages,
+        "protocols": protocols,
         "known_protocol_count": len(known),
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({
-        "archive_pages_ok": sum(p["status"] == "ok" for p in pages),
-        "article_pages": len(articles),
-        "official_protocol_urls": len(protocol_urls),
+        "listing_pages_ok": sum(p["status"] == "ok" for p in pages),
+        "calendar_game_links": sum(len(p["games"]) for p in pages),
+        "protocol_candidates": len(protocols),
         "protocol_pages_ok": sum(p["status"] == "ok" for p in protocols),
     }, ensure_ascii=False))
 
