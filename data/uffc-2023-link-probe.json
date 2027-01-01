@@ -1,0 +1,47 @@
+{
+  "purpose": "read-only discovery; links require match-by-match verification",
+  "pages": [
+    {
+      "page": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+      "status": "failed",
+      "links": [],
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Max retries exceeded with url: /tournaments/command/154871/?season=488&tournament=154876 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+    },
+    {
+      "page": "https://uffc.ru/documentation/?y=2023",
+      "status": "failed",
+      "links": [],
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Max retries exceeded with url: /documentation/?y=2023 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+    },
+    {
+      "page": "https://uffc.ru/news/kristall-mez-probilsya-v-polufinal-kubka-sff-tsentr/",
+      "status": "failed",
+      "links": [],
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Max retries exceeded with url: /news/kristall-mez-probilsya-v-polufinal-kubka-sff-tsentr/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+    },
+    {
+      "page": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
+      "status": "failed",
+      "links": [],
+      "error": "HTTPSConnectionPool(host='www.uffc.ru', port=443): Max retries exceeded with url: /news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+    },
+    {
+      "page": "https://uffc.ru/news/pyatyerka-liderov-pervenstva-sff-tsentr-v-1-4-finala-kubka/",
+      "status": "failed",
+      "links": [],
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Max retries exceeded with url: /news/pyatyerka-liderov-pervenstva-sff-tsentr-v-1-4-finala-kubka/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+    },
+    {
+      "page": "https://uffc.ru/news/naznacheniya-sudey-i-inspektorov/",
+      "status": "failed",
+      "links": [],
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Max retries exceeded with url: /news/naznacheniya-sudey-i-inspektorov/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+    },
+    {
+      "page": "https://uffc.ru/news/naznachenie-arbitrov/",
+      "status": "failed",
+      "links": [],
+      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Max retries exceeded with url: /news/naznachenie-arbitrov/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+    }
+  ]
+}
