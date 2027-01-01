@@ -98,7 +98,7 @@ var groups={
 "Нападающие":["fateev","arsentjev","oshkin","izotov_pavel"]
 };
 for(var name in groups)if(groups[name].indexOf(id)>=0)return name;
-return "Полузащитники";
+return "Игроки";
 }
 function coachCard(m){
 var clubName=String(m.club_head_coach||m.coach||"").trim();
@@ -123,7 +123,7 @@ var used={};(m.subs||[]).filter(function(s){return s.team!=="opponent";}).forEac
 var p=positions(m),pitch=p.map(function(x){return shield(x,m,used[x.id]);}).join("");
 var ownSubs=(m.subs||[]).filter(function(s){return s.team!=="opponent";}),subs=ownSubs.map(function(s){return s.player_in;});
 var unused=(m.bench||[]).filter(function(id){return subs.indexOf(id)<0;});
-var benchIds=subs.concat(unused).filter(function(x,i,a){return x&&a.indexOf(x)===i;}),groups={"Вратари":[],"Защитники":[],"Полузащитники":[],"Нападающие":[]};
+var benchIds=subs.concat(unused).filter(function(x,i,a){return x&&a.indexOf(x)===i;}),groups={"Вратари":[],"Защитники":[],"Полузащитники":[],"Нападающие":[],"Игроки":[]};
 benchIds.forEach(function(id){groups[benchGroup(id)].push(id);});
 var bench=Object.keys(groups).filter(function(g){return groups[g].length;}).map(function(g){
 var cards=groups[g].map(function(id){
