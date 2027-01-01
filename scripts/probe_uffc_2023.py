@@ -61,6 +61,9 @@ def inspect_protocol(url):
         item["status"] = "ok"
         item["title"] = soup.title.get_text(" ", strip=True) if soup.title else ""
         item["text"] = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:14000]
+        # Preserve raw markup for the 29 known 2023 SFF match protocols so roster tables
+        # can be parsed structurally instead of guessing boundaries from flattened text.
+        item["html"] = response.text if url in {m.get("protocol_url") for m in json.loads(MATCHES.read_text(encoding="utf-8")) if str(m.get("season")) == "2023"} else ""
     except Exception as error:
         item["error"] = str(error)
     return item
