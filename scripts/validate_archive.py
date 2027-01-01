@@ -154,7 +154,7 @@ for group_key, group_matches in audit_groups.items():
         missing = sorted(match["id"] for match in group_matches if not predicate(match))
         assert group_audit["coverage"][field] == actual, f"2023 {group_key} {field} coverage count mismatch"
         assert sorted(group_audit["missing"][field]) == missing, f"2023 {group_key} {field} missing-ID list mismatch"
-assert control_audit.get("status") == "open_primary_source_gaps", "Do not mark 2023 complete while primary-source gaps remain"
+assert control_audit.get("status") in ("open_primary_source_gaps", "official_protocol_links_complete_transcription_gaps_open"), "Do not mark 2023 complete while primary-source gaps remain"
 # Match-report corrections backed by dated local press coverage.
 r02 = next(m for m in season_2023 if m.get("id") == "sff-center-2023-r02")
 assert r02.get("attendance") == 0 and r02.get("referee") == "Заикин (Тула)", "30.04.2023 attendance/referee must match the match report"
