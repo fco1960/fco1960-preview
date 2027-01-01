@@ -72,6 +72,7 @@ jobs:
       - name: Install importer dependencies
         run: pip install -r scripts/requirements-fnl.txt
       - name: Discover official SFF Center 2023 protocol links
+        if: github.event_name == 'workflow_dispatch' || contains(join(github.event.commits.*.modified, ','), 'scripts/probe_uffc_2023.py')
         run: python scripts/probe_uffc_2023.py
       - name: Verify official RFU match pages
         if: github.event_name == 'workflow_dispatch' || contains(join(github.event.commits.*.modified, ','), 'data/cup-import-manifest.json')
