@@ -114,7 +114,7 @@ jobs:
           fi
           git commit -m "Apply verified RFU cup match import"
           git fetch origin "${GITHUB_REF_NAME}"
-          git rebase "origin/${GITHUB_REF_NAME}"
+          git rebase --autostash "origin/${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
       - name: Publish SFF protocol discovery report
         if: always()
@@ -135,5 +135,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: cup-import-report
-          path: data/import-pilot/cup-import-latest.json
+          path: |
+            data/import-pilot/cup-import-latest.json
+            data/uffc-2023-link-probe.json
           if-no-files-found: warn
