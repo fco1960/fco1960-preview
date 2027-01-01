@@ -1,0 +1,165 @@
+{
+  "season": 2022,
+  "team": "Русичи-Орёл",
+  "status": "discovery_in_progress",
+  "official_competition": {
+    "name": "Первенство СФФ Центр 22",
+    "tournament_id": 121016,
+    "season_id": 385,
+    "team_id": 437,
+    "team_profile_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016",
+    "calendar_url": "https://uffc.ru/tournaments/calendar/?tournament=121016"
+  },
+  "expected_rounds": 22,
+  "discovered_fixtures": 16,
+  "fixtures": [
+    {
+      "round": 1,
+      "date": "2022-04-22",
+      "opponent": "Калуга-М",
+      "home": false,
+      "score": "1:1",
+      "protocol_url": "https://uffc.ru/tournaments/games/121018/"
+    },
+    {
+      "round": 2,
+      "date": "2022-05-02",
+      "opponent": "Динамо-Брянск-М",
+      "home": true,
+      "score": "4:1"
+    },
+    {
+      "round": 3,
+      "date": "2022-05-07",
+      "opponent": "Металлург-М",
+      "home": false,
+      "score": "1:4"
+    },
+    {
+      "round": 4,
+      "date": "2022-05-14",
+      "opponent": "Локомотив (Лиски)",
+      "home": true,
+      "score": "2:4"
+    },
+    {
+      "round": 5,
+      "date": "2022-05-21",
+      "opponent": "Елец",
+      "home": false,
+      "score": "2:0"
+    },
+    {
+      "round": 7,
+      "date": "2022-06-05",
+      "opponent": "Атом",
+      "home": true,
+      "score": "0:3"
+    },
+    {
+      "round": 8,
+      "date": "2022-06-18",
+      "opponent": "Металлург-Оскол",
+      "home": false,
+      "score": "1:4"
+    },
+    {
+      "round": 9,
+      "date": "2022-06-25",
+      "opponent": "Академия футбола",
+      "home": true,
+      "score": "0:0",
+      "protocol_url": "https://uffc.ru/tournaments/games/126533/",
+      "protocol_note": "Игрок №9 сменил футболку на №29 из-за крови на 46-й минуте."
+    },
+    {
+      "round": 10,
+      "date": "2022-07-02",
+      "opponent": "СШОР №1 Салют-М",
+      "home": false,
+      "score": "1:4"
+    },
+    {
+      "round": 11,
+      "date": "2022-07-09",
+      "opponent": "Авангард-М",
+      "home": true,
+      "score": "3:1"
+    },
+    {
+      "round": 12,
+      "date": "2022-08-07",
+      "opponent": "Калуга-М",
+      "home": true,
+      "score": "3:1"
+    },
+    {
+      "round": 13,
+      "date": "2022-08-13",
+      "opponent": "Динамо-Брянск-М",
+      "home": false,
+      "score": "1:2"
+    },
+    {
+      "round": 14,
+      "date": "2022-08-20",
+      "opponent": "Локомотив (Лиски)",
+      "home": false,
+      "score": "1:6"
+    },
+    {
+      "round": 16,
+      "date": "2022-09-03",
+      "opponent": "Елец",
+      "home": true,
+      "score": "1:0",
+      "protocol_url": "https://uffc.ru/tournaments/games/138086/"
+    },
+    {
+      "round": 20,
+      "date": "2022-09-30",
+      "opponent": "Академия футбола",
+      "home": false,
+      "score": "1:5",
+      "protocol_url": "https://uffc.ru/tournaments/games/138767/"
+    },
+    {
+      "round": 22,
+      "date": "2022-10-16",
+      "opponent": "Авангард-М",
+      "home": false,
+      "score": "0:5"
+    }
+  ],
+  "unresolved_rounds": [
+    6,
+    15,
+    17,
+    18,
+    19,
+    21
+  ],
+  "protocol_notes": [
+    {
+      "match": "Русичи-Орёл — Академия футбола",
+      "date": "2022-06-25",
+      "source": "https://uffc.ru/tournaments/games/126533/",
+      "note": "Игрок команды №9 из-за крови сменил футболку на №29 на 46-й минуте."
+    }
+  ],
+  "identity_research": {
+    "official_team_label": "Русичи-Орёл (Орёл)",
+    "official_profile_description": "Футбольный клуб «Русичи-Орёл» (до 2022 ФК «Орёл»).",
+    "candidate_legal_entities": [
+      {
+        "name": "ООО \"СК \"Русичи\"",
+        "ogrn": "1175749009677",
+        "inn": "5754024620",
+        "evidence_url": "https://www.rusprofile.ru/id/11157025",
+        "relationship_to_2022_team": "not_yet_proven"
+      }
+    ],
+    "caveat": "Не связывать юридическое лицо с командой только по совпадению названия. Проверить регламент, заявку/лицензию, документы СФФ «Центр», муниципальные распоряжения и первичные протоколы."
+  },
+  "source_scope_note": "Матчи и результаты взяты из официальной карточки команды СФФ «Центр». Прямые ссылки на протоколы добавлены только там, где их URL независимо установлен. Это discovery-файл, не завершённый импорт."
+}
