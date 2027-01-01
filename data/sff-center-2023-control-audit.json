@@ -20,7 +20,8 @@
         "stadium": 24,
         "opponent_starting_xi": 24,
         "opponent_bench": 24,
-        "opponent_substitutions": 24
+        "opponent_substitutions": 24,
+        "official_crews": 24
       },
       "missing": {
         "protocol_url": [],
@@ -34,7 +35,8 @@
         "stadium": [],
         "opponent_starting_xi": [],
         "opponent_bench": [],
-        "opponent_substitutions": []
+        "opponent_substitutions": [],
+        "official_crews": []
       }
     },
     "sff_cup": {
@@ -52,7 +54,8 @@
         "stadium": 5,
         "opponent_starting_xi": 5,
         "opponent_bench": 5,
-        "opponent_substitutions": 5
+        "opponent_substitutions": 5,
+        "official_crews": 5
       },
       "missing": {
         "protocol_url": [],
@@ -66,7 +69,8 @@
         "stadium": [],
         "opponent_starting_xi": [],
         "opponent_bench": [],
-        "opponent_substitutions": []
+        "opponent_substitutions": [],
+        "official_crews": []
       }
     },
     "amateur_final_stage": {
@@ -84,7 +88,8 @@
         "stadium": 5,
         "opponent_starting_xi": 5,
         "opponent_bench": 5,
-        "opponent_substitutions": 5
+        "opponent_substitutions": 5,
+        "official_crews": 5
       },
       "missing": {
         "protocol_url": [],
@@ -104,7 +109,8 @@
         "stadium": [],
         "opponent_starting_xi": [],
         "opponent_bench": [],
-        "opponent_substitutions": []
+        "opponent_substitutions": [],
+        "official_crews": []
       }
     }
   },
