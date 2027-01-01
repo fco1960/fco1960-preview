@@ -1,12 +1,36 @@
 {
   "team_and_calendar_pages": [
     {
+      "url": "https://uffc.ru/tournaments/calendar/?tournament=154876",
+      "status": "failed",
+      "games": [],
+      "selects": [],
+      "links": [],
+      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/calendar/?tournament=154876"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/calendar/?tournament=170253",
+      "status": "failed",
+      "games": [],
+      "selects": [],
+      "links": [],
+      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/calendar/?tournament=170253"
+    },
+    {
       "url": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
       "status": "failed",
       "games": [],
       "selects": [],
       "links": [],
       "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+    },
+    {
+      "url": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=170253",
+      "status": "failed",
+      "games": [],
+      "selects": [],
+      "links": [],
+      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/command/154871/?season=488&tournament=170253"
     }
   ],
   "protocols": [
@@ -143,9 +167,12 @@
     {
       "url": "https://uffc.ru/tournaments/games/206216/",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='uffc.ru', port=443): Read timed out. (read timeout=8)"
+      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/games/206216/"
     }
   ],
   "known_protocol_count": 27,
-  "discovered_tournament_ids": []
+  "discovered_tournament_ids": [
+    "154876",
+    "170253"
+  ]
 }
