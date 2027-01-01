@@ -1166,6 +1166,12 @@
     "league_referee_records": 24,
     "sff_cup_referee_records": 5,
     "league_substitution_transcriptions": 24,
-    "sff_cup_substitution_transcriptions": 5
+    "sff_cup_substitution_transcriptions": 5,
+    "opponent_lineup_transcriptions": 34,
+    "opponent_bench_transcriptions": 34,
+    "opponent_substitution_transcriptions": 34,
+    "official_crew_records": 34,
+    "protocol_events_records": 34,
+    "attendance_records": 29
   }
 }
