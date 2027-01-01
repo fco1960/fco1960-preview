@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Discover SFF 2023 match protocols from the official team and tournament calendars."""
+"""Discover SFF 2023 match protocols from all official team and tournament calendars."""
 import json, re
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
