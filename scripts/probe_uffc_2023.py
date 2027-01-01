@@ -20,15 +20,15 @@ def fetch(url):
     if "://uffc.ru/" in url:
         candidates.append(url.replace("://uffc.ru/", "://www.uffc.ru/"))
     last_error = None
-    for attempt in range(3):
+    for attempt in range(5):
         for candidate in candidates:
             try:
-                response = requests.get(candidate, headers=HEADERS, timeout=(5, 8), verify=False)
+                response = requests.get(candidate, headers=HEADERS, timeout=(20, 120), verify=False)
                 response.raise_for_status()
                 return response
             except requests.RequestException as error:
                 last_error = error
-        time.sleep(1 + attempt)
+        time.sleep(min(5 * (attempt + 1), 25))
     raise last_error
 
 def inspect_listing(url):
@@ -90,13 +90,13 @@ def main():
         for tid in tournament_ids
     }
     listing_urls.update("https://uffc.ru/tournaments/calendar/?" + urlencode({"tournament": tid}) for tid in tournament_ids)
-    with ThreadPoolExecutor(max_workers=8) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         pages = list(pool.map(inspect_listing, sorted(listing_urls)))
     protocol_urls = known | {
         game["url"].replace("http://", "https://")
         for page in pages for game in page["games"]
     }
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         protocols = list(pool.map(inspect_protocol, sorted(protocol_urls)))
     OUT.write_text(json.dumps({
         "team_and_calendar_pages": pages,
