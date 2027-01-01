@@ -35,7 +35,7 @@ for url in URLS:
    parent=a
    for _ in range(3):
     if parent.parent: parent=parent.parent
-   context=re.sub(r"\\s+"," ",parent.get_text(" ",strip=True))[:900]
+   context=re.sub(r"\s+"," ",parent.get_text(" ",strip=True))[:900]
    item["links"].append({"url":href,"anchor":a.get_text(" ",strip=True),"context":context})
   time.sleep(.2)
  except Exception as e:
