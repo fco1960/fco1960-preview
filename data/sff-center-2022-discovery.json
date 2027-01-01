@@ -1,7 +1,7 @@
 {
   "season": 2022,
   "team": "Русичи-Орёл",
-  "status": "discovery_in_progress",
+  "status": "calendar_complete_protocol_research_in_progress",
   "official_competition": {
     "name": "Первенство СФФ Центр 22",
     "tournament_id": 121016,
@@ -11,140 +11,298 @@
     "calendar_url": "https://uffc.ru/tournaments/calendar/?tournament=121016"
   },
   "expected_rounds": 22,
-  "discovered_fixtures": 16,
+  "discovered_fixtures": 20,
   "fixtures": [
     {
       "round": 1,
       "date": "2022-04-22",
       "opponent": "Калуга-М",
+      "opponent_city": "Калуга",
       "home": false,
-      "score": "1:1",
-      "protocol_url": "https://uffc.ru/tournaments/games/121018/"
+      "gf": 1,
+      "ga": 1,
+      "kickoff_time": "14:00",
+      "stadium": "Анненки",
+      "protocol_url": "https://uffc.ru/tournaments/games/121018/",
+      "protocol_status": "url_known_text_not_yet_imported",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 2,
       "date": "2022-05-02",
       "opponent": "Динамо-Брянск-М",
+      "opponent_city": "Брянск",
       "home": true,
-      "score": "4:1"
+      "gf": 4,
+      "ga": 1,
+      "kickoff_time": "14:00",
+      "stadium": "Центральный им. В.И. Ленина",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 3,
       "date": "2022-05-07",
       "opponent": "Металлург-М",
+      "opponent_city": "Липецк",
       "home": false,
-      "score": "1:4"
+      "gf": 1,
+      "ga": 4,
+      "kickoff_time": "17:00",
+      "stadium": "Сокол",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 4,
       "date": "2022-05-14",
-      "opponent": "Локомотив (Лиски)",
+      "opponent": "Локомотив",
+      "opponent_city": "Лиски",
       "home": true,
-      "score": "2:4"
+      "gf": 2,
+      "ga": 4,
+      "kickoff_time": "14:00",
+      "stadium": "Центральный им. В.И. Ленина",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 5,
       "date": "2022-05-21",
       "opponent": "Елец",
+      "opponent_city": "Елец",
       "home": false,
-      "score": "2:0"
+      "gf": 2,
+      "ga": 0,
+      "kickoff_time": "16:00",
+      "stadium": "Труд",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 7,
       "date": "2022-06-05",
       "opponent": "Атом",
+      "opponent_city": "Нововоронеж",
       "home": true,
-      "score": "0:3"
+      "gf": 0,
+      "ga": 3,
+      "kickoff_time": "15:00",
+      "stadium": "Центральный им. В.И. Ленина",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 8,
       "date": "2022-06-18",
       "opponent": "Металлург-Оскол",
+      "opponent_city": "Старый Оскол",
       "home": false,
-      "score": "1:4"
+      "gf": 1,
+      "ga": 4,
+      "kickoff_time": "16:00",
+      "stadium": "ИНДУСТРИЯ СТР-ВА",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 9,
       "date": "2022-06-25",
       "opponent": "Академия футбола",
+      "opponent_city": "Тамбов",
       "home": true,
-      "score": "0:0",
+      "gf": 0,
+      "ga": 0,
+      "kickoff_time": "16:00",
+      "stadium": "Центральный им. В.И. Ленина",
       "protocol_url": "https://uffc.ru/tournaments/games/126533/",
-      "protocol_note": "Игрок №9 сменил футболку на №29 из-за крови на 46-й минуте."
+      "protocol_status": "url_known_text_not_yet_imported",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 10,
       "date": "2022-07-02",
       "opponent": "СШОР №1 Салют-М",
+      "opponent_city": "Белгород",
       "home": false,
-      "score": "1:4"
+      "gf": 1,
+      "ga": 4,
+      "kickoff_time": "12:00",
+      "stadium": "МАНЕЖ",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 11,
       "date": "2022-07-09",
       "opponent": "Авангард-М",
+      "opponent_city": "Курск",
       "home": true,
-      "score": "3:1"
+      "gf": 3,
+      "ga": 1,
+      "kickoff_time": "17:00",
+      "stadium": "Центральный им. В.И. Ленина",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 12,
       "date": "2022-08-07",
       "opponent": "Калуга-М",
+      "opponent_city": "Калуга",
       "home": true,
-      "score": "3:1"
+      "gf": 3,
+      "ga": 1,
+      "kickoff_time": "17:00",
+      "stadium": "Центральный им. В.И. Ленина",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 13,
       "date": "2022-08-13",
       "opponent": "Динамо-Брянск-М",
+      "opponent_city": "Брянск",
       "home": false,
-      "score": "1:2"
+      "gf": 1,
+      "ga": 2,
+      "kickoff_time": "15:00",
+      "stadium": "Десна",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 14,
       "date": "2022-08-20",
-      "opponent": "Локомотив (Лиски)",
+      "opponent": "Металлург-М",
+      "opponent_city": "Липецк",
+      "home": true,
+      "gf": 2,
+      "ga": 0,
+      "kickoff_time": "17:00",
+      "stadium": "Центральный им. В.И. Ленина",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
+    },
+    {
+      "round": 15,
+      "date": "2022-08-28",
+      "opponent": "Локомотив",
+      "opponent_city": "Лиски",
       "home": false,
-      "score": "1:6"
+      "gf": 6,
+      "ga": 1,
+      "kickoff_time": "18:00",
+      "stadium": "Локомотив",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 16,
       "date": "2022-09-03",
       "opponent": "Елец",
+      "opponent_city": "Елец",
       "home": true,
-      "score": "1:0",
-      "protocol_url": "https://uffc.ru/tournaments/games/138086/"
+      "gf": 1,
+      "ga": 0,
+      "kickoff_time": "16:00",
+      "stadium": "Центральный им. В.И. Ленина",
+      "protocol_url": "https://uffc.ru/tournaments/games/138086/",
+      "protocol_status": "url_known_text_not_yet_imported",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
+    },
+    {
+      "round": 18,
+      "date": "2022-09-17",
+      "opponent": "Атом",
+      "opponent_city": "Нововоронеж",
+      "home": false,
+      "gf": 2,
+      "ga": 0,
+      "kickoff_time": "16:00",
+      "stadium": "Старт",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
+    },
+    {
+      "round": 19,
+      "date": "2022-09-24",
+      "opponent": "Металлург-Оскол",
+      "opponent_city": "Старый Оскол",
+      "home": true,
+      "gf": 1,
+      "ga": 3,
+      "kickoff_time": "15:00",
+      "stadium": "Центральный им. В.И. Ленина",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 20,
       "date": "2022-09-30",
       "opponent": "Академия футбола",
+      "opponent_city": "Тамбов",
       "home": false,
-      "score": "1:5",
-      "protocol_url": "https://uffc.ru/tournaments/games/138767/"
+      "gf": 5,
+      "ga": 1,
+      "kickoff_time": "12:00",
+      "stadium": "Локомотив",
+      "protocol_url": "https://uffc.ru/tournaments/games/138767/",
+      "protocol_status": "url_known_text_not_yet_imported",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
+    },
+    {
+      "round": 21,
+      "date": "2022-10-09",
+      "opponent": "СШОР №1 Салют-М",
+      "opponent_city": "Белгород",
+      "home": true,
+      "gf": 7,
+      "ga": 1,
+      "kickoff_time": "16:00",
+      "stadium": "Центральный им. В.И. Ленина",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     },
     {
       "round": 22,
       "date": "2022-10-16",
       "opponent": "Авангард-М",
+      "opponent_city": "Курск",
       "home": false,
-      "score": "0:5"
+      "gf": 0,
+      "ga": 5,
+      "kickoff_time": "15:00",
+      "stadium": "Центральный им. В.И. Ленина",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016"
     }
   ],
-  "unresolved_rounds": [
-    6,
-    15,
-    17,
-    18,
-    19,
-    21
-  ],
+  "unresolved_rounds": [],
   "protocol_notes": [
     {
       "match": "Русичи-Орёл — Академия футбола",
       "date": "2022-06-25",
       "source": "https://uffc.ru/tournaments/games/126533/",
-      "note": "Игрок команды №9 из-за крови сменил футболку на №29 на 46-й минуте."
+      "note": "Игрок команды ФК \"Русичи-Орёл\" №9 из-за крови сменил футболку на №29 на 46-й минуте.",
+      "player": "Максим Николаев",
+      "confidence": "strong_inference_from_starting_number_9; verify name in protocol"
     }
   ],
   "identity_research": {
@@ -159,7 +317,55 @@
         "relationship_to_2022_team": "not_yet_proven"
       }
     ],
-    "caveat": "Не связывать юридическое лицо с командой только по совпадению названия. Проверить регламент, заявку/лицензию, документы СФФ «Центр», муниципальные распоряжения и первичные протоколы."
+    "caveat": "Не связывать юридическое лицо с командой только по совпадению названия. Проверить регламент, заявку/лицензию, документы СФФ «Центр», муниципальные распоряжения и первичные протоколы.",
+    "maxim_nikolaev": {
+      "name": "Максим Николаев",
+      "birthdate": "1994-03-10",
+      "position": "Нападающий",
+      "verified_team_spells": [
+        {
+          "team": "Орёл / Русичи-Орёл",
+          "from": "2016-07-01",
+          "to": "2021-07-25",
+          "source": "https://ua.tribuna.com/football/person/maksim-nikolaev/"
+        },
+        {
+          "team": "Металлург-Оскол",
+          "from": "2021-07-26",
+          "to": "2022-01-31",
+          "source": "https://ua.tribuna.com/football/person/maksim-nikolaev/"
+        },
+        {
+          "team": "Орёл / Русичи-Орёл",
+          "from": "2022-02-01",
+          "source": "https://ua.tribuna.com/football/person/maksim-nikolaev/"
+        }
+      ],
+      "independent_confirmation": "БелПресса сообщала о переходе из «Орла» в «Металлург-Оскол» между кругами 2021 года; официальный протокол 08.05.2021 показывает Николаева в составе «Орла», а официальный протокол 22.04.2022 — в составе «Русичей-Орёл».",
+      "warning": "Не присваивать клуб Металлург-Оскол матчам после возвращения в Орёл в феврале 2022. Составы конкретных матчей определять по протоколам, а не по историческому профилю игрока."
+    }
   },
-  "source_scope_note": "Матчи и результаты взяты из официальной карточки команды СФФ «Центр». Прямые ссылки на протоколы добавлены только там, где их URL независимо установлен. Это discovery-файл, не завершённый импорт."
+  "source_scope_note": "Официальный профиль команды содержит 20 сыгранных матчей Первенства СФФ Центр 2022 в 22 турах; команда пропускала туры 6 и 17. Дополнительно подтверждён матч 1/8 финала Кубка СФФ Центр против Ельца. Календарь/результаты подтверждены официальными страницами СФФ Центр, но протоколы и карточки ещё не импортированы.",
+  "unplayed_or_bye_rounds": [
+    6,
+    17
+  ],
+  "cup_fixtures": [
+    {
+      "competition": "Кубок СФФ «Центр» 2022",
+      "tournament_id": 126551,
+      "stage": "1/8 финала",
+      "date": "2022-06-13",
+      "opponent": "Елец",
+      "opponent_city": "Елец",
+      "home": false,
+      "gf": 2,
+      "ga": 4,
+      "kickoff_time": "16:00",
+      "stadium": "Труд",
+      "protocol_url": null,
+      "protocol_status": "url_not_yet_discovered",
+      "source_url": "https://www.uffc.ru/tournaments/calendar/?tournament=126551"
+    }
+  ]
 }
