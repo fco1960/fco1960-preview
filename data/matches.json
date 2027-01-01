@@ -13256,7 +13256,24 @@
         "team": "opponent"
       }
     ],
-    "protocol_transcription_source": "official_sff_protocol"
+    "protocol_transcription_source": "official_sff_protocol",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Дмитрий Заикин",
+        "city": "Тула"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Даниил Никитин",
+        "city": "Тула"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Максим Юнг",
+        "city": "Щекино"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r03",
@@ -13773,13 +13790,11 @@
       },
       {
         "role": "Первый помощник",
-        "name": "Кирилл Сисикин",
-        "city": "Калуга"
+        "name": "Кирилл Сисикин"
       },
       {
         "role": "Второй помощник",
-        "name": "Алексей Щербаков",
-        "city": "Курск"
+        "name": "Алексей Щербаков"
       },
       {
         "role": "Инспектор",
@@ -14218,7 +14233,29 @@
         "team": "opponent"
       }
     ],
-    "protocol_transcription_source": "official_sff_protocol"
+    "protocol_transcription_source": "official_sff_protocol",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Пётр Шилин",
+        "city": "Железногорск"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Артём Волков",
+        "city": "Курск"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Алексей Щербаков",
+        "city": "Курск"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Максим Александрович Присяжнюк",
+        "city": "Брянск"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r08",
@@ -15009,7 +15046,29 @@
         "team": "opponent"
       }
     ],
-    "protocol_transcription_source": "official_sff_protocol"
+    "protocol_transcription_source": "official_sff_protocol",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Илья Золотарёв",
+        "city": "Белгород"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Даниил Секретаренко",
+        "city": "Белгород"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Ярослав Полуэктов",
+        "city": "Белгород"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Александр Викторович Корнеев",
+        "city": "Рязань"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r11",
@@ -15454,7 +15513,7 @@
       },
       {
         "role": "Инспектор",
-        "name": "Владимир Ильич Степанищев",
+        "name": "Владимир Ильич Делегат матча: Нет Степанищев",
         "city": "Воронеж"
       }
     ],
@@ -15651,7 +15710,29 @@
     "opponent_protocol_source": "https://uffc.ru/tournaments/games/154992/",
     "captain": "Артем Лукша",
     "opponent_captain": "Сергей Гаврилов",
-    "protocol_transcription_source": "official_sff_protocol"
+    "protocol_transcription_source": "official_sff_protocol",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Дмитрий Акулинин",
+        "city": "Тула"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Кирилл Сисикин",
+        "city": "Калуга"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Кирилл Бронзов",
+        "city": "Тула"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Максим Александрович Присяжнюк",
+        "city": "Брянск"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r14",
@@ -16439,7 +16520,29 @@
         "team": "opponent"
       }
     ],
-    "protocol_transcription_source": "official_sff_protocol"
+    "protocol_transcription_source": "official_sff_protocol",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Антон Пиженко",
+        "city": "Воронеж"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Ростислав Басов",
+        "city": "Воронеж"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Григорий Омельченко",
+        "city": "Воронеж"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Александр Васильевич Пешков",
+        "city": "Воронеж"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r17",
@@ -16664,7 +16767,29 @@
         "team": "opponent"
       }
     ],
-    "protocol_transcription_source": "official_sff_protocol"
+    "protocol_transcription_source": "official_sff_protocol",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Никита Латынцев",
+        "city": "Воронеж"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Антон Шумилов",
+        "city": "Белгород"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Кирилл Сергеев",
+        "city": "Белгород"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Леонид Петрович Чаплыгин",
+        "city": "Курск"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r18",
@@ -17370,7 +17495,29 @@
         "team": "opponent"
       }
     ],
-    "protocol_transcription_source": "official_sff_protocol"
+    "protocol_transcription_source": "official_sff_protocol",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Андрей Саутин",
+        "city": "Рязань"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Антон Гавриленко",
+        "city": "Брянск"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Даниил Никитин",
+        "city": "Тула"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Сергей Сергеевич Бабин",
+        "city": "Железногорск"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r22",
@@ -17828,7 +17975,29 @@
         "team": "opponent"
       }
     ],
-    "protocol_transcription_source": "official_sff_protocol"
+    "protocol_transcription_source": "official_sff_protocol",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Андрей Степченков",
+        "city": "Смоленск"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Антон Мясников",
+        "city": "Смоленск"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Алексей Беликов",
+        "city": "Тула"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Алексей Юрьевич Голубовский",
+        "city": "Смоленск"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r24",
@@ -18226,7 +18395,29 @@
     ],
     "protocol_transcription_source": "official_sff_protocol",
     "attendance": 3250,
-    "referee": "Акулинин Дмитрий (Тула)"
+    "referee": "Акулинин Дмитрий (Тула)",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Дмитрий Акулинин",
+        "city": "Тула"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Денис Шварц",
+        "city": "Смоленск"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Артур Макеенков",
+        "city": "Брянск"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Павел Сергеевич Пантелеев",
+        "city": "Тула"
+      }
+    ]
   },
   {
     "id": "sff-center-2023-r26",
@@ -18399,7 +18590,29 @@
         "team": "opponent"
       }
     ],
-    "protocol_transcription_source": "official_sff_protocol"
+    "protocol_transcription_source": "official_sff_protocol",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Никита Сулимов",
+        "city": "Смоленск"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Артём Волков",
+        "city": "Курск"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Александр Гончаров",
+        "city": "Курск"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Леонид Петрович Чаплыгин",
+        "city": "Курск"
+      }
+    ]
   },
   {
     "id": "sff-center-cup-2023-2023-07-05",
@@ -18643,7 +18856,29 @@
       }
     ],
     "protocol_transcription_source": "official_sff_protocol",
-    "referee": "Стародубов Иван (Тула)"
+    "referee": "Стародубов Иван (Тула)",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Иван Стародубов",
+        "city": "Тула"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Даниил Никитин",
+        "city": "Тула"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Григорий Фролов",
+        "city": "Тула"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Юрий Михайлович Делегат матча: нет Янченко",
+        "city": "Смоленск"
+      }
+    ]
   },
   {
     "id": "sff-center-cup-2023-2023-08-09",
@@ -19084,7 +19319,29 @@
     ],
     "protocol_transcription_source": "official_sff_protocol",
     "attendance": 1000,
-    "referee": "Головко Богдан (Волгоград)"
+    "referee": "Головко Богдан (Волгоград)",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Богдан Головко",
+        "city": "Волгоград"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Ершов Максим",
+        "city": "Волгоград"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Луночкин Иван",
+        "city": "Волгоград"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Юрьевич Дрейман Вадим",
+        "city": "Воронеж"
+      }
+    ]
   },
   {
     "id": "sff-center-cup-2023-2023-09-20",
@@ -19259,7 +19516,29 @@
       }
     ],
     "protocol_transcription_source": "official_sff_protocol",
-    "referee": "Сулимов Никита (Смоленск)"
+    "referee": "Сулимов Никита (Смоленск)",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Никита Сулимов",
+        "city": "Смоленск"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Владислав Скаков",
+        "city": "Липецк"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Павел Полухин",
+        "city": "Липецк"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Сергей Григорьевич Пантелеев",
+        "city": "Тула"
+      }
+    ]
   },
   {
     "id": "sff-center-cup-2023-2023-10-18",
@@ -19524,6 +19803,28 @@
       }
     ],
     "protocol_transcription_source": "official_sff_protocol",
-    "referee": "Золотарёв Илья (Белгород)"
+    "referee": "Золотарёв Илья (Белгород)",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Илья Золотарёв",
+        "city": "Белгород"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Кирилл Сисикин",
+        "city": "Калуга"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Вадим Тройненков",
+        "city": "Калуга"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Вадим Юрьевич Дрейман",
+        "city": "Воронеж"
+      }
+    ]
   }
 ]
