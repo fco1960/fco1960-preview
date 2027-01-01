@@ -17629,9 +17629,9 @@
     "ga": 2,
     "status": "played",
     "level": "amateur",
-    "source": "https://uffc.ru/documentation/?y=2023",
+    "source": "https://uffc.ru/tournaments/games/175815/",
     "source_name": "СФФ «Центр»",
-    "source_label": "АРХИВ СФФ «ЦЕНТР»",
+    "source_label": "ПРОТОКОЛ",
     "detail": "./match-template.html?id=sff-center-cup-2023-2023-07-05",
     "url": "./match-template.html?id=sff-center-cup-2023-2023-07-05",
     "competition_type": "cup",
@@ -17658,6 +17658,11 @@
         "type": "article",
         "label": "Исторический архив сезона 2023",
         "url": "https://footballprogram.narod.ru/s2023.html"
+      },
+      {
+        "type": "archive",
+        "label": "Архив документов СФФ «Центр» за 2023 год",
+        "url": "https://uffc.ru/documentation/?y=2023"
       }
     ],
     "stadium": "Стадион СГУС (Смоленск)",
