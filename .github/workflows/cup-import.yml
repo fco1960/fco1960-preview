@@ -11,6 +11,7 @@ on:
     paths:
       - 'data/cup-import-manifest.json'
       - 'data/matches.json'
+      - 'data/sff-center-2023-control-audit.json'
       - 'data/opponents.json'
       - 'data/cup-protocol-audit.json'
       - 'scripts/import_cups.py'
