@@ -11,7 +11,7 @@ MATCHES=json.loads((ROOT/"data/matches.json").read_text(encoding="utf-8"))
 PLAYERS=json.loads((ROOT/"data/players.json").read_text(encoding="utf-8"))
 player_ids=[p["id"] for p in PLAYERS]
 def norm(value):
-    return re.sub(r"\\s+", " ", str(value or "").lower().replace("ё", "е").replace(".", " ").replace("_", " ")).strip()
+    return re.sub(r"\s+", " ", re.sub(r"[._]", " ", str(value or "").lower().replace("ё", "е"))).strip()
 PLAYER_ALIASES={norm(value):p["id"] for p in PLAYERS for value in [p["id"],p["name"],*(p.get("aliases") or [])]}
 def canonical(value):
     return PLAYER_ALIASES.get(norm(value), value)
