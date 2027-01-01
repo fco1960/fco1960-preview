@@ -14,7 +14,7 @@ permissions:
 
 concurrency:
   group: probe-sff-2022-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   probe:
