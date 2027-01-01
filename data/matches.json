@@ -13016,9 +13016,9 @@
     "ga": 1,
     "status": "played",
     "level": "amateur",
-    "source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+    "source": "https://uffc.ru/tournaments/games/154888/",
     "source_name": "СФФ «Центр»",
-    "source_label": "КАЛЕНДАРЬ СФФ",
+    "source_label": "ПРОТОКОЛ",
     "detail": "./match-template.html?id=sff-center-2023-r02",
     "url": "./match-template.html?id=sff-center-2023-r02",
     "kickoff_time": "15:00",
@@ -13028,7 +13028,7 @@
     "competition_type": "league",
     "protocol_completeness": "partial_protocol_transcribed",
     "local_detail_status": "partial_transcription",
-    "protocol_url": null,
+    "protocol_url": "https://uffc.ru/tournaments/games/154888/",
     "notes": "Матчевый отчёт Ok-Gazeta/«Чемпионат48» подтверждает полную хронологию: Дмитрий Родионов (2'), Евгений Рагулькин (16', пен.), Даниил Умрихин (43'), Евгений Рагулькин (80', 84'); предупреждения: Дмитрий Родионов (64'), Константин Шмаков (6'), Артем Лукша (17'), Иван Щербаков (19'), Мухтар Мухамад (57'), Дмитрий Меркулов (69'); удаление Константина Шмакова (87', вторая жёлтая). Судья — Заикин (Тула). Посещаемость — без зрителей. Стартовый состав, запасные и замены из официального протокола пока не восстановлены.",
     "events": [
       {
@@ -14291,9 +14291,9 @@
     "ga": 4,
     "status": "played",
     "level": "amateur",
-    "source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+    "source": "https://uffc.ru/tournaments/games/154963/",
     "source_name": "СФФ «Центр»",
-    "source_label": "КАЛЕНДАРЬ СФФ",
+    "source_label": "ПРОТОКОЛ",
     "detail": "./match-template.html?id=sff-center-2023-r09",
     "url": "./match-template.html?id=sff-center-2023-r09",
     "kickoff_time": "18:30",
@@ -14303,7 +14303,7 @@
     "competition_type": "league",
     "protocol_completeness": "partial_protocol_transcribed",
     "local_detail_status": "partial_transcription",
-    "protocol_url": null,
+    "protocol_url": "https://uffc.ru/tournaments/games/154963/",
     "notes": "Матчевый отчёт Championat48 уточняет хронологию: Евгений Рагулькин (4', 39'), Хатунцев (13'), Сергей Колпаков (20', 89'), Максим Беляев (85'). Предупреждения: Даниил Умрихин (49'), Иван Щербаков (65'), Евгений Мерцалов (69'), Мамонтов (28'), Максим Беляев (85'), Сергей Колпаков (89'), Дмитрий Селезнёв и Спирин (90+'). Посещаемость — 6 500, главный арбитр — Рафаэль Шафеев (Волгоград). Стартовые составы, запасные и замены из первичного протокола пока не восстановлены. Судейская бригада и инспектор дополнительно сверены с официальным назначением СФФ от 12.06.2023: первый помощник Виталий Жолобов (Волжский), второй помощник Илья Голов (Волгоград), инспектор Сергей Григорьевич Пантелеев (Тула).",
     "events": [
       {
@@ -17434,9 +17434,9 @@
     "ga": 1,
     "status": "played",
     "level": "amateur",
-    "source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
+    "source": "https://uffc.ru/tournaments/games/184472/",
     "source_name": "СФФ «Центр»",
-    "source_label": "КАЛЕНДАРЬ СФФ",
+    "source_label": "ПРОТОКОЛ",
     "detail": "./match-template.html?id=sff-center-2023-r25",
     "url": "./match-template.html?id=sff-center-2023-r25",
     "kickoff_time": "14:00",
@@ -17446,7 +17446,7 @@
     "competition_type": "league",
     "protocol_completeness": "partial_protocol_transcribed",
     "local_detail_status": "partial_transcription",
-    "protocol_url": null,
+    "protocol_url": "https://uffc.ru/tournaments/games/184472/",
     "notes": "Отчёт БелПрессы от 25.10.2023 уточняет дисциплинарную хронологию: Сергей Кудрин забил со штрафного на 23-й минуте; Евгений Рагулькин получил жёлтую карточку на 27-й минуте за разговоры с арбитром, а на 30-й минуте — прямую красную после столкновения с вратарём соперника. Это не удаление за вторую жёлтую. Посещаемость, стартовый состав, запасные, замены и главный арбитр по доступным материалам пока не установлены.",
     "events": [
       {
@@ -17752,9 +17752,9 @@
     "ga": 0,
     "status": "played",
     "level": "amateur",
-    "source": "https://uffc.ru/documentation/?y=2023",
+    "source": "https://uffc.ru/tournaments/games/183957/",
     "source_name": "СФФ «Центр»",
-    "source_label": "АРХИВ СФФ «ЦЕНТР»",
+    "source_label": "ПРОТОКОЛ",
     "detail": "./match-template.html?id=sff-center-cup-2023-2023-08-09",
     "url": "./match-template.html?id=sff-center-cup-2023-2023-08-09",
     "competition_type": "cup",
@@ -17843,7 +17843,8 @@
         "name": "Сергей Петрович Кадыков",
         "city": "Калуга"
       }
-    ]
+    ],
+    "protocol_url": "https://uffc.ru/tournaments/games/183957/"
   },
   {
     "id": "sff-center-cup-2023-2023-08-30",
@@ -17988,9 +17989,9 @@
     "ga": 1,
     "status": "played",
     "level": "amateur",
-    "source": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
+    "source": "https://uffc.ru/tournaments/games/206216/",
     "source_name": "СФФ «Центр»",
-    "source_label": "МАТЕРИАЛЫ СФФ",
+    "source_label": "ПРОТОКОЛ",
     "detail": "./match-template.html?id=sff-center-cup-2023-2023-10-18",
     "url": "./match-template.html?id=sff-center-cup-2023-2023-10-18",
     "competition_type": "cup",
@@ -17999,7 +18000,7 @@
     "notes": "В финале Евгений Рагулькин забил 4 гола (19', 54' с пенальти, 84' с пенальти, 90+'). На 49-й минуте Илья Корольков сравнял счёт. В компенсированное время первого тайма главный тренер Евгений Поляков был удалён за нецензурные выражения в адрес судейской бригады; следом удалён игрок «Локомотива» за срыв опасной атаки. Точная минута и фамилия игрока в доступных публикациях не указаны. Посещаемость — 9 150.",
     "kickoff_time": "18:30",
     "kickoff_timezone": "Europe/Moscow",
-    "protocol_url": null,
+    "protocol_url": "https://uffc.ru/tournaments/games/206216/",
     "reports": [
       {
         "type": "article",
