@@ -3,7 +3,7 @@
 import json, re
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlencode
 import requests, urllib3
 from bs4 import BeautifulSoup
 
@@ -12,11 +12,11 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/uffc-2023-link-probe.json"
 MATCHES = ROOT / "data/matches.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ONTVF-Archive-Audit/1.0)"}
-TEAM = "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
-CALENDAR = "https://uffc.ru/tournaments/calendar/?tournament=154876"
+TEAM_BASE = "https://uffc.ru/tournaments/command/154871/"
+SEASON_ID = "488"
 
 def fetch(url):
-    response = requests.get(url, headers=HEADERS, timeout=(6, 12), verify=False)
+    response = requests.get(url, headers=HEADERS, timeout=(5, 8), verify=False)
     response.raise_for_status()
     return response
 
@@ -60,26 +60,41 @@ def main():
         m.get("protocol_url") for m in matches
         if str(m.get("season")) == "2023" and m.get("protocol_url", "").startswith("https://uffc.ru/tournaments/games/")
     }
-    listings = [TEAM, CALENDAR]
+    urls = [TEAM_BASE + "?" + urlencode({"season": SEASON_ID, "tournament": "154876"})]
     with ThreadPoolExecutor(max_workers=2) as pool:
-        pages = list(pool.map(inspect_listing, listings))
-    candidate_ids = (
-        list(range(154870, 155010)) + list(range(175800, 175840)) +
-        list(range(183950, 183975)) + list(range(184390, 184500)) +
-        list(range(206200, 206230))
+        initial = list(pool.map(inspect_listing, urls))
+    tournament_ids = set()
+    for page in initial:
+        for select in page["selects"]:
+            if select["name"] and "tournament" in select["name"].lower():
+                tournament_ids.update(o["value"] for o in select["options"] if o["value"] and o["value"].isdigit())
+        for link in page["links"]:
+            m = re.search(r"[?&]tournament=(\d+)", link["url"])
+            if m:
+                tournament_ids.add(m.group(1))
+    listing_urls = set(urls)
+    listing_urls.update(
+        TEAM_BASE + "?" + urlencode({"season": SEASON_ID, "tournament": tid})
+        for tid in tournament_ids
     )
-    candidates = {f"https://uffc.ru/tournaments/games/{i}/" for i in candidate_ids}
-    candidates.update(known)
-    candidates.update(g["url"] for p in pages for g in p["games"])
-    with ThreadPoolExecutor(max_workers=16) as pool:
-        protocols = list(pool.map(inspect_protocol, sorted(candidates)))
+    listing_urls.update("https://uffc.ru/tournaments/calendar/?" + urlencode({"tournament": tid}) for tid in tournament_ids)
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        pages = list(pool.map(inspect_listing, sorted(listing_urls)))
+    protocol_urls = known | {
+        game["url"].replace("http://", "https://")
+        for page in pages for game in page["games"]
+    }
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        protocols = list(pool.map(inspect_protocol, sorted(protocol_urls)))
     OUT.write_text(json.dumps({
         "team_and_calendar_pages": pages,
         "protocols": protocols,
         "known_protocol_count": len(known),
+        "discovered_tournament_ids": sorted(tournament_ids),
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({
         "listing_pages_ok": sum(p["status"] == "ok" for p in pages),
+        "discovered_tournament_ids": sorted(tournament_ids),
         "calendar_game_links": sum(len(p["games"]) for p in pages),
         "protocol_candidates": len(protocols),
         "protocol_pages_ok": sum(p["status"] == "ok" for p in protocols),
