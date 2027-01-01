@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Discover SFF 2023 match protocols from all official team and tournament calendars."""
-import json, re
+import json, re, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urljoin, urlencode
@@ -16,9 +16,20 @@ TEAM_BASE = "https://uffc.ru/tournaments/command/154871/"
 SEASON_ID = "488"
 
 def fetch(url):
-    response = requests.get(url, headers=HEADERS, timeout=(5, 8), verify=False)
-    response.raise_for_status()
-    return response
+    candidates = [url]
+    if "://uffc.ru/" in url:
+        candidates.append(url.replace("://uffc.ru/", "://www.uffc.ru/"))
+    last_error = None
+    for attempt in range(3):
+        for candidate in candidates:
+            try:
+                response = requests.get(candidate, headers=HEADERS, timeout=(5, 8), verify=False)
+                response.raise_for_status()
+                return response
+            except requests.RequestException as error:
+                last_error = error
+        time.sleep(1 + attempt)
+    raise last_error
 
 def inspect_listing(url):
     item = {"url": url, "status": "failed", "games": [], "selects": [], "links": []}
