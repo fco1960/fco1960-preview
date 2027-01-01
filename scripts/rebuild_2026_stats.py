@@ -10,9 +10,11 @@ SEASON=ap.parse_args().season
 MATCHES=json.loads((ROOT/"data/matches.json").read_text(encoding="utf-8"))
 PLAYERS=json.loads((ROOT/"data/players.json").read_text(encoding="utf-8"))
 player_ids=[p["id"] for p in PLAYERS]
-ALIASES={"Изотов Павел Александрович":"izotov_pavel"}
+def norm(value):
+    return re.sub(r"\\s+", " ", str(value or "").lower().replace("ё", "е").replace(".", " ").replace("_", " ")).strip()
+PLAYER_ALIASES={norm(value):p["id"] for p in PLAYERS for value in [p["id"],p["name"],*(p.get("aliases") or [])]}
 def canonical(value):
-    return ALIASES.get(value,value)
+    return PLAYER_ALIASES.get(norm(value), value)
 totals={pid:{k:0 for k in ("squad","appearances","starts","subApps","goals","assists","yellow","secondYellow","directRed","ownGoals","minutes","goalActions","redCards","penaltiesWon")} for pid in player_ids}
 
 def minute(value):
