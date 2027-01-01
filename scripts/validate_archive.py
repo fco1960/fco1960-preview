@@ -52,6 +52,10 @@ assert "Совет СФФ" in final_sff_cup.get("venue_note", "") and "Орле"
 season_2023 = [m for m in matches if str(m.get("season")) == "2023" and m.get("status") == "played"]
 venue_counts = {kind: sum(1 for m in season_2023 if m.get("venue_type", "home" if m.get("home") else "away") == kind) for kind in ("home", "away", "neutral")}
 assert len(season_2023) == 34 and venue_counts == {"home": 15, "away": 14, "neutral": 5}, f"2023 venue totals mismatch: {len(season_2023)} matches, {venue_counts}"
+assert all(len(m.get("opponent_lineup", [])) == 11 for m in season_2023), "2023 opponent starting XIs must be transcribed for all 34 matches"
+assert all(isinstance(m.get("opponent_bench"), list) for m in season_2023), "2023 opponent benches must be transcribed for all 34 matches"
+assert all(isinstance(m.get("opponent_subs"), list) for m in season_2023), "2023 opponent substitutions must be transcribed for all 34 matches"
+assert all(len(m.get("officials", [])) >= 3 for m in season_2023), "2023 referee crews must be recorded for all 34 matches"
 sff_research_totals = json.loads((ROOT / "data/sff-center-2023-research.json").read_text(encoding="utf-8"))["totals"]
 sff_import_manifest = json.loads((ROOT / "data/sff-center-2023-import-manifest.json").read_text(encoding="utf-8"))
 assert sff_research_totals == sff_import_manifest["totals"], "2023 research and import manifest totals are out of sync"
@@ -63,6 +67,10 @@ assert sff_import_manifest["totals"].get("amateur_final_stage_referee_records") 
 assert sff_import_manifest["totals"].get("amateur_final_stage_protocol_coach_records") == 5, "Protocol coaches must be recorded for all five official RFU final-stage protocols"
 assert all(m.get("referee") and m.get("protocol_coach") for m in neutral_amateur_cup), "RFU Sochi protocol referee/coach metadata missing"
 assert sff_import_manifest["totals"].get("league_attendance_records") == 24, "2023 league attendance coverage count mismatch"
+assert sff_import_manifest["totals"].get("opponent_lineup_transcriptions") == 34, "Opponent starting XI coverage must be 34/34"
+assert sff_import_manifest["totals"].get("opponent_bench_transcriptions") == 34, "Opponent bench coverage must be 34/34"
+assert sff_import_manifest["totals"].get("opponent_substitution_transcriptions") == 34, "Opponent substitution coverage must be 34/34"
+assert sff_import_manifest["totals"].get("official_crew_records") == 34, "Official referee crew coverage must be 34/34"
 assert sff_import_manifest["totals"].get("league_lineup_transcriptions") == 24, "2023 league lineup transcription coverage count mismatch"
 assert sff_import_manifest["totals"].get("league_substitution_transcriptions") == 24, "2023 league substitution transcription coverage count mismatch"
 assert sff_import_manifest["totals"].get("sff_cup_attendance_records") == 5, "2023 SFF Cup attendance coverage count mismatch"
