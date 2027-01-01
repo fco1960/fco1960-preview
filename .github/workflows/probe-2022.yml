@@ -1,0 +1,44 @@
+name: Probe SFF Center 2022 protocols
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/probe_uffc_2022.py'
+      - 'data/sff-center-2022-discovery.json'
+      - '.github/workflows/probe-2022.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probe-sff-2022-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install parser dependencies
+        run: pip install requests beautifulsoup4
+      - name: Fetch official 2022 protocol pages
+        run: python scripts/probe_uffc_2022.py
+      - name: Publish probe report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/uffc-2022-link-probe.json
+          git commit -m "Publish SFF Center 2022 protocol discovery" || exit 0
+          git push
+      - name: Upload probe report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sff-center-2022-protocol-probe
+          path: data/uffc-2022-link-probe.json
+          if-no-files-found: warn
