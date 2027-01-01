@@ -18,6 +18,7 @@ URLS=[
  "https://uffc.ru/news/pyatyerka-liderov-pervenstva-sff-tsentr-v-1-4-finala-kubka/",
  "https://uffc.ru/news/naznacheniya-sudey-i-inspektorov/",
  "https://uffc.ru/news/naznachenie-arbitrov/",
+ "https://uffc.ru/news/?PAGEN_1=82",
 ]
 def inspect(url):
  item={"page":url,"status":"failed","links":[]}
@@ -44,7 +45,7 @@ def inspect(url):
 
 with ThreadPoolExecutor(max_workers=4) as pool:
  results=list(pool.map(inspect,URLS))
-protocol_urls=["https://uffc.ru/tournaments/games/"+str(i)+"/" for i in [154888,154963,184414,184472,175815,183957,183958,183959,183960,206216]]
+protocol_urls=sorted(set(["https://uffc.ru/tournaments/games/"+str(i)+"/" for i in [154888,154963,184414,184472,175815,183957,183958,183959,183960,206216]] + [x["url"].replace("http://","https://") for page in results for x in page["links"]]))
 def inspect_protocol(url):
  item={"url":url,"status":"failed"}
  try:
