@@ -22,6 +22,8 @@ def minute(value):
 for match in MATCHES:
     if str(match.get("season",""))!=str(SEASON):
         continue
+    if SEASON == 2023 and (len(match.get("lineup") or []) != 11 or not isinstance(match.get("bench"), list)):
+        continue
     lineup={canonical(x) for x in (match.get("lineup") or [])}
     bench={canonical(x) for x in (match.get("bench") or [])}
     subs=match.get("subs") or []
@@ -79,6 +81,10 @@ for key in rank_keys:
         t["ranks"][key]=1+sum(1 for value in vals if value>t[key])
 
 matches_season=[m for m in MATCHES if str(m.get("season",""))==str(SEASON)]
-output={"season":SEASON,"team":"Орёл","source":"Автоматический расчёт по матчам, составам, заявкам, заменам и событиям, внесённым в архив ОНТВФ.","matches_in_archive":[m["id"] for m in matches_season],"players":totals}
+used_matches=[m for m in matches_season if SEASON != 2023 or (len(m.get("lineup") or []) == 11 and isinstance(m.get("bench"), list))]
+output={"season":SEASON,"team":"Орёл","source":"Автоматический расчёт по матчам, составам, заявкам, заменам и событиям, внесённым в архив ОНТВФ.","matches_in_archive":[m["id"] for m in matches_season],"matches_used_for_player_stats":[m["id"] for m in used_matches],"players":totals}
+if SEASON == 2023:
+    output["player_stats_completeness"]="partial_protocol_coverage"
+    output["player_stats_note"]=f"Расчёт включает только матчи с подтверждённым стартовым составом из 11 игроков и списком запасных: {len(used_matches)} из {len(matches_season)} встреч. События и минуты ограничены данными, внесёнными в архив."
 (ROOT/f"data/seasons/{SEASON}-player-stats.json").write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(f"Updated season stats for {len(totals)} players from {len(matches_season)} {SEASON} matches.")
