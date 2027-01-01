@@ -1,105 +1,20 @@
 {
-  "purpose": "read-only discovery; protocol text from official SFF Center pages",
   "pages": [
     {
-      "page": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
-      "status": "failed",
+      "page": "https://uffc.ru/news/605--lr?PAGEN_1=82",
+      "status": "ok",
       "links": [],
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
+      "news_links": [],
+      "title": "Новости МОА по футболу Черноземье"
     },
     {
-      "page": "https://uffc.ru/documentation/?y=2023",
-      "status": "failed",
+      "page": "https://www.uffc.ru/news/605--lr?PAGEN_1=82",
+      "status": "ok",
       "links": [],
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/documentation/?y=2023"
-    },
-    {
-      "page": "https://uffc.ru/news/kristall-mez-probilsya-v-polufinal-kubka-sff-tsentr/",
-      "status": "failed",
-      "links": [],
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/news/kristall-mez-probilsya-v-polufinal-kubka-sff-tsentr/"
-    },
-    {
-      "page": "https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/",
-      "status": "failed",
-      "links": [],
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/news/oryel-stal-obladatelem-kubka-sff-tsentr-2023/"
-    },
-    {
-      "page": "https://uffc.ru/news/pyatyerka-liderov-pervenstva-sff-tsentr-v-1-4-finala-kubka/",
-      "status": "failed",
-      "links": [],
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/news/pyatyerka-liderov-pervenstva-sff-tsentr-v-1-4-finala-kubka/"
-    },
-    {
-      "page": "https://uffc.ru/news/naznacheniya-sudey-i-inspektorov/",
-      "status": "failed",
-      "links": [],
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/news/naznacheniya-sudey-i-inspektorov/"
-    },
-    {
-      "page": "https://uffc.ru/news/naznachenie-arbitrov/",
-      "status": "failed",
-      "links": [],
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/news/naznachenie-arbitrov/"
-    },
-    {
-      "page": "https://uffc.ru/news/?PAGEN_1=82",
-      "status": "failed",
-      "links": [],
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/news/?PAGEN_1=82"
+      "news_links": [],
+      "title": "Новости МОА по футболу Черноземье"
     }
   ],
-  "protocols": [
-    {
-      "url": "https://uffc.ru/tournaments/games/154888/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/games/154888/"
-    },
-    {
-      "url": "https://uffc.ru/tournaments/games/154963/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/games/154963/"
-    },
-    {
-      "url": "https://uffc.ru/tournaments/games/175815/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/games/175815/"
-    },
-    {
-      "url": "https://uffc.ru/tournaments/games/183957/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/games/183957/"
-    },
-    {
-      "url": "https://uffc.ru/tournaments/games/183958/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/games/183958/"
-    },
-    {
-      "url": "https://uffc.ru/tournaments/games/183959/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/games/183959/"
-    },
-    {
-      "url": "https://uffc.ru/tournaments/games/183960/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/games/183960/"
-    },
-    {
-      "url": "https://uffc.ru/tournaments/games/184414/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/games/184414/"
-    },
-    {
-      "url": "https://uffc.ru/tournaments/games/184472/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/games/184472/"
-    },
-    {
-      "url": "https://uffc.ru/tournaments/games/206216/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://uffc.ru/tournaments/games/206216/"
-    }
-  ]
+  "articles": [],
+  "protocols": []
 }
