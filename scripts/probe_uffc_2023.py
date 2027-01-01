@@ -24,7 +24,7 @@ def inspect(url):
  try:
   with requests.Session() as s:
    s.headers.update({"User-Agent":"Mozilla/5.0 (compatible; ONTVF-Archive-Audit/1.0)"})
-   r=s.get(url,timeout=12,verify=False); r.raise_for_status()
+   r=s.get(url,timeout=(5,8),verify=False); r.raise_for_status()
   soup=BeautifulSoup(r.text,"html.parser")
   item["status"]="ok"
   item["title"]=soup.title.get_text(" ",strip=True) if soup.title else ""
@@ -44,7 +44,7 @@ def inspect(url):
 
 with ThreadPoolExecutor(max_workers=4) as pool:
  results=list(pool.map(inspect,URLS))
-protocol_urls=sorted({x["url"].replace("http://","https://") for page in results for x in page["links"]})
+protocol_urls=["https://uffc.ru/tournaments/games/"+str(i)+"/" for i in [154888,154963,184414,184472,175815,183957,183958,183959,183960,206216]]
 def inspect_protocol(url):
  item={"url":url,"status":"failed"}
  try:
