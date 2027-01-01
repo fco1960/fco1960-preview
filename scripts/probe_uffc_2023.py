@@ -63,7 +63,7 @@ def main():
     news_urls = sorted({entry["url"] for page in pages for entry in page["news_links"]})
     with ThreadPoolExecutor(max_workers=6) as pool:
         articles = list(pool.map(parse_page, news_urls))
-    protocol_urls = known | {
+    candidate_urls = {f"https://uffc.ru/tournaments/games/{game_id}/" for game_id in range(184415, 184444)}\n    protocol_urls = known | candidate_urls | {
         entry["url"].replace("http://", "https://")
         for page in pages + articles for entry in page["links"]
     }
