@@ -13,4 +13,6 @@ for year in (2023, 2024, 2025, 2026):
     if year == 2023:
         eligible = sorted(m["id"] for m in matches if str(m.get("season")) == str(year) and isinstance(m.get("lineup"), list) and len(m["lineup"]) == 11 and isinstance(m.get("bench"), list))
         assert sorted(stats.get("matches_used_for_player_stats", [])) == eligible, "2023: player stats must use matches with a verified starting XI and bench"
+        luksha = stats.get("players", {}).get("luksha_artem_archive", {})
+        assert luksha.get("appearances", 0) > 0 and luksha.get("goals", 0) > 0, "2023: archived player names must resolve to registered player IDs"
     print(f"OK {year}: {len(actual)} archived match references")
