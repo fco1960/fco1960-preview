@@ -72,11 +72,12 @@ def main():
             m = re.search(r"[?&]tournament=(\d+)", link["url"])
             if m:
                 tournament_ids.add(m.group(1))
-    listing_urls = set(urls)
-    listing_urls.update(
+    # These are the two 2023 tournaments shown in the team's tournament selector.
+    tournament_ids = {"154876", "170253"}
+    listing_urls = {
         TEAM_BASE + "?" + urlencode({"season": SEASON_ID, "tournament": tid})
         for tid in tournament_ids
-    )
+    }
     listing_urls.update("https://uffc.ru/tournaments/calendar/?" + urlencode({"tournament": tid}) for tid in tournament_ids)
     with ThreadPoolExecutor(max_workers=8) as pool:
         pages = list(pool.map(inspect_listing, sorted(listing_urls)))
