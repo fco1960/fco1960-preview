@@ -750,5 +750,230 @@
     "transfermarkt_label": "Найти игрока",
     "position_group": "Нападающие",
     "career_note": "Возвращение в «Орёл» с 01.02.2022 после периода в «Металлург-Оскол» (26.07.2021–31.01.2022). В 2022 протоколы определяют клуб по фактической заявке матча."
+  },
+  {
+    "id": "polosin_sergey_archive",
+    "name": "Сергей Полосин",
+    "first_name": "Сергей",
+    "last_name": "Полосин",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Сергей Полосин"
+    ]
+  },
+  {
+    "id": "ruchkin_egor_archive",
+    "name": "Егор Ручкин",
+    "first_name": "Егор",
+    "last_name": "Ручкин",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Егор Ручкин"
+    ]
+  },
+  {
+    "id": "lukyanchikov_kirill_archive",
+    "name": "Кирилл Лукьянчиков",
+    "first_name": "Кирилл",
+    "last_name": "Лукьянчиков",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Кирилл Лукьянчиков"
+    ]
+  },
+  {
+    "id": "ragulkin_evgeny_archive",
+    "name": "Евгений Рагулькин",
+    "first_name": "Евгений",
+    "last_name": "Рагулькин",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Евгений Рагулькин"
+    ]
+  },
+  {
+    "id": "sviridov_danil_archive",
+    "name": "Данил Свиридов",
+    "first_name": "Данил",
+    "last_name": "Свиридов",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Данил Свиридов"
+    ]
+  },
+  {
+    "id": "umrikhin_daniil_archive",
+    "name": "Даниил Умрихин",
+    "first_name": "Даниил",
+    "last_name": "Умрихин",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Даниил Умрихин",
+      "Данил Умрихин"
+    ]
+  },
+  {
+    "id": "mukhamad_mukhtar_archive",
+    "name": "Мухтар Мухамад",
+    "first_name": "Мухтар",
+    "last_name": "Мухамад",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Мухтар Мухамад",
+      "Мухтар Аднан Мухаммад"
+    ]
+  },
+  {
+    "id": "shirokov_maxim_archive",
+    "name": "Максим Широков",
+    "first_name": "Максим",
+    "last_name": "Широков",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Максим Широков"
+    ]
+  },
+  {
+    "id": "kotov_nikita_e_archive",
+    "name": "Никита Котов (Е.)",
+    "first_name": "Никита",
+    "last_name": "Котов (Е.)",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Никита_Е. Котов",
+      "Никита Е. Котов"
+    ]
+  },
+  {
+    "id": "kotov_nikita_i_archive",
+    "name": "Никита Котов (И.)",
+    "first_name": "Никита",
+    "last_name": "Котов (И.)",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Никита_И. Котов",
+      "Никита И. Котов"
+    ]
+  },
+  {
+    "id": "moiseev_mikhail_archive",
+    "name": "Михаил Моисеев",
+    "first_name": "Михаил",
+    "last_name": "Моисеев",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Михаил Моисеев"
+    ]
+  },
+  {
+    "id": "shmakov_konstantin_archive",
+    "name": "Константин Шмаков",
+    "first_name": "Константин",
+    "last_name": "Шмаков",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Константин Шмаков"
+    ]
+  },
+  {
+    "id": "volgin_dmitry_archive",
+    "name": "Дмитрий Волгин",
+    "first_name": "Дмитрий",
+    "last_name": "Волгин",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Дмитрий Волгин"
+    ]
+  },
+  {
+    "id": "drushlyakov_roman_archive",
+    "name": "Роман Друшляков",
+    "first_name": "Роман",
+    "last_name": "Друшляков",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Роман Друшляков"
+    ]
+  },
+  {
+    "id": "chentsov_ivan_archive",
+    "name": "Иван Ченцов",
+    "first_name": "Иван",
+    "last_name": "Ченцов",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Иван Ченцов"
+    ]
+  },
+  {
+    "id": "uspensky_ilya_archive",
+    "name": "Илья Успенский",
+    "first_name": "Илья",
+    "last_name": "Успенский",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Илья Успенский"
+    ]
+  },
+  {
+    "id": "safonov_maxim_archive",
+    "name": "Максим Сафонов",
+    "first_name": "Максим",
+    "last_name": "Сафонов",
+    "position": "Игрок",
+    "position_group": "Игроки",
+    "academy": false,
+    "active": false,
+    "aliases": [
+      "Максим Сафонов"
+    ]
   }
 ]
