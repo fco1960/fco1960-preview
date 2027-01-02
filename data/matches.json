@@ -18166,32 +18166,32 @@
       },
       {
         "minute": "81",
-        "player_in": "Александр Воловенко",
-        "player_out": "Руслан Хисматулин",
+        "player_in": "Руслан Хисматулин",
+        "player_out": "Александр Воловенко",
         "team": "opponent"
       },
       {
         "minute": "58",
-        "player_in": "Семён Куценко",
-        "player_out": "Дмитрий Ерёменко",
+        "player_in": "Дмитрий Ерёменко",
+        "player_out": "Семён Куценко",
         "team": "opponent"
       },
       {
         "minute": "77",
-        "player_in": "Артём Балдов",
-        "player_out": "Дмитрий Пономарчук",
+        "player_in": "Дмитрий Пономарчук",
+        "player_out": "Артём Балдов",
         "team": "opponent"
       },
       {
         "minute": "69",
-        "player_in": "Сергей Кузнецов",
-        "player_out": "Артём Лисеев",
+        "player_in": "Артём Лисеев",
+        "player_out": "Сергей Кузнецов",
         "team": "opponent"
       },
       {
         "minute": "85",
-        "player_in": "Сергей Болотин",
-        "player_out": "Антон Беккер",
+        "player_in": "Антон Беккер",
+        "player_out": "Сергей Болотин",
         "team": "opponent"
       }
     ],
