@@ -194,7 +194,7 @@ var hero=document.querySelector(".match-hero"),sticky=document.querySelector(".m
 }
 var id=new URLSearchParams(location.search).get("id");
 Promise.all([
- fetch("./data/matches.json?v=20270102main4").then(function(r){return r.json();}),
+ fetch("./data/matches.json?v=20270102main5").then(function(r){return r.json();}),
  fetch("./data/editorial/match-votes.json").then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}),
  fetch("./data/players.json?v=20270102main3").then(function(r){return r.json();})
 ]).then(function(data){
