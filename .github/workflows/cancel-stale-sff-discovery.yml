@@ -1,0 +1,23 @@
+name: Cancel stale SFF discovery runs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/cancel-stale-sff-discovery.yml"
+
+permissions:
+  actions: write
+
+jobs:
+  cancel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Cancel stuck cup-import runs that are blocked on UFFC discovery
+        env:
+          GH_TOKEN: \${{ github.token }}
+        run: |
+          for run_id in 53223575984 53223647999 53223761488 53224249537 53224462269; do
+            echo "Cancelling stale run $run_id"
+            gh api --method POST "repos/\${GITHUB_REPOSITORY}/actions/runs/\${run_id}/cancel" || true
+          done
