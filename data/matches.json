@@ -251,7 +251,10 @@
     "import_source": "rfs_cup_2026_2027",
     "protocol_completeness": "official_full_protocol_transcribed",
     "local_detail_status": "transcribed_from_official_protocol",
-    "venue_type": "away"
+    "venue_type": "away",
+    "kickoff_time": "20:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "official_rfs_match_page"
   },
   {
     "id": "metallurg-2026-10-24",
