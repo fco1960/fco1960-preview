@@ -12,14 +12,12 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/uffc-2022-link-probe.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ONTVF-Archive-Audit/1.0)"}
 LISTINGS = [
-    "https://uffc.ru/tournaments/command/437/?season=385&tournament=121016",
-    "https://uffc.ru/tournaments/calendar/?tournament=126551",
+    "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016",
+    "https://www.uffc.ru/tournaments/calendar/?tournament=126551",
 ]
 
 def fetch(url):
     candidates = [url]
-    if "://uffc.ru/" in url:
-        candidates.append(url.replace("://uffc.ru/", "://www.uffc.ru/"))
     last_error = None
     for attempt in range(2):
         for candidate in candidates:
