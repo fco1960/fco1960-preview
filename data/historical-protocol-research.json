@@ -1,0 +1,265 @@
+{
+  "title": "Historical protocol discovery ledger",
+  "updated_at": "2027-01-02",
+  "scope": [
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "method": "Search-indexed official SFF Center protocol pages; these are leads and transcribed facts from indexed snippets, not complete match-card imports.",
+  "warning": "No lineup/bench/substitution/event completeness is claimed from snippets. Protocol pages themselves were inaccessible when opened; do not mark as full protocol transcription.",
+  "records": [
+    {
+      "season": 2018,
+      "url": "https://uffc.ru/tournaments/games/6225/",
+      "date": "2018-06-02",
+      "opponent": "Металлург-М (Липецк)",
+      "score": "2:0",
+      "home": true,
+      "kickoff": "16:00",
+      "stadium": "Центральный им. В.И. Ленина (Орёл)",
+      "goals": [
+        "Егор Ручкин 3",
+        "Александр Акулов 7"
+      ],
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search9"
+    },
+    {
+      "season": 2018,
+      "url": "https://uffc.ru/tournaments/games/9581/",
+      "date": "2018-06-12",
+      "opponent": "Атом (Нововоронеж)",
+      "score": "1:1 (пен. 3:5)",
+      "home": false,
+      "kickoff": "18:00",
+      "stadium": "Старт (Нововоронеж)",
+      "goals": [
+        "Юрий Савосин 4",
+        "Никита Чунихин 41"
+      ],
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search16"
+    },
+    {
+      "season": 2018,
+      "url": "https://uffc.ru/tournaments/games/9590/",
+      "date": "2018-06-27",
+      "opponent": "Красный (Красный)",
+      "score": "1:5",
+      "home": false,
+      "kickoff": "19:00",
+      "stadium": "СГАФКСТ (Смоленск)",
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search8"
+    },
+    {
+      "season": 2018,
+      "url": "https://uffc.ru/tournaments/games/9608/",
+      "date": "2018-07-07",
+      "opponent": "Искра (Смоленск)",
+      "score": "4:1",
+      "home": true,
+      "kickoff": "16:00",
+      "stadium": "Центральный им. В.И. Ленина (Орёл)",
+      "goals": [
+        "Александр Акулов 3",
+        "Максим Серегин 11",
+        "Александр Акулов 30",
+        "Андрей Федяев 46",
+        "Кирилл Кавындиков 58"
+      ],
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search2"
+    },
+    {
+      "season": 2018,
+      "url": "https://uffc.ru/tournaments/games/9610/",
+      "date": "2018-07-11",
+      "opponent": "Металлург-ОЭМК (Старый Оскол)",
+      "score": "2:3",
+      "home": false,
+      "kickoff": "17:00",
+      "stadium": "ПромАгро (Старый Оскол)",
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search1"
+    },
+    {
+      "season": 2018,
+      "url": "https://uffc.ru/tournaments/games/18614/",
+      "date": "2018-08-19",
+      "opponent": "Авангард-М (Курск)",
+      "score": "1:1",
+      "home": false,
+      "kickoff": "14:00",
+      "stadium": "Олимп (Курск)",
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search11"
+    },
+    {
+      "season": 2018,
+      "url": "https://uffc.ru/tournaments/games/18619/",
+      "date": "2018-08-25",
+      "opponent": "Елец (Елец)",
+      "score": "1:2",
+      "home": true,
+      "kickoff": "16:00",
+      "stadium": "Центральный им. В.И. Ленина (Орёл)",
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search15"
+    },
+    {
+      "season": 2018,
+      "url": "https://uffc.ru/tournaments/games/18632/",
+      "date": "2018-09-08",
+      "opponent": "Красный (Красный)",
+      "score": "0:3",
+      "home": true,
+      "kickoff": "16:00",
+      "stadium": "Центральный им. В.И. Ленина (Орёл)",
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search4"
+    },
+    {
+      "season": 2019,
+      "url": "https://www.uffc.ru/tournaments/games/30268/",
+      "date": "2019-05-18",
+      "opponent": "Атом (Нововоронеж)",
+      "score": "1:3",
+      "home": true,
+      "kickoff": "17:00",
+      "stadium": "Центральный им. В.И. Ленина (Орёл)",
+      "goals": [
+        "Егор Ручкин 24",
+        "Денис Якунин 34",
+        "Денис Якунин 50",
+        "Александр Тараповский 90+"
+      ],
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search12"
+    },
+    {
+      "season": 2019,
+      "url": "https://www.uffc.ru/tournaments/games/30276/",
+      "date": "2019-05-28",
+      "opponent": "Тамбов-М (Тамбов)",
+      "score": "2:1",
+      "home": false,
+      "kickoff": "14:00",
+      "stadium": "Локомотив (Тамбов)",
+      "protocol_status": "search-indexed-official-protocol-date-conflict",
+      "notes": "Заголовок индекса 26.05, тело протокола 28.05; требуется разрешить конфликт первичным источником.",
+      "ref": "turn213657search3"
+    },
+    {
+      "season": 2019,
+      "url": "https://www.uffc.ru/tournaments/games/30313/",
+      "date": "2019-06-19",
+      "opponent": "Металлург-ОЭМК (Старый Оскол)",
+      "score": "1:3",
+      "home": false,
+      "kickoff": "17:00",
+      "stadium": "ПромАгро (Старый Оскол)",
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search0"
+    },
+    {
+      "season": 2019,
+      "url": "https://www.uffc.ru/tournaments/games/30314/",
+      "date": "2019-07-10",
+      "opponent": "Калуга-М (Калуга)",
+      "score": "3:1",
+      "home": true,
+      "kickoff": "19:00",
+      "stadium": "Центральный им. В.И. Ленина (Орёл)",
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search10"
+    },
+    {
+      "season": 2019,
+      "url": "https://www.uffc.ru/tournaments/games/30317/",
+      "date": "2019-06-22",
+      "opponent": "Спартак (Россошь)",
+      "score": "3:1",
+      "home": true,
+      "kickoff": "17:00",
+      "stadium": "Центральный им. В.И. Ленина (Орёл)",
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search13"
+    },
+    {
+      "season": 2019,
+      "url": "https://uffc.ru/tournaments/games/47853/",
+      "date": "2019-09-28",
+      "opponent": "Металлург-ОЭМК (Старый Оскол)",
+      "score": "2:1",
+      "home": true,
+      "kickoff": "15:00",
+      "stadium": "Центральный им. В.И. Ленина (Орёл)",
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search5"
+    },
+    {
+      "season": 2021,
+      "url": "https://www.uffc.ru/tournaments/games/86045/",
+      "date": "2021-05-08",
+      "opponent": "Металлург-Оскол (Старый Оскол)",
+      "score": "1:2",
+      "home": false,
+      "kickoff": "16:00",
+      "stadium": "ПромАгро (Старый Оскол)",
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search6"
+    },
+    {
+      "season": 2021,
+      "url": "https://www.uffc.ru/tournaments/games/103458/",
+      "date": "2021-08-21",
+      "opponent": "Металлург-Оскол (Старый Оскол)",
+      "score": "1:2",
+      "home": true,
+      "kickoff": "16:00",
+      "stadium": "Центральный им. В.И. Ленина (Орёл)",
+      "goals": [
+        "Юрий Андрейченко 51",
+        "Александр Фролов 56 пен.",
+        "Никита Новиков 64"
+      ],
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search7"
+    },
+    {
+      "season": 2021,
+      "url": "https://www.uffc.ru/tournaments/games/111579/",
+      "date": "2021-09-22",
+      "opponent": "Авангард-М (Курск)",
+      "score": "0:1",
+      "home": true,
+      "kickoff": "15:00",
+      "stadium": "Центральный им. В.И. Ленина (Орёл)",
+      "protocol_status": "search-indexed-official-protocol-date-conflict",
+      "notes": "Заголовок индекса 19.09, тело протокола 22.09; требуется разрешить конфликт.",
+      "ref": "turn884717search3"
+    },
+    {
+      "season": 2021,
+      "url": "https://www.uffc.ru/tournaments/games/111594/",
+      "date": "2021-10-06",
+      "opponent": "Атом (Нововоронеж)",
+      "score": "2:3",
+      "home": true,
+      "kickoff": "14:00",
+      "stadium": "Центральный им. В.И. Ленина (Орёл)",
+      "goals": [
+        "Дмитрий Авраменко 8",
+        "Данила Алехин 9",
+        "Роберт Ямлиханов 40",
+        "Сергей Колпаков 43",
+        "Данила Алехин 68"
+      ],
+      "protocol_status": "search-indexed-official-protocol",
+      "ref": "turn213657search14"
+    }
+  ]
+}
