@@ -308,8 +308,7 @@
     "commit": "d3cdd407a3da6996737aced4f683f19a60027e24",
     "protocol_transcriptions": {
       "full": 3,
-      "partial": 1,
-      "commit": "4a3c9fbd2bb6a3d5b357244ebf57c2b26322c595"
+      "partial": 1
     }
   },
   "source_scope_note": "Календарные данные взяты из официальной страницы команды СФФ «Центр». Отсутствующие время и стадион не выдумывались.",
