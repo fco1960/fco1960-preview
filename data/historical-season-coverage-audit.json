@@ -135,7 +135,8 @@
         "partial": 0,
         "results_or_bracket_only": 15
       },
-      "note": "Лиговые результаты собраны из страницы результатов и официальных сообщений СФФ; три кубковые карточки основаны на опубликованной сетке и требуют проверки протоколами."
+      "note": "Лиговые результаты собраны из страницы результатов и официальных сообщений СФФ; три кубковые карточки основаны на опубликованной сетке и требуют проверки протоколами.",
+      "source_discovery": "official_news_archive_found"
     },
     "2021": {
       "league_cards": 22,
@@ -194,7 +195,7 @@
     }
   ],
   "next_work": {
-    "priority_1": "Locate unindexed 2020 senior match protocols or alternative primary sources; no 2020 protocol URLs surfaced in official indexed searches. If unavailable, keep the 15 cards explicitly results-only rather than inventing lineups/events.",
+    "priority_1": "2020: extract the indexed official news items (especially referee appointments) and locate match protocol URLs through team calendars / tournament match links. Do not equate news results with full protocols.",
     "priority_2": "Продолжить транскрипцию оставшихся календарных карточек 2018–2022, прежде всего составов, замен, событий и судей; для 2018 года частично транскрибировано 13 из 26 матчей, для 2019 года — 6 полных протоколов.",
     "priority_3": "Закрыть четыре открытых первичных протокола 2023 года.",
     "priority_4": "Уточнить два неразборчивых/конфликтных места в протоколах 2018 и 2021 годов."
@@ -214,9 +215,11 @@
     },
     "2020": {
       "official_protocol_urls_found": 0,
-      "transcribed": 0,
-      "transcription_scope": "none",
-      "note": "Official results/news archive located; no senior match-protocol pages surfaced in indexed official searches."
+      "official_news_archive_pages_found": 3,
+      "official_news_items_indexed": 8,
+      "transcribed_protocols": 0,
+      "transcription_scope": "official results/news only",
+      "note": "Official SFF Center news archive confirms round results, cup semi-final outcomes and referee appointments. Full protocol pages have not yet been found or extracted."
     },
     "2021": {
       "official_protocol_urls_found": 4,
