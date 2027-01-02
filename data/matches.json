@@ -25408,17 +25408,204 @@
     "url": "./match-template.html?id=sff-center-2018-r13",
     "kickoff_time": "17:00",
     "kickoff_timezone": "Europe/Moscow",
-    "kickoff_time_basis": "official_team_calendar",
+    "kickoff_time_basis": "official_protocol",
     "stadium": "ПромАгро",
     "competition_type": "league",
     "protocol_url": "https://uffc.ru/tournaments/games/9610/",
-    "protocol_completeness": "official_calendar_only",
-    "local_detail_status": "calendar_only_protocol_pending",
-    "lineup": [],
-    "bench": [],
-    "subs": [],
-    "events": [],
-    "notes": "Карточка создана по официальному календарю СФФ «Центр». Дата, соперник, счёт, время и доступный стадион подтверждены календарём; составы, замены, события, судьи и посещаемость не транскрибированы. Это не полный протокол."
+    "protocol_completeness": "official_partial_protocol_transcribed",
+    "local_detail_status": "official_protocol_partially_transcribed",
+    "lineup": [
+      "Максим Сафонов",
+      "Александр Дурнев",
+      "Юрий Савосин",
+      "Никита Фурсин",
+      "Александр Овчаров",
+      "Егор Ручкин",
+      "Александр Ремизов",
+      "Игрок №95 (ФИО неразборчиво)",
+      "Александр Акулов",
+      "Максим Серегин"
+    ],
+    "bench": [
+      "Антон Александрин",
+      "Роберти Александриа",
+      "Евгений Симаков",
+      "Алексей Никишин",
+      "Петр Мясищев",
+      "Михаил Морозов",
+      "Михаил Пашкин"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "Евгений Симаков",
+        "player_out": "Александр Дурнев"
+      },
+      {
+        "minute": "46",
+        "player_in": "Роберти Александриа",
+        "player_out": "Александр Овчаров"
+      },
+      {
+        "minute": "73",
+        "player_in": "Петр Мясищев",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "69",
+        "player_in": "Алексей Никишин",
+        "player_out": "Игрок №95 (ФИО неразборчиво)"
+      },
+      {
+        "minute": "76",
+        "player_in": "Михаил Морозов",
+        "player_out": "Максим Серегин"
+      }
+    ],
+    "events": [
+      {
+        "minute": "19",
+        "type": "goal",
+        "player": "Сергей Васильев",
+        "team": "opponent",
+        "score": "1:0"
+      },
+      {
+        "minute": "27",
+        "type": "goal",
+        "player": "Сергей Васильев",
+        "team": "opponent",
+        "score": "2:0"
+      },
+      {
+        "minute": "29",
+        "type": "goal",
+        "player": "Александр Ремизов",
+        "team": "orel",
+        "score": "2:1"
+      },
+      {
+        "minute": "47",
+        "type": "goal",
+        "player": "Роберти Александриа",
+        "team": "orel",
+        "score": "2:2"
+      },
+      {
+        "minute": "88",
+        "type": "goal",
+        "player": "Сергей Баркалов",
+        "team": "opponent",
+        "score": "3:2"
+      },
+      {
+        "minute": "48",
+        "type": "yellow",
+        "player": "Игрок №95 (ФИО неразборчиво)",
+        "team": "orel"
+      },
+      {
+        "minute": "53",
+        "type": "yellow",
+        "player": "Александр Ремизов",
+        "team": "orel"
+      },
+      {
+        "minute": "55",
+        "type": "yellow",
+        "player": "Александр Аршинов",
+        "team": "opponent"
+      },
+      {
+        "minute": "90",
+        "type": "yellow",
+        "player": "Роберти Александриа",
+        "team": "orel"
+      }
+    ],
+    "notes": "По официальному протоколу транскрибированы голы, предупреждения, составы и замены обеих команд, помощники арбитра, инспектор и посещаемость. В строке состава «Орла» фамилия игрока №95 неразборчива и строка продублирована; главный арбитр в доступном извлечении отсутствует.",
+    "protocol_transcription_source": "https://uffc.ru/tournaments/games/9610/",
+    "opponent_lineup": [
+      "Евгений Проскурин",
+      "Дмитрий Тельных",
+      "Кирилл Сергачев",
+      "Иван Завьялов",
+      "Александр Аршинов",
+      "Александр Черкасских",
+      "Александр Фролов",
+      "Сергей Васильев",
+      "Артем Малахов",
+      "Василий Шаталов",
+      "Владислав Фасхутдинов"
+    ],
+    "opponent_bench": [
+      "Денис Коршиков",
+      "Максим Трунов",
+      "Сергей Баркалов",
+      "Данил Умрихин",
+      "Сергей Кузнецов",
+      "Павел Колчев",
+      "Сергей Иванов"
+    ],
+    "opponent_subs": [
+      {
+        "minute": "50",
+        "player_in": "Денис Коршиков",
+        "player_out": "Евгений Проскурин",
+        "team": "opponent"
+      },
+      {
+        "minute": "81",
+        "player_in": "Сергей Кузнецов",
+        "player_out": "Александр Фролов",
+        "team": "opponent"
+      },
+      {
+        "minute": "78",
+        "player_in": "Данил Умрихин",
+        "player_out": "Сергей Васильев",
+        "team": "opponent"
+      },
+      {
+        "minute": "64",
+        "player_in": "Сергей Баркалов",
+        "player_out": "Артем Малахов",
+        "team": "opponent"
+      },
+      {
+        "minute": "55",
+        "player_in": "Павел Колчев",
+        "player_out": "Василий Шаталов",
+        "team": "opponent"
+      },
+      {
+        "minute": "57",
+        "player_in": "Сергей Иванов",
+        "player_out": "Владислав Фасхутдинов",
+        "team": "opponent"
+      }
+    ],
+    "officials": [
+      {
+        "role": "Первый помощник",
+        "name": "Денис Шварц",
+        "city": "Смоленск"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Андрей Степченков",
+        "city": "Смоленск"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Павел Михайлович Рязанцев",
+        "city": "Курск"
+      }
+    ],
+    "attendance": 250,
+    "reports": [
+      "https://uffc.ru/tournaments/games/9610/"
+    ]
   },
   {
     "id": "sff-center-2018-r12",
@@ -25441,17 +25628,172 @@
     "url": "./match-template.html?id=sff-center-2018-r12",
     "kickoff_time": "16:00",
     "kickoff_timezone": "Europe/Moscow",
-    "kickoff_time_basis": "official_team_calendar",
+    "kickoff_time_basis": "official_protocol",
     "stadium": "Центральный им. В.И. Ленина",
     "competition_type": "league",
     "protocol_url": "https://uffc.ru/tournaments/games/9608/",
-    "protocol_completeness": "official_calendar_only",
-    "local_detail_status": "calendar_only_protocol_pending",
-    "lineup": [],
-    "bench": [],
-    "subs": [],
-    "events": [],
-    "notes": "Карточка создана по официальному календарю СФФ «Центр». Дата, соперник, счёт, время и доступный стадион подтверждены календарём; составы, замены, события, судьи и посещаемость не транскрибированы. Это не полный протокол."
+    "protocol_completeness": "official_partial_protocol_transcribed",
+    "local_detail_status": "official_protocol_partially_transcribed",
+    "lineup": [
+      "Максим Сафонов",
+      "Михаил Пашкин",
+      "Никита Фурсин",
+      "Дмитрий Копылов",
+      "Александр Васюков",
+      "Егор Ручкин",
+      "Юрий Савосин",
+      "Андрей Федяев",
+      "Александр Акулов",
+      "Игрок №20 (ФИО неразборчиво)",
+      "Максим Серегин"
+    ],
+    "bench": [
+      "Антон Александрин",
+      "Александр Овчаров",
+      "Алексей Никишин",
+      "Андрей Никитин",
+      "Петр Мясищев",
+      "Михаил Морозов",
+      "Александр Ремизов"
+    ],
+    "subs": [
+      {
+        "minute": "63",
+        "player_in": "Александр Овчаров",
+        "player_out": "Михаил Пашкин"
+      },
+      {
+        "minute": "69",
+        "player_in": "Алексей Никишин",
+        "player_out": "Андрей Федяев"
+      },
+      {
+        "minute": "74",
+        "player_in": "Петр Мясищев",
+        "player_out": "Александр Акулов"
+      },
+      {
+        "minute": "56",
+        "player_in": "Андрей Никитин",
+        "player_out": "Игрок №20 (ФИО неразборчиво)"
+      },
+      {
+        "minute": "23",
+        "player_in": "Александр Ремизов",
+        "player_out": "Максим Серегин"
+      }
+    ],
+    "events": [
+      {
+        "minute": "3",
+        "type": "goal",
+        "player": "Александр Акулов",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "11",
+        "type": "goal",
+        "player": "Максим Серегин",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "30",
+        "type": "goal",
+        "player": "Александр Акулов",
+        "team": "orel",
+        "score": "3:0"
+      },
+      {
+        "minute": "46",
+        "type": "goal",
+        "player": "Андрей Федяев",
+        "team": "orel",
+        "score": "4:0"
+      },
+      {
+        "minute": "58",
+        "type": "goal",
+        "player": "Кирилл Кавындиков",
+        "team": "opponent",
+        "score": "4:1"
+      }
+    ],
+    "notes": "По официальному протоколу транскрибированы обе команды, запасные, голы, замены и судейские помощники с инспектором. Одно имя игрока «Орла» под №20 неразборчиво; время одной замены в извлечении отсутствует. Главный арбитр и посещаемость не указаны в доступном фрагменте.",
+    "protocol_transcription_source": "https://uffc.ru/tournaments/games/9608/",
+    "opponent_lineup": [
+      "Антон Воронин",
+      "Даниил Конев",
+      "Артем Корнилов",
+      "Максим Исаков",
+      "Евгений Ежов",
+      "Дмитрий Ефремов",
+      "Сергей Потейчук",
+      "Артур Боднарь",
+      "Денис Арлашин",
+      "Кирилл Чечурин",
+      "Кирилл Кавындиков"
+    ],
+    "opponent_bench": [
+      "Станислав Козырев",
+      "Сергей Зубрицкий",
+      "Родион Кавындиков",
+      "Алексей Поляков",
+      "Тимофей Бобов"
+    ],
+    "opponent_subs": [
+      {
+        "minute": "58",
+        "player_in": "Станислав Козырев",
+        "player_out": "Антон Воронин",
+        "team": "opponent"
+      },
+      {
+        "minute": "49",
+        "player_in": "Тимофей Бобов",
+        "player_out": "Артем Корнилов",
+        "team": "opponent"
+      },
+      {
+        "minute": "33",
+        "player_in": "Алексей Поляков",
+        "player_out": "Евгений Ежов",
+        "team": "opponent"
+      },
+      {
+        "minute": "35",
+        "player_in": "Сергей Зубрицкий",
+        "player_out": "Дмитрий Ефремов",
+        "team": "opponent"
+      },
+      {
+        "minute": "39",
+        "player_in": "Родион Кавындиков",
+        "player_out": "Артур Боднарь",
+        "team": "opponent"
+      }
+    ],
+    "officials": [
+      {
+        "role": "Первый помощник",
+        "name": "Денис Степанищев",
+        "city": "Воронеж"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Владимир Копаев",
+        "city": "Воронеж"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Сергей Петрович Кадыков",
+        "city": "Калуга"
+      }
+    ],
+    "reports": [
+      "https://uffc.ru/tournaments/games/9608/"
+    ]
   },
   {
     "id": "sff-center-2018-r11",
@@ -25639,17 +25981,171 @@
     "url": "./match-template.html?id=sff-center-2018-r07",
     "kickoff_time": "16:00",
     "kickoff_timezone": "Europe/Moscow",
-    "kickoff_time_basis": "official_team_calendar",
+    "kickoff_time_basis": "official_protocol",
     "stadium": "Центральный им. В.И. Ленина",
     "competition_type": "league",
     "protocol_url": "https://uffc.ru/tournaments/games/6225/",
-    "protocol_completeness": "official_calendar_only",
-    "local_detail_status": "calendar_only_protocol_pending",
-    "lineup": [],
-    "bench": [],
-    "subs": [],
-    "events": [],
-    "notes": "Карточка создана по официальному календарю СФФ «Центр». Дата, соперник, счёт, время и доступный стадион подтверждены календарём; составы, замены, события, судьи и посещаемость не транскрибированы. Это не полный протокол."
+    "protocol_completeness": "official_partial_protocol_transcribed",
+    "local_detail_status": "official_protocol_partially_transcribed",
+    "lineup": [
+      "Максим Сафонов",
+      "Михаил Пашкин",
+      "Павел Кадушкин",
+      "Никита Фурсин",
+      "Александр Овчаров",
+      "Егор Ручкин",
+      "Юрий Савосин",
+      "Александр Ремизов",
+      "Роман Трубицин",
+      "Александр Акулов",
+      "Максим Николаев"
+    ],
+    "bench": [
+      "Антон Александрин",
+      "Никита Севостьянов",
+      "Дмитрий Копылов",
+      "Михаил Морозов",
+      "Алексей Никишин",
+      "Андрей Никитин",
+      "Андрей Федяев"
+    ],
+    "subs": [
+      {
+        "minute": "90",
+        "player_in": "Михаил Морозов",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "84",
+        "player_in": "Дмитрий Копылов",
+        "player_out": "Александр Ремизов"
+      },
+      {
+        "minute": "60",
+        "player_in": "Алексей Никишин",
+        "player_out": "Роман Трубицин"
+      },
+      {
+        "minute": "72",
+        "player_in": "Никита Севостьянов",
+        "player_out": "Александр Акулов"
+      },
+      {
+        "minute": "62",
+        "player_in": "Андрей Никитин",
+        "player_out": "Максим Николаев"
+      }
+    ],
+    "events": [
+      {
+        "minute": "3",
+        "type": "goal",
+        "player": "Егор Ручкин",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "7",
+        "type": "goal",
+        "player": "Александр Акулов",
+        "team": "orel",
+        "score": "2:0"
+      },
+      {
+        "minute": "48",
+        "type": "yellow",
+        "player": "Михаил Кукин",
+        "team": "opponent"
+      },
+      {
+        "minute": "75",
+        "type": "yellow",
+        "player": "Илья Елисеев",
+        "team": "opponent"
+      },
+      {
+        "minute": "85",
+        "type": "yellow",
+        "player": "Андрей Мохов",
+        "team": "opponent"
+      },
+      {
+        "minute": "87",
+        "type": "yellow",
+        "player": "Михаил Акиничев",
+        "team": "opponent"
+      }
+    ],
+    "notes": "По официальному протоколу транскрибированы обе стартовые расстановки, запасные, замены, голы, предупреждения, помощники арбитра, инспектор и посещаемость. Имя главного арбитра в доступном извлечении отсутствует.",
+    "protocol_transcription_source": "https://uffc.ru/tournaments/games/6225/",
+    "opponent_lineup": [
+      "Иван Скрипник",
+      "Михаил Акиничев",
+      "Максим Скопинцев",
+      "Богдан Боков",
+      "Илья Елисеев",
+      "Андрей Мохов",
+      "Евгений Фролов",
+      "Михаил Кукин",
+      "Яков Немов",
+      "Илья Глебов",
+      "Владислав Колченко"
+    ],
+    "opponent_bench": [
+      "Никита Зеленов",
+      "Артак Мкртчян",
+      "Матвей Ушаков",
+      "Кирилл Азаров",
+      "Давид Локян",
+      "Владислав Зенин"
+    ],
+    "opponent_subs": [
+      {
+        "minute": "66",
+        "player_in": "Матвей Ушаков",
+        "player_out": "Михаил Кукин",
+        "team": "opponent"
+      },
+      {
+        "minute": "57",
+        "player_in": "Илья Потрусаев",
+        "player_out": "Яков Немов",
+        "team": "opponent"
+      },
+      {
+        "minute": "89",
+        "player_in": "Артак Мкртчян",
+        "player_out": "Илья Глебов",
+        "team": "opponent"
+      },
+      {
+        "minute": "89",
+        "player_in": "Кирилл Азаров",
+        "player_out": "Владислав Колченко",
+        "team": "opponent"
+      }
+    ],
+    "officials": [
+      {
+        "role": "Первый помощник",
+        "name": "Андрей Степченков",
+        "city": "Смоленск"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Дмитрий Попов",
+        "city": "Тула"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Юрий Михайлович Янченко",
+        "city": "Смоленск"
+      }
+    ],
+    "attendance": 300,
+    "reports": [
+      "https://uffc.ru/tournaments/games/6225/"
+    ]
   },
   {
     "id": "sff-center-2018-r05",
@@ -25737,17 +26233,124 @@
     "url": "./match-template.html?id=sff-center-2018-r04",
     "kickoff_time": "14:00",
     "kickoff_timezone": "Europe/Moscow",
-    "kickoff_time_basis": "official_team_calendar",
+    "kickoff_time_basis": "official_protocol",
     "stadium": "Труд",
     "competition_type": "league",
     "protocol_url": "https://uffc.ru/tournaments/games/3345/",
-    "protocol_completeness": "official_calendar_only",
-    "local_detail_status": "calendar_only_protocol_pending",
-    "lineup": [],
-    "bench": [],
-    "subs": [],
-    "events": [],
-    "notes": "Карточка создана по официальному календарю СФФ «Центр». Дата, соперник, счёт, время и доступный стадион подтверждены календарём; составы, замены, события, судьи и посещаемость не транскрибированы. Это не полный протокол."
+    "protocol_completeness": "official_partial_protocol_transcribed",
+    "local_detail_status": "official_protocol_partially_transcribed",
+    "lineup": [
+      "Максим Сафонов",
+      "Михаил Пашкин",
+      "Александр Овчаров",
+      "Дмитрий Копылов",
+      "Никита Севостьянов",
+      "Александр Акулов",
+      "Юрий Савосин",
+      "Александр Ремизов",
+      "Андрей Федяев",
+      "Андрей Никитин",
+      "Максим Николаев"
+    ],
+    "bench": [
+      "Антон Александрин",
+      "Никита Красов",
+      "Евгений Симаков",
+      "Алексей Никишин",
+      "Михаил Морозов",
+      "Максим Кондрашов"
+    ],
+    "subs": [
+      {
+        "minute": "83",
+        "player_in": "Максим Кондрашов",
+        "player_out": "Александр Овчаров"
+      },
+      {
+        "minute": "72",
+        "player_in": "Алексей Никишин",
+        "player_out": "Дмитрий Копылов"
+      },
+      {
+        "minute": "68",
+        "player_in": "Евгений Симаков",
+        "player_out": "Никита Севостьянов"
+      },
+      {
+        "minute": "78",
+        "player_in": "Михаил Морозов",
+        "player_out": "Андрей Никитин"
+      }
+    ],
+    "events": [
+      {
+        "minute": "33",
+        "type": "yellow",
+        "player": "Никита Севостьянов",
+        "team": "orel"
+      },
+      {
+        "minute": "66",
+        "type": "yellow",
+        "player": "Александр Акулов",
+        "team": "orel"
+      }
+    ],
+    "notes": "По официальному протоколу транскрибированы стартовые составы обеих команд, запасные, замены, предупреждения, инспектор и посещаемость. Голевые события и главный арбитр отсутствуют в доступном извлечении.",
+    "protocol_transcription_source": "https://uffc.ru/tournaments/games/3345/",
+    "opponent_lineup": [
+      "Александр Баженов",
+      "Евгений Беляков",
+      "Максим Карпухин",
+      "Дмитрий Масленников",
+      "Вадим Кривоносов",
+      "Александр А. Ролдугин",
+      "Александр Молодцов",
+      "Юрий Гусев",
+      "Семен Финашин",
+      "Ринат Тимохин",
+      "Сергей Курышев"
+    ],
+    "opponent_bench": [
+      "Илья Одиноков",
+      "Владимир Сотников",
+      "Николай Соболев",
+      "Кирилл Левченко",
+      "Олег Киселев",
+      "Вадим Окорочков"
+    ],
+    "opponent_subs": [
+      {
+        "minute": "90",
+        "player_in": "Владимир Сотников",
+        "player_out": "Александр Молодцов",
+        "team": "opponent"
+      },
+      {
+        "minute": "86",
+        "player_in": "Кирилл Левченко",
+        "player_out": "Юрий Гусев",
+        "team": "opponent"
+      },
+      {
+        "minute": "90+",
+        "player_in": "Николай Соболев",
+        "player_out": "Семен Финашин",
+        "team": "opponent"
+      }
+    ],
+    "referee": null,
+    "officials": [
+      {
+        "role": "Инспектор",
+        "name": "Павел Михайлович Рязанцев",
+        "city": "Курск"
+      }
+    ],
+    "attendance": 350,
+    "reports": [
+      "https://uffc.ru/tournaments/games/3345/"
+    ]
   },
   {
     "id": "sff-center-2018-r03",
