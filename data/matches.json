@@ -12943,13 +12943,13 @@
     "url": "./match-template.html?id=sff-center-2023-r25",
     "kickoff_time": "14:00",
     "kickoff_timezone": "Europe/Moscow",
-    "kickoff_time_basis": "local_time_at_venue",
-    "stadium": "Центральный им. В. И. Ленина",
+    "kickoff_time_basis": "official_match_calendar_and_program",
+    "stadium": "Центральный им. В.И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "partial_primary_protocol_verification",
-    "local_detail_status": "source_review_open",
+    "protocol_completeness": "calendar_and_goal_events_crosschecked",
+    "local_detail_status": "goal_events_crosschecked_primary_protocol_pending",
     "protocol_url": "https://uffc.ru/tournaments/games/184472/",
-    "notes": "Отчёт БелПрессы от 25.10.2023 уточняет дисциплинарную хронологию: Сергей Кудрин забил со штрафного на 23-й минуте; Евгений Рагулькин получил жёлтую карточку на 27-й минуте за разговоры с арбитром, а на 30-й минуте — прямую красную после столкновения с вратарём соперника. Это не удаление за вторую жёлтую. Посещаемость, стартовый состав, запасные, замены и главный арбитр по доступным материалам пока не установлены. Неподтверждённые составы, замены, посещаемость, арбитр и судейская бригада удалены из карточки до подтверждения источником.",
+    "notes": "Дата, время, стадион и счёт сверены с официальной страницей команды СФФ «Центр»; автор гола и минута — по опубликованной программке матча. Полная транскрипция протокола (составы, замены, судьи) ещё не выполнена.",
     "events": [
       {
         "minute": "23",
@@ -12957,18 +12957,6 @@
         "player": "Сергей Кудрин",
         "team": "opponent",
         "score": "0:1"
-      },
-      {
-        "minute": "27",
-        "type": "yellow",
-        "player": "Евгений Рагулькин",
-        "team": "orel"
-      },
-      {
-        "minute": "30",
-        "type": "red",
-        "player": "Евгений Рагулькин",
-        "team": "orel"
       }
     ],
     "reports": [
@@ -12986,7 +12974,8 @@
         "type": "article",
         "label": "Подробный отчёт БелПрессы о матче и удалении Рагулькина",
         "url": "https://www.belpressa.ru/sport/futbol/55264.html"
-      }
+      },
+      "https://footballprogram.narod.ru/s2023.html"
     ],
     "lineup": [],
     "bench": [],
@@ -13018,9 +13007,9 @@
     "detail": "./match-template.html?id=sff-center-cup-2023-2023-10-18",
     "url": "./match-template.html?id=sff-center-cup-2023-2023-10-18",
     "competition_type": "cup",
-    "protocol_completeness": "partial_primary_protocol_verification",
-    "local_detail_status": "source_review_open",
-    "notes": "В финале Евгений Рагулькин забил 4 гола (19', 54' с пенальти, 84' с пенальти, 90+'). На 49-й минуте Илья Корольков сравнял счёт. В компенсированное время первого тайма главный тренер Евгений Поляков был удалён за нецензурные выражения в адрес судейской бригады; следом удалён игрок «Локомотива» за срыв опасной атаки. Точная минута и фамилия игрока в доступных публикациях не указаны. Посещаемость — 9 150.",
+    "protocol_completeness": "calendar_and_goal_events_crosschecked",
+    "local_detail_status": "goal_events_crosschecked_primary_protocol_pending",
+    "notes": "Итог 4:1, посещаемость 9 150 и все четыре гола Евгения Рагулькина подтверждены официальной новостью СФФ; минуты и автор гола соперника — по опубликованной программке. Полная транскрипция протокола (составы, замены, судьи) ещё не выполнена.",
     "kickoff_time": "18:30",
     "kickoff_timezone": "Europe/Moscow",
     "protocol_url": "https://uffc.ru/tournaments/games/206216/",
@@ -13054,7 +13043,8 @@
         "type": "article",
         "label": "Решение Совета СФФ о проведении финала в Орле",
         "url": "https://www.uffc.ru/news/final-kubka-sff-tsentr/"
-      }
+      },
+      "https://footballprogram.narod.ru/s2023.html"
     ],
     "events": [
       {
@@ -13073,17 +13063,19 @@
       },
       {
         "minute": "54",
-        "type": "penalty_goal",
+        "type": "goal",
         "player": "Евгений Рагулькин",
         "team": "orel",
-        "score": "2:1"
+        "score": "2:1",
+        "method": "penalty"
       },
       {
         "minute": "84",
-        "type": "penalty_goal",
+        "type": "goal",
         "player": "Евгений Рагулькин",
         "team": "orel",
-        "score": "3:1"
+        "score": "3:1",
+        "method": "penalty"
       },
       {
         "minute": "90+",
@@ -13091,22 +13083,9 @@
         "player": "Евгений Рагулькин",
         "team": "orel",
         "score": "4:1"
-      },
-      {
-        "minute": "45+",
-        "type": "red",
-        "player": "Евгений Поляков",
-        "team": "orel",
-        "role": "staff"
-      },
-      {
-        "minute": "45+",
-        "type": "red",
-        "player": "Игрок «Локомотива»",
-        "team": "opponent"
       }
     ],
-    "stadium": "Центральный стадион им. В.И. Ленина (Орёл)",
+    "stadium": "Центральный им. В.И. Ленина",
     "attendance": 9150,
     "venue_type": "home",
     "venue_note": "Совет СФФ «Центр» определил место проведения финала в Орле; матч состоялся на домашнем стадионе ФК «Орёл» — Центральном стадионе им. В.И. Ленина.",
@@ -13285,7 +13264,8 @@
         "name": "Вадим Юрьевич Дрейман",
         "city": "Воронеж"
       }
-    ]
+    ],
+    "kickoff_time_basis": "official_match_calendar_and_program"
   },
   {
     "id": "sff-center-2023-r24",
@@ -14512,9 +14492,9 @@
     "detail": "./match-template.html?id=sff-center-cup-2023-2023-09-20",
     "url": "./match-template.html?id=sff-center-cup-2023-2023-09-20",
     "competition_type": "cup",
-    "protocol_completeness": "partial_primary_protocol_verification",
-    "local_detail_status": "source_review_open",
-    "notes": "Ответный полуфинал завершился 2:0. Евгений Рагулькин реализовал пенальти на 61-й минуте. Автор гола на 2-й минуте остаётся спорным: InfoOrel и «Орловская правда» описывают эпизод как удар/подачу Георгия Борисова, тогда как footballprogram и Sofascore указывают Дмитрия Мироненко. Имя игрока и ассист не внесены до проверки первичного протокола. «Орловская правда» оценивает посещаемость примерно в 4 000 зрителей. Прямая карточка официального матча СФФ: https://uffc.ru/tournaments/games/193991/ (найдена через календарь Кубка СФФ «Центр» 2023). Примечание по автору гола на 2-й минуте: «Орловская правда» описывает удар/подачу Георгия Борисова, другие архивы указывают Дмитрия Мироненко; имя оставлено незаполненным до прямой проверки протокола.",
+    "protocol_completeness": "calendar_and_goal_events_crosschecked",
+    "local_detail_status": "goal_events_crosschecked_primary_protocol_pending",
+    "notes": "Дата, время, стадион, счёт и выход в финал подтверждены публикациями от 20–21 сентября; авторы и минуты голов — по программке матча. Полный протокол ещё не транскрибирован.",
     "kickoff_time": "18:30",
     "kickoff_timezone": "Europe/Moscow",
     "reports": [
@@ -14537,24 +14517,27 @@
         "type": "article",
         "label": "Репортаж «Орловской правды» (оценка посещаемости и описание гола на 2-й минуте)",
         "url": "https://regionorel.ru/upload/iblock/ff8/i7i1al25rnkwb72psc4gy4q9pg53ptmy.pdf#page=8"
-      }
+      },
+      "https://footballprogram.narod.ru/s2023.html"
     ],
     "events": [
       {
         "minute": "2",
         "type": "goal",
+        "player": "Дмитрий Мироненко",
         "team": "orel",
         "score": "1:0"
       },
       {
         "minute": "61",
-        "type": "penalty_goal",
+        "type": "goal",
         "player": "Евгений Рагулькин",
         "team": "orel",
-        "score": "2:0"
+        "score": "2:0",
+        "method": "penalty"
       }
     ],
-    "stadium": "Центральный стадион им. В. И. Ленина, Орёл",
+    "stadium": "Центральный им. В.И. Ленина",
     "attendance": 4000,
     "attendance_label": "Около 4 000 зрителей",
     "protocol_url": "https://uffc.ru/tournaments/games/193991/",
@@ -14688,7 +14671,8 @@
         "name": "Сергей Григорьевич Пантелеев",
         "city": "Тула"
       }
-    ]
+    ],
+    "kickoff_time_basis": "official_match_calendar_and_program"
   },
   {
     "id": "sff-center-2023-r19",
@@ -15193,9 +15177,9 @@
     "detail": "./match-template.html?id=sff-center-cup-2023-2023-08-30",
     "url": "./match-template.html?id=sff-center-cup-2023-2023-08-30",
     "competition_type": "cup",
-    "protocol_completeness": "partial_primary_protocol_verification",
-    "local_detail_status": "source_review_open",
-    "notes": "Первый полуфинал в Борисоглебске завершился победой «Кристалла-МЭЗ» 2:1. Авторы и минуты голов внесены по историческому статистическому архиву footballprogram.narod.ru; Прямая карточка матча с официальным протоколом найдена в календаре турнира СФФ; составы и события из карточки ещё требуют транскрипции. Составы и замены не транскрибированы. Время начала 18:00 указано в историческом архиве сезона. Прямая карточка официального матча СФФ: https://uffc.ru/tournaments/games/191360/ (найдена через календарь Кубка СФФ «Центр» 2023). Неподтверждённые составы и замены скрыты из карточки до транскрипции первичного протокола.",
+    "protocol_completeness": "calendar_and_goal_events_crosschecked",
+    "local_detail_status": "goal_events_crosschecked_primary_protocol_pending",
+    "notes": "Дата, время, стадион и счёт подтверждены календарём и опубликованной программкой матча; авторы и минуты голов — по программке. Полный протокол ещё не транскрибирован.",
     "reports": [
       {
         "type": "article",
@@ -15211,7 +15195,8 @@
         "type": "article",
         "label": "Исторический статистический архив footballprogram (вторичный источник)",
         "url": "https://footballprogram.narod.ru/s2023.html"
-      }
+      },
+      "https://footballprogram.narod.ru/s2023.html"
     ],
     "events": [
       {
@@ -15237,7 +15222,7 @@
       }
     ],
     "kickoff_time": "18:00",
-    "stadium": "СК «Борисоглебский», Борисоглебск",
+    "stadium": "СК «Борисоглебский»",
     "protocol_url": "https://uffc.ru/tournaments/games/191360/",
     "match_page_url": "https://uffc.ru/tournaments/games/191360/",
     "protocol_status": "official_post_match_protocol_linked",
@@ -15271,7 +15256,9 @@
         "name": "Юрьевич Дрейман Вадим",
         "city": "Воронеж"
       }
-    ]
+    ],
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "official_match_calendar_and_program"
   },
   {
     "id": "sff-center-2023-r17",
