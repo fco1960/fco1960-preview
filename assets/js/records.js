@@ -5,7 +5,7 @@ function dt(s){var p=s.split("-");return p[2]+"."+p[1]+"."+p[0];}
 function plural(n){var x=n%10,y=n%100;return y>10&&y<20?"матчей":x===1?"матч":x>1&&x<5?"матча":"матчей";}
 function esc(v){return String(v||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function opt(id,v,t){var o=document.createElement("option");o.value=v;o.textContent=t;document.getElementById(id).appendChild(o);}
-function init(){fetch("./data/matches.json?v=20270102main5").then(function(r){return r.json();}).then(function(data){
+function init(){fetch("./data/matches.json?v=20270102main6").then(function(r){return r.json();}).then(function(data){
 ALL=data.filter(function(m){return m.status==="played";}).map(function(m){var y=+m.date.slice(0,4);m._period=y<1992?"ussr":"russia";m._cent=y<=2000?"20":"21";m._modern=y>=2024;return m;});
 var ss={},tt={};ALL.forEach(function(m){if(m.season)ss[m.season]=1;if(m.tournament)tt[m.tournament]=1;});
 Object.keys(ss).sort().reverse().forEach(function(v){opt("f-season",v,"Сезон "+v);});Object.keys(tt).sort().forEach(function(v){opt("f-tournament",v,v);});
