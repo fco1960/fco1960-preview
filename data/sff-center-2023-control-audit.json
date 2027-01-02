@@ -10,33 +10,68 @@
       "total": 24,
       "coverage": {
         "protocol_url": 24,
-        "attendance": 24,
-        "starting_xi": 24,
-        "bench": 24,
-        "substitutions": 24,
-        "referee": 24,
+        "attendance": 23,
+        "starting_xi": 20,
+        "bench": 20,
+        "substitutions": 21,
+        "referee": 23,
         "events": 24,
         "kickoff_time": 24,
         "stadium": 24,
-        "opponent_starting_xi": 24,
-        "opponent_bench": 24,
-        "opponent_substitutions": 24,
-        "official_crews": 24
+        "opponent_starting_xi": 20,
+        "opponent_bench": 20,
+        "opponent_substitutions": 20,
+        "official_crews": 23
       },
       "missing": {
         "protocol_url": [],
-        "attendance": [],
-        "starting_xi": [],
-        "bench": [],
-        "substitutions": [],
-        "referee": [],
+        "attendance": [
+          "sff-center-2023-r25"
+        ],
+        "starting_xi": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r09",
+          "sff-center-2023-r16",
+          "sff-center-2023-r25"
+        ],
+        "bench": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r09",
+          "sff-center-2023-r16",
+          "sff-center-2023-r25"
+        ],
+        "substitutions": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r09",
+          "sff-center-2023-r25"
+        ],
+        "referee": [
+          "sff-center-2023-r25"
+        ],
         "events": [],
         "kickoff_time": [],
         "stadium": [],
-        "opponent_starting_xi": [],
-        "opponent_bench": [],
-        "opponent_substitutions": [],
-        "official_crews": []
+        "opponent_starting_xi": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r09",
+          "sff-center-2023-r16",
+          "sff-center-2023-r25"
+        ],
+        "opponent_bench": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r09",
+          "sff-center-2023-r16",
+          "sff-center-2023-r25"
+        ],
+        "opponent_substitutions": [
+          "sff-center-2023-r02",
+          "sff-center-2023-r09",
+          "sff-center-2023-r16",
+          "sff-center-2023-r25"
+        ],
+        "official_crews": [
+          "sff-center-2023-r25"
+        ]
       }
     },
     "sff_cup": {
@@ -45,31 +80,49 @@
       "coverage": {
         "protocol_url": 5,
         "attendance": 5,
-        "starting_xi": 5,
-        "bench": 5,
-        "substitutions": 5,
+        "starting_xi": 3,
+        "bench": 3,
+        "substitutions": 3,
         "referee": 5,
         "events": 5,
         "kickoff_time": 5,
         "stadium": 5,
-        "opponent_starting_xi": 5,
-        "opponent_bench": 5,
-        "opponent_substitutions": 5,
+        "opponent_starting_xi": 3,
+        "opponent_bench": 3,
+        "opponent_substitutions": 3,
         "official_crews": 5
       },
       "missing": {
         "protocol_url": [],
         "attendance": [],
-        "starting_xi": [],
-        "bench": [],
-        "substitutions": [],
+        "starting_xi": [
+          "sff-center-cup-2023-2023-07-05",
+          "sff-center-cup-2023-2023-08-30"
+        ],
+        "bench": [
+          "sff-center-cup-2023-2023-07-05",
+          "sff-center-cup-2023-2023-08-30"
+        ],
+        "substitutions": [
+          "sff-center-cup-2023-2023-07-05",
+          "sff-center-cup-2023-2023-08-30"
+        ],
         "referee": [],
         "events": [],
         "kickoff_time": [],
         "stadium": [],
-        "opponent_starting_xi": [],
-        "opponent_bench": [],
-        "opponent_substitutions": [],
+        "opponent_starting_xi": [
+          "sff-center-cup-2023-2023-07-05",
+          "sff-center-cup-2023-2023-08-30"
+        ],
+        "opponent_bench": [
+          "sff-center-cup-2023-2023-07-05",
+          "sff-center-cup-2023-2023-08-30"
+        ],
+        "opponent_substitutions": [
+          "sff-center-cup-2023-2023-07-05",
+          "sff-center-cup-2023-2023-08-30"
+        ],
         "official_crews": []
       }
     },
@@ -120,7 +173,9 @@
     "Этот аудит подтверждает заполненность полей карточек, но не означает, что каждая запись хронологии событий независимо перепроверена по первичному протоколу. В ряде матчей события опираются на опубликованные матчевые отчёты; происхождение каждого события требует отдельной сверки.",
     "Проверка полей карточек не равна полной проверке источника: только 26 из 34 карточек имеют завершённую транскрипцию первичного протокола; 8 карточек оставлены в статусе частичной проверки.",
     "В двух матчах первичный протокол содержит противоречивые сведения о заменах; они отмечены в карточках, а не исправлены догадкой.",
-    "Пять матчей финального этапа Кубка РФС дополнительно сопоставлены с официальными страницами РФС; при повторной сверке выявлены и исправлены ошибки в карточках 53259, 53256 и 53251."
+    "Пять матчей финального этапа Кубка РФС дополнительно сопоставлены с официальными страницами РФС; при повторной сверке выявлены и исправлены ошибки в карточках 53259, 53256 и 53251.",
+    "Покрытие полей пересчитано после удаления неподтверждённых стартовых составов, скамеек и замен из карточек R2, R9, R16, R25 и двух кубковых матчей; пустые поля больше не маскируются неподтверждёнными данными.",
+    "Посещаемость теперь заполнена в 28/34 карточках: пять матчей финального этапа РФС и матч R25 оставлены без значения до подтверждения."
   ],
   "source_verification": {
     "total_matches": 34,
