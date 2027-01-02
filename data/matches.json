@@ -13015,8 +13015,8 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Олимп",
     "competition_type": "league",
-    "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol",
+    "protocol_completeness": "partial_primary_protocol_verification",
+    "local_detail_status": "source_review_open",
     "protocol_url": "https://uffc.ru/tournaments/games/154888/",
     "notes": "Матчевый отчёт Ok-Gazeta/«Чемпионат48» подтверждает полную хронологию: Дмитрий Родионов (2'), Евгений Рагулькин (16', пен.), Даниил Умрихин (43'), Евгений Рагулькин (80', 84'); предупреждения: Дмитрий Родионов (64'), Константин Шмаков (6'), Артем Лукша (17'), Иван Щербаков (19'), Мухтар Мухамад (57'), Дмитрий Меркулов (69'); удаление Константина Шмакова (87', вторая жёлтая). Судья — Заикин (Тула). Посещаемость — без зрителей. Стартовый состав, запасные и замены из официального протокола пока не восстановлены.",
     "events": [
@@ -13773,8 +13773,8 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol",
+    "protocol_completeness": "official_protocol_transcribed_source_conflict",
+    "local_detail_status": "source_conflict_documented",
     "protocol_url": "https://uffc.ru/tournaments/games/154928/",
     "events": [
       {
@@ -14501,8 +14501,8 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol",
+    "protocol_completeness": "partial_primary_protocol_verification",
+    "local_detail_status": "source_review_open",
     "protocol_url": "https://uffc.ru/tournaments/games/154963/",
     "notes": "Матчевый отчёт Championat48 уточняет хронологию: Евгений Рагулькин (4', 39'), Хатунцев (13'), Сергей Колпаков (20', 89'), Максим Беляев (85'). Предупреждения: Даниил Умрихин (49'), Иван Щербаков (65'), Евгений Мерцалов (69'), Мамонтов (28'), Максим Беляев (85'), Сергей Колпаков (89'), Дмитрий Селезнёв и Спирин (90+'). Посещаемость — 6 500, главный арбитр — Рафаэль Шафеев (Волгоград). Стартовые составы, запасные и замены из первичного протокола пока не восстановлены. Судейская бригада и инспектор дополнительно сверены с официальным назначением СФФ от 12.06.2023: первый помощник Виталий Жолобов (Волжский), второй помощник Илья Голов (Волгоград), инспектор Сергей Григорьевич Пантелеев (Тула).",
     "events": [
@@ -15493,8 +15493,8 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol",
+    "protocol_completeness": "official_protocol_transcribed_source_conflict",
+    "local_detail_status": "source_conflict_documented",
     "protocol_url": "https://uffc.ru/tournaments/games/154992/",
     "events": [
       {
@@ -16250,10 +16250,10 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Урожай",
     "competition_type": "league",
-    "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol",
+    "protocol_completeness": "partial_primary_protocol_verification",
+    "local_detail_status": "source_review_open",
     "protocol_url": "https://uffc.ru/tournaments/games/184414/",
-    "notes": "Голы: Артём Лукша (14'), Евгений Рагулькин (34'); посещаемость — 1 050. По историческому отчёту Ok-Gazeta внесены предупреждения: Иван Лузин (4'), Георгий Борисов (38'), Кирилл Лукьянчиков (67'), Евгений Рагулькин (82'); у «Урожая»: Александр Блинов (20'), Тимофей Сонин (26'), Игорь Чембаров (76'), Игорь Крутов (87'). Тот же отчёт указывает главного арбитра Антона Пиженко (Воронеж). Шесть замен «Орла» внесены по хронологии Sofascore (вторичный источник). Стартовый XI и скамейка пока не транскрибированы из первичного протокола.",
+    "notes": "Голы: Артём Лукша (14'), Евгений Рагулькин (34'); посещаемость — 1 050. По историческому отчёту Ok-Gazeta внесены предупреждения: Иван Лузин (4'), Георгий Борисов (38'), Кирилл Лукьянчиков (67'), Евгений Рагулькин (82'); у «Урожая»: Александр Блинов (20'), Тимофей Сонин (26'), Игорь Чембаров (76'), Игорь Крутов (87'). Тот же отчёт указывает главного арбитра Антона Пиженко (Воронеж). Шесть замен «Орла» внесены по хронологии Sofascore (вторичный источник). Стартовый XI и скамейка пока не транскрибированы из первичного протокола. Внимание: предупреждение «Иван Лузин» не подтверждено первичным протоколом; в заявке клуба известен Сергей Лузин, поэтому автоматически заменять имя нельзя.",
     "reports": [
       {
         "type": "article",
@@ -17981,7 +17981,7 @@
     "protocol_completeness": "official_full_protocol_transcribed",
     "local_detail_status": "transcribed_from_official_protocol",
     "protocol_url": "https://uffc.ru/tournaments/games/184464/",
-    "notes": "Игрок «Орла» Никита Красов получил повреждение правой ключицы на 47-й минуте; протокол указывает предварительный диагноз — перелом без смещения.",
+    "notes": "Игрок «Орла» Никита Красов получил повреждение правой ключицы на 47-й минуте; протокол указывает предварительный диагноз — перелом без смещения. Направление всех замен обеих команд приведено к формату «вышел / ушёл» по строкам официального протокола.",
     "events": [
       {
         "minute": "42",
@@ -18202,8 +18202,8 @@
     "kickoff_time_basis": "local_time_at_venue",
     "stadium": "Центральный им. В. И. Ленина",
     "competition_type": "league",
-    "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol",
+    "protocol_completeness": "partial_primary_protocol_verification",
+    "local_detail_status": "source_review_open",
     "protocol_url": "https://uffc.ru/tournaments/games/184472/",
     "notes": "Отчёт БелПрессы от 25.10.2023 уточняет дисциплинарную хронологию: Сергей Кудрин забил со штрафного на 23-й минуте; Евгений Рагулькин получил жёлтую карточку на 27-й минуте за разговоры с арбитром, а на 30-й минуте — прямую красную после столкновения с вратарём соперника. Это не удаление за вторую жёлтую. Посещаемость, стартовый состав, запасные, замены и главный арбитр по доступным материалам пока не установлены.",
     "events": [
@@ -18588,8 +18588,8 @@
     "detail": "./match-template.html?id=sff-center-cup-2023-2023-07-05",
     "url": "./match-template.html?id=sff-center-cup-2023-2023-07-05",
     "competition_type": "cup",
-    "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol",
+    "protocol_completeness": "partial_primary_protocol_verification",
+    "local_detail_status": "source_review_open",
     "notes": "Матчевый отчёт Championat48: голы Даниила Коновалова (3', 16'), Никиты Красова (7', 21'), Мухтара Мухамада (17') и Дмитрия Меркулова (78'); предупреждения: Артем Лукша (11'), Сергей Полосин (13'), Евгений Рагулькин (35'), М. Ковалёв (57'), А. Корнилов (71'). Стадион СГУС, 300 зрителей. Стартовый состав, скамейка и замены пока не подтверждены. Время начала 18:30 указано в историческом архиве сезона. Прямая ссылка на официальный послематчевый протокол СФФ извлечена из публикации Союза от 05.07.2023: https://uffc.ru/tournaments/games/175815/. Составы, запасные и замены требуют транскрипции непосредственно из протокола. Источник прямой ссылки: официальная публикация СФФ от 05.07.2023 о выходе в четвертьфинал.",
     "reports": [
       {
@@ -19120,8 +19120,8 @@
     "detail": "./match-template.html?id=sff-center-cup-2023-2023-08-30",
     "url": "./match-template.html?id=sff-center-cup-2023-2023-08-30",
     "competition_type": "cup",
-    "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol",
+    "protocol_completeness": "partial_primary_protocol_verification",
+    "local_detail_status": "source_review_open",
     "notes": "Первый полуфинал в Борисоглебске завершился победой «Кристалла-МЭЗ» 2:1. Авторы и минуты голов внесены по историческому статистическому архиву footballprogram.narod.ru; Прямая карточка матча с официальным протоколом найдена в календаре турнира СФФ; составы и события из карточки ещё требуют транскрипции. Составы и замены не транскрибированы. Время начала 18:00 указано в историческом архиве сезона. Прямая карточка официального матча СФФ: https://uffc.ru/tournaments/games/191360/ (найдена через календарь Кубка СФФ «Центр» 2023).",
     "reports": [
       {
@@ -19317,9 +19317,9 @@
     "detail": "./match-template.html?id=sff-center-cup-2023-2023-09-20",
     "url": "./match-template.html?id=sff-center-cup-2023-2023-09-20",
     "competition_type": "cup",
-    "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol",
-    "notes": "Ответный полуфинал завершился 2:0. Евгений Рагулькин реализовал пенальти на 61-й минуте. Автор гола на 2-й минуте остаётся спорным: InfoOrel и «Орловская правда» описывают эпизод как удар/подачу Георгия Борисова, тогда как footballprogram и Sofascore указывают Дмитрия Мироненко. Имя игрока и ассист не внесены до проверки первичного протокола. «Орловская правда» оценивает посещаемость примерно в 4 000 зрителей. Прямая карточка официального матча СФФ: https://uffc.ru/tournaments/games/193991/ (найдена через календарь Кубка СФФ «Центр» 2023).",
+    "protocol_completeness": "partial_primary_protocol_verification",
+    "local_detail_status": "source_review_open",
+    "notes": "Ответный полуфинал завершился 2:0. Евгений Рагулькин реализовал пенальти на 61-й минуте. Автор гола на 2-й минуте остаётся спорным: InfoOrel и «Орловская правда» описывают эпизод как удар/подачу Георгия Борисова, тогда как footballprogram и Sofascore указывают Дмитрия Мироненко. Имя игрока и ассист не внесены до проверки первичного протокола. «Орловская правда» оценивает посещаемость примерно в 4 000 зрителей. Прямая карточка официального матча СФФ: https://uffc.ru/tournaments/games/193991/ (найдена через календарь Кубка СФФ «Центр» 2023). Примечание по автору гола на 2-й минуте: «Орловская правда» описывает удар/подачу Георгия Борисова, другие архивы указывают Дмитрия Мироненко; имя оставлено незаполненным до прямой проверки протокола.",
     "kickoff_time": "18:30",
     "kickoff_timezone": "Europe/Moscow",
     "reports": [
@@ -19514,8 +19514,8 @@
     "detail": "./match-template.html?id=sff-center-cup-2023-2023-10-18",
     "url": "./match-template.html?id=sff-center-cup-2023-2023-10-18",
     "competition_type": "cup",
-    "protocol_completeness": "official_full_protocol_transcribed",
-    "local_detail_status": "transcribed_from_official_protocol",
+    "protocol_completeness": "partial_primary_protocol_verification",
+    "local_detail_status": "source_review_open",
     "notes": "В финале Евгений Рагулькин забил 4 гола (19', 54' с пенальти, 84' с пенальти, 90+'). На 49-й минуте Илья Корольков сравнял счёт. В компенсированное время первого тайма главный тренер Евгений Поляков был удалён за нецензурные выражения в адрес судейской бригады; следом удалён игрок «Локомотива» за срыв опасной атаки. Точная минута и фамилия игрока в доступных публикациях не указаны. Посещаемость — 9 150.",
     "kickoff_time": "18:30",
     "kickoff_timezone": "Europe/Moscow",
