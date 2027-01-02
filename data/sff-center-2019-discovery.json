@@ -1,7 +1,7 @@
 {
   "season": 2019,
   "team": "Русичи-Орёл",
-  "status": "calendar_cards_imported_five_protocols_transcribed",
+  "status": "calendar_cards_imported_six_protocols_transcribed",
   "official_competition": {
     "name": "Первенство СФФ Центр 19",
     "tournament_id": 30092,
@@ -368,13 +368,17 @@
     "calendar_only_cards": 29,
     "commit": "b1ea454c4092a57c900d76a7e712a5e73028544b",
     "protocol_transcriptions": {
-      "full": 3,
-      "partial": 2,
-      "commit": "4a22f743b0886d2eaa7cb3256a464e530ba8a958"
+      "full": 4,
+      "partial": 2
     }
   },
   "source_scope_note": "Календарные результаты, даты, время и стадионы взяты с официальной страницы команды; составы и события не транскрибированы.",
   "protocol_transcriptions": [
+    {
+      "match_id": "sff-center-2019-r04",
+      "protocol_url": "https://www.uffc.ru/tournaments/games/30268/",
+      "status": "full"
+    },
     {
       "match_id": "sff-center-2019-r05",
       "protocol_url": "https://uffc.ru/tournaments/games/30276/",
