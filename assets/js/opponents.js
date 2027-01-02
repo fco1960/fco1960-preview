@@ -15,7 +15,7 @@ return '<a class="opponent-game" href="'+esc(m.detail||m.url||"./matches.html")+
 return '<details class="opponent-card"><summary><span><span class="opponent-name">'+esc(g.name)+'</span><small class="opponent-meta">'+g.games.length+" "+plural(g.games.length)+' · последняя встреча '+date(g.latest)+'</small></span><span class="opponent-score">В-Н-П '+g.w+"-"+g.d+"-"+g.l+'<small>Мячи '+g.gf+":"+g.ga+'</small></span></summary>'+aliases+'<div class="opponent-games">'+games+'</div></details>';
 }).join("");
 }
-Promise.all([fetch("./data/matches.json?v=20270102main9").then(r=>r.json()),fetch("./data/opponents.json?v=20261229main1").then(r=>r.ok?r.json():{opponents:[]})]).then(([matches,registry])=>{
+Promise.all([fetch("./data/matches.json?v=20270102main10").then(r=>r.json()),fetch("./data/opponents.json?v=20261229main1").then(r=>r.ok?r.json():{opponents:[]})]).then(([matches,registry])=>{
 const defs=registry.opponents||[],groups={};
 matches.filter(m=>m.status==="played").forEach(m=>{
 const normalized=String(m.opponent||"").toLocaleLowerCase("ru-RU").replace(/ё/g,"е").replace(/[^а-яa-z0-9]+/g,"");const key=(m.opponent_id==="rotor-second-team"||normalized==="роторм"||normalized==="ротор2")?"rotor-second-team":(m.opponent_id||("name:"+normalized));
