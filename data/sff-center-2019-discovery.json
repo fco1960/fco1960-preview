@@ -1,7 +1,7 @@
 {
   "season": 2019,
   "team": "Русичи-Орёл",
-  "status": "calendar_cards_imported_protocol_transcription_pending",
+  "status": "calendar_cards_imported_five_protocols_transcribed",
   "official_competition": {
     "name": "Первенство СФФ Центр 19",
     "tournament_id": 30092,
@@ -366,7 +366,41 @@
     "cup_cards": 3,
     "full_protocol_transcriptions": 0,
     "calendar_only_cards": 29,
-    "commit": "b1ea454c4092a57c900d76a7e712a5e73028544b"
+    "commit": "b1ea454c4092a57c900d76a7e712a5e73028544b",
+    "protocol_transcriptions": {
+      "full": 3,
+      "partial": 2,
+      "commit": "4a22f743b0886d2eaa7cb3256a464e530ba8a958"
+    }
   },
-  "source_scope_note": "Календарные результаты, даты, время и стадионы взяты с официальной страницы команды; составы и события не транскрибированы."
+  "source_scope_note": "Календарные результаты, даты, время и стадионы взяты с официальной страницы команды; составы и события не транскрибированы.",
+  "protocol_transcriptions": [
+    {
+      "match_id": "sff-center-2019-r05",
+      "protocol_url": "https://uffc.ru/tournaments/games/30276/",
+      "status": "partial",
+      "note": "Состав, запасные, замены, голы и предупреждения «Орла» транскрибированы; извлечение соперника и судей неполное."
+    },
+    {
+      "match_id": "sff-center-2019-r08",
+      "protocol_url": "https://uffc.ru/tournaments/games/30314/",
+      "status": "full"
+    },
+    {
+      "match_id": "sff-center-2019-r09",
+      "protocol_url": "https://uffc.ru/tournaments/games/30313/",
+      "status": "partial",
+      "note": "Состав, замены, голы и доступная часть судейской бригады транскрибированы; полный протокол не извлечён."
+    },
+    {
+      "match_id": "sff-center-2019-r10",
+      "protocol_url": "https://uffc.ru/tournaments/games/30317/",
+      "status": "full"
+    },
+    {
+      "match_id": "sff-center-2019-r22",
+      "protocol_url": "https://uffc.ru/tournaments/games/47853/",
+      "status": "full"
+    }
+  ]
 }
