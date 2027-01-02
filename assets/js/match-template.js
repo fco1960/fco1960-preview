@@ -116,6 +116,11 @@ var groups={
 "Нападающие":["fateev","arsentjev","oshkin","izotov_pavel"]
 };
 for(var name in groups)if(groups[name].indexOf(id)>=0)return name;
+var profile=PLAYER_PROFILE_BY_ID[canonicalPlayerId(id)],position=profile&&profile.position;
+if(position==="Вратарь")return "Вратари";
+if(position==="Защитник"||position==="Центральный защитник"||position==="Левый защитник"||position==="Правый защитник")return "Защитники";
+if(position==="Полузащитник"||position==="Центральный полузащитник"||position==="Атакующий полузащитник")return "Полузащитники";
+if(position==="Нападающий"||position==="Центральный нападающий")return "Нападающие";
 return "Игроки";
 }
 function coachCard(m){
@@ -189,7 +194,7 @@ var hero=document.querySelector(".match-hero"),sticky=document.querySelector(".m
 }
 var id=new URLSearchParams(location.search).get("id");
 Promise.all([
- fetch("./data/matches.json?v=20270102main2").then(function(r){return r.json();}),
+ fetch("./data/matches.json?v=20270102main3").then(function(r){return r.json();}),
  fetch("./data/editorial/match-votes.json").then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}),
  fetch("./data/players.json?v=20270102main2").then(function(r){return r.json();})
 ]).then(function(data){
