@@ -24852,17 +24852,259 @@
     "url": "./match-template.html?id=sff-center-2019-r04",
     "kickoff_time": "17:00",
     "kickoff_timezone": "Europe/Moscow",
-    "kickoff_time_basis": "official_team_calendar",
+    "kickoff_time_basis": "official_protocol",
     "stadium": "Центральный им. В.И. Ленина",
     "competition_type": "league",
     "protocol_url": "https://uffc.ru/tournaments/games/30268/",
-    "protocol_completeness": "official_calendar_only",
-    "local_detail_status": "calendar_only_protocol_pending",
-    "lineup": [],
-    "bench": [],
-    "subs": [],
-    "events": [],
-    "notes": "Карточка создана по официальному календарю СФФ «Центр». Дата, соперник, счёт, время и доступный стадион подтверждены календарём; составы, замены, события, судьи и посещаемость не транскрибированы. Это не полный протокол."
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "official_protocol_transcribed",
+    "lineup": [
+      "Антон Александрин",
+      "Дмитрий Копылов",
+      "Илья Успенский",
+      "Павел Кадушкин",
+      "Александр Кванин",
+      "Александр Васюков",
+      "Иван Щербаков",
+      "Артем Лукша",
+      "Андрей Мирошкин",
+      "Егор Ручкин",
+      "Максим Николаев"
+    ],
+    "bench": [
+      "Евгений Желнин",
+      "Александр Дурнев",
+      "Дмитрий Меркулов",
+      "Михаил Морозов",
+      "Данила Алехин",
+      "Абу Албагачиев",
+      "Никита Новиков",
+      "Максим Серегин",
+      "Андрей Люблинцев"
+    ],
+    "subs": [
+      {
+        "minute": "46",
+        "player_in": "Евгений Желнин",
+        "player_out": "Антон Александрин"
+      },
+      {
+        "minute": "88",
+        "player_in": "Максим Серегин",
+        "player_out": "Илья Успенский"
+      },
+      {
+        "minute": "46",
+        "player_in": "Дмитрий Меркулов",
+        "player_out": "Александр Васюков"
+      },
+      {
+        "minute": "90+",
+        "player_in": "Абу Албагачиев",
+        "player_out": "Иван Щербаков"
+      },
+      {
+        "minute": "57",
+        "player_in": "Андрей Люблинцев",
+        "player_out": "Андрей Мирошкин"
+      },
+      {
+        "minute": "82",
+        "player_in": "Михаил Морозов",
+        "player_out": "Егор Ручкин"
+      },
+      {
+        "minute": "73",
+        "player_in": "Данила Алехин",
+        "player_out": "Максим Николаев"
+      }
+    ],
+    "events": [
+      {
+        "minute": "24",
+        "type": "goal",
+        "player": "Егор Ручкин",
+        "team": "orel",
+        "score": "1:0"
+      },
+      {
+        "minute": "34",
+        "type": "goal",
+        "player": "Денис Якунин",
+        "team": "opponent",
+        "score": "1:1"
+      },
+      {
+        "minute": "50",
+        "type": "goal",
+        "player": "Денис Якунин",
+        "team": "opponent",
+        "score": "1:2"
+      },
+      {
+        "minute": "90+",
+        "type": "goal",
+        "player": "Александр Тараповский",
+        "team": "opponent",
+        "score": "1:3"
+      },
+      {
+        "minute": "11",
+        "type": "yellow",
+        "player": "Александр Васюков",
+        "team": "orel"
+      },
+      {
+        "minute": "30",
+        "type": "yellow",
+        "player": "Андрей Мирошкин",
+        "team": "orel"
+      },
+      {
+        "minute": "38",
+        "type": "yellow",
+        "player": "Сергей Мягкий",
+        "team": "opponent"
+      },
+      {
+        "minute": "39",
+        "type": "yellow",
+        "player": "Павел Кадушкин",
+        "team": "orel"
+      },
+      {
+        "minute": "45",
+        "type": "yellow",
+        "player": "Александр Акулов",
+        "team": "opponent"
+      },
+      {
+        "minute": "59",
+        "type": "yellow",
+        "player": "Антон Сушков",
+        "team": "opponent"
+      },
+      {
+        "minute": "62",
+        "type": "yellow",
+        "player": "Егор Ручкин",
+        "team": "orel"
+      },
+      {
+        "minute": "69",
+        "type": "yellow",
+        "player": "Иван Щербаков",
+        "team": "orel"
+      },
+      {
+        "minute": "84",
+        "type": "yellow",
+        "player": "Александр Кванин",
+        "team": "orel"
+      },
+      {
+        "minute": "87",
+        "type": "yellow",
+        "player": "Артем Лукша",
+        "team": "orel"
+      },
+      {
+        "minute": "55",
+        "type": "red",
+        "player": "Павел Кадушкин",
+        "team": "orel",
+        "reason": "Нецензурная брань в адрес арбитра"
+      }
+    ],
+    "notes": "Полный протокол СФФ транскрибирован: составы, запасные, замены, голы, предупреждения, удаление, судейская бригада и посещаемость.",
+    "protocol_transcription_source": "https://uffc.ru/tournaments/games/30268/",
+    "referee": "Корнюхов Сергей",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Сергей Корнюхов",
+        "city": "Смоленск"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Андрей Степченков",
+        "city": "Смоленск"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Антон Гавриленко",
+        "city": "Брянск"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Максим Александрович Присяжнюк",
+        "city": "Брянск"
+      }
+    ],
+    "attendance": 700,
+    "opponent_lineup": [
+      "Дмитрий Селезнев",
+      "Владимир Мезинов",
+      "Ян Ильченко",
+      "Роман Горбунов",
+      "Денис Якунин",
+      "Никита Бурдыкин",
+      "Александр Акулов",
+      "Владислав Скрыпников",
+      "Антон Сушков",
+      "Александр Тараповский",
+      "Сергей Мягкий"
+    ],
+    "opponent_bench": [
+      "Алексей Сиротин",
+      "Иван Вахрушев",
+      "Дмитрий Кретинин",
+      "Артем Гайдуков",
+      "Кирилл Дергачев",
+      "Дмитрий Лавлинский",
+      "Владислав Свиридов"
+    ],
+    "opponent_subs": [
+      {
+        "minute": "86",
+        "player_in": "Дмитрий Лавлинский",
+        "player_out": "Никита Бурдыкин",
+        "team": "opponent"
+      },
+      {
+        "minute": "83",
+        "player_in": "Дмитрий Кретинин",
+        "player_out": "Александр Акулов",
+        "team": "opponent"
+      },
+      {
+        "minute": "90+",
+        "player_in": "Кирилл Дергачев",
+        "player_out": "Владислав Скрыпников",
+        "team": "opponent"
+      },
+      {
+        "minute": "59",
+        "player_in": "Артем Гайдуков",
+        "player_out": "Антон Сушков",
+        "team": "opponent"
+      },
+      {
+        "minute": "90+",
+        "player_in": "Иван Вахрушев",
+        "player_out": "Александр Тараповский",
+        "team": "opponent"
+      },
+      {
+        "minute": "80",
+        "player_in": "Владислав Свиридов",
+        "player_out": "Сергей Мягкий",
+        "team": "opponent"
+      }
+    ],
+    "reports": [
+      "https://www.uffc.ru/tournaments/games/30268/"
+    ]
   },
   {
     "id": "sff-center-cup-2019-2019-05-15",
