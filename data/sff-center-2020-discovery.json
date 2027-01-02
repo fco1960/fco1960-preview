@@ -6,7 +6,10 @@
     "name": "Первенство СФФ Центр 2020",
     "format": "двухкруговой турнир; 7 команд; 12 матчей на команду",
     "season_start": "2020-08-30",
-    "season_end": "2020-11-14"
+    "season_end": "2020-11-14",
+    "season_id": 654,
+    "tournament_id": 287356,
+    "id_basis": "Official UFFC team-page URL parameters from the 2020 competition"
   },
   "expected_league_matches": 12,
   "discovered_league_fixtures": [
