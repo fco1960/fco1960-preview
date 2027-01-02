@@ -13,6 +13,12 @@ LISTINGS = [
     "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016",
     "https://www.uffc.ru/tournaments/calendar/?tournament=126551",
 ]
+FALLBACK_GAME_IDS = [
+    121018,121026,121030,124163,124170,126170,126173,126533,126537,126543,
+    126552,126553,126554,126555,126556,126557,126559,130673,134116,134117,
+    134118,134119,138064,138072,138077,138079,138086,138738,138739,138740,
+    138741,138757,138758,138767,138771,138777,149791
+]
 BAD_MARKERS = (
     "Warning: Target URL returned error",
     "max_user_connections",
@@ -25,10 +31,9 @@ def candidates(url):
     return list(dict.fromkeys([
         "https://r.jina.ai/http://" + url.replace("https://", "").replace("http://", ""),
         url,
-        url.replace("https://www.", "https://"),
     ]))
 
-def fetch(url, timeout=14):
+def fetch(url, timeout=10):
     errors=[]
     for candidate in candidates(url):
         try:
@@ -44,7 +49,7 @@ def fetch(url, timeout=14):
 def inspect_listing(url):
     item={"url":url,"status":"failed","games":[]}
     try:
-        r,via=fetch(url,20)
+        r,via=fetch(url,15)
         soup=BeautifulSoup(r.text,"html.parser")
         text=re.sub(r"\s+"," ",soup.get_text(" ",strip=True))
         links={}
@@ -66,7 +71,7 @@ def inspect_listing(url):
 def inspect_protocol(url):
     item={"url":url,"status":"failed"}
     try:
-        r,via=fetch(url,14)
+        r,via=fetch(url,10)
         soup=BeautifulSoup(r.text,"html.parser")
         text=re.sub(r"\s+"," ",soup.get_text(" ",strip=True))
         if not any(term in text.lower() for term in ("протокол", "счет", "счёт")):
@@ -84,6 +89,10 @@ def main():
     urls=set()
     for listing in listings:
         urls.update(g["url"] for g in listing.get("games",[]))
+    candidate_source="fresh_listing_pages"
+    if not urls:
+        urls={f"https://www.uffc.ru/tournaments/games/{game_id}/" for game_id in FALLBACK_GAME_IDS}
+        candidate_source="37_protocol_urls_preserved_from_previous_successful_listing_extraction"
     protocols=[]
     for index,url in enumerate(sorted(urls),1):
         protocols.append(inspect_protocol(url))
@@ -95,6 +104,7 @@ def main():
         "listings":listings,
         "protocols":protocols,
         "protocol_candidates":len(urls),
+        "protocol_candidate_source":candidate_source,
         "protocol_pages_ok":sum(x["status"]=="ok" for x in protocols),
         "protocol_pages_failed":sum(x["status"]!="ok" for x in protocols),
         "fetch_policy":"sequential; 2-second pause between requests; HTTP 500 / max_user_connections responses rejected",
@@ -103,6 +113,7 @@ def main():
     print(json.dumps({
         "listing_pages_ok":sum(x["status"]=="ok" for x in listings),
         "protocol_candidates":len(urls),
+        "protocol_candidate_source":candidate_source,
         "protocol_pages_ok":result["protocol_pages_ok"],
         "protocol_pages_failed":result["protocol_pages_failed"],
         "listing_errors":[x.get("error") for x in listings if x["status"]!="ok"],
