@@ -2,7 +2,7 @@
 """Retrieve 2022 SFF Center official calendar and protocols without overloading UFFC."""
 import json, re, time
 from pathlib import Path
-from urllib.parse import urljoin, quote
+from urllib.parse import urljoin
 import requests
 from bs4 import BeautifulSoup
 
@@ -21,18 +21,16 @@ BAD_MARKERS = (
     "HTTP 500",
 )
 
-def candidates(url, listing=False):
-    bare = url.replace("https://", "").replace("http://", "")
-    values = [
-        "https://r.jina.ai/http://" + bare,
+def candidates(url):
+    return list(dict.fromkeys([
+        "https://r.jina.ai/http://" + url.replace("https://", "").replace("http://", ""),
         url,
         url.replace("https://www.", "https://"),
-    ]
-    return list(dict.fromkeys(values))
+    ]))
 
-def fetch(url, timeout=14, listing=False):
+def fetch(url, timeout=14):
     errors=[]
-    for candidate in candidates(url, listing):
+    for candidate in candidates(url):
         try:
             r=requests.get(candidate, headers=HEADERS, timeout=(5, timeout), verify=False)
             body=r.text or ""
@@ -46,19 +44,19 @@ def fetch(url, timeout=14, listing=False):
 def inspect_listing(url):
     item={"url":url,"status":"failed","games":[]}
     try:
-        r,via=fetch(url,20,listing=True)
+        r,via=fetch(url,20)
         soup=BeautifulSoup(r.text,"html.parser")
-        text=re.sub(r"\\s+"," ",soup.get_text(" ",strip=True))
+        text=re.sub(r"\s+"," ",soup.get_text(" ",strip=True))
         links={}
         for a in soup.find_all("a",href=True):
             href=a.get("href","")
-            if re.search(r"/tournaments/games/\\d+/?",href):
+            if re.search(r"/tournaments/games/[0-9]+/?",href):
                 u=urljoin(url,href).replace("http://","https://")
-                label=re.sub(r"\\s+"," ",a.get_text(" ",strip=True))
+                label=re.sub(r"\s+"," ",a.get_text(" ",strip=True))
                 links[u]=label
-        for raw in re.findall(r"https?://[^\\s)\\]]*/tournaments/games/\\d+/?",r.text):
+        for raw in re.findall(r"https?://[^\s)\]]*/tournaments/games/[0-9]+/?",r.text):
             links.setdefault(raw.replace("http://","https://"),"")
-        for raw in re.findall(r"""href=["']([^"']*/tournaments/games/\\d+/?)(?:["'])""",r.text):
+        for raw in re.findall(r"""href=["']([^"']*/tournaments/games/[0-9]+/?)(?:["'])""",r.text):
             links.setdefault(urljoin(url,raw).replace("http://","https://"),"")
         item.update(status="ok",via=via,title=soup.title.get_text(" ",strip=True) if soup.title else "",games=[{"url":u,"label":label} for u,label in sorted(links.items())],text=text[:30000])
     except Exception as e:
@@ -70,7 +68,7 @@ def inspect_protocol(url):
     try:
         r,via=fetch(url,14)
         soup=BeautifulSoup(r.text,"html.parser")
-        text=re.sub(r"\\s+"," ",soup.get_text(" ",strip=True))
+        text=re.sub(r"\s+"," ",soup.get_text(" ",strip=True))
         if not any(term in text.lower() for term in ("протокол", "счет", "счёт")):
             raise RuntimeError("response does not contain protocol markers")
         item.update(status="ok",via=via,title=soup.title.get_text(" ",strip=True) if soup.title else "",text=text[:18000])
@@ -101,7 +99,7 @@ def main():
         "protocol_pages_failed":sum(x["status"]!="ok" for x in protocols),
         "fetch_policy":"sequential; 2-second pause between requests; HTTP 500 / max_user_connections responses rejected",
     }
-    OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({
         "listing_pages_ok":sum(x["status"]=="ok" for x in listings),
         "protocol_candidates":len(urls),
