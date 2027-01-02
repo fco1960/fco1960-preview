@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
-"""Fetch the official 2022 SFF Center team calendar, cup calendar and linked protocols."""
+"""Retrieve 2022 SFF Center official calendar and protocols via direct and Jina Reader routes."""
 import json, re, time
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import urljoin
-import requests, urllib3
+import requests
 from bs4 import BeautifulSoup
 
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/uffc-2022-link-probe.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ONTVF-Archive-Audit/1.0)"}
@@ -16,76 +15,63 @@ LISTINGS = [
     "https://www.uffc.ru/tournaments/calendar/?tournament=126551",
 ]
 
-def fetch(url):
-    candidates = [url]
-    last_error = None
-    for attempt in range(2):
-        for candidate in candidates:
-            try:
-                response = requests.get(candidate, headers=HEADERS, timeout=(10, 35), verify=False)
-                response.raise_for_status()
-                return response
-            except requests.RequestException as error:
-                last_error = error
-        time.sleep(min(5 * (attempt + 1), 25))
-    raise last_error
+def candidates(url):
+    bare = url.replace("https://", "").replace("http://", "")
+    return [
+        "https://r.jina.ai/http://" + bare,
+        url,
+        url.replace("https://www.", "https://"),
+        url.replace("https://", "http://"),
+    ]
+
+def fetch(url, timeout=18):
+    errors=[]
+    for candidate in candidates(url):
+        try:
+            r=requests.get(candidate, headers=HEADERS, timeout=(5, timeout), verify=False)
+            if r.ok and len(r.text)>500:
+                return r, candidate
+            errors.append(f"{candidate}: HTTP {r.status_code}, {len(r.text)} bytes")
+        except Exception as e:
+            errors.append(f"{candidate}: {type(e).__name__}: {e}")
+    raise RuntimeError(" | ".join(errors))
 
 def inspect_listing(url):
-    item = {"url": url, "status": "failed", "games": []}
+    item={"url":url,"status":"failed","games":[]}
     try:
-        response = fetch(url)
-        soup = BeautifulSoup(response.text, "html.parser")
-        item["status"] = "ok"
-        item["title"] = soup.title.get_text(" ", strip=True) if soup.title else ""
-        for a in soup.find_all("a", href=True):
-            href = urljoin(response.url, a["href"]).split("#")[0]
-            if "/tournaments/games/" in href:
-                item["games"].append({"url": href.replace("http://", "https://"), "label": a.get_text(" ", strip=True)})
-        # Preserve all visible fixture rows, even if a protocol anchor is missing.
-        item["text"] = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:30000]
-    except Exception as error:
-        item["error"] = str(error)
+        r,via=fetch(url,25)
+        item.update(status="ok",via=via,title=(BeautifulSoup(r.text,"html.parser").title.get_text(" ",strip=True) if BeautifulSoup(r.text,"html.parser").title else ""))
+        soup=BeautifulSoup(r.text,"html.parser")
+        text=re.sub(r"\\s+"," ",soup.get_text(" ",strip=True))
+        found=set(re.findall(r"https?://[^\\s)\\]]*/tournaments/games/\\d+/?",r.text))
+        found.update(urljoin(url,m) for m in re.findall(r"""(?:href=["'])([^"']*/tournaments/games/\\d+/?)(?:["'])""",r.text))
+        item["games"]=[{"url":u.replace("http://","https://"),"label":""} for u in sorted(found)]
+        item["text"]=text[:30000]
+    except Exception as e: item["error"]=str(e)
     return item
 
 def inspect_protocol(url):
-    item = {"url": url, "status": "failed"}
+    item={"url":url,"status":"failed"}
     try:
-        response = fetch(url)
-        soup = BeautifulSoup(response.text, "html.parser")
-        item["status"] = "ok"
-        item["title"] = soup.title.get_text(" ", strip=True) if soup.title else ""
-        item["text"] = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:20000]
-        item["html"] = response.text
-    except Exception as error:
-        item["error"] = str(error)
+        r,via=fetch(url,20)
+        soup=BeautifulSoup(r.text,"html.parser")
+        item.update(status="ok",via=via,title=soup.title.get_text(" ",strip=True) if soup.title else "",text=re.sub(r"\\s+"," ",soup.get_text(" ",strip=True))[:18000])
+    except Exception as e: item["error"]=str(e)
     return item
 
 def main():
-    with ThreadPoolExecutor(max_workers=12) as pool:
-        listings = list(pool.map(inspect_listing, LISTINGS))
-    league_urls = {g["url"] for g in listings[0].get("games", [])}
-    cup_urls = {g["url"] for g in listings[1].get("games", []) if "Русичи" in g.get("label", "")}
-    if not cup_urls:
-        cup_urls = {g["url"] for g in listings[1].get("games", [])}
-    urls = sorted(league_urls | cup_urls)
     with ThreadPoolExecutor(max_workers=2) as pool:
-        protocols = list(pool.map(inspect_protocol, urls))
-    OUT.write_text(json.dumps({
-        "team_season": 2022,
-        "official_team_id": 437,
-        "league_tournament_id": 121016,
-        "cup_tournament_id": 126551,
-        "listings": listings,
-        "protocols": protocols,
-        "protocol_candidates": len(urls),
-        "protocol_pages_ok": sum(p["status"] == "ok" for p in protocols),
-    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({
-        "listing_pages_ok": sum(p["status"] == "ok" for p in listings),
-        "protocol_candidates": len(urls),
-        "protocol_pages_ok": sum(p["status"] == "ok" for p in protocols),
-        "failed_protocols": [p["url"] for p in protocols if p["status"] != "ok"],
-    }, ensure_ascii=False))
+        listings=list(pool.map(inspect_listing,LISTINGS))
+    urls=set()
+    for listing in listings:
+        urls.update(g["url"] for g in listing.get("games",[]))
+    # Keep only match pages plausibly belonging to 2022 team/cup; inspect all links if calendar parser is broad.
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futures=[pool.submit(inspect_protocol,u) for u in sorted(urls)]
+        protocols=[f.result() for f in as_completed(futures)]
+    protocols.sort(key=lambda x:x["url"])
+    result={"season":2022,"listings":listings,"protocols":protocols,"protocol_candidates":len(urls),"protocol_pages_ok":sum(x["status"]=="ok" for x in protocols)}
+    OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    print(json.dumps({"listing_pages_ok":sum(x["status"]=="ok" for x in listings),"protocol_candidates":len(urls),"protocol_pages_ok":result["protocol_pages_ok"],"listing_errors":[x.get("error") for x in listings if x["status"]!="ok"],"protocol_errors":[{"url":x["url"],"error":x.get("error")} for x in protocols if x["status"]!="ok"]},ensure_ascii=False))
 
-if __name__ == "__main__":
-    main()
+if __name__=="__main__": main()
