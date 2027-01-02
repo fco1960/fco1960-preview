@@ -82,7 +82,13 @@
     "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49829&type=get",
     "import_source": "fnl_2026",
     "stadium_icon": "./assets/icons1/central-stadium.png",
-    "opponent_id": "rodina-third-team"
+    "opponent_id": "rodina-third-team",
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
+    ]
   },
   {
     "id": "metallurg-2026-10-24",
@@ -420,6 +426,12 @@
         "team": "orel",
         "detail": "Несогласие"
       }
+    ],
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
     ]
   },
   {
@@ -2071,7 +2083,13 @@
         "detail": "срыв перспективной атаки"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
+    ]
   },
   {
     "id": "fnl-49705-2026-06-27",
@@ -2200,6 +2218,12 @@
         "team": "orel",
         "score": "3:1"
       }
+    ],
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
     ]
   },
   {
@@ -2331,7 +2355,13 @@
         "score": "4:1"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
+    ]
   },
   {
     "id": "fnl-49688-2026-06-13",
@@ -2480,6 +2510,12 @@
         "team": "orel",
         "score": "2:3"
       }
+    ],
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
     ]
   },
   {
@@ -2612,7 +2648,13 @@
         "detail": "Грубая игра"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
+    ]
   },
   {
     "id": "fnl-49670-2026-05-31",
@@ -2704,6 +2746,12 @@
         "team": "opponent",
         "score": "2:0"
       }
+    ],
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
     ]
   },
   {
@@ -2858,7 +2906,13 @@
         "score": "1:5"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
+    ]
   },
   {
     "id": "fnl-49659-2026-05-16",
@@ -2949,7 +3003,13 @@
         "detail": "неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
+    ]
   },
   {
     "id": "fnl-49650-2026-05-08",
@@ -3096,7 +3156,13 @@
         "detail": "Серьезное нарушение правил игры Подпись судьи: электронная подпись верна / Логвиненко Евгений / Замечания по проведению игры Нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): Нет Подпись судьи: электронная подпись верна / Логвиненко Евгений / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2026 года Приложение к протоколу Дата: «08» Мая 2026 г. Команда «Орел» г. Орел Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: зелёный Цвет гетр: зелёный Номер игрока Фамилия, имя (псевдоним)"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
+    ]
   },
   {
     "id": "fnl-49637-2026-05-01",
@@ -3340,7 +3406,13 @@
       }
     ],
     "stadium_icon": "./assets/icons1/central-stadium.png",
-    "opponent_id": "rotor-second-team"
+    "opponent_id": "rotor-second-team",
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
+    ]
   },
   {
     "id": "fnl-49623-2026-04-18",
@@ -3487,6 +3559,12 @@
         "team": "orel",
         "score": "1:5"
       }
+    ],
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
     ]
   },
   {
@@ -3580,7 +3658,13 @@
         "detail": "Грубая игра"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
+    ]
   },
   {
     "id": "fnl-49611-2026-04-04",
@@ -3729,6 +3813,12 @@
         "team": "opponent",
         "detail": "Грубая игра"
       }
+    ],
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
     ]
   },
   {
@@ -3818,7 +3908,13 @@
         "detail": "неспортивное поведение"
       }
     ],
-    "opponent_id": "rodina-third-team"
+    "opponent_id": "rodina-third-team",
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report_and_official_fnl",
+    "reports": [
+      "https://footballprogram.narod.ru/s2026.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-11-01",
@@ -3982,7 +4078,13 @@
         "detail": "Неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-10-18",
@@ -4104,7 +4206,13 @@
         "score": "5:0"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "13:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-10-11",
@@ -4233,7 +4341,13 @@
         "score": "5:0"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "13:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-10-04",
@@ -4361,6 +4475,12 @@
         "team": "opponent",
         "detail": "срыв перспективной атаки"
       }
+    ],
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
     ]
   },
   {
@@ -4498,7 +4618,13 @@
         "detail": "неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-09-20",
@@ -4633,6 +4759,12 @@
         "team": "orel",
         "detail": "Грубая игра"
       }
+    ],
+    "kickoff_time": "15:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
     ]
   },
   {
@@ -4728,7 +4860,13 @@
         "detail": "неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-2-2025-2025-09-06",
@@ -4841,7 +4979,13 @@
         "score": "1:2"
       }
     ],
-    "opponent_id": "rotor-second-team"
+    "opponent_id": "rotor-second-team",
+    "kickoff_time": "17:30",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-08-31",
@@ -4941,7 +5085,13 @@
         "detail": "Грубая игра"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "15:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-08-23",
@@ -5025,6 +5175,12 @@
         "team": "opponent",
         "detail": "Грубая игра"
       }
+    ],
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
     ]
   },
   {
@@ -5160,7 +5316,13 @@
         "detail": "2ЖК Неспортивное поведение Подпись судьи: электронная подпись верна / Логвинов Даниил / Замечания по проведению игры Нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): Нет Подпись судьи: электронная подпись верна / Логвинов Даниил / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2025 года Приложение к протоколу Дата: «16» Авг 2025 г. Команда «Орел» г. Орел Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: зеленый Цвет гетр: зеленый Номер игрока Фамилия, имя (псевдоним)"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-2-2025-2025-08-09",
@@ -5280,6 +5442,12 @@
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "07:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
     ]
   },
   {
@@ -5467,7 +5635,13 @@
     "attendance": 1750,
     "stadium": "Стадион «Знамя труда», Орехово-Зуево",
     "attendance_source": "https://www.rfs.ru/match/55791",
-    "venue_type": "away"
+    "venue_type": "away",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-08-03",
@@ -5595,7 +5769,13 @@
         "detail": "Неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-3-2025-2025-07-26",
@@ -5724,7 +5904,13 @@
         "detail": "Грубая игра"
       }
     ],
-    "opponent_id": "rodina-third-team"
+    "opponent_id": "rodina-third-team",
+    "kickoff_time": "20:30",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-06-29",
@@ -5887,6 +6073,12 @@
         "team": "orel",
         "detail": "Лишение явной возможности забить гол Подпись судьи: электронная подпись верна / Медведев Семен / Замечания по проведению игры Нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): Нет Подпись судьи: электронная подпись верна / Медведев Семен / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2025 года Приложение к протоколу Дата: «29» Июн 2025 г. Команда «Строгино» г. Москва Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: Желтые Цвет гетр: Желтые Номер игрока Фамилия, имя (псевдоним) Воронов Илья Алексеевич МФ 5 Скульмовский Ян Евгеньевич МФ 79 Шоронов Константин Дмитриевич МФ 66 Тарнолицкий Константин К МФ 8 Саушкин Владислав Александрович МФ 4 Чехлов Серафим Денисович МФ 7 Хуранов Рамиль Артурович МФ 11 Гузюк Сергей Олегович МФ 77 Торосян Роман Варужанович МФ 97 Алексеенков Андрей Юрьевич МФ 13 Соловьев Вадим Дмитриевич Запасные игроки МФ 31 Драган Денис Иванович МФ 2 Белентьев Матвей Дмитриевич МФ 34 Ганеев Эмиль Эльдарович МФ 26 Манукян Ваган Геворгович МФ 9 Микаэльян Михаил Михайлович МФ 20 Молибог Илья Николаевич МФ 3 Мулдаров Алексей Алексеевич МФ 33 Перинский Никита Андреевич МФ 17 Соловьев Альберт Дмитриевич Тренерский состав и персонал Фамилия И.О. Должность"
       }
+    ],
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
     ]
   },
   {
@@ -6024,6 +6216,12 @@
         "team": "orel",
         "score": "0:1"
       }
+    ],
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
     ]
   },
   {
@@ -6132,7 +6330,13 @@
         "detail": "срыв перспективной атаки"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-2-2025-2025-06-08",
@@ -6240,6 +6444,12 @@
         "team": "opponent",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "15:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
     ]
   },
   {
@@ -6368,7 +6578,13 @@
         "detail": "Грубая игра"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-05-24",
@@ -6501,6 +6717,12 @@
         "team": "opponent",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
     ]
   },
   {
@@ -6611,7 +6833,13 @@
       }
     ],
     "stadium_icon": "./assets/icons1/central-stadium.png",
-    "opponent_id": "rotor-second-team"
+    "opponent_id": "rotor-second-team",
+    "kickoff_time": "18:30",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-05-10",
@@ -6860,7 +7088,13 @@
         "detail": "Срыв перспективной атаки"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-04-27",
@@ -7009,6 +7243,12 @@
         "team": "opponent",
         "score": "5:0"
       }
+    ],
+    "kickoff_time": "15:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
     ]
   },
   {
@@ -7148,7 +7388,13 @@
         "detail": "неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-04-12",
@@ -7302,6 +7548,12 @@
         "team": "orel",
         "detail": "Срыв перспективной атаки"
       }
+    ],
+    "kickoff_time": "15:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
     ]
   },
   {
@@ -7423,7 +7675,13 @@
       }
     ],
     "opponent_id": "rodina-third-team",
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
+    ]
   },
   {
     "id": "fnl-unknown-2025-2025-03-29",
@@ -7567,6 +7825,12 @@
         "team": "opponent",
         "score": "3:2"
       }
+    ],
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2025.html"
     ]
   },
   {
@@ -7705,7 +7969,13 @@
         "detail": "Грубая игра"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-10-27",
@@ -7839,6 +8109,12 @@
         "team": "opponent",
         "detail": "грубая игра"
       }
+    ],
+    "kickoff_time": "13:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -7969,7 +8245,13 @@
         "score": "4:0"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-2-2024-2024-10-13",
@@ -8102,6 +8384,12 @@
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "07:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -8235,7 +8523,13 @@
         "detail": "Грубая игра"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "rfs-cup-2024-54247",
@@ -8374,7 +8668,13 @@
     "attendance": 7861,
     "stadium": "Центральный стадион им. В. И. Ленина, Орёл",
     "attendance_source": "https://www.rfs.ru/match/54247",
-    "venue_type": "home"
+    "venue_type": "home",
+    "kickoff_time": "18:30",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-09-22",
@@ -8502,6 +8802,12 @@
         "team": "opponent",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -8614,7 +8920,13 @@
         "detail": "неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-09-08",
@@ -8734,6 +9046,12 @@
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -8922,7 +9240,13 @@
     "attendance": 4137,
     "stadium": "Центральный стадион им. В. И. Ленина, Орёл",
     "attendance_source": "https://www.rfs.ru/match/54225",
-    "venue_type": "home"
+    "venue_type": "home",
+    "kickoff_time": "18:30",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-09-01",
@@ -9024,7 +9348,13 @@
         "detail": "Грубая игра"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-2-2024-2024-08-25",
@@ -9158,6 +9488,12 @@
         "team": "orel",
         "score": "1:3"
       }
+    ],
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -9310,7 +9646,13 @@
     "attendance_source": "https://www.rfs.ru/match/54203",
     "venue_type": "home",
     "nominal_home_team": "Авангард",
-    "venue_note": "Номинальный хозяин по протоколу — «Авангард» (Курск); фактически матч перенесён в Орёл и сыгран на стадионе имени В. И. Ленина, домашней арене «Орла»."
+    "venue_note": "Номинальный хозяин по протоколу — «Авангард» (Курск); фактически матч перенесён в Орёл и сыгран на стадионе имени В. И. Ленина, домашней арене «Орла».",
+    "kickoff_time": "18:30",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-08-18",
@@ -9426,7 +9768,13 @@
         "detail": "не спортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-08-11",
@@ -9513,6 +9861,12 @@
         "team": "orel",
         "score": "1:0"
       }
+    ],
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -9666,7 +10020,13 @@
         "detail": "неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-2-2024-2024-07-27",
@@ -9761,6 +10121,12 @@
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "12:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -9877,7 +10243,13 @@
         "detail": "Неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:30",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-07-01",
@@ -10012,6 +10384,12 @@
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -10163,7 +10541,13 @@
         "score": "3:5"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:30",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-06-13",
@@ -10279,6 +10663,12 @@
         "team": "opponent",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -10373,7 +10763,13 @@
         "detail": "срыв перспективной атаки"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-06-01",
@@ -10475,6 +10871,12 @@
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -10590,7 +10992,13 @@
         "score": "1:1"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "15:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-05-19",
@@ -10697,6 +11105,12 @@
         "team": "orel",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "08:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -10864,7 +11278,13 @@
         "detail": "2ЖК неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "15:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-05-05",
@@ -10985,6 +11405,12 @@
         "team": "orel",
         "detail": "неспортивное поведение"
       }
+    ],
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -11086,7 +11512,13 @@
         "score": "1:0"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "15:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-04-21",
@@ -11242,6 +11674,12 @@
         "team": "opponent",
         "detail": "Грубая игра"
       }
+    ],
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
@@ -11385,7 +11823,13 @@
         "detail": "неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "15:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
+    ]
   },
   {
     "id": "fnl-unknown-2024-2024-04-07",
@@ -11506,6 +11950,12 @@
         "team": "opponent",
         "detail": "Неспортивное поведение"
       }
+    ],
+    "kickoff_time": "06:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "footballprogram_match_report",
+    "reports": [
+      "https://footballprogram.narod.ru/s2024.html"
     ]
   },
   {
