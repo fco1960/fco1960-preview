@@ -395,8 +395,7 @@
     "protocol_transcriptions": {
       "full": 4,
       "partial": 0,
-      "calendar_only_cards": 17,
-      "commit": "1ac7e6c1c6ad266bc848144e661b0664fec2d935"
+      "calendar_only_cards": 17
     }
   },
   "protocol_transcriptions": [
