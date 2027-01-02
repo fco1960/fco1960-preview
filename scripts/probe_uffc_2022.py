@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Retrieve 2022 SFF Center official calendar and protocols via direct and Jina Reader routes."""
 import json, re, time
+from urllib.parse import quote
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import urljoin
@@ -17,8 +18,12 @@ LISTINGS = [
 
 def candidates(url):
     bare = url.replace("https://", "").replace("http://", "")
+    encoded = quote(url, safe=":/")
+    no_query = url.split("?", 1)[0]
     return [
         "https://r.jina.ai/http://" + bare,
+        "https://r.jina.ai/" + encoded,
+        "https://r.jina.ai/http://" + no_query.replace("https://", ""),
         url,
         url.replace("https://www.", "https://"),
         url.replace("https://", "http://"),
@@ -31,7 +36,7 @@ def fetch(url, timeout=18):
             r=requests.get(candidate, headers=HEADERS, timeout=(5, timeout), verify=False)
             if r.ok and len(r.text)>500:
                 return r, candidate
-            errors.append(f"{candidate}: HTTP {r.status_code}, {len(r.text)} bytes")
+            errors.append(f"{candidate}: HTTP {r.status_code}, {len(r.text)} bytes, body={r.text[:350]!r}")
         except Exception as e:
             errors.append(f"{candidate}: {type(e).__name__}: {e}")
     raise RuntimeError(" | ".join(errors))
@@ -71,7 +76,7 @@ def main():
         protocols=[f.result() for f in as_completed(futures)]
     protocols.sort(key=lambda x:x["url"])
     result={"season":2022,"listings":listings,"protocols":protocols,"protocol_candidates":len(urls),"protocol_pages_ok":sum(x["status"]=="ok" for x in protocols)}
-    OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({"listing_pages_ok":sum(x["status"]=="ok" for x in listings),"protocol_candidates":len(urls),"protocol_pages_ok":result["protocol_pages_ok"],"listing_errors":[x.get("error") for x in listings if x["status"]!="ok"],"protocol_errors":[{"url":x["url"],"error":x.get("error")} for x in protocols if x["status"]!="ok"]},ensure_ascii=False))
 
 if __name__=="__main__": main()
