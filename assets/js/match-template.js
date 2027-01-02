@@ -17,8 +17,24 @@ sazonov:["Иван","Сазонов",0],pakhomov:["Дмитрий","Пахомо
 podzolkov:["Захар","Подзолков",0],potapov:["Савва","Потапов",0],skvortsov:["Алексей","Скворцов",0],
 chernyakov:["Даниил","Черняков",0],ivashov:["Матвей","Ивашов",0],grigoriev:["Даниил","Григорьев",0],gorbenko:["Сергей","Горбенко",0],kononenko:["Никита","Кононенко",0],luksha_artem_archive:["Артем","Лукша",20],klimov_timofey_archive:["Тимофей","Климов",85],luzin_sergey_archive:["Сергей","Лузин",6],cherepanov_semen_archive:["Семён","Черепанов",69],stavtsev_ivan_archive:["Иван","Ставцев",22],peterson_sergey_archive:["Сергей","Петерсон",28],tarasov_maksim_archive:["Максим","Тарасов",7],gogrichiani_gocha_archive:["Гоча","Гогричиани",9],kuzmin_danil_archive:["Данил","Кузьмин",99],maltsev_lev_archive:["Лев","Мальцев",18],bobryshov_ilya_archive:["Илья","Бобрышов",5],merzalcov_evgeny_archive:["Евгений","Мерцалов",4],korolev_nikita_archive:["Никита","Королёв",27],krasov_nikita_archive:["Никита","Красов",13],shcherbakov_ivan_archive:["Иван","Щербаков",77],simakov_evgeny_archive:["Евгений","Симаков",26]
 };
-function canonicalPlayerId(id){if(PLAYER[id])return id;var key=String(id||"").trim().toLocaleLowerCase("ru-RU").replace(/ё/g,"е").replace(/_/g," ").replace(/\s+/g," ");for(var pid in PLAYER){var p=PLAYER[pid],full=(p[0]+" "+p[1]).trim().toLocaleLowerCase("ru-RU").replace(/ё/g,"е");if(full===key)return pid;}return id;}
-function person(id){var p=PLAYER[id];if(p)return {first:p[0],last:p[1],num:p[2]};var raw=String(id||"").trim().replace(/_/g," ").split(/\s+/);if(raw.length===2)return {first:raw[0],last:raw[1],num:""};if(raw.length>=3)return {first:raw[1],last:raw[0],num:""};return {first:"",last:raw[0]||"",num:""};}
+var PLAYER_PROFILE_BY_ID={},PLAYER_ID_BY_NAME={};
+function playerKey(value){return String(value||"").trim().toLocaleLowerCase("ru-RU").replace(/ё/g,"е").replace(/_/g," ").replace(/\s+/g," ");}
+function canonicalPlayerId(id){
+ if(PLAYER[id])return id;
+ var key=playerKey(id);
+ if(Object.prototype.hasOwnProperty.call(PLAYER_ID_BY_NAME,key)&&PLAYER_ID_BY_NAME[key])return PLAYER_ID_BY_NAME[key];
+ for(var pid in PLAYER){var p=PLAYER[pid],full=playerKey((p[0]+" "+p[1]).trim());if(full===key)return pid;}
+ return id;
+}
+function person(id){
+ var p=PLAYER[id];if(p)return {first:p[0],last:p[1],num:p[2]};
+ var profile=PLAYER_PROFILE_BY_ID[canonicalPlayerId(id)];
+ if(profile)return {first:profile.first_name||"",last:profile.last_name||"",num:profile.number||""};
+ var raw=String(id||"").trim().replace(/_/g," ").split(/\s+/);
+ if(raw.length===2)return {first:raw[0],last:raw[1],num:""};
+ if(raw.length>=3)return {first:raw[1],last:raw[0],num:""};
+ return {first:"",last:raw[0]||"",num:""};
+}
 function playerName(id){var p=person(id);if(p.first||PLAYER[id])return (p.first+" "+p.last).trim()||"Игрок";var raw=String(id||"").trim().split(/\s+/);if(raw.length===2)return raw[0]+" "+raw[1];if(raw.length>=3)return raw[1]+" "+raw[0];return raw[0]||"Игрок";}
 function playerSurname(id){var p=PLAYER[id];if(p)return p[1];var raw=String(id||"").trim().split(/\s+/);return (raw.length===2?raw[1]:raw[0])||"Игрок";}
 function fmtDate(d){if(!d)return "";var p=d.split("-");return p[2]+"."+p[1]+"."+p[0];}
@@ -172,5 +188,22 @@ tabs.forEach(function(b){b.addEventListener("click",function(){var k=b.dataset.t
 var hero=document.querySelector(".match-hero"),sticky=document.querySelector(".match-sticky");if(hero&&sticky&&"IntersectionObserver"in window)new IntersectionObserver(function(es){sticky.classList.toggle("is-compact",!es[0].isIntersecting);},{threshold:0}).observe(hero);
 }
 var id=new URLSearchParams(location.search).get("id");
-Promise.all([fetch("./data/matches.json?v=20261229main2").then(function(r){return r.json();}),fetch("./data/editorial/match-votes.json").then(function(r){return r.ok?r.json():{};}).catch(function(){return {};})]).then(function(data){var m=data[0].find(function(x){return x.id===id;});if(!m){document.getElementById("match-app").innerHTML='<div class="wrap"><h1>Матч не найден</h1><a href="./matches.html">К архиву матчей</a></div>';return;}render(m,data[1]);}).catch(function(){document.getElementById("match-app").innerHTML='<div class="wrap"><h1>Не удалось загрузить протокол</h1><a href="./matches.html">К архиву матчей</a></div>';});
+Promise.all([
+ fetch("./data/matches.json?v=20270102main2").then(function(r){return r.json();}),
+ fetch("./data/editorial/match-votes.json").then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}),
+ fetch("./data/players.json?v=20270102main2").then(function(r){return r.json();})
+]).then(function(data){
+ (data[2]||[]).forEach(function(p){
+  PLAYER_PROFILE_BY_ID[p.id]=p;
+  var aliases=[p.name,(p.first_name||"")+" "+(p.last_name||"")].concat(p.aliases||[]);
+  aliases.forEach(function(alias){
+   var key=playerKey(alias);if(!key)return;
+   if(!Object.prototype.hasOwnProperty.call(PLAYER_ID_BY_NAME,key))PLAYER_ID_BY_NAME[key]=p.id;
+   else if(PLAYER_ID_BY_NAME[key]!==p.id)PLAYER_ID_BY_NAME[key]=null;
+  });
+ });
+ var m=data[0].find(function(x){return x.id===id;});
+ if(!m){document.getElementById("match-app").innerHTML='<div class="wrap"><h1>Матч не найден</h1><a href="./matches.html">К архиву матчей</a></div>';return;}
+ render(m,data[1]);
+}).catch(function(){document.getElementById("match-app").innerHTML='<div class="wrap"><h1>Не удалось загрузить протокол</h1><a href="./matches.html">К архиву матчей</a></div>';});
 })();
