@@ -194,9 +194,41 @@
     }
   ],
   "next_work": {
-    "priority_1": "Найти и транскрибировать протоколы 2020 года; пока нет ни одной полной протокольной транскрипции этого сезона.",
+    "priority_1": "Locate unindexed 2020 senior match protocols or alternative primary sources; no 2020 protocol URLs surfaced in official indexed searches. If unavailable, keep the 15 cards explicitly results-only rather than inventing lineups/events.",
     "priority_2": "Продолжить транскрипцию оставшихся календарных карточек 2018–2022, прежде всего составов, замен, событий и судей; для 2018 года частично транскрибировано 13 из 26 матчей, для 2019 года — 6 полных протоколов.",
     "priority_3": "Закрыть четыре открытых первичных протокола 2023 года.",
     "priority_4": "Уточнить два неразборчивых/конфликтных места в протоколах 2018 и 2021 годов."
+  },
+  "protocol_discovery_coverage": {
+    "2018": {
+      "official_protocol_urls_found": 13,
+      "transcribed": 13,
+      "transcription_scope": "partial",
+      "remaining_cards_without_indexed_protocol_url": 13
+    },
+    "2019": {
+      "official_protocol_urls_found": 6,
+      "transcribed": 6,
+      "transcription_scope": "full",
+      "remaining_cards_without_indexed_protocol_url": 23
+    },
+    "2020": {
+      "official_protocol_urls_found": 0,
+      "transcribed": 0,
+      "transcription_scope": "none",
+      "note": "Official results/news archive located; no senior match-protocol pages surfaced in indexed official searches."
+    },
+    "2021": {
+      "official_protocol_urls_found": 4,
+      "transcribed": 4,
+      "transcription_scope": "3 full, 1 partial",
+      "remaining_cards_without_indexed_protocol_url": 18
+    },
+    "2022": {
+      "official_protocol_urls_found": 4,
+      "transcribed": 4,
+      "transcription_scope": "full",
+      "remaining_cards_without_indexed_protocol_url": 17
+    }
   }
 }
