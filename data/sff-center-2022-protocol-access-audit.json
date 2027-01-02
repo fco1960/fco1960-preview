@@ -1,0 +1,129 @@
+{
+  "season": 2022,
+  "team": "Русичи-Орёл",
+  "status": "calendar_and_standings_verified_primary_protocol_fetch_blocked",
+  "official_competition": {
+    "name": "Первенство СФФ Центр 22",
+    "team_profile_url": "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016",
+    "league_calendar_url": "https://uffc.ru/tournaments/calendar/?tournament=121016",
+    "cup_calendar_url": "https://www.uffc.ru/tournaments/calendar/?tournament=126551",
+    "team_id": 437,
+    "season_id": 385,
+    "league_tournament_id": 121016,
+    "cup_tournament_id": 126551
+  },
+  "fixture_scope": {
+    "league_matches": 20,
+    "league_rounds": 22,
+    "bye_rounds": [
+      6,
+      17
+    ],
+    "cup_matches": 1,
+    "cup_fixture": "2022-06-13 Елец 4:2 Русичи-Орёл, 1/8 финала"
+  },
+  "confirmed_league_record": {
+    "played": 20,
+    "wins": 10,
+    "draws": 2,
+    "losses": 8,
+    "goals_for": 42,
+    "goals_against": 37,
+    "place": 5,
+    "confirmation": "Сумма 20 матчей в data/sff-center-2022-discovery.json совпадает с итоговой таблицей Ok-Gazeta.",
+    "source_url": "https://ok-gazeta.ru/48342-2/"
+  },
+  "protocol_fetch": {
+    "candidate_pages": 37,
+    "retrieved_pages": 0,
+    "failed_pages": 37,
+    "workflow_run_id": 53224113264,
+    "workflow_result": "completed_successfully_but_zero_protocol_pages_retrieved",
+    "candidate_game_ids": [
+      121018,
+      121026,
+      121030,
+      124163,
+      124170,
+      126170,
+      126173,
+      126533,
+      126537,
+      126543,
+      126552,
+      126553,
+      126554,
+      126555,
+      126556,
+      126557,
+      126559,
+      130673,
+      134116,
+      134117,
+      134118,
+      134119,
+      138064,
+      138072,
+      138077,
+      138079,
+      138086,
+      138738,
+      138739,
+      138740,
+      138741,
+      138757,
+      138758,
+      138767,
+      138771,
+      138777,
+      149791
+    ],
+    "failure_details": [
+      "Прямые запросы к uffc.ru возвращают HTTP 500: Bitrix MySQL user h803113756_btx превысил max_user_connections (400).",
+      "Jina Reader вернул HTTP 401 AuthenticationRequiredError: anonymous queries blocked as suspicious activity.",
+      "Предыдущие ответы с HTTP 200 от Jina ошибочно считались успешными, хотя их тело содержало Warning: Target URL returned error 500. Скрипт исправлен и теперь отвергает такие страницы."
+    ],
+    "fetch_policy": "Последовательные запросы с паузой 2 секунды; ошибка 500 не считается протоколом."
+  },
+  "protocols_available_via_search_index": [
+    {
+      "round": 1,
+      "date": "2022-04-22",
+      "protocol_url": "https://www.uffc.ru/tournaments/games/121018/",
+      "source_search_result": "official SFF protocol search index",
+      "status": "full_protocol_text_available_in_search_index"
+    },
+    {
+      "round": 9,
+      "date": "2022-06-25",
+      "protocol_url": "https://uffc.ru/tournaments/games/126533/",
+      "source_search_result": "official SFF protocol search index",
+      "status": "full_protocol_text_available_in_search_index"
+    },
+    {
+      "round": 16,
+      "date": "2022-09-03",
+      "protocol_url": "https://uffc.ru/tournaments/games/138086/",
+      "source_search_result": "official SFF protocol search index",
+      "status": "full_protocol_text_available_in_search_index"
+    },
+    {
+      "round": 20,
+      "date": "2022-09-30",
+      "protocol_url": "https://uffc.ru/tournaments/games/138767/",
+      "source_search_result": "official SFF protocol search index",
+      "status": "full_protocol_text_available_in_search_index"
+    }
+  ],
+  "maxim_nikolaev": {
+    "name": "Максим Николаев",
+    "return_to_orel_date": "2022-02-01",
+    "metallurg_oskol_spell_ended": "2022-01-31",
+    "confirmed_in_2022_protocols": [
+      "2022-04-22: starting XI for Русичи-Орёл in protocol 121018",
+      "2022-06-25: starting XI shirt no. 9; protocol note records shirt change to no. 29 at 46th minute"
+    ],
+    "club_assignment_rule": "Не относить Николаева к «Металлургу-Оскол» в матчах после возвращения в Орёл 01.02.2022; состав каждой встречи сверять по её протоколу."
+  },
+  "publication_rule": "Не создавать карточки с выдуманными составами, заменами, событиями или судьями. Карточки сезона 2022 не считаются готовыми, пока не получены и не сверены первичные протоколы."
+}
