@@ -1,7 +1,7 @@
 {
   "season": 2021,
   "team": "Русичи-Орёл",
-  "status": "calendar_cards_imported_protocol_transcription_pending",
+  "status": "calendar_cards_imported_four_protocols_transcribed",
   "official_competition": {
     "name": "Первенство СФФ Центр 21",
     "tournament_id": 72639,
@@ -305,7 +305,36 @@
     "cards": 22,
     "full_protocol_transcriptions": 0,
     "calendar_only_cards": 22,
-    "commit": "d3cdd407a3da6996737aced4f683f19a60027e24"
+    "commit": "d3cdd407a3da6996737aced4f683f19a60027e24",
+    "protocol_transcriptions": {
+      "full": 3,
+      "partial": 1,
+      "commit": "4a3c9fbd2bb6a3d5b357244ebf57c2b26322c595"
+    }
   },
-  "source_scope_note": "Календарные данные взяты из официальной страницы команды СФФ «Центр». Отсутствующие время и стадион не выдумывались."
+  "source_scope_note": "Календарные данные взяты из официальной страницы команды СФФ «Центр». Отсутствующие время и стадион не выдумывались.",
+  "protocol_transcriptions": [
+    {
+      "match_id": "sff-center-2021-r03",
+      "protocol_url": "https://www.uffc.ru/tournaments/games/86045/",
+      "status": "full_with_source_anomaly",
+      "note": "В протоколе гол Максима Николаева 21' отнесён к «Металлургу-Оскол», но игрок указан в составе «Русичей-Орёл»; гол отнесён к «Орлу» по составу и счёту."
+    },
+    {
+      "match_id": "sff-center-2021-r14",
+      "protocol_url": "https://www.uffc.ru/tournaments/games/103458/",
+      "status": "full"
+    },
+    {
+      "match_id": "sff-center-2021-r18",
+      "protocol_url": "https://uffc.ru/tournaments/games/111579/",
+      "status": "partial",
+      "note": "Полностью транскрибированы состав «Орла», замены, события и судьи; состав соперника в доступном извлечении неполный."
+    },
+    {
+      "match_id": "sff-center-2021-r22",
+      "protocol_url": "https://www.uffc.ru/tournaments/games/111594/",
+      "status": "full"
+    }
+  ]
 }
