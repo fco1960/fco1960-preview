@@ -22895,12 +22895,17 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы."
+    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-2020-r12",
@@ -22924,12 +22929,17 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы."
+    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-cup-2020-2020-10-28",
@@ -22958,7 +22968,12 @@
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Счёт и стадия восстановлены по опубликованной сетке Кубка. Дата ответного полуфинала — по календарю СФФ; полные протоколы и точные игровые детали пока не транскрибированы."
+    "notes": "Счёт и стадия восстановлены по опубликованной сетке Кубка. Дата ответного полуфинала — по календарю СФФ; полные протоколы и точные игровые детали пока не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-2020-r11",
@@ -22982,14 +22997,16 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
     "notes": "Счёт 4:1 и дата взяты со страницы результатов сезона; официальная лента СФФ подтверждает, что «Орёл» крупно обыграл «Академию футбола» в 11-м туре 25.10.2020. Полный протокол не транскрибирован.",
     "reports": [
-      "https://uffc.ru/news/605--lr?PAGEN_1=135"
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
     ]
   },
   {
@@ -23014,12 +23031,17 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы."
+    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-2020-r09",
@@ -23044,12 +23066,17 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы."
+    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-2020-r08",
@@ -23073,12 +23100,17 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы."
+    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-cup-2020-2020-10-07",
@@ -23107,7 +23139,12 @@
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Счёт и стадия восстановлены по опубликованной сетке Кубка. Дата ответного полуфинала — по календарю СФФ; полные протоколы и точные игровые детали пока не транскрибированы."
+    "notes": "Счёт и стадия восстановлены по опубликованной сетке Кубка. Дата ответного полуфинала — по календарю СФФ; полные протоколы и точные игровые детали пока не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-2020-r07",
@@ -23131,13 +23168,18 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
     "notes": "Техническая победа «Орла» 3:0: сопернику присуждено техническое поражение из-за неявки на выездной матч. В статистике сезона учитывается как сыгранная встреча по официальной турнирной таблице; составы и игровые события отсутствуют, поскольку матч не состоялся.",
-    "result_type": "technical_award"
+    "result_type": "technical_award",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-2020-r05",
@@ -23161,12 +23203,17 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы."
+    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-2020-r04",
@@ -23190,12 +23237,17 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы."
+    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-cup-2020-2020-09-16",
@@ -23224,7 +23276,12 @@
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Счёт и стадия восстановлены по опубликованной сетке Кубка. Дата ответного полуфинала — по календарю СФФ; полные протоколы и точные игровые детали пока не транскрибированы."
+    "notes": "Счёт и стадия восстановлены по опубликованной сетке Кубка. Дата ответного полуфинала — по календарю СФФ; полные протоколы и точные игровые детали пока не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-2020-r03",
@@ -23248,12 +23305,17 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы."
+    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-2020-r02",
@@ -23278,12 +23340,17 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы."
+    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-2020-r01",
@@ -23308,12 +23375,17 @@
     "competition_type": "league",
     "protocol_url": null,
     "protocol_completeness": "results_only_protocol_pending",
-    "local_detail_status": "result_card_protocol_pending",
+    "local_detail_status": "official_news_results_available_protocol_pending",
     "lineup": [],
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы."
+    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135",
+      "https://uffc.ru/news/605--lr?PAGEN_1=136",
+      "https://uffc.ru/news/605--lr?PAGEN_1=137"
+    ]
   },
   {
     "id": "sff-center-2019-r21",
