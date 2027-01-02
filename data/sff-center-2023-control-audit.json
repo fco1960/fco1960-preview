@@ -11,16 +11,16 @@
       "coverage": {
         "protocol_url": 24,
         "attendance": 23,
-        "starting_xi": 20,
-        "bench": 20,
-        "substitutions": 21,
+        "starting_xi": 23,
+        "bench": 23,
+        "substitutions": 23,
         "referee": 23,
         "events": 24,
         "kickoff_time": 24,
         "stadium": 24,
-        "opponent_starting_xi": 20,
-        "opponent_bench": 20,
-        "opponent_substitutions": 20,
+        "opponent_starting_xi": 23,
+        "opponent_bench": 23,
+        "opponent_substitutions": 23,
         "official_crews": 23
       },
       "missing": {
@@ -29,20 +29,12 @@
           "sff-center-2023-r25"
         ],
         "starting_xi": [
-          "sff-center-2023-r02",
-          "sff-center-2023-r09",
-          "sff-center-2023-r16",
           "sff-center-2023-r25"
         ],
         "bench": [
-          "sff-center-2023-r02",
-          "sff-center-2023-r09",
-          "sff-center-2023-r16",
           "sff-center-2023-r25"
         ],
         "substitutions": [
-          "sff-center-2023-r02",
-          "sff-center-2023-r09",
           "sff-center-2023-r25"
         ],
         "referee": [
@@ -52,21 +44,12 @@
         "kickoff_time": [],
         "stadium": [],
         "opponent_starting_xi": [
-          "sff-center-2023-r02",
-          "sff-center-2023-r09",
-          "sff-center-2023-r16",
           "sff-center-2023-r25"
         ],
         "opponent_bench": [
-          "sff-center-2023-r02",
-          "sff-center-2023-r09",
-          "sff-center-2023-r16",
           "sff-center-2023-r25"
         ],
         "opponent_substitutions": [
-          "sff-center-2023-r02",
-          "sff-center-2023-r09",
-          "sff-center-2023-r16",
           "sff-center-2023-r25"
         ],
         "official_crews": [
@@ -80,31 +63,28 @@
       "coverage": {
         "protocol_url": 5,
         "attendance": 5,
-        "starting_xi": 3,
-        "bench": 3,
-        "substitutions": 3,
+        "starting_xi": 4,
+        "bench": 4,
+        "substitutions": 4,
         "referee": 5,
         "events": 5,
         "kickoff_time": 5,
         "stadium": 5,
-        "opponent_starting_xi": 3,
-        "opponent_bench": 3,
-        "opponent_substitutions": 3,
+        "opponent_starting_xi": 4,
+        "opponent_bench": 4,
+        "opponent_substitutions": 4,
         "official_crews": 5
       },
       "missing": {
         "protocol_url": [],
         "attendance": [],
         "starting_xi": [
-          "sff-center-cup-2023-2023-07-05",
           "sff-center-cup-2023-2023-08-30"
         ],
         "bench": [
-          "sff-center-cup-2023-2023-07-05",
           "sff-center-cup-2023-2023-08-30"
         ],
         "substitutions": [
-          "sff-center-cup-2023-2023-07-05",
           "sff-center-cup-2023-2023-08-30"
         ],
         "referee": [],
@@ -112,15 +92,12 @@
         "kickoff_time": [],
         "stadium": [],
         "opponent_starting_xi": [
-          "sff-center-cup-2023-2023-07-05",
           "sff-center-cup-2023-2023-08-30"
         ],
         "opponent_bench": [
-          "sff-center-cup-2023-2023-07-05",
           "sff-center-cup-2023-2023-08-30"
         ],
         "opponent_substitutions": [
-          "sff-center-cup-2023-2023-07-05",
           "sff-center-cup-2023-2023-08-30"
         ],
         "official_crews": []
@@ -168,10 +145,10 @@
     }
   },
   "notes": [
-    "Покрытие полей в карточках не равнозначно подтверждению точности. Первичная сверка завершена для 30 из 34 матчей; четыре матча остаются открытыми и не должны считаться проверенными.",
-    "Для пяти матчей Кубка среди любительских команд РФС посещаемость не обнаружена на официальных страницах; поле оставлено пустым.",
-    "У матчей 22.10.2023, 30.08.2023, 20.09.2023 и 18.10.2023 требуется завершить сверку составов, скамеек, замен и событий по первичным протоколам.",
-    "Для 20 доступных текстовых протоколов СФФ выполнена автоматизированная сверка состава, скамейки, замен, событий, даты, счёта, времени и посещаемости; по пяти поздним матчам лиги использованы доступные поисковые копии официальных протоколов. Сотрудник тренерского штаба в карточке 09.08.2023 отмечен отдельно как staff."
+    "Покрытие полей пересчитано непосредственно по текущему data/matches.json. Для 24 матчей лиги не заполнены составы, скамейки, замены, посещаемость, судейская бригада и главный арбитр только в матче 22.10.2023 против «Металлурга-Оскол».",
+    "В пяти матчах Кубка среди любительских команд РФС посещаемость не опубликована; поле оставлено неизвестным.",
+    "В Кубке СФФ карточка полуфинала 30.08.2023 пока не содержит составов, скамеек и замен. Карточки 20.09.2023 и 18.10.2023 содержат частичные данные, но требуют полной первичной сверки.",
+    "Первичная сверка завершена для 30 из 34 матчей. Четыре матча остаются открытыми: 22.10.2023 (лига), 30.08.2023, 20.09.2023 и 18.10.2023 (Кубок СФФ)."
   ],
   "source_verification": {
     "total_matches": 34,
