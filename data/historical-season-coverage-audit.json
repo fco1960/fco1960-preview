@@ -1,0 +1,203 @@
+{
+  "generated_at": "2027-01-02",
+  "repository": "fco1960/fco1960-preview",
+  "branch": "main",
+  "purpose": "Сводный аудит заполнения исторического архива. Отражает фактическое состояние data/matches.json, не является заявлением о полной протокольной сверке.",
+  "totals": {
+    "match_cards": 239,
+    "player_profiles": 61,
+    "modern_kickoff_time_coverage": {
+      "seasons": [
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "total": 91,
+      "with_kickoff_time": 91,
+      "missing": 0
+    }
+  },
+  "season_breakdown": {
+    "1960": {
+      "total": 1,
+      "kickoff_time": 0,
+      "protocol_statuses": {
+        "not_classified": 1
+      }
+    },
+    "2018": {
+      "total": 26,
+      "kickoff_time": 26,
+      "protocol_statuses": {
+        "official_calendar_only": 22,
+        "official_partial_protocol_transcribed": 4
+      }
+    },
+    "2019": {
+      "total": 29,
+      "kickoff_time": 29,
+      "protocol_statuses": {
+        "official_calendar_only": 24,
+        "official_full_protocol_transcribed": 3,
+        "official_partial_protocol_transcribed": 2
+      }
+    },
+    "2020": {
+      "total": 15,
+      "kickoff_time": 0,
+      "protocol_statuses": {
+        "results_only_protocol_pending": 12,
+        "secondary_bracket_only": 3
+      }
+    },
+    "2021": {
+      "total": 22,
+      "kickoff_time": 21,
+      "protocol_statuses": {
+        "official_calendar_only": 18,
+        "official_full_protocol_transcribed": 3,
+        "official_partial_protocol_transcribed": 1
+      }
+    },
+    "2022": {
+      "total": 21,
+      "kickoff_time": 21,
+      "protocol_statuses": {
+        "official_calendar_only": 17,
+        "official_full_protocol_transcribed": 4
+      }
+    },
+    "2023": {
+      "total": 34,
+      "kickoff_time": 34,
+      "protocol_statuses": {
+        "official_full_protocol_transcribed": 28,
+        "calendar_and_goal_events_crosschecked": 4,
+        "official_protocol_transcribed_source_conflict": 2
+      }
+    },
+    "2024": {
+      "total": 31,
+      "kickoff_time": 31,
+      "protocol_statuses": {
+        "not_classified": 28,
+        "official_full_protocol_transcribed": 3
+      }
+    },
+    "2025": {
+      "total": 29,
+      "kickoff_time": 29,
+      "protocol_statuses": {
+        "not_classified": 28,
+        "official_full_protocol_transcribed": 1
+      }
+    },
+    "2026": {
+      "total": 31,
+      "kickoff_time": 31,
+      "protocol_statuses": {
+        "not_classified": 30,
+        "official_full_protocol_transcribed": 1
+      }
+    }
+  },
+  "season_specific_status": {
+    "2018": {
+      "league_cards": 24,
+      "cup_cards": 2,
+      "league_bye_rounds": [
+        9,
+        22
+      ],
+      "protocols": {
+        "full": 0,
+        "partial": 4,
+        "calendar_only": 22
+      }
+    },
+    "2019": {
+      "league_cards": 26,
+      "cup_cards": 3,
+      "protocols": {
+        "full": 3,
+        "partial": 2,
+        "calendar_only": 24
+      }
+    },
+    "2020": {
+      "league_cards": 12,
+      "cup_cards": 3,
+      "league_bye_rounds": [
+        6,
+        13
+      ],
+      "protocols": {
+        "full": 0,
+        "partial": 0,
+        "results_or_bracket_only": 15
+      },
+      "note": "Лиговые результаты собраны из страницы результатов и официальных сообщений СФФ; три кубковые карточки основаны на опубликованной сетке и требуют проверки протоколами."
+    },
+    "2021": {
+      "league_cards": 22,
+      "protocols": {
+        "full": 3,
+        "partial": 1,
+        "calendar_only": 18
+      }
+    },
+    "2022": {
+      "league_cards": 20,
+      "cup_cards": 1,
+      "protocols": {
+        "full": 4,
+        "partial": 0,
+        "calendar_only": 17
+      }
+    },
+    "2023": {
+      "total_cards": 34,
+      "primary_protocol_review_verified": 30,
+      "primary_protocol_review_unresolved": 4,
+      "player_profile_link_coverage": {
+        "distinct_players": 39,
+        "mapped": 39,
+        "percent": 100
+      },
+      "note": "Четыре незакрытых первичных протокола получили дополнительную сверку времени, стадиона и голов по программке и официальным новостям, но полная сверка составов/замен/судей остаётся открытой."
+    }
+  },
+  "known_source_conflicts": [
+    {
+      "season": 2018,
+      "match_id": "sff-center-2018-r12",
+      "issue": "ФИО игрока №20 в протоколе неразборчиво; одна замена без времени."
+    },
+    {
+      "season": 2018,
+      "match_id": "sff-center-2018-r13",
+      "issue": "Строка игрока №95 в протоколе продублирована и неразборчива."
+    },
+    {
+      "season": 2021,
+      "match_id": "sff-center-2021-r03",
+      "issue": "Гол Максима Николаева на 21-й минуте отнесён в протоколе к сопернику, хотя игрок указан в стартовом составе «Русичей-Орёл»; в карточке он отнесён к «Орлу» по составу и счёту."
+    },
+    {
+      "season": 2022,
+      "match_id": "sff-center-2022-r20",
+      "issue": "Заголовок протокола указывает 01.10.2022 11:00, тело протокола — 30.09.2022 12:00; карточка следует телу протокола."
+    },
+    {
+      "season": 2020,
+      "match_id": "sff-center-cup-2020-2020-10-28",
+      "issue": "Ответный полуфинал Кубка внесён по вторичной турнирной сетке; требует сверки с официальным протоколом."
+    }
+  ],
+  "next_work": {
+    "priority_1": "Найти и транскрибировать протоколы 2020 года; пока нет ни одной полной протокольной транскрипции этого сезона.",
+    "priority_2": "Продолжить транскрипцию оставшихся календарных карточек 2018–2022, прежде всего составов, замен, событий и судей.",
+    "priority_3": "Закрыть четыре открытых первичных протокола 2023 года.",
+    "priority_4": "Уточнить два неразборчивых/конфликтных места в протоколах 2018 и 2021 годов."
+  }
+}
