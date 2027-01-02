@@ -1,44 +1,6 @@
 name: Cup match import and validation
 
 on:
-  push:
-    branches:
-      - main
-      - archive/cups-and-opponent-aliases-2026
-      - archive/full-cup-protocols-season-view
-      - feature/coach-goalkeeper-profiles
-      - fix/coach-stadium-opponents-archive
-    paths:
-      - 'data/cup-import-manifest.json'
-      - 'data/matches.json'
-      - 'data/sff-center-2023-control-audit.json'
-      - 'data/opponents.json'
-      - 'data/cup-protocol-audit.json'
-      - 'scripts/import_cups.py'
-      - 'scripts/probe_uffc_2023.py'
-      - 'scripts/validate_archive.py'
-      - 'scripts/validate_season_stats.py'
-      - 'scripts/import_fnl_2026.py'
-      - 'scripts/test_opponent_aliases.py'
-      - 'scripts/validate_staff_profiles.py'
-      - 'assets/js/records.js'
-      - 'assets/js/opponents.js'
-      - 'opponents.html'
-      - 'assets/js/matches.js'
-      - 'assets/js/match-template.js'
-      - 'assets/js/staff-profile.js'
-      - 'assets/js/player-profile.js'
-      - 'data/staff.json'
-      - 'records.html'
-      - 'cups.html'
-      - 'match-template.html'
-      - 'seasons.html'
-      - 'season-2023.html'
-      - 'season-2024.html'
-      - 'season-2025.html'
-      - 'season-2026.html'
-      - 'matches.html'
-      - '.github/workflows/cup-import.yml'
   workflow_dispatch:
     inputs:
       apply:
@@ -48,9 +10,11 @@ on:
         type: choice
         options: ["false", "true"]
 
+# This workflow is manual-only because the SFF protocol site has intermittent
+# database connection failures. Do not let discovery jobs block normal deploys.
 concurrency:
-  group: cup-import-${{ github.ref }}-${{ github.sha }}
-  cancel-in-progress: false
+  group: cup-import-\${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -58,25 +22,22 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     env:
-      APPLY: ${{ (github.event_name == 'workflow_dispatch' && inputs.apply == 'true') || (github.event_name == 'push' && (github.ref_name == 'archive/cups-and-opponent-aliases-2026' || github.ref_name == 'archive/full-cup-protocols-season-view' || github.ref_name == 'feature/coach-goalkeeper-profiles')) }}
+      APPLY: \${{ inputs.apply == 'true' }}
     steps:
       - uses: actions/checkout@v4
-      - name: Sync checkout to latest branch head
-        if: github.event_name == 'push'
-        run: |
-          git fetch origin "${GITHUB_REF_NAME}"
-          git reset --hard "origin/${GITHUB_REF_NAME}"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Install importer dependencies
         run: pip install -r scripts/requirements-fnl.txt
       - name: Discover official SFF Center 2023 protocol links
-        if: always()
+        timeout-minutes: 35
+        continue-on-error: true
         run: python scripts/probe_uffc_2023.py
       - name: Verify official RFU match pages
-        if: github.event_name == 'workflow_dispatch' || contains(join(github.event.commits.*.modified, ','), 'data/cup-import-manifest.json')
+        if: inputs.apply == 'true'
         run: python scripts/import_cups.py
       - name: Validate archive integrity
         run: python scripts/validate_archive.py
@@ -85,8 +46,8 @@ jobs:
           python -m py_compile scripts/probe_uffc_2023.py scripts/import_cups.py scripts/import_fnl_2026.py scripts/validate_archive.py scripts/validate_season_stats.py scripts/test_opponent_aliases.py scripts/validate_staff_profiles.py
           node --check assets/js/records.js
           node --check assets/js/opponents.js
-          node --check assets/js/matches.js
           node --check assets/js/match-template.js
+          node --check assets/js/matches.js
           node --check assets/js/staff-profile.js
           node --check assets/js/player-profile.js
           python scripts/test_opponent_aliases.py
@@ -115,9 +76,9 @@ jobs:
             exit 0
           fi
           git commit -m "Apply verified RFU cup match import"
-          git fetch origin "${GITHUB_REF_NAME}"
-          git rebase --autostash "origin/${GITHUB_REF_NAME}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          git fetch origin "\${GITHUB_REF_NAME}"
+          git rebase --autostash "origin/\${GITHUB_REF_NAME}"
+          git push origin "HEAD:\${GITHUB_REF_NAME}"
       - name: Publish SFF protocol discovery report
         if: always()
         run: |
@@ -129,9 +90,9 @@ jobs:
             exit 0
           fi
           git commit -m "Publish SFF Center 2023 protocol link discovery"
-          git fetch origin "${GITHUB_REF_NAME}"
-          git rebase "origin/${GITHUB_REF_NAME}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          git fetch origin "\${GITHUB_REF_NAME}"
+          git rebase "origin/\${GITHUB_REF_NAME}"
+          git push origin "HEAD:\${GITHUB_REF_NAME}"
       - name: Upload import report
         if: always()
         uses: actions/upload-artifact@v4
