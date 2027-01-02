@@ -1,7 +1,7 @@
 {
   "season": 2022,
   "team": "Русичи-Орёл",
-  "status": "calendar_cards_imported_protocol_transcription_partial",
+  "status": "calendar_cards_imported_four_protocols_transcribed",
   "official_competition": {
     "name": "Первенство СФФ Центр 22",
     "tournament_id": 121016,
@@ -390,7 +390,37 @@
     "league_cards": 20,
     "cup_cards": 1,
     "full_protocol_transcriptions": 1,
-    "calendar_only_cards": 20,
-    "match_data_file_commit": "a9fb0c10d15f8d035e162307b0f9cc45dcf2e089"
-  }
+    "calendar_only_cards": 17,
+    "match_data_file_commit": "a9fb0c10d15f8d035e162307b0f9cc45dcf2e089",
+    "protocol_transcriptions": {
+      "full": 4,
+      "partial": 0,
+      "calendar_only_cards": 17,
+      "commit": "1ac7e6c1c6ad266bc848144e661b0664fec2d935"
+    }
+  },
+  "protocol_transcriptions": [
+    {
+      "match_id": "sff-center-2022-r01",
+      "protocol_url": "https://uffc.ru/tournaments/games/121018/",
+      "status": "full"
+    },
+    {
+      "match_id": "sff-center-2022-r09",
+      "protocol_url": "https://www.uffc.ru/tournaments/games/126533/",
+      "status": "full",
+      "note": "Номер футболки №9 заменён на №29 на 46-й минуте; протокол не называет игрока в примечании."
+    },
+    {
+      "match_id": "sff-center-2022-r16",
+      "protocol_url": "https://www.uffc.ru/tournaments/games/138086/",
+      "status": "full"
+    },
+    {
+      "match_id": "sff-center-2022-r20",
+      "protocol_url": "https://uffc.ru/tournaments/games/138767/",
+      "status": "full_with_header_body_conflict",
+      "note": "Заголовок страницы показывает 01.10.2022 11:00, тело протокола — 30.09.2022 12:00; в карточке сохранены данные из тела протокола."
+    }
+  ]
 }
