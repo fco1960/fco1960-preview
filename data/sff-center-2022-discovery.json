@@ -1,7 +1,7 @@
 {
   "season": 2022,
   "team": "Русичи-Орёл",
-  "status": "calendar_complete_protocol_research_in_progress",
+  "status": "calendar_cards_imported_protocol_transcription_partial",
   "official_competition": {
     "name": "Первенство СФФ Центр 22",
     "tournament_id": 121016,
@@ -384,5 +384,13 @@
       "protocol_status": "url_not_yet_discovered",
       "source_url": "https://www.uffc.ru/tournaments/calendar/?tournament=126551"
     }
-  ]
+  ],
+  "imported_into_matches_json": {
+    "date": "2027-01-02",
+    "league_cards": 20,
+    "cup_cards": 1,
+    "full_protocol_transcriptions": 1,
+    "calendar_only_cards": 20,
+    "match_data_file_commit": "a9fb0c10d15f8d035e162307b0f9cc45dcf2e089"
+  }
 }
