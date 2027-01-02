@@ -22974,8 +22974,8 @@
     "ga": 1,
     "status": "played",
     "level": "amateur",
-    "source": "https://www.uffc.ru/news/605--lr?PAGEN_1=135",
-    "source_name": "СФФ «Центр»",
+    "source": "https://www.championat.ru/football/_llc/tournament/4155/teams/213051/result/",
+    "source_name": "Чемпионат",
     "source_label": "РЕЗУЛЬТАТ СЕЗОНА",
     "detail": "./match-template.html?id=sff-center-2020-r11",
     "url": "./match-template.html?id=sff-center-2020-r11",
@@ -22987,7 +22987,10 @@
     "bench": [],
     "subs": [],
     "events": [],
-    "notes": "Карточка создана по доступным результатам турнира 2020 года. Дата, тур, соперник и счёт подтверждены опубликованным календарём/результатами; полный протокол, составы, замены, события и судьи не транскрибированы."
+    "notes": "Счёт 4:1 и дата взяты со страницы результатов сезона; официальная лента СФФ подтверждает, что «Орёл» крупно обыграл «Академию футбола» в 11-м туре 25.10.2020. Полный протокол не транскрибирован.",
+    "reports": [
+      "https://uffc.ru/news/605--lr?PAGEN_1=135"
+    ]
   },
   {
     "id": "sff-center-2020-r10",
