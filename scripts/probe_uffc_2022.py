@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
-"""Retrieve 2022 SFF Center official calendar and protocols via direct and Jina Reader routes."""
-import json, re
-from concurrent.futures import ThreadPoolExecutor, as_completed
+"""Retrieve 2022 SFF Center official calendar and protocols without overloading UFFC."""
+import json, re, time
 from pathlib import Path
 from urllib.parse import urljoin, quote
 import requests
@@ -14,26 +13,32 @@ LISTINGS = [
     "https://www.uffc.ru/tournaments/command/437/?season=385&tournament=121016",
     "https://www.uffc.ru/tournaments/calendar/?tournament=126551",
 ]
+BAD_MARKERS = (
+    "Warning: Target URL returned error",
+    "max_user_connections",
+    "Internal Server Error",
+    "ConnectionException",
+    "HTTP 500",
+)
 
-def candidates(url):
+def candidates(url, listing=False):
     bare = url.replace("https://", "").replace("http://", "")
-    return [
+    values = [
         "https://r.jina.ai/http://" + bare,
-        "https://r.jina.ai/" + quote(url, safe=":/"),
-        "https://r.jina.ai/http://" + url.split("?", 1)[0].replace("https://", ""),
         url,
         url.replace("https://www.", "https://"),
-        url.replace("https://", "http://"),
     ]
+    return list(dict.fromkeys(values))
 
-def fetch(url, timeout=18):
+def fetch(url, timeout=14, listing=False):
     errors=[]
-    for candidate in candidates(url):
+    for candidate in candidates(url, listing):
         try:
             r=requests.get(candidate, headers=HEADERS, timeout=(5, timeout), verify=False)
-            if r.ok and len(r.text)>300:
+            body=r.text or ""
+            if r.ok and len(body)>300 and not any(marker in body for marker in BAD_MARKERS):
                 return r, candidate
-            errors.append(f"{candidate}: HTTP {r.status_code}, {len(r.text)} bytes, body={r.text[:250]!r}")
+            errors.append(f"{candidate}: HTTP {r.status_code}, {len(body)} bytes, error_body={any(marker in body for marker in BAD_MARKERS)}, body={body[:220]!r}")
         except Exception as e:
             errors.append(f"{candidate}: {type(e).__name__}: {e}")
     raise RuntimeError(" | ".join(errors))
@@ -41,13 +46,21 @@ def fetch(url, timeout=18):
 def inspect_listing(url):
     item={"url":url,"status":"failed","games":[]}
     try:
-        r,via=fetch(url,25)
+        r,via=fetch(url,20,listing=True)
         soup=BeautifulSoup(r.text,"html.parser")
-        text=re.sub(r"\s+"," ",soup.get_text(" ",strip=True))
-        found=set(re.findall(r"https?://[^\s)\]]*/tournaments/games/\d+/?",r.text))
-        found.update(urljoin(url,m) for m in re.findall(r"""(?:href=["'])([^"']*/tournaments/games/\d+/?)(?:["'])""",r.text))
-        found.update(urljoin(url,m) for m in re.findall(r"""\]\(([^)\s]*/tournaments/games/\d+/?)(?:\))""",r.text))
-        item.update(status="ok",via=via,title=soup.title.get_text(" ",strip=True) if soup.title else "",games=[{"url":u.replace("http://","https://"),"label":""} for u in sorted(found)],text=text[:30000])
+        text=re.sub(r"\\s+"," ",soup.get_text(" ",strip=True))
+        links={}
+        for a in soup.find_all("a",href=True):
+            href=a.get("href","")
+            if re.search(r"/tournaments/games/\\d+/?",href):
+                u=urljoin(url,href).replace("http://","https://")
+                label=re.sub(r"\\s+"," ",a.get_text(" ",strip=True))
+                links[u]=label
+        for raw in re.findall(r"https?://[^\\s)\\]]*/tournaments/games/\\d+/?",r.text):
+            links.setdefault(raw.replace("http://","https://"),"")
+        for raw in re.findall(r"""href=["']([^"']*/tournaments/games/\\d+/?)(?:["'])""",r.text):
+            links.setdefault(urljoin(url,raw).replace("http://","https://"),"")
+        item.update(status="ok",via=via,title=soup.title.get_text(" ",strip=True) if soup.title else "",games=[{"url":u,"label":label} for u,label in sorted(links.items())],text=text[:30000])
     except Exception as e:
         item["error"]=str(e)
     return item
@@ -55,26 +68,47 @@ def inspect_listing(url):
 def inspect_protocol(url):
     item={"url":url,"status":"failed"}
     try:
-        r,via=fetch(url,20)
+        r,via=fetch(url,14)
         soup=BeautifulSoup(r.text,"html.parser")
-        item.update(status="ok",via=via,title=soup.title.get_text(" ",strip=True) if soup.title else "",text=re.sub(r"\s+"," ",soup.get_text(" ",strip=True))[:18000])
+        text=re.sub(r"\\s+"," ",soup.get_text(" ",strip=True))
+        if not any(term in text.lower() for term in ("протокол", "счет", "счёт")):
+            raise RuntimeError("response does not contain protocol markers")
+        item.update(status="ok",via=via,title=soup.title.get_text(" ",strip=True) if soup.title else "",text=text[:18000])
     except Exception as e:
         item["error"]=str(e)
     return item
 
 def main():
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        listings=list(pool.map(inspect_listing,LISTINGS))
+    listings=[]
+    for url in LISTINGS:
+        listings.append(inspect_listing(url))
+        time.sleep(2)
     urls=set()
     for listing in listings:
         urls.update(g["url"] for g in listing.get("games",[]))
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        futures=[pool.submit(inspect_protocol,u) for u in sorted(urls)]
-        protocols=[f.result() for f in as_completed(futures)]
+    protocols=[]
+    for index,url in enumerate(sorted(urls),1):
+        protocols.append(inspect_protocol(url))
+        print(json.dumps({"protocol_index":index,"total":len(urls),"url":url,"status":protocols[-1]["status"],"error":protocols[-1].get("error","")[:300]},ensure_ascii=False),flush=True)
+        time.sleep(2)
     protocols.sort(key=lambda x:x["url"])
-    result={"season":2022,"listings":listings,"protocols":protocols,"protocol_candidates":len(urls),"protocol_pages_ok":sum(x["status"]=="ok" for x in protocols)}
-    OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print(json.dumps({"listing_pages_ok":sum(x["status"]=="ok" for x in listings),"protocol_candidates":len(urls),"protocol_pages_ok":result["protocol_pages_ok"],"listing_details":[{"url":x["url"],"via":x.get("via"),"title":x.get("title"),"games":x.get("games",[]),"text":x.get("text","")[:2500]} for x in listings],"listing_errors":[x.get("error") for x in listings if x["status"]!="ok"],"protocol_errors":[{"url":x["url"],"error":x.get("error")} for x in protocols if x["status"]!="ok"]},ensure_ascii=False))
+    result={
+        "season":2022,
+        "listings":listings,
+        "protocols":protocols,
+        "protocol_candidates":len(urls),
+        "protocol_pages_ok":sum(x["status"]=="ok" for x in protocols),
+        "protocol_pages_failed":sum(x["status"]!="ok" for x in protocols),
+        "fetch_policy":"sequential; 2-second pause between requests; HTTP 500 / max_user_connections responses rejected",
+    }
+    OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    print(json.dumps({
+        "listing_pages_ok":sum(x["status"]=="ok" for x in listings),
+        "protocol_candidates":len(urls),
+        "protocol_pages_ok":result["protocol_pages_ok"],
+        "protocol_pages_failed":result["protocol_pages_failed"],
+        "listing_errors":[x.get("error") for x in listings if x["status"]!="ok"],
+    },ensure_ascii=False),flush=True)
 
 if __name__=="__main__":
     main()
