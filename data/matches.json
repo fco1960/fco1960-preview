@@ -24564,8 +24564,8 @@
     "stadium": "ПромАгро",
     "competition_type": "league",
     "protocol_url": "https://uffc.ru/tournaments/games/30313/",
-    "protocol_completeness": "official_partial_protocol_transcribed",
-    "local_detail_status": "official_protocol_partially_transcribed",
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "official_protocol_transcribed",
     "lineup": [
       "Антон Александрин",
       "Илья Успенский",
@@ -24632,7 +24632,7 @@
         "type": "goal",
         "player": "Максим Николаев",
         "team": "orel",
-        "score": "1:0"
+        "score": "0:1"
       },
       {
         "minute": "10",
@@ -24646,7 +24646,7 @@
         "type": "goal",
         "player": "Владислав Фасхутдинов",
         "team": "opponent",
-        "score": "1:2",
+        "score": "2:1",
         "method": "penalty"
       },
       {
@@ -24654,12 +24654,12 @@
         "type": "goal",
         "player": "Павел Колчев",
         "team": "opponent",
-        "score": "1:3"
+        "score": "3:1"
       }
     ],
-    "notes": "По официальному протоколу транскрибированы состав «Русичей-Орёл», запасные, замены, голы и доступная часть судейской бригады. Извлечение не содержит полного состава соперника, второго помощника и инспектора.",
+    "notes": "Полный протокол СФФ транскрибирован: составы, запасные, замены, голы, судейская бригада и посещаемость.",
     "protocol_transcription_source": "https://uffc.ru/tournaments/games/30313/",
-    "referee": "Виталий Жолобов",
+    "referee": "Жолобов Виталий",
     "officials": [
       {
         "role": "Главный арбитр",
@@ -24670,10 +24670,84 @@
         "role": "Первый помощник",
         "name": "Артем Клюев",
         "city": "Воронеж"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Кирилл Кандаков",
+        "city": "Воронеж"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Александр Васильевич Пешков",
+        "city": "Воронеж"
       }
     ],
     "reports": [
+      "https://www.uffc.ru/tournaments/games/30313/",
       "https://www.uffc.ru/tournaments/games/30313/"
+    ],
+    "attendance": 300,
+    "opponent_lineup": [
+      "Денис Коршиков",
+      "Иван Христов",
+      "Александр Фролов",
+      "Иван Завьялов",
+      "Сергей Васильев",
+      "Александр Черкасских",
+      "Владислав Фасхутдинов",
+      "Сергей Баркалов",
+      "Павел Колчев",
+      "Василий Шаталов",
+      "Сергей Иванов"
+    ],
+    "opponent_bench": [
+      "Евгений Проскурин",
+      "Сергей Савельев",
+      "Валерий Харитонов",
+      "Денис Жилмостных",
+      "Владимир Гайн",
+      "Игорь Климов",
+      "Сергей Кудрин",
+      "Дмитрий Михалицын",
+      "Артем Федоров"
+    ],
+    "opponent_subs": [
+      {
+        "minute": "74",
+        "player_in": "Владимир Гайн",
+        "player_out": "Иван Христов",
+        "team": "opponent"
+      },
+      {
+        "minute": "65",
+        "player_in": "Денис Жилмостных",
+        "player_out": "Иван Завьялов",
+        "team": "opponent"
+      },
+      {
+        "minute": "59",
+        "player_in": "Сергей Савельев",
+        "player_out": "Сергей Васильев",
+        "team": "opponent"
+      },
+      {
+        "minute": "60",
+        "player_in": "Сергей Кудрин",
+        "player_out": "Александр Черкасских",
+        "team": "opponent"
+      },
+      {
+        "minute": "68",
+        "player_in": "Валерий Харитонов",
+        "player_out": "Василий Шаталов",
+        "team": "opponent"
+      },
+      {
+        "minute": "77",
+        "player_in": "Дмитрий Михалицын",
+        "player_out": "Сергей Иванов",
+        "team": "opponent"
+      }
     ]
   },
   {
@@ -24734,8 +24808,8 @@
     "stadium": "Локомотив",
     "competition_type": "league",
     "protocol_url": "https://uffc.ru/tournaments/games/30276/",
-    "protocol_completeness": "official_partial_protocol_transcribed",
-    "local_detail_status": "official_protocol_partially_transcribed",
+    "protocol_completeness": "official_full_protocol_transcribed",
+    "local_detail_status": "official_protocol_transcribed",
     "lineup": [
       "Антон Александрин",
       "Дмитрий Копылов",
@@ -24814,6 +24888,12 @@
       },
       {
         "minute": "32",
+        "type": "missed_penalty",
+        "player": "Владислав Власов",
+        "team": "opponent"
+      },
+      {
+        "minute": "32",
         "type": "yellow",
         "player": "Андрей Люблинцев",
         "team": "orel"
@@ -24823,12 +24903,101 @@
         "type": "yellow",
         "player": "Денис Скрыпников",
         "team": "opponent"
+      },
+      {
+        "minute": "3",
+        "type": "red",
+        "player": "Тамерлан Габуев",
+        "team": "opponent",
+        "reason": "Лишение соперника явной возможности забить гол"
       }
     ],
-    "notes": "Транскрибированы состав «Русичей-Орёл», запасные, замены, голы и предупреждения по официальному протоколу. Доступный фрагмент протокола не содержит полного состава соперника и судейской бригады.",
+    "notes": "Полный протокол СФФ транскрибирован: составы, запасные, замены, голы, незабитый пенальти, предупреждения, удаление, судейская бригада и посещаемость.",
     "protocol_transcription_source": "https://uffc.ru/tournaments/games/30276/",
     "reports": [
+      "https://www.uffc.ru/tournaments/games/30276/",
       "https://www.uffc.ru/tournaments/games/30276/"
+    ],
+    "referee": "Золотарёв Илья",
+    "officials": [
+      {
+        "role": "Главный арбитр",
+        "name": "Илья Золотарёв",
+        "city": "Белгород"
+      },
+      {
+        "role": "Первый помощник",
+        "name": "Антон Шумилов",
+        "city": "Белгород"
+      },
+      {
+        "role": "Второй помощник",
+        "name": "Сергей Ченцов",
+        "city": "Старый Оскол"
+      },
+      {
+        "role": "Инспектор",
+        "name": "Вадим Юрьевич Дрейман",
+        "city": "Воронеж"
+      }
+    ],
+    "attendance": 250,
+    "opponent_lineup": [
+      "Тамерлан Габуев",
+      "Александр Евтин",
+      "Илья Мамкин",
+      "Максим Перегудов",
+      "Даниил Мишутин",
+      "Ренат Багдашкин",
+      "Денис Скрыпников",
+      "Владислав Болдырев",
+      "Евгений Кулешов",
+      "Владислав Власов",
+      "Роман Жеребятьев"
+    ],
+    "opponent_bench": [
+      "Даниил Косенков",
+      "Вячеслав Шабанов",
+      "Роман Стрельников",
+      "Илья Казьмин",
+      "Михаил Усанин",
+      "Николай Рудаков",
+      "Сергей Клименко",
+      "Артем Горелкин",
+      "Алексей Петличев",
+      "Илья Герасимов"
+    ],
+    "opponent_subs": [
+      {
+        "minute": "87",
+        "player_in": "Михаил Усанин",
+        "player_out": "Александр Евтин",
+        "team": "opponent"
+      },
+      {
+        "minute": "78",
+        "player_in": "Вячеслав Шабанов",
+        "player_out": "Ренат Багдашкин",
+        "team": "opponent"
+      },
+      {
+        "minute": "78",
+        "player_in": "Сергей Клименко",
+        "player_out": "Евгений Кулешов",
+        "team": "opponent"
+      },
+      {
+        "minute": "84",
+        "player_in": "Роман Стрельников",
+        "player_out": "Владислав Власов",
+        "team": "opponent"
+      },
+      {
+        "minute": "4",
+        "player_in": "Даниил Косенков",
+        "player_out": "Роман Жеребятьев",
+        "team": "opponent"
+      }
     ]
   },
   {
