@@ -24,7 +24,7 @@ def fetch(url):
     for attempt in range(2):
         for candidate in candidates:
             try:
-                response = requests.get(candidate, headers=HEADERS, timeout=(10, 45), verify=False)
+                response = requests.get(candidate, headers=HEADERS, timeout=(10, 35), verify=False)
                 response.raise_for_status()
                 return response
             except requests.RequestException as error:
@@ -63,7 +63,7 @@ def inspect_protocol(url):
     return item
 
 def main():
-    with ThreadPoolExecutor(max_workers=8) as pool:
+    with ThreadPoolExecutor(max_workers=12) as pool:
         listings = list(pool.map(inspect_listing, LISTINGS))
     league_urls = {g["url"] for g in listings[0].get("games", [])}
     cup_urls = {g["url"] for g in listings[1].get("games", []) if "Русичи" in g.get("label", "")}
