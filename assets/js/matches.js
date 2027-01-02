@@ -25,7 +25,7 @@
     var names={averkiev:"Вадим Аверкиев",kotov2002:"Никита Котов",zemskov:"Павел Земсков",agakhanov:"Арсен Агаханов",sokol:"Данила Сокол",khmelevskoy:"Сергей Хмелевской",polyakov_dmitry:"Дмитрий Поляков",pyatin:"Степан Пятин",kopylov:"Дмитрий Копылов",grezev:"Кирилл Грезев",gordienko:"Вячеслав Гордиенко",ushakov:"Евгений Ушаков",nabatov:"Эмрах Набатов",kiselev_aleksey:"Алексей Киселёв",tsygankov:"Матвей Цыганков",merkulov:"Дмитрий Меркулов",leonov:"Архип Леонов",yakushin:"Андрей Якушин",bekoev:"Давид Бекоев",oshkin:"Артём Ошкин",fateev:"Максим Фатеев",bugaenko:"Игорь Бугаенко",arsentjev:"Даниил Арсентьев",dryaev:"Арсен Дряев",borisov_georgiy:"Георгий Борисов",mazurov:"Илья Мазуров",chernomyrdin:"Михаил Черномырдин",frolov:"Максим Фролов",izotov_pavel:"Павел Изотов"};
     return '<div class="match-card-quick">'+events.map(function(e){var red=e.type==="red";return '<span class="'+(red?"quick-red":"")+'"><time>'+safe(e.minute)+'′</time>'+(red?'<img class="event-icon" src="./assets/icons1/yellow-red-card.svg" alt="">':'<img class="event-icon" src="./assets/icons1/goal.png" alt="">')+' '+safe(names[e.player]||e.player)+(red?" · удаление":" · гол")+'</span>';}).join("")+'</div>';
   }
-  fetch("./data/matches.json?v=20270102main6").then(function(r){if(!r.ok)throw Error("matches.json");return r.json();}).then(function(data){
+  fetch("./data/matches.json?v=20270102main7").then(function(r){if(!r.ok)throw Error("matches.json");return r.json();}).then(function(data){
     var sorted=data.slice().sort(function(a,b){var d=b.date.localeCompare(a.date);if(d)return d;return String(b.kickoff_time||"").localeCompare(String(a.kickoff_time||""));});
     var root=document.querySelector("[data-match-list]");
     if(root){
