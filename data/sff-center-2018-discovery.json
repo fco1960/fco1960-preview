@@ -1,7 +1,7 @@
 {
   "season": 2018,
   "team": "Русичи-Орёл",
-  "status": "calendar_cards_imported_protocol_transcription_pending",
+  "status": "calendar_cards_imported_four_protocols_partially_transcribed",
   "official_competition": {
     "name": "Первенство Черноземья 18",
     "tournament_id": 376,
@@ -11,10 +11,6 @@
   },
   "expected_league_rounds": 26,
   "discovered_league_fixtures": 24,
-  "missing_rounds": [
-    9,
-    22
-  ],
   "fixtures": [
     {
       "round": 1,
@@ -337,7 +333,41 @@
     "cup_cards": 2,
     "full_protocol_transcriptions": 0,
     "calendar_only_cards": 26,
-    "commit": "b1ea454c4092a57c900d76a7e712a5e73028544b"
+    "commit": "b1ea454c4092a57c900d76a7e712a5e73028544b",
+    "protocol_transcriptions": {
+      "full": 0,
+      "partial": 4,
+      "calendar_only_cards": 22,
+      "commit": "1e63fb21437c881b044eb64854005590f788f39d"
+    }
   },
-  "source_scope_note": "Данные взяты с официальной страницы команды и календаря Кубка. Два тура (9 и 22) не присутствуют в доступном календарном извлечении и не создавались без подтверждения."
+  "source_scope_note": "Данные взяты с официальной страницы команды и календаря Кубка. Два тура (9 и 22) не присутствуют в доступном календарном извлечении и не создавались без подтверждения. Раунды 9 и 22 — официальные туры отдыха команды, а не пропущенные матчи.",
+  "bye_rounds": [
+    9,
+    22
+  ],
+  "protocol_transcriptions": [
+    {
+      "match_id": "sff-center-2018-r04",
+      "protocol_url": "https://uffc.ru/tournaments/games/3345/",
+      "status": "partial"
+    },
+    {
+      "match_id": "sff-center-2018-r07",
+      "protocol_url": "https://uffc.ru/tournaments/games/6225/",
+      "status": "partial"
+    },
+    {
+      "match_id": "sff-center-2018-r12",
+      "protocol_url": "https://uffc.ru/tournaments/games/9608/",
+      "status": "partial",
+      "note": "Один игрок №20 в составе «Орла» неразборчив; время одной замены отсутствует."
+    },
+    {
+      "match_id": "sff-center-2018-r13",
+      "protocol_url": "https://uffc.ru/tournaments/games/9610/",
+      "status": "partial",
+      "note": "Строка игрока №95 продублирована и неразборчива; главный арбитр не извлечён."
+    }
+  ]
 }
