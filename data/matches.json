@@ -12136,14 +12136,14 @@
     "events": [
       {
         "minute": "5",
-        "type": "penalty_goal",
+        "type": "goal",
         "player": "Дмитрий Мироненко",
         "team": "orel",
         "score": "0:1"
       },
       {
         "minute": "17",
-        "type": "goal",
+        "type": "penalty_goal",
         "player": "Евгений Рагулькин",
         "team": "orel",
         "score": "0:2"
@@ -12379,7 +12379,7 @@
     ],
     "subs": [
       {
-        "minute": "44",
+        "minute": "46",
         "player_in": "merkulov",
         "player_out": "Евгений Рагулькин"
       },
@@ -12648,7 +12648,7 @@
         "score": "0:1"
       },
       {
-        "minute": "87",
+        "minute": "88",
         "type": "goal",
         "player": "kopylov",
         "team": "orel",
