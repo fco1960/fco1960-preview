@@ -10,293 +10,11 @@
     },
     {
       "url": "https://uffc.ru/tournaments/calendar/?tournament=170253",
-      "status": "ok",
-      "games": [
-        {
-          "url": "https://www.uffc.ru/tournaments/games/191359/",
-          "label": "Урожай (Елань) 1 : 3 Локомотив (Лиски) 30 августа 2023, 17:00 1/2 финала Стадион «Урожай» (Елань)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/191360/",
-          "label": "Кристалл-МЭЗТ (Борисоглебск) 2 : 1 Орёл (Орёл) 30 августа 2023, 18:00 1/2 финала Стадион СК «Борисоглебский» (Борисоглебск)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/193990/",
-          "label": "Локомотив (Лиски) 3 : 1 Урожай (Елань) 20 сентября 2023, 17:00 1/2 финала Стадион «Локомотив» (Лиски)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/193991/",
-          "label": "Орёл (Орёл) 2 : 0 Кристалл-МЭЗТ (Борисоглебск) 20 сентября 2023, 18:30 1/2 финала Стадион «Центральный им. В.И. Ленина» (Орёл)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/183958/",
-          "label": "Урожай (Елань) 3 : 1 Атом (Нововоронеж) 9 августа 2023, 16:00 1/4 финала Стадион «Урожай» (Елань)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/183959/",
-          "label": "Локомотив (Лиски) 2 : 0 Химик (Новомосковск) 9 августа 2023, 18:00 1/4 финала Стадион «Локомотив» (Лиски)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/183960/",
-          "label": "Кристалл-МЭЗТ (Борисоглебск) 2 : 1 Металлург-Оскол (Старый Оскол) 9 августа 2023, 18:00 1/4 финала Стадион СК «Борисоглебский» (Борисоглебск)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/183957/",
-          "label": "Орёл (Орёл) 5 : 0 Аэрозоль (Новомосковск) 9 августа 2023, 19:30 1/4 финала Стадион «Центральный им. В.И. Ленина» (Орёл)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/175818/",
-          "label": "Ротор-М (Волгоград) 2 : 3 Урожай (Елань) 5 июля 2023, 11:00 1/8 финала Стадион «Нефтяник» (Волгоград)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/175822/",
-          "label": "Металлург-Оскол (Старый Оскол) 1 : 1 Авангард-М (Курск) 5 июля 2023, 16:00 1/8 финала Стадион «Труд» (Старый Оскол)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/175823/",
-          "label": "Атом (Нововоронеж) 4 : 2 Елец (Елец) 5 июля 2023, 18:00 1/8 финала Стадион «Старт» (Нововоронеж)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/175819/",
-          "label": "Кристалл-МЭЗТ (Борисоглебск) 2 : 2 Металлург-М (Липецк) 5 июля 2023, 18:00 1/8 финала Стадион СК «Борисоглебский» (Борисоглебск)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/175820/",
-          "label": "Аэрозоль (Новомосковск) 1 : 0 Сигнал (Обнинск) 5 июля 2023, 18:00 1/8 финала Стадион им. В.А.Молодцова (Донской)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/175821/",
-          "label": "Химик (Новомосковск) 5 : 0 БГУОР-Спартак (Брянск) 5 июля 2023, 18:00 1/8 финала Стадион «Химик» (Новомосковск)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/175815/",
-          "label": "Камея-СГУС (Смоленск) 2 : 4 Орёл (Орёл) 5 июля 2023, 18:30 1/8 финала Стадион ФГБОУ ВО «СГУС» (Смоленск)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/170257/",
-          "label": "Камея-СГУС (Смоленск) 2 : 1 Динамо-Брянск-М (Брянск) 14 июня 2023, 17:00 1/16 финала Стадион ФГБОУ ВО «СГУС» (Смоленск)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/170259/",
-          "label": "Сигнал (Обнинск) 1 : 1 Калуга-М (Калуга) 14 июня 2023, 18:00 1/16 финала Стадион «Труд» (Обнинск)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/170261/",
-          "label": "Кристалл-МЭЗТ (Борисоглебск) 5 : 1 Академия футбола (Тамбов) 14 июня 2023, 18:00 1/16 финала Стадион СК «Борисоглебский» (Борисоглебск)"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/games/206216/",
-          "label": "Орёл (Орёл) 4 : 1 Локомотив (Лиски) 18 октября 2023, 18:30 Финал Стадион «Центральный им. В.И. Ленина» (Орёл)"
-        }
-      ],
-      "selects": [
-        {
-          "name": "tournament",
-          "options": [
-            {
-              "value": "420691",
-              "text": "Первенство СФФ Центр (второй этап, 1-10 места) 2026"
-            },
-            {
-              "value": "420969",
-              "text": "Первенство СФФ Центр (второй этап, 11-19 места) 2026"
-            },
-            {
-              "value": "364309",
-              "text": "Первенство СФФ «Центр» 2026 (группа «Восток») Третья лига"
-            },
-            {
-              "value": "364308",
-              "text": "Первенство СФФ «Центр» 2026 (группа «Запад») Третья лига"
-            },
-            {
-              "value": "379125",
-              "text": "Кубок СФФ «Центр» 2026"
-            },
-            {
-              "value": "339589",
-              "text": "Первенство СФФ «Центр» (2 этап, 1-10 места) 2025"
-            },
-            {
-              "value": "339590",
-              "text": "Первенство СФФ «Центр» (2 этап, 11-19 места) 2025"
-            },
-            {
-              "value": "287356",
-              "text": "Первенство СФФ «Центр» 2025 (группа «Запад») Третья лига"
-            },
-            {
-              "value": "287355",
-              "text": "Первенство СФФ «Центр» 2025 (группа «Восток») Третья лига"
-            },
-            {
-              "value": "299270",
-              "text": "Кубок СФФ «Центр» 2025"
-            },
-            {
-              "value": "267232",
-              "text": "Первенство СФФ «Центр» (финал, 1-10 места)"
-            },
-            {
-              "value": "267209",
-              "text": "Первенство СФФ «Центр» (группа «Запад», второй этап, 6-10 места)"
-            },
-            {
-              "value": "267196",
-              "text": "Первенство СФФ «Центр» (группа «Восток», второй этап, 6-9 места)"
-            },
-            {
-              "value": "214879",
-              "text": "Первенство СФФ «Центр» (группа «Запад»)"
-            },
-            {
-              "value": "214826",
-              "text": "Первенство СФФ «Центр» (группа «Восток»)"
-            },
-            {
-              "value": "230517",
-              "text": "Кубок СФФ «Центр» 2024"
-            },
-            {
-              "value": "154876",
-              "text": "Первенство СФФ Центр"
-            },
-            {
-              "value": "170253",
-              "text": "Кубок СФФ Центр"
-            },
-            {
-              "value": "121016",
-              "text": "Первенство СФФ Центр 22"
-            },
-            {
-              "value": "72639",
-              "text": "Первенство СФФ Центр 21"
-            },
-            {
-              "value": "71608",
-              "text": "Первенство СФФ Центр 20"
-            },
-            {
-              "value": "30092",
-              "text": "Первенство СФФ Центр 19"
-            },
-            {
-              "value": "376",
-              "text": "Первенство Черноземья 18"
-            },
-            {
-              "value": "154553",
-              "text": "Пер-во СФФ Центр по мини-футболу"
-            },
-            {
-              "value": "154444",
-              "text": "Пер-во СФФ Центр-23 (мини-футбол, жен., финал)"
-            },
-            {
-              "value": "154445",
-              "text": "Пер-во СФФ Центр-23 (мини-футбол, жен, 5-8 места)"
-            },
-            {
-              "value": "154023",
-              "text": "Пер-во СФФ Центр-23 (мини-футбол, жен, Б)"
-            },
-            {
-              "value": "154022",
-              "text": "Пер-во СФФ Центр-23 (мини-футбол, жен, А)"
-            },
-            {
-              "value": "126551",
-              "text": "Кубок СФФ ''Центр''"
-            },
-            {
-              "value": "138785",
-              "text": "Первенство СФФ Центр (жен)"
-            },
-            {
-              "value": "91120",
-              "text": "Кубок СФФ Центр 21"
-            },
-            {
-              "value": "120553",
-              "text": "Пер-во СФФ Центр-22 (мини-футбол, жен)"
-            },
-            {
-              "value": "82716",
-              "text": "Пер-во СФФ Центр (мини-футбол, жен)"
-            },
-            {
-              "value": "82945",
-              "text": "Пер-во СФФ Центр (мини-футбол)"
-            },
-            {
-              "value": "73325",
-              "text": "Кубок СФФ ''Центр'' 20"
-            },
-            {
-              "value": "30288",
-              "text": "Кубок СФФ Центр 19"
-            },
-            {
-              "value": "67663",
-              "text": "Пер-во СФФ Центр (мини-футбол)"
-            },
-            {
-              "value": "67785",
-              "text": "Пер-во СФФ Центр (мини-футбол, жен.)"
-            },
-            {
-              "value": "28848",
-              "text": "I лига мини-футбол женские команды"
-            },
-            {
-              "value": "3209",
-              "text": "Кубок Черноземья"
-            }
-          ]
-        },
-        {
-          "name": "season",
-          "options": [
-            {
-              "value": "508",
-              "text": "2023"
-            }
-          ]
-        },
-        {
-          "name": "tour",
-          "options": [
-            {
-              "value": "",
-              "text": "Загрузка..."
-            }
-          ]
-        }
-      ],
-      "links": [
-        {
-          "url": "https://www.uffc.ru/tournaments/",
-          "label": "Турниры"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/",
-          "label": "Турнирная таблица"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/calendar/",
-          "label": "Календарь матчей"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/Youth/",
-          "label": "Детско-юношеские"
-        },
-        {
-          "url": "https://www.uffc.ru/tournaments/",
-          "label": "Турниры /"
-        }
-      ],
-      "title": "Календарь матчей"
+      "status": "failed",
+      "games": [],
+      "selects": [],
+      "links": [],
+      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/calendar/?tournament=170253"
     },
     {
       "url": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876",
@@ -789,23 +507,23 @@
       ],
       "links": [
         {
-          "url": "https://www.uffc.ru/tournaments/",
+          "url": "https://uffc.ru/tournaments/",
           "label": "Турниры"
         },
         {
-          "url": "https://www.uffc.ru/tournaments/",
+          "url": "https://uffc.ru/tournaments/",
           "label": "Турнирная таблица"
         },
         {
-          "url": "https://www.uffc.ru/tournaments/calendar/",
+          "url": "https://uffc.ru/tournaments/calendar/",
           "label": "Календарь матчей"
         },
         {
-          "url": "https://www.uffc.ru/tournaments/Youth/",
+          "url": "https://uffc.ru/tournaments/Youth/",
           "label": "Детско-юношеские"
         },
         {
-          "url": "https://www.uffc.ru/tournaments/",
+          "url": "https://uffc.ru/tournaments/",
           "label": "Турниры /"
         }
       ],
@@ -941,7 +659,7 @@
     {
       "url": "https://uffc.ru/tournaments/games/184477/",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.uffc.ru', port=443): Read timed out. (read timeout=120)"
+      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/184477/"
     },
     {
       "url": "https://uffc.ru/tournaments/games/191360/",
@@ -957,106 +675,12 @@
       "url": "https://uffc.ru/tournaments/games/206216/",
       "status": "failed",
       "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/206216/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/170257/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/170257/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/170259/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/170259/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/170261/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/170261/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/175815/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/175815/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/175818/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/175818/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/175819/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/175819/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/175820/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/175820/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/175821/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/175821/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/175822/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/175822/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/175823/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/175823/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/183957/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/183957/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/183958/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/183958/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/183959/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/183959/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/183960/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/183960/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/191359/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/191359/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/191360/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/191360/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/193990/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/193990/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/193991/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/193991/"
-    },
-    {
-      "url": "https://www.uffc.ru/tournaments/games/206216/",
-      "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://www.uffc.ru/tournaments/games/206216/"
     }
   ],
   "known_protocol_count": 29,
   "discovered_tournament_ids": [
     "154876",
     "170253"
-  ]
+  ],
+  "retrieval_policy": "2 attempts; 25-second read timeout; HTTP 500 and MySQL max_user_connections error pages rejected"
 }
