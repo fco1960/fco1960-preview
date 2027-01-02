@@ -1,0 +1,192 @@
+{
+  "season": 2020,
+  "team": "Орёл",
+  "status": "results_cards_imported_protocol_transcription_pending",
+  "official_competition": {
+    "name": "Первенство СФФ Центр 2020",
+    "format": "двухкруговой турнир; 7 команд; 12 матчей на команду",
+    "season_start": "2020-08-30",
+    "season_end": "2020-11-14"
+  },
+  "expected_league_matches": 12,
+  "discovered_league_fixtures": [
+    {
+      "round": 1,
+      "date": "2020-08-30",
+      "opponent": "Авангард-М",
+      "opponent_city": "Курск",
+      "home": false,
+      "gf": 1,
+      "ga": 3,
+      "stadium": "Трудовые резервы",
+      "source_url": "https://www.dddkursk.ru/lenta/2020/08/31/064389/"
+    },
+    {
+      "round": 2,
+      "date": "2020-09-05",
+      "opponent": "Атом",
+      "opponent_city": "Нововоронеж",
+      "home": true,
+      "gf": 1,
+      "ga": 2,
+      "stadium": "Центральный им. В.И. Ленина",
+      "source_url": "https://regionorel.ru/upload/iblock/16f/16f5e4499c1482f62035ad9681e83bfe.pdf"
+    },
+    {
+      "round": 3,
+      "date": "2020-09-12",
+      "opponent": "Локомотив",
+      "opponent_city": "Лиски",
+      "home": false,
+      "gf": 2,
+      "ga": 1,
+      "stadium": null,
+      "source_url": "https://www.championat.ru/football/_llc/tournament/4155/teams/213051/result/"
+    },
+    {
+      "round": 4,
+      "date": "2020-09-19",
+      "opponent": "Академия футбола",
+      "opponent_city": "Тамбов",
+      "home": true,
+      "gf": 0,
+      "ga": 0,
+      "stadium": null,
+      "source_url": "https://www.championat.ru/football/_llc/tournament/4155/teams/213051/result/"
+    },
+    {
+      "round": 5,
+      "date": "2020-09-26",
+      "opponent": "Елец",
+      "opponent_city": "Елец",
+      "home": false,
+      "gf": 1,
+      "ga": 3,
+      "stadium": null,
+      "source_url": "https://www.championat.ru/football/_llc/tournament/4155/teams/213051/result/"
+    },
+    {
+      "round": 7,
+      "date": "2020-10-03",
+      "opponent": "Металлург-ОЭМК",
+      "opponent_city": "Старый Оскол",
+      "home": true,
+      "gf": 3,
+      "ga": 0,
+      "stadium": null,
+      "source_url": "https://www.championat.ru/football/_llc/tournament/4155/teams/213051/result/"
+    },
+    {
+      "round": 8,
+      "date": "2020-10-10",
+      "opponent": "Авангард-М",
+      "opponent_city": "Курск",
+      "home": true,
+      "gf": 2,
+      "ga": 1,
+      "stadium": null,
+      "source_url": "https://www.championat.ru/football/_llc/tournament/4155/teams/213051/result/"
+    },
+    {
+      "round": 9,
+      "date": "2020-10-17",
+      "opponent": "Атом",
+      "opponent_city": "Нововоронеж",
+      "home": false,
+      "gf": 0,
+      "ga": 2,
+      "stadium": "Старт",
+      "source_url": "https://uffc.ru/news/atom-pobedil-orel-elets-otobral-ochki-u-lokomotiva/"
+    },
+    {
+      "round": 10,
+      "date": "2020-10-21",
+      "opponent": "Локомотив",
+      "opponent_city": "Лиски",
+      "home": true,
+      "gf": 1,
+      "ga": 2,
+      "stadium": null,
+      "source_url": "https://www.championat.ru/football/_llc/tournament/4155/match/904575/"
+    },
+    {
+      "round": 11,
+      "date": "2020-10-24",
+      "opponent": "Академия футбола",
+      "opponent_city": "Тамбов",
+      "home": false,
+      "gf": 4,
+      "ga": 1,
+      "stadium": null,
+      "source_url": "https://www.uffc.ru/news/605--lr?PAGEN_1=135"
+    },
+    {
+      "round": 12,
+      "date": "2020-10-31",
+      "opponent": "Елец",
+      "opponent_city": "Елец",
+      "home": true,
+      "gf": 0,
+      "ga": 1,
+      "stadium": null,
+      "source_url": "https://www.championat.ru/football/_llc/tournament/4155/teams/213051/result/"
+    },
+    {
+      "round": 14,
+      "date": "2020-11-14",
+      "opponent": "Металлург-ОЭМК",
+      "opponent_city": "Старый Оскол",
+      "home": false,
+      "gf": 2,
+      "ga": 3,
+      "stadium": null,
+      "source_url": "https://www.championat.ru/football/_llc/tournament/4155/teams/213051/result/"
+    }
+  ],
+  "bye_rounds": [
+    6,
+    13
+  ],
+  "cup_fixtures": [
+    {
+      "date": "2020-09-16",
+      "opponent": "Авангард-М",
+      "opponent_city": "Курск",
+      "home": true,
+      "gf": 3,
+      "ga": 1,
+      "stage": "1/4 финала",
+      "source_url": "https://ru.wikipedia.org/wiki/Третий_дивизион_России_по_футболу_2020"
+    },
+    {
+      "date": "2020-10-07",
+      "opponent": "Локомотив",
+      "opponent_city": "Лиски",
+      "home": true,
+      "gf": 1,
+      "ga": 2,
+      "stage": "1/2 финала, первый матч",
+      "source_url": "https://ru.wikipedia.org/wiki/Третий_дивизион_России_по_футболу_2020"
+    },
+    {
+      "date": "2020-10-28",
+      "opponent": "Локомотив",
+      "opponent_city": "Лиски",
+      "home": false,
+      "gf": 0,
+      "ga": 0,
+      "stage": "1/2 финала, ответный матч",
+      "source_url": "https://ru.wikipedia.org/wiki/Третий_дивизион_России_по_футболу_2020"
+    }
+  ],
+  "imported_into_matches_json": {
+    "date": "2027-01-02",
+    "league_cards": 12,
+    "cup_cards": 3,
+    "full_protocol_transcriptions": 0,
+    "results_only_league_cards": 12,
+    "bracket_only_cup_cards": 3,
+    "commit": "466a6bf742936a03dcdcbbf3f14c0b09a1eb6e6b"
+  },
+  "source_scope_note": "Результаты лиги восстановлены по странице результатов команды на Чемпионате и официальным сообщениям СФФ/региональной прессы. Сетка Кубка — по опубликованной турнирной схеме; её полуфинальные счета требуют сверки с протоколами. Точные времена и стадионы не добавлялись без подтверждения."
+}
