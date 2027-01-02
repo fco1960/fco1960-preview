@@ -111,7 +111,9 @@
       "protocols": {
         "full": 0,
         "partial": 13,
-        "calendar_only": 13
+        "calendar_only": 13,
+        "total_cards": 26,
+        "official_protocol_links": 13
       }
     },
     "2019": {
@@ -120,7 +122,9 @@
       "protocols": {
         "full": 6,
         "partial": 0,
-        "calendar_only": 23
+        "calendar_only": 23,
+        "total_cards": 29,
+        "official_protocol_links": 6
       }
     },
     "2020": {
@@ -133,7 +137,11 @@
       "protocols": {
         "full": 0,
         "partial": 0,
-        "results_or_bracket_only": 15
+        "calendar_only": 0,
+        "results_only": 15,
+        "total_cards": 15,
+        "official_protocol_links": 0,
+        "official_news_archive_pages": 3
       },
       "note": "Лиговые результаты собраны из страницы результатов и официальных сообщений СФФ; три кубковые карточки основаны на опубликованной сетке и требуют проверки протоколами.",
       "source_discovery": "official_news_archive_found"
@@ -143,7 +151,9 @@
       "protocols": {
         "full": 3,
         "partial": 1,
-        "calendar_only": 18
+        "calendar_only": 18,
+        "total_cards": 22,
+        "official_protocol_links": 4
       }
     },
     "2022": {
@@ -152,7 +162,9 @@
       "protocols": {
         "full": 4,
         "partial": 0,
-        "calendar_only": 17
+        "calendar_only": 17,
+        "total_cards": 21,
+        "official_protocol_links": 4
       }
     },
     "2023": {
@@ -195,9 +207,9 @@
     }
   ],
   "next_work": {
-    "priority_1": "2020: extract the indexed official news items (especially referee appointments) and locate match protocol URLs through team calendars / tournament match links. Do not equate news results with full protocols.",
-    "priority_2": "Продолжить транскрипцию оставшихся календарных карточек 2018–2022, прежде всего составов, замен, событий и судей; для 2018 года частично транскрибировано 13 из 26 матчей, для 2019 года — 6 полных протоколов.",
-    "priority_3": "Закрыть четыре открытых первичных протокола 2023 года.",
+    "priority_1": "2020: continue retrieving official news detail pages and referee appointment data, then locate individual match protocol pages; 15 results-only cards still lack lineups/events.",
+    "priority_2": "2018: locate the remaining 13 protocol URLs and resolve the two unreadable player rows / missing referee fields in already transcribed records.",
+    "priority_3": "2019, 2021, 2022: locate the remaining official protocol URLs and transcribe every missing match card; current full/partial protocol counts are 6/29, 3+1/22, and 4/21 respectively.",
     "priority_4": "Уточнить два неразборчивых/конфликтных места в протоколах 2018 и 2021 годов."
   },
   "protocol_discovery_coverage": {
@@ -205,13 +217,14 @@
       "official_protocol_urls_found": 13,
       "transcribed": 13,
       "transcription_scope": "partial",
-      "remaining_cards_without_indexed_protocol_url": 13
+      "remaining_calendar_only_cards": 13,
+      "note": "Includes the 2018 Cup quarter-final vs Atom, whose protocol URL was added to the match card."
     },
     "2019": {
       "official_protocol_urls_found": 6,
       "transcribed": 6,
       "transcription_scope": "full",
-      "remaining_cards_without_indexed_protocol_url": 23
+      "remaining_calendar_only_cards": 23
     },
     "2020": {
       "official_protocol_urls_found": 0,
@@ -225,13 +238,15 @@
       "official_protocol_urls_found": 4,
       "transcribed": 4,
       "transcription_scope": "3 full, 1 partial",
-      "remaining_cards_without_indexed_protocol_url": 18
+      "remaining_calendar_only_cards": 18,
+      "note": "The Avangard-M protocol confirms 22 September in the page body despite 19 September in the indexed heading."
     },
     "2022": {
       "official_protocol_urls_found": 4,
       "transcribed": 4,
       "transcription_scope": "full",
-      "remaining_cards_without_indexed_protocol_url": 17
+      "remaining_calendar_only_cards": 17,
+      "note": "The 30 September protocol header and body conflict; match card follows the protocol body (30 September, 12:00)."
     }
   }
 }
