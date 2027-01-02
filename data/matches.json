@@ -248,7 +248,13 @@
     "fulltime_minute": "90+5",
     "match_page_url": "https://fnl.pro/leon-b/matches/49826",
     "protocol_url": "https://api.2fnl.com/v1.2/proto/?game_id=49826&type=get",
-    "import_source": "fnl_2026"
+    "import_source": "fnl_2026",
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://news-oryol.ru/other/2026/10/23/23007.html"
+    ]
   },
   {
     "id": "fnl-49814-2026-10-17",
@@ -329,7 +335,13 @@
     ],
     "halftime_minute": "45+3",
     "fulltime_minute": "90+3",
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://oryol-news.ru/society/2026/10/13/63107.html"
+    ]
   },
   {
     "id": "fnl-2-2026-2026-10-11",
@@ -564,7 +576,13 @@
         "detail": "Грубая игра"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "15:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://obl1.ru/news/3-oktyabrya-orly-na-domashnem-pole-primut-futbolistov-strogino"
+    ]
   },
   {
     "id": "fnl-2-2026-2026-09-26",
@@ -690,6 +708,12 @@
         "team": "opponent",
         "detail": "Грубая игра"
       }
+    ],
+    "kickoff_time": "07:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://fcska.ru/news/26-sentyabrya-ska-habarovsk-2-vstrechaet-komandu-orel/"
     ]
   },
   {
@@ -795,7 +819,13 @@
         "score": "0:2"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:30",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://obl1.ru/news/17-sentyabrya-fk-orel-na-domashnem-pole-prinimayut-saranskiy-shumbrat"
+    ]
   },
   {
     "id": "fnl-49773-2026-09-12",
@@ -914,6 +944,12 @@
         "team": "opponent",
         "score": "3:0"
       }
+    ],
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://sport24.ru/football/news-881161-vtoraya-liga-b-spartak-tambov-orel-pryamaya-translyatsiya-smotret-onlayn"
     ]
   },
   {
@@ -1094,7 +1130,13 @@
       }
     ],
     "attendance": 0,
-    "attendance_status": "closed_to_spectators"
+    "attendance_status": "closed_to_spectators",
+    "kickoff_time": "13:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://sport24.ru/football/news-879343-vtoraya-liga-b-avangard-orel-pryamaya-translyatsiya-smotret-onlayn"
+    ]
   },
   {
     "id": "fnl-49762-2026-08-30",
@@ -1187,6 +1229,12 @@
         "team": "opponent",
         "detail": "Грубая игра"
       }
+    ],
+    "kickoff_time": "15:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://www.sport-express.net/football/rus_d2/fbl_match-volna-orel-452233/"
     ]
   },
   {
@@ -1321,7 +1369,13 @@
         "detail": "срыв перспективной атаки"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://obl1.ru/news/22-avgusta-fk-orel-primet-fk-ryazan"
+    ]
   },
   {
     "id": "fnl-2-2026-2026-08-15",
@@ -1429,7 +1483,13 @@
         "detail": "Неспортивное поведение"
       }
     ],
-    "opponent_id": "rotor-second-team"
+    "opponent_id": "rotor-second-team",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://www.regionorel.ru/news/fk-orel-na-vyezde-sygraet-s-volgogradskim-rotorom-2/"
+    ]
   },
   {
     "id": "fnl-49738-2026-08-08",
@@ -1545,7 +1605,13 @@
         "detail": "Неспортивное поведение"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://www.fc-orel.ru/press-center/news/zeleno-belye-prervali-bezvyigryshnuyu-seriyu-pobediv-kvant/"
+    ]
   },
   {
     "id": "fnl-49727-2026-08-01",
@@ -1664,6 +1730,12 @@
         "team": "opponent",
         "score": "3:0"
       }
+    ],
+    "kickoff_time": "17:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://www.sport-express.ru/football/n/russia/second/divizionbgroup3/match-salyut-bl-orel-450455/"
     ]
   },
   {
@@ -1959,7 +2031,13 @@
         "detail": "грубая игра"
       }
     ],
-    "stadium_icon": "./assets/icons1/central-stadium.png"
+    "stadium_icon": "./assets/icons1/central-stadium.png",
+    "kickoff_time": "18:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://www.saturn-fc.ru/game/818"
+    ]
   },
   {
     "id": "fnl-49709-2026-07-04",
@@ -3292,6 +3370,12 @@
         "team": "orel",
         "detail": "2ЖК грубая игра Подпись судьи: электронная подпись верна / Клипиков Павел / Замечания по проведению игры нет Травматические случаи (минута, команда, номер, фамилия, имя, характер повреждения, причины, предварительный диагноз, оказанная помощь): нет Подпись судьи: электронная подпись верна / Клипиков Павел / LEON — Первенство по футболу среди команд Второй Лиги «Дивизион Б» сезона 2026 года Приложение к протоколу Дата: «01» Мая 2026 г. Команда «Рязань» г. Рязань Вратарь/молодой футболист/капитан ВР/МФ/К Цвет футболок: синий Цвет гетр: синий Номер игрока Фамилия, имя (псевдоним)"
       }
+    ],
+    "kickoff_time": "16:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://www.sport-express.ru/football/n/russia/second/divizionbgroup3/match-ryazan-orel-440163/"
     ]
   },
   {
@@ -6972,6 +7056,12 @@
         "team": "orel",
         "detail": "Грубая игра"
       }
+    ],
+    "kickoff_time": "14:00",
+    "kickoff_timezone": "Europe/Moscow",
+    "kickoff_time_basis": "match_preview_or_club_announcement",
+    "reports": [
+      "https://www.sport-express.ru/football/n/russia/second/divizionbgroup3/match-zenit-pn-orel-417925/"
     ]
   },
   {
