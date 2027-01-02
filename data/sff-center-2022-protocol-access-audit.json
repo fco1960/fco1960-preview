@@ -83,7 +83,12 @@
       "Jina Reader вернул HTTP 401 AuthenticationRequiredError: anonymous queries blocked as suspicious activity.",
       "Предыдущие ответы с HTTP 200 от Jina ошибочно считались успешными, хотя их тело содержало Warning: Target URL returned error 500. Скрипт исправлен и теперь отвергает такие страницы."
     ],
-    "fetch_policy": "Последовательные запросы с паузой 2 секунды; ошибка 500 не считается протоколом."
+    "fetch_policy": "Последовательные запросы с паузой 2 секунды; ошибка 500 не считается протоколом.",
+    "league_protocol_urls_mapped": 20,
+    "league_protocol_contents_available_via_search_index": 4,
+    "league_protocol_contents_unavailable_live": 16,
+    "cup_protocol_url_candidate": "https://www.uffc.ru/tournaments/games/126559/",
+    "cup_protocol_url_candidate_unverified": true
   },
   "protocols_available_via_search_index": [
     {
@@ -125,5 +130,157 @@
     ],
     "club_assignment_rule": "Не относить Николаева к «Металлургу-Оскол» в матчах после возвращения в Орёл 01.02.2022; состав каждой встречи сверять по её протоколу."
   },
-  "publication_rule": "Не создавать карточки с выдуманными составами, заменами, событиями или судьями. Карточки сезона 2022 не считаются готовыми, пока не получены и не сверены первичные протоколы."
+  "publication_rule": "Не создавать карточки с выдуманными составами, заменами, событиями или судьями. Карточки сезона 2022 не считаются готовыми, пока не получены и не сверены первичные протоколы.",
+  "league_protocol_url_map": {
+    "mapping_basis": "20 protocol links extracted from the official 2022 team profile. URLs sorted by game ID align chronologically with the 20 official team fixtures; four independently indexed official protocol pages (rounds 1, 9, 16, 20) confirm the mapping.",
+    "status": "all_20_league_protocol_urls_mapped;_protocol_content_unavailable_for_live_fetch",
+    "fixtures": [
+      {
+        "round": 1,
+        "date": "2022-04-22",
+        "opponent": "Калуга-М",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/121018/",
+        "content_status": "full_text_available_via_search_index"
+      },
+      {
+        "round": 2,
+        "date": "2022-05-02",
+        "opponent": "Динамо-Брянск-М",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/121026/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 3,
+        "date": "2022-05-07",
+        "opponent": "Металлург-М",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/121030/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 4,
+        "date": "2022-05-14",
+        "opponent": "Локомотив",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/124163/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 5,
+        "date": "2022-05-21",
+        "opponent": "Елец",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/124170/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 7,
+        "date": "2022-06-05",
+        "opponent": "Атом",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/126170/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 8,
+        "date": "2022-06-18",
+        "opponent": "Металлург-Оскол",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/126173/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 9,
+        "date": "2022-06-25",
+        "opponent": "Академия футбола",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/126533/",
+        "content_status": "full_text_available_via_search_index"
+      },
+      {
+        "round": 10,
+        "date": "2022-07-02",
+        "opponent": "СШОР №1 Салют-М",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/126537/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 11,
+        "date": "2022-07-09",
+        "opponent": "Авангард-М",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/126543/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 12,
+        "date": "2022-08-07",
+        "opponent": "Калуга-М",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/138064/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 13,
+        "date": "2022-08-13",
+        "opponent": "Динамо-Брянск-М",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/138072/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 14,
+        "date": "2022-08-20",
+        "opponent": "Металлург-М",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/138077/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 15,
+        "date": "2022-08-28",
+        "opponent": "Локомотив",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/138079/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 16,
+        "date": "2022-09-03",
+        "opponent": "Елец",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/138086/",
+        "content_status": "full_text_available_via_search_index"
+      },
+      {
+        "round": 18,
+        "date": "2022-09-17",
+        "opponent": "Атом",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/138757/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 19,
+        "date": "2022-09-24",
+        "opponent": "Металлург-Оскол",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/138758/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 20,
+        "date": "2022-09-30",
+        "opponent": "Академия футбола",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/138767/",
+        "content_status": "full_text_available_via_search_index"
+      },
+      {
+        "round": 21,
+        "date": "2022-10-09",
+        "opponent": "СШОР №1 Салют-М",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/138771/",
+        "content_status": "not_retrieved_http_500"
+      },
+      {
+        "round": 22,
+        "date": "2022-10-16",
+        "opponent": "Авангард-М",
+        "protocol_url": "https://www.uffc.ru/tournaments/games/138777/",
+        "content_status": "not_retrieved_http_500"
+      }
+    ]
+  },
+  "cup_protocol_candidate": {
+    "fixture": "2022-06-13 Елец 4:2 Русичи-Орёл",
+    "candidate_protocol_url": "https://www.uffc.ru/tournaments/games/126559/",
+    "mapping_confidence": "probable_by_chronological_order_of_official_cup_calendar_links; not independently confirmed",
+    "status": "do_not_use_as_confirmed_protocol_url_until_link_target_verified"
+  }
 }
