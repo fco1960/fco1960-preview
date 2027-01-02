@@ -756,224 +756,258 @@
     "name": "Сергей Полосин",
     "first_name": "Сергей",
     "last_name": "Полосин",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Защитник",
+    "position_group": "Защитники",
     "academy": false,
     "active": false,
     "aliases": [
       "Сергей Полосин"
-    ]
+    ],
+    "birthdate": "1986-01-24",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "ruchkin_egor_archive",
     "name": "Егор Ручкин",
     "first_name": "Егор",
     "last_name": "Ручкин",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Нападающий",
+    "position_group": "Нападающие",
     "academy": false,
     "active": false,
     "aliases": [
       "Егор Ручкин"
-    ]
+    ],
+    "birthdate": "1997-12-18",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "lukyanchikov_kirill_archive",
     "name": "Кирилл Лукьянчиков",
     "first_name": "Кирилл",
     "last_name": "Лукьянчиков",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Защитник",
+    "position_group": "Защитники",
     "academy": false,
     "active": false,
     "aliases": [
       "Кирилл Лукьянчиков"
-    ]
+    ],
+    "birthdate": "1999-04-11",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "ragulkin_evgeny_archive",
     "name": "Евгений Рагулькин",
     "first_name": "Евгений",
     "last_name": "Рагулькин",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Нападающий",
+    "position_group": "Нападающие",
     "academy": false,
     "active": false,
     "aliases": [
       "Евгений Рагулькин"
-    ]
+    ],
+    "birthdate": "1999-11-25",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "sviridov_danil_archive",
     "name": "Данил Свиридов",
     "first_name": "Данил",
     "last_name": "Свиридов",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Защитник",
+    "position_group": "Защитники",
     "academy": false,
     "active": false,
     "aliases": [
       "Данил Свиридов"
-    ]
+    ],
+    "birthdate": "1999-09-01",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "umrikhin_daniil_archive",
     "name": "Даниил Умрихин",
     "first_name": "Даниил",
     "last_name": "Умрихин",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
     "academy": false,
     "active": false,
     "aliases": [
       "Даниил Умрихин",
       "Данил Умрихин"
-    ]
+    ],
+    "birthdate": "1998-09-16",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "mukhamad_mukhtar_archive",
     "name": "Мухтар Мухамад",
     "first_name": "Мухтар",
     "last_name": "Мухамад",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
     "academy": false,
     "active": false,
     "aliases": [
       "Мухтар Мухамад",
       "Мухтар Аднан Мухаммад"
-    ]
+    ],
+    "birthdate": "1999-02-10",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "shirokov_maxim_archive",
     "name": "Максим Широков",
     "first_name": "Максим",
     "last_name": "Широков",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
     "academy": false,
     "active": false,
     "aliases": [
       "Максим Широков"
-    ]
+    ],
+    "birthdate": "1994-03-26",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "kotov_nikita_e_archive",
     "name": "Никита Котов (Е.)",
     "first_name": "Никита",
     "last_name": "Котов (Е.)",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Вратарь",
+    "position_group": "Вратари",
     "academy": false,
     "active": false,
     "aliases": [
       "Никита_Е. Котов",
       "Никита Е. Котов"
-    ]
+    ],
+    "birthdate": "2003-09-24",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "kotov_nikita_i_archive",
     "name": "Никита Котов (И.)",
     "first_name": "Никита",
     "last_name": "Котов (И.)",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Вратарь",
+    "position_group": "Вратари",
     "academy": false,
     "active": false,
     "aliases": [
       "Никита_И. Котов",
       "Никита И. Котов"
-    ]
+    ],
+    "birthdate": "2002-05-11",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "moiseev_mikhail_archive",
     "name": "Михаил Моисеев",
     "first_name": "Михаил",
     "last_name": "Моисеев",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Вратарь",
+    "position_group": "Вратари",
     "academy": false,
     "active": false,
     "aliases": [
       "Михаил Моисеев"
-    ]
+    ],
+    "birthdate": "2001-04-07",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "shmakov_konstantin_archive",
     "name": "Константин Шмаков",
     "first_name": "Константин",
     "last_name": "Шмаков",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
     "academy": false,
     "active": false,
     "aliases": [
       "Константин Шмаков"
-    ]
+    ],
+    "birthdate": "1999-04-08",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "volgin_dmitry_archive",
     "name": "Дмитрий Волгин",
     "first_name": "Дмитрий",
     "last_name": "Волгин",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
     "academy": false,
     "active": false,
     "aliases": [
       "Дмитрий Волгин"
-    ]
+    ],
+    "birthdate": "2003-06-19",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "drushlyakov_roman_archive",
     "name": "Роман Друшляков",
     "first_name": "Роман",
     "last_name": "Друшляков",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
     "academy": false,
     "active": false,
     "aliases": [
       "Роман Друшляков"
-    ]
+    ],
+    "birthdate": "2003-08-26",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "chentsov_ivan_archive",
     "name": "Иван Ченцов",
     "first_name": "Иван",
     "last_name": "Ченцов",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Полузащитник",
+    "position_group": "Полузащитники",
     "academy": false,
     "active": false,
     "aliases": [
       "Иван Ченцов"
-    ]
+    ],
+    "birthdate": "2002-08-24",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "uspensky_ilya_archive",
     "name": "Илья Успенский",
     "first_name": "Илья",
     "last_name": "Успенский",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Защитник",
+    "position_group": "Защитники",
     "academy": false,
     "active": false,
     "aliases": [
       "Илья Успенский"
-    ]
+    ],
+    "birthdate": "2000-12-09",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   },
   {
     "id": "safonov_maxim_archive",
     "name": "Максим Сафонов",
     "first_name": "Максим",
     "last_name": "Сафонов",
-    "position": "Игрок",
-    "position_group": "Игроки",
+    "position": "Вратарь",
+    "position_group": "Вратари",
     "academy": false,
     "active": false,
     "aliases": [
       "Максим Сафонов"
-    ]
+    ],
+    "birthdate": "1995-05-10",
+    "bio_source": "https://uffc.ru/tournaments/command/154871/?season=488&tournament=154876"
   }
 ]
