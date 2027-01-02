@@ -13827,7 +13827,7 @@
       },
       {
         "minute": "70",
-        "player_in": "Алина Бакулина",
+        "player_in": "Никита Тимошин",
         "player_out": "Алексей Харченко",
         "team": "opponent"
       },
@@ -16097,7 +16097,7 @@
       {
         "minute": "4",
         "type": "yellow",
-        "player": "Иван Лузин",
+        "player": "Сергей Лузин",
         "team": "orel"
       },
       {
@@ -16142,7 +16142,7 @@
       {
         "minute": "46",
         "type": "substitution",
-        "player": "Дмитрий Свиридов",
+        "player": "Данил Свиридов",
         "player_out": "Сергей Полосин",
         "team": "orel"
       },
@@ -18335,7 +18335,7 @@
       {
         "minute": "71",
         "type": "yellow",
-        "player": "А. Корнилов",
+        "player": "Артём Корнилов",
         "team": "opponent"
       },
       {
