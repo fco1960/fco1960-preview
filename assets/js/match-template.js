@@ -6,7 +6,7 @@ agakhanov:["Арсен","Агаханов",70],sokol:["Данила","Сокол
 polyakov_dmitry:["Дмитрий","Поляков",0],pyatin:["Степан","Пятин",45],kopylov:["Дмитрий","Копылов",55],
 grezev:["Кирилл","Грезев",77],gordienko:["Вячеслав","Гордиенко",14],ushakov:["Евгений","Ушаков",5],
 nabatov:["Эмрах","Набатов",10],kiselev_aleksey:["Алексей","Киселёв",99],tsygankov:["Матвей","Цыганков",24],
-merkulov:["Дмитрий","Меркулов",8],leonov:["","Леонов",0],yakushin:["Андрей","Якушин",3],
+merkulov:["Дмитрий","Меркулов",8],leonov:["Архип","Леонов",88],yakushin:["Андрей","Якушин",3],
 bekoev:["Давид","Бекоев",66],oshkin:["Артём","Ошкин",9],fateev:["Максим","Фатеев",17],
 bugaenko:["Игорь","Бугаенко",31],arsentjev:["Даниил","Арсентьев",7],dryaev:["Арсен","Дряев",61],
 borisov_georgiy:["Георгий","Борисов",19],mazurov:["Илья","Мазуров",0],chernomyrdin:["Михаил","Черномырдин",0],
@@ -17,6 +17,7 @@ sazonov:["Иван","Сазонов",0],pakhomov:["Дмитрий","Пахомо
 podzolkov:["Захар","Подзолков",0],potapov:["Савва","Потапов",0],skvortsov:["Алексей","Скворцов",0],
 chernyakov:["Даниил","Черняков",0],ivashov:["Матвей","Ивашов",0],grigoriev:["Даниил","Григорьев",0],gorbenko:["Сергей","Горбенко",0],kononenko:["Никита","Кононенко",0],luksha_artem_archive:["Артем","Лукша",20],klimov_timofey_archive:["Тимофей","Климов",85],luzin_sergey_archive:["Сергей","Лузин",6],cherepanov_semen_archive:["Семён","Черепанов",69],stavtsev_ivan_archive:["Иван","Ставцев",22],peterson_sergey_archive:["Сергей","Петерсон",28],tarasov_maksim_archive:["Максим","Тарасов",7],gogrichiani_gocha_archive:["Гоча","Гогричиани",9],kuzmin_danil_archive:["Данил","Кузьмин",99],maltsev_lev_archive:["Лев","Мальцев",18],bobryshov_ilya_archive:["Илья","Бобрышов",5],merzalcov_evgeny_archive:["Евгений","Мерцалов",4],korolev_nikita_archive:["Никита","Королёв",27],krasov_nikita_archive:["Никита","Красов",13],shcherbakov_ivan_archive:["Иван","Щербаков",77],simakov_evgeny_archive:["Евгений","Симаков",26]
 };
+function canonicalPlayerId(id){if(PLAYER[id])return id;var key=String(id||"").trim().toLocaleLowerCase("ru-RU").replace(/ё/g,"е").replace(/_/g," ").replace(/\s+/g," ");for(var pid in PLAYER){var p=PLAYER[pid],full=(p[0]+" "+p[1]).trim().toLocaleLowerCase("ru-RU").replace(/ё/g,"е");if(full===key)return pid;}return id;}
 function person(id){var p=PLAYER[id];if(p)return {first:p[0],last:p[1],num:p[2]};var raw=String(id||"").trim().replace(/_/g," ").split(/\s+/);if(raw.length===2)return {first:raw[0],last:raw[1],num:""};if(raw.length>=3)return {first:raw[1],last:raw[0],num:""};return {first:"",last:raw[0]||"",num:""};}
 function playerName(id){var p=person(id);if(p.first||PLAYER[id])return (p.first+" "+p.last).trim()||"Игрок";var raw=String(id||"").trim().split(/\s+/);if(raw.length===2)return raw[0]+" "+raw[1];if(raw.length>=3)return raw[1]+" "+raw[0];return raw[0]||"Игрок";}
 function playerSurname(id){var p=PLAYER[id];if(p)return p[1];var raw=String(id||"").trim().split(/\s+/);return (raw.length===2?raw[1]:raw[0])||"Игрок";}
@@ -89,7 +90,7 @@ return '<img class="event-icon" src="./assets/icons1/'+file+'" alt="" aria-hidde
 function shield(p,m,used){
 var d=person(p.id),captain=m.captain===p.id||(!m.captain&&p.id==="ushakov"&&(m.lineup||[]).indexOf("ushakov")>=0);
 var changed=used?'<img class="event-icon" src="./assets/icons1/substitution-of.svg" alt="" aria-hidden="true">':"";
-return '<a class="pitch-player squad-card-v2 '+(p.y>82?"keeper ":"")+(captain?"captain ":"")+(used?"substituted":"")+'" href="'+("./player.html?id="+encodeURIComponent(p.id))+'" style="--x:'+p.x+'%;--y:'+p.y+'%"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i>'+(captain?'<i class="captain-mark">К</i>':"")+'<img src="./assets/images/'+encodeURIComponent(p.id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions">'+playerBadges(p.id,m,"actions")+'</span><b class="change-arrow">'+changed+'</b><span class="event-cards">'+playerBadges(p.id,m,"cards")+'</span></span></a>';
+return '<a class="pitch-player squad-card-v2 '+(p.y>82?"keeper ":"")+(captain?"captain ":"")+(used?"substituted":"")+'" href="'+("./player.html?id="+encodeURIComponent(canonicalPlayerId(p.id)))+'" style="--x:'+p.x+'%;--y:'+p.y+'%"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i>'+(captain?'<i class="captain-mark">К</i>':"")+'<img src="./assets/images/'+encodeURIComponent(p.id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions">'+playerBadges(p.id,m,"actions")+'</span><b class="change-arrow">'+changed+'</b><span class="event-cards">'+playerBadges(p.id,m,"cards")+'</span></span></a>';
 }
 function benchGroup(id){
 var groups={
@@ -135,7 +136,7 @@ benchIds.forEach(function(id){groups[benchGroup(id)].push(id);});
 var bench=Object.keys(groups).filter(function(g){return groups[g].length;}).map(function(g){
 var cards=groups[g].map(function(id){
 var d=person(id),usedIn=subs.indexOf(id)>=0,sub=ownSubs.filter(function(s){return s.player_in===id;})[0];
-return '<a class="bench-card squad-card-v2" href="./player.html?id='+encodeURIComponent(id)+'"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i><img class="bench-photo" src="./assets/images/'+encodeURIComponent(id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions">'+playerBadges(id,m,"actions")+'</span><b class="change-arrow">'+(usedIn?'<img class="event-icon" src="./assets/icons1/substitution-on.svg" alt="" aria-hidden="true">':"")+'</b><span class="event-cards">'+playerBadges(id,m,"cards")+'</span></span><small>'+(usedIn&&sub?minute(sub.minute):"ЗАПАСНОЙ")+'</small></a>';
+return '<a class="bench-card squad-card-v2" href="./player.html?id='+encodeURIComponent(canonicalPlayerId(id))+'"><span class="shield-top"><b>'+escapeHtml(d.first)+'<strong>'+escapeHtml(d.last)+'</strong></b></span><i class="shirt-number">'+escapeHtml(d.num||"")+'</i><img class="bench-photo" src="./assets/images/'+encodeURIComponent(id)+'.png" alt="" onerror="this.style.display=\'none\'"><span class="shield-events"><span class="event-actions">'+playerBadges(id,m,"actions")+'</span><b class="change-arrow">'+(usedIn?'<img class="event-icon" src="./assets/icons1/substitution-on.svg" alt="" aria-hidden="true">':"")+'</b><span class="event-cards">'+playerBadges(id,m,"cards")+'</span></span><small>'+(usedIn&&sub?minute(sub.minute):"ЗАПАСНОЙ")+'</small></a>';
 }).join("");
 return '<div class="bench-position"><h3>'+g.toUpperCase()+'</h3><div class="bench-card-grid">'+cards+'</div></div>';
 }).join("");
