@@ -1,7 +1,7 @@
 {
   "season": 2018,
   "team": "Русичи-Орёл",
-  "status": "calendar_cards_imported_four_protocols_partially_transcribed",
+  "status": "calendar_cards_imported_ten_protocols_partially_transcribed",
   "official_competition": {
     "name": "Первенство Черноземья 18",
     "tournament_id": 376,
@@ -336,8 +336,8 @@
     "commit": "b1ea454c4092a57c900d76a7e712a5e73028544b",
     "protocol_transcriptions": {
       "full": 0,
-      "partial": 4,
-      "calendar_only_cards": 22
+      "partial": 10,
+      "calendar_only_cards": 16
     }
   },
   "source_scope_note": "Данные взяты с официальной страницы команды и календаря Кубка. Два тура (9 и 22) не присутствуют в доступном календарном извлечении и не создавались без подтверждения. Раунды 9 и 22 — официальные туры отдыха команды, а не пропущенные матчи.",
@@ -352,8 +352,23 @@
       "status": "partial"
     },
     {
+      "match_id": "sff-center-2018-r06",
+      "protocol_url": "https://uffc.ru/tournaments/games/9590/",
+      "status": "partial"
+    },
+    {
       "match_id": "sff-center-2018-r07",
       "protocol_url": "https://uffc.ru/tournaments/games/6225/",
+      "status": "partial"
+    },
+    {
+      "match_id": "sff-center-2018-r10",
+      "protocol_url": "https://uffc.ru/tournaments/games/9597/",
+      "status": "partial"
+    },
+    {
+      "match_id": "sff-center-2018-r11",
+      "protocol_url": "https://uffc.ru/tournaments/games/9598/",
       "status": "partial"
     },
     {
@@ -367,6 +382,22 @@
       "protocol_url": "https://uffc.ru/tournaments/games/9610/",
       "status": "partial",
       "note": "Строка игрока №95 продублирована и неразборчива; главный арбитр не извлечён."
+    },
+    {
+      "match_id": "sff-center-2018-r16",
+      "protocol_url": "https://uffc.ru/tournaments/games/18614/",
+      "status": "partial"
+    },
+    {
+      "match_id": "sff-center-2018-r17",
+      "protocol_url": "https://uffc.ru/tournaments/games/18619/",
+      "status": "partial"
+    },
+    {
+      "match_id": "sff-center-cup-2018-2018-06-12",
+      "protocol_url": "https://uffc.ru/tournaments/games/9581/",
+      "status": "partial",
+      "note": "Голы, серия пенальти, состав и замены «Орла» доступны; состав соперника и судьи отсутствуют."
     }
   ]
 }
