@@ -42,7 +42,7 @@ function keeperStats(games,pid,players){
 }
 Promise.all([
  fetch('./data/players.json?v=20270102main3').then(r=>r.json()),
- fetch('./data/matches.json?v=20270102main9').then(r=>r.json()),
+ fetch('./data/matches.json?v=20270102main10').then(r=>r.json()),
  fetch('./data/seasons/2026-player-stats.json?v=20261229main1').then(r=>r.json())
 ]).then(([players,games,seasonData])=>{
  const p=players.find(x=>x.id===id),stats=seasonData.players||{},eventTotals={};
