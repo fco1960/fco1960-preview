@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Discover SFF 2023 match protocols from all official team and tournament calendars."""
+"""Discover SFF 2023 match protocols from official team and tournament calendars."""
 import json, re, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -14,21 +14,32 @@ MATCHES = ROOT / "data/matches.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ONTVF-Archive-Audit/1.0)"}
 TEAM_BASE = "https://uffc.ru/tournaments/command/154871/"
 SEASON_ID = "488"
+BAD_MARKERS = (
+    "Warning: Target URL returned error",
+    "max_user_connections",
+    "Internal Server Error",
+    "ConnectionException",
+    "HTTP 500",
+)
 
 def fetch(url):
     candidates = [url]
     if "://uffc.ru/" in url:
         candidates.append(url.replace("://uffc.ru/", "://www.uffc.ru/"))
     last_error = None
-    for attempt in range(5):
+    for attempt in range(2):
         for candidate in candidates:
             try:
-                response = requests.get(candidate, headers=HEADERS, timeout=(20, 120), verify=False)
-                response.raise_for_status()
+                response = requests.get(candidate, headers=HEADERS, timeout=(5, 25), verify=False)
+                body = response.text or ""
+                if not response.ok:
+                    response.raise_for_status()
+                if len(body) < 300 or any(marker in body for marker in BAD_MARKERS):
+                    raise RuntimeError(f"server returned an error page despite HTTP {response.status_code}: {body[:300]!r}")
                 return response
-            except requests.RequestException as error:
+            except (requests.RequestException, RuntimeError) as error:
                 last_error = error
-        time.sleep(min(5 * (attempt + 1), 25))
+        time.sleep(2 * (attempt + 1))
     raise last_error
 
 def inspect_listing(url):
@@ -58,12 +69,16 @@ def inspect_protocol(url):
     try:
         response = fetch(url)
         soup = BeautifulSoup(response.text, "html.parser")
+        text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
+        if not any(term in text.lower() for term in ("протокол", "счет", "счёт")):
+            raise RuntimeError("response does not contain protocol markers")
         item["status"] = "ok"
         item["title"] = soup.title.get_text(" ", strip=True) if soup.title else ""
-        item["text"] = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:14000]
-        # Preserve raw markup for the 29 known 2023 SFF match protocols so roster tables
-        # can be parsed structurally instead of guessing boundaries from flattened text.
-        item["html"] = response.text if url in {m.get("protocol_url") for m in json.loads(MATCHES.read_text(encoding="utf-8")) if str(m.get("season")) == "2023"} else ""
+        item["text"] = text[:14000]
+        item["html"] = response.text if url in {
+            m.get("protocol_url") for m in json.loads(MATCHES.read_text(encoding="utf-8"))
+            if str(m.get("season")) == "2023"
+        } else ""
     except Exception as error:
         item["error"] = str(error)
     return item
@@ -86,7 +101,6 @@ def main():
             m = re.search(r"[?&]tournament=(\d+)", link["url"])
             if m:
                 tournament_ids.add(m.group(1))
-    # These are the two 2023 tournaments shown in the team's tournament selector.
     tournament_ids = {"154876", "170253"}
     listing_urls = {
         TEAM_BASE + "?" + urlencode({"season": SEASON_ID, "tournament": tid})
@@ -106,6 +120,7 @@ def main():
         "protocols": protocols,
         "known_protocol_count": len(known),
         "discovered_tournament_ids": sorted(tournament_ids),
+        "retrieval_policy": "2 attempts; 25-second read timeout; HTTP 500 and MySQL max_user_connections error pages rejected",
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({
         "listing_pages_ok": sum(p["status"] == "ok" for p in pages),
